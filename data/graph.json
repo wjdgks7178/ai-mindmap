@@ -58208,11 +58208,14 @@
    "label": "한국어 PII 인식기",
    "parent": "mask-before-labeling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한국어 개인정보 패턴 추가.",
+   "summary": "Presidio PatternRecognizer로 한국 주민번호·휴대전화 추가. 정규식 3건 일치 중 체크섬 통과는 1건. 이름·주소는 NER 필요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "mask-before-labeling"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "ls-webhook-annotation-payload",
@@ -107425,6 +107428,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "되돌림·참조·문맥 필요성으로 고르는 기준.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rrn-checksum-validation",
+   "label": "주민번호 체크섬 검증",
+   "parent": "korean-pii-recognizers",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 합으로 13번째 자리를 확인하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "korean-phone-pattern",
+   "label": "한국 휴대전화 패턴",
+   "parent": "korean-pii-recognizers",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "010 등 접두와 3~4자리·4자리를 잡는 정규식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pattern-score-context",
+   "label": "패턴 점수와 문맥 단서",
+   "parent": "korean-pii-recognizers",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수와 context 단어로 탐지 신뢰도를 올리는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "false-positive-order-number",
+   "label": "주문번호 오탐",
+   "parent": "korean-pii-recognizers",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식이 같은 주문번호가 PII로 잡히는 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "korean-name-ner-limit",
+   "label": "한국어 이름 NER의 한계",
+   "parent": "korean-pii-recognizers",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규식으로 못 잡는 이름·주소는 모델이 필요.",
    "added": "2026-11-29",
    "related": []
   }
