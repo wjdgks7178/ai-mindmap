@@ -57973,11 +57973,12 @@
    "label": "Data Programming 논문",
    "parent": "correlated-lf-risk",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LabelModel 이론의 원천.",
+   "summary": "노이즈 LF를 생성 모델로 디노이즈해 훈련 라벨 생성(Ratner 2016). TAC-KBP에서 LSTM +약 6 F1. 시뮬레이션: 가중 투표 0.703 대 다수결 0.559.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "lf-diversification",
@@ -106739,6 +106740,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "k를 바꿔 남는 프롬프트 수를 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-accuracy-propensity-model",
+   "label": "LF 정확도·성향 모델",
+   "parent": "data-programming-paper",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LF마다 라벨 붙일 확률 β와 정확도 α를 두는 생성 모델.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "weighted-vote-vs-majority",
+   "label": "가중 투표 vs 다수결",
+   "parent": "data-programming-paper",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그 오즈 가중으로 다수결보다 높은 정확도를 얻는 원리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "noise-aware-discriminative-loss",
+   "label": "노이즈 인식 판별 손실",
+   "parent": "data-programming-paper",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 라벨을 반영해 분류기를 학습하는 손실.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tac-kbp-result",
+   "label": "TAC-KBP 결과",
+   "parent": "data-programming-paper",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LSTM +6 F1, 대회 2위에 해당한 실험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-dependency-graph",
+   "label": "LF 의존 그래프",
+   "parent": "data-programming-paper",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LF 사이의 상관을 의존 그래프로 지정하는 방법.",
    "added": "2026-11-29",
    "related": []
   }
