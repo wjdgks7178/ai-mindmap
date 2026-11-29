@@ -57798,11 +57798,12 @@
    "label": "점별 상호정보(PMI)",
    "parent": "pmi-identity-removal",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "함께 나타나는 정도를 우연과 비교.",
+   "summary": "log2 [P(x,y)/(P(x)P(y))]. 0 초과면 우연보다 자주 함께, 약 3 이상이 흥미로운 경험칙. 카운트 5 이하는 불안정. 1,000문서 예에서 PMI 2.0.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "dialect-removal-rate",
@@ -106047,6 +106048,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "방어에 맞춰 공격을 바꾸는 평가 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pmi-contingency-table",
+   "label": "PMI와 2×2 분할표",
+   "parent": "pmi-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "있음·없음과 제거·유지 표에서 PMI를 계산하는 법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pmi-rare-event-inflation",
+   "label": "희귀 사건에서의 PMI 불안정",
+   "parent": "pmi-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "횟수가 작으면 PMI가 흔들리는 문제와 t-점수 보정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "association-ratio-asymmetry",
+   "label": "association ratio의 비대칭",
+   "parent": "pmi-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서를 반영해 상호정보와 달라지는 점.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pmi-negative-values-hard",
+   "label": "음수 PMI의 관측 어려움",
+   "parent": "pmi-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "우연 확률이 너무 작아 상보 분포를 확인하기 어려움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pmi-rule-of-thumb-3",
+   "label": "PMI 3 이상 경험칙",
+   "parent": "pmi-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Church & Hanks가 본 흥미로운 쌍의 대략적 기준.",
    "added": "2026-11-29",
    "related": []
   }
