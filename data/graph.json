@@ -58308,11 +58308,14 @@
    "label": "설정 점검 체크리스트",
    "parent": "label-studio-config-validation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "toName·data 키·name 중복 점검.",
+   "summary": "$키가 데이터 키와 같은지, toName이 객체 name과 같은지 점검. 직접 만든 사전 점검 스크립트가 toName 불일치·name 중복·누락 키 3건을 찾음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "task-import-formats"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "spectral-initialization-ds",
@@ -107770,6 +107773,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "data·annotations·predictions를 담는 작업 객체.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "toname-matches-object-name",
+   "label": "toName과 객체 name 일치",
+   "parent": "labeling-config-checklist",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨트롤이 가리키는 객체 이름이 맞아야 함.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "value-dollar-key-exists",
+   "label": "$키가 데이터에 있는지",
+   "parent": "labeling-config-checklist",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정의 value=\"$키\"가 작업 data 키와 같은지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "config-lint-script",
+   "label": "설정 사전 점검 스크립트",
+   "parent": "labeling-config-checklist",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "XML 파서로 toName·name 중복·데이터 키를 대조.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "code-view-autocomplete",
+   "label": "코드 보기 자동 완성",
+   "parent": "labeling-config-checklist",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "태그·매개변수 제안과 Tab 수락.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "edit-config-with-annotations",
+   "label": "주석이 있는 프로젝트의 설정 변경",
+   "parent": "labeling-config-checklist",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주석을 지우지 않으면 라벨 삭제·유형 변경 불가.",
    "added": "2026-11-29",
    "related": []
   }
