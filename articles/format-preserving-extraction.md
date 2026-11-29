@@ -9,7 +9,7 @@
 - **Gopher의 접근(arXiv 2112.11446 부록 A.1, PDF 직접 읽음)**: MassiveWeb은 HTML 마크업의 **트리 구조**를 이용해, 같은 수준의 의미 태그 묶음에 있는 응집된 텍스트 블록을 찾아 일반 텍스트로 바꾸며 "들여쓰기·줄바꿈·글머리표 같은 의미 있는 서식을 보존"했다. 논문은 이렇게 얻은 서식의 다양성이 Gopher의 **생성 능력**에 효과적으로 반영된다고 설명한다(인과 검증 수치는 이번에 확인하지 못했다).
 - **직접 실행(2026-11-28, trafilatura 2.4.0)**: 제목, 문단, 번호 목록(`ol`), 코드 블록(`pre`), 문단이 있는 HTML에서
   - 기본 `extract`: `Setup guide\nInstall the package first.\n- Run pip install\n- Import the module\nimport x\nx.run()\nThen restart.` — **번호가 사라지고 `-` 글머리표**로 바뀌었다. 제목과 문단 사이 빈 줄도 없다.
-  - `output_format='markdown'`: `# Setup guide`, 빈 줄로 구분된 문단, **`1. … 2. …` 번호 목록**이 유지됐다. 코드 블록의 코드 줄은 유지됐지만 ``` 같은 코드 펜스 표시는 붙지 않았다.
+  - `output_format='markdown'`: `# Setup guide`, 빈 줄로 구분된 문단, **`1. … 2. …` 번호 목록**이 유지됐다. 코드 블록의 코드 줄은 유지됐지만 세 개짜리 백틱 코드 펜스 표시는 붙지 않았다.
   - `include_formatting=True`를 더해도 이 예제에서는 결과가 같았다.
 - **선택 기준(제안)**: 목록·코드·표가 중요한 도메인(기술 문서, 레시피)에서는 마크다운 출력이 유리하고, 단순 문장 말뭉치는 일반 텍스트면 충분하다. 어느 쪽이 모델 품질에 더 도움이 되는지는 ablation으로 확인해야 한다([ablation 실험 설계](#ablation-experiment-design)).
 - **주의**: 서식 기호(`#`, `-`)가 많으면 토큰이 늘고, 품질 필터(글머리표 줄 비율 90% 초과 제거 등)와 충돌할 수 있다([불용어 필터](#stop-word-filter), Gopher 규칙).
