@@ -58587,11 +58587,14 @@
    "label": "서빙 시 지표 열 차원",
    "parent": "missing-indicator-class",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "새 결측 패턴이 차원을 바꾸는 문제.",
+   "summary": "sklearn 1.9.1 실행: 기본 missing-only는 새 결측 열에서 ValueError, error_on_new=False는 정보 손실, features=all은 차원 고정.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "chained-equations-mice"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "nan-split-direction",
@@ -109509,6 +109512,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Le Morvan·Varoquaux.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "error-on-new-parameter",
+   "label": "error_on_new 매개변수",
+   "parent": "missing-indicator-serving-shape",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 결측 열 처리 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "serving-schema-consistency",
+   "label": "서빙 스키마 일치",
+   "parent": "missing-indicator-serving-shape",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습·서빙 입력 열 고정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "new-missingness-alert",
+   "label": "새 결측 발생 경보",
+   "parent": "missing-indicator-serving-shape",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서빙 중 결측 패턴 감시.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "keep-empty-features",
+   "label": "keep_empty_features",
+   "parent": "missing-indicator-serving-shape",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 열 유지로 차원 고정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "missingness-rate-monitoring",
+   "label": "결측률 모니터링",
+   "parent": "missing-indicator-serving-shape",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "열별 결측 비율 추적.",
    "added": "2026-11-29",
    "related": []
   }
