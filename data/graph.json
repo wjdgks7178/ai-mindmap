@@ -58455,11 +58455,14 @@
    "label": "작업자 비중 상한",
    "parent": "high-volume-low-quality-workers",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 사람이 지배하지 않게 제한.",
+   "summary": "Toloka Earnings·Submitted responses 규칙으로 한 작업자의 수익·제출 수를 제한. 소수 작업자 편향이 데이터셋을 지배하는 것을 방지.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "common-cause-bias-annotation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "error-overlap-matrix",
@@ -108871,6 +108874,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "응답 일치로 품질 평가.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "earnings-limit-rule",
+   "label": "수익 상한 규칙",
+   "parent": "worker-share-cap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "24시간 수익 기준 접근 제한.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "submitted-limit-rule",
+   "label": "제출 수 상한 규칙",
+   "parent": "worker-share-cap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "풀별 제출량 제한.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "contributor-concentration-metric",
+   "label": "기여 집중도 지표",
+   "parent": "worker-share-cap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업자별 비중 분포 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "elite-worker-pool",
+   "label": "우수 작업자 별도 풀",
+   "parent": "worker-share-cap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상한 완화 대상 분리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "data-diversity-annotators",
+   "label": "작업자 다양성과 데이터 다양성",
+   "parent": "worker-share-cap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "참여자 수가 다양성에 미치는 영향.",
    "added": "2026-11-29",
    "related": []
   }
