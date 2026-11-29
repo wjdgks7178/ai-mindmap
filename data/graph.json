@@ -57285,11 +57285,14 @@
    "label": "문서 내부 vs 문서 간 중복",
    "parent": "duplicate-ngram-fraction",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "두 단계의 역할 차이.",
+   "summary": "내부 중복은 n-gram 비율 필터, 문서 간 중복은 MinHash 13-gram 0.8. 서로 못 잡으므로 둘 다 필요. 중복 제거로 암기 약 10배 감소.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "paraphrase-leak"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "nucleus-sampling",
@@ -104432,6 +104435,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "가사·표·목록처럼 정당한 반복을 지우는 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "memorization-reduction-by-dedup",
+   "label": "중복 제거와 암기 감소",
+   "parent": "within-vs-cross-document-dedup",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "암기 출력이 약 10배 줄었다는 결과.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "train-validation-overlap",
+   "label": "학습·검증 세트 겹침",
+   "parent": "within-vs-cross-document-dedup",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 세트 4% 이상이 학습과 겹치는 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dedup-order-before-after-quality",
+   "label": "중복 제거와 품질 필터의 순서",
+   "parent": "within-vs-cross-document-dedup",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 문서를 먼저 버리면 해시 비교량이 줄어든다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "verbatim-output-rate",
+   "label": "무프롬프트 출력의 원문 재현율",
+   "parent": "within-vs-cross-document-dedup",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출력 1% 이상이 학습 텍스트 그대로.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "boilerplate-repeat-across-pages",
+   "label": "페이지 간 반복 문구",
+   "parent": "within-vs-cross-document-dedup",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 공지·푸터가 여러 문서에 반복되는 경우.",
    "added": "2026-11-29",
    "related": []
   }
