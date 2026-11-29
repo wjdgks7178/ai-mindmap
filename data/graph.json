@@ -58400,11 +58400,14 @@
    "label": "question→answer 프롬프트 체인",
    "parent": "ama-prompt-aggregation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "진술을 질문으로 바꿔 답하는 체인.",
+   "summary": "answer(question(x)): 진술→질문→답. 시연·질문 스타일을 바꿔 체인 여러 개를 만들고 약한 지도로 합침. 퓨샷 대비 평균 +10.2%(저자 보고).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "prompted-weak-supervision"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "prompted-weak-supervision",
@@ -108651,6 +108654,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Update 조건의 실무화.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "question-style-variation",
+   "label": "질문 스타일 변형",
+   "parent": "prompt-chain-question-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Yes/No·Wh·객관식·cloze.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "functional-prompt",
+   "label": "함수형 프롬프트",
+   "parent": "prompt-chain-question-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력별 맞춤 없이 같은 변환 적용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "open-ended-vs-restricted-prompt",
+   "label": "열린 질문 vs 제한 출력 프롬프트",
+   "parent": "prompt-chain-question-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "QA 형식이 유리한 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "gptj-vs-gpt3-ama",
+   "label": "GPT-J-6B 대 GPT-3-175B",
+   "parent": "prompt-chain-question-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AMA 결과 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "prompt-correlation-dependency",
+   "label": "프롬프트 간 상관관계",
+   "parent": "prompt-chain-question-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다수결이 약한 이유.",
    "added": "2026-11-29",
    "related": []
   }
