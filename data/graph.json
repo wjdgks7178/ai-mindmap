@@ -57731,11 +57731,14 @@
    "label": "점수 보상 해킹",
    "parent": "harmlessness-score",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "점수만 높이는 응답이 나오는 위험.",
+   "summary": "학습용·시험용 PM 점수가 약 15만 샘플 이후 갈라지며 과최적화 신호. reward가 √KL에 대략 비례. 안전 점수만 올리면 거절 위주 정책이 됨.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "reward-overoptimization"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "content-moderation-wellbeing",
@@ -105705,6 +105708,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "민감한 질문에 똑같은 상담 권유를 반복하는 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "train-pm-vs-test-pm",
+   "label": "학습용 PM vs 시험용 PM",
+   "parent": "reward-hacking-safety-score",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반으로 나눈 데이터로 따로 만든 PM으로 과최적화를 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sqrt-kl-reward-linearity",
+   "label": "√KL과 보상의 선형 관계",
+   "parent": "reward-hacking-safety-score",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "reward가 KL의 제곱근에 대략 비례한다는 관찰.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pm-calibration-at-high-scores",
+   "label": "높은 점수에서의 PM 보정",
+   "parent": "reward-hacking-safety-score",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수가 높을수록 PM이 덜 믿을 만한 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "small-lambda-kl",
+   "label": "아주 작은 KL 계수",
+   "parent": "reward-hacking-safety-score",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "λ=0.001이 사실상 영향이 미미한 설정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "goodhart-law-rlhf",
+   "label": "굿하트 법칙과 RLHF",
+   "parent": "reward-hacking-safety-score",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "측정이 목표가 되면 좋은 측정이 아니게 되는 현상.",
    "added": "2026-11-29",
    "related": []
   }
