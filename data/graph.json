@@ -58547,11 +58547,14 @@
    "label": "피부색 측정 방식",
    "parent": "fitzpatrick-skin-type",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "사진·대면 라벨과 대안 척도.",
+   "summary": "Fitzpatrick(UV 반응, 밝기만)·Monk 10단계·L*+hue 연속 측정. 라벨 오차·라벨러 배경 영향, 겉보기 피부색은 인종 아님.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "benchmark-representativeness"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "responsible-disclosure-audit",
@@ -109359,6 +109362,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 칸 비교의 오류.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "monk-skin-tone-scale",
+   "label": "Monk 피부색 척도",
+   "parent": "skin-tone-measurement",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "10단계 대안 척도.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "skin-hue-angle",
+   "label": "피부 색조각 hue",
+   "parent": "skin-tone-measurement",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "붉은~노란 방향 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "apparent-skin-color",
+   "label": "겉보기 피부색",
+   "parent": "skin-tone-measurement",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조명·카메라 영향.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "spectrophotometer-ground-truth",
+   "label": "분광광도계 측정",
+   "parent": "skin-tone-measurement",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "피부색 정답 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-background-skin-label",
+   "label": "라벨러 배경과 피부색 라벨",
+   "parent": "skin-tone-measurement",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주관 편향.",
    "added": "2026-11-29",
    "related": []
   }
