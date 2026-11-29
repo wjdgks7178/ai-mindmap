@@ -57866,11 +57866,14 @@
    "label": "비평 먼저, 점수 나중",
    "parent": "ultrafeedback",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "근거를 먼저 쓰게 해 채점 안정화.",
+   "summary": "점수 전에 비평·근거를 쓰게 함. 비평 255,864건으로 UltraCM 훈련, 비평 품질 평균 5.92로 gpt-3.5-turbo 6.17에 근접, 일반 13B 대화 모델들 상회.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "four-aspect-annotation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "swap-and-agree-judging",
@@ -106335,6 +106338,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "네 점수를 종합하는 방식과 가중치 선택.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ultracm",
+   "label": "UltraCM",
+   "parent": "ai-feedback-critique-first",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "UltraFeedback 비평만으로 훈련한 LLaMA2-13B 비평 모델.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "critique-quality-gpt4-rating",
+   "label": "GPT-4 비평 품질 채점",
+   "parent": "ai-feedback-critique-first",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비평을 1~7점으로 채점한 표 8의 읽는 법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "cot-rationale-before-score",
+   "label": "점수 전 근거 쓰기(CoT)",
+   "parent": "ai-feedback-critique-first",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거를 먼저 써서 점수 일관성을 높이려는 설계.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "criticizing-is-learnable",
+   "label": "비평은 배울 수 있는 과제",
+   "parent": "ai-feedback-critique-first",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전문 비평가가 일반 전문가보다 피드백을 잘 준다는 해석.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "shepherd-selfee-baselines",
+   "label": "Shepherd·SelFee 비교",
+   "parent": "ai-feedback-critique-first",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기존 비평 모델과 UltraCM의 점수 비교.",
    "added": "2026-11-29",
    "related": []
   }
