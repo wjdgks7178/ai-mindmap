@@ -58119,11 +58119,14 @@
    "label": "다중 인스턴스 학습",
    "parent": "semi-vs-weak-vs-self-supervised",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가방 단위 라벨에서 개별 인스턴스를 추정.",
+   "summary": "가방 단위 라벨, 표준 가정=양성 인스턴스 1개 이상이면 양성. 1997 약물 활성·Musk에서 89%.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "pws-pipeline"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "label-noise-handling",
@@ -108160,6 +108163,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Snorkel의 멀티태스크 계보 구현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "standard-mi-assumption",
+   "label": "표준 MI 가정",
+   "parent": "multi-instance-learning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양성 인스턴스가 하나라도 있으면 양성 가방.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "musk-dataset",
+   "label": "Musk 데이터셋",
+   "parent": "multi-instance-learning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "MIL 대표 벤치마크, 분자 구조 가방.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "attention-mil",
+   "label": "어텐션 MIL",
+   "parent": "multi-instance-learning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가방 안 인스턴스에 가중치를 학습해 합침.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "whole-slide-image-mil",
+   "label": "병리 슬라이드 MIL",
+   "parent": "multi-instance-learning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이드=가방, 패치=인스턴스.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mi-assumption-variants",
+   "label": "MI 가정 변형",
+   "parent": "multi-instance-learning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "존재·임계값·개수 기반으로 완화.",
    "added": "2026-11-29",
    "related": []
   }
