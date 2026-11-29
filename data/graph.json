@@ -58429,11 +58429,14 @@
    "label": "사전 라벨 앵커링",
    "parent": "wrong-suggestion-acceptance-rate",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "제안에 판단이 끌려가는 효과.",
+   "summary": "사전 주석이 판단 기준점. N=2,784 실험: 수정 부담이 크면 오류 보고 감소, 첫 3개 제안 품질은 영향 없음, AI 호의 태도가 최대 예측 변수.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "cognitive-forcing-functions"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "control-task-rules-toloka",
@@ -108757,6 +108760,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "다중 과제 프롬프트 튜닝 모델.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "undercorrection",
+   "label": "과소 수정",
+   "parent": "pre-label-anchoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "틀린 제안을 놓침.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "overcorrection",
+   "label": "과잉 수정",
+   "parent": "pre-label-anchoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맞는 제안을 고침.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ai-attitude-effect",
+   "label": "AI 태도 효과",
+   "parent": "pre-label-anchoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호의적일수록 과신.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wizard-of-oz-preannotation",
+   "label": "오즈의 마법사 사전 주석",
+   "parent": "pre-label-anchoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부러 오류를 심은 실험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "independent-labeling-check",
+   "label": "독립 라벨 점검",
+   "parent": "pre-label-anchoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전 라벨 없이 일부 샘플 재라벨.",
    "added": "2026-11-29",
    "related": []
   }
