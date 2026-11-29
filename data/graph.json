@@ -58845,11 +58845,12 @@
    "label": "의료 영상의 허위 상관",
    "parent": "hidden-stratification",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "흉관 같은 치료 흔적이 라벨을 대신함.",
+   "summary": "기흉 영상에서 흉관 있음 AUC 0.94·PPV 0.90, 없음 AUC 0.77·PPV 0.60(전체 0.87). 치료 흔적이 허위 상관(Oakden-Rayner 2019).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "mace-model",
@@ -110596,6 +110597,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "무권한 접근.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "error-auditing-radiology",
+   "label": "오류 감사(영상의학)",
+   "parent": "spurious-correlate-medical",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거짓 음성·양성 시각 검토.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "schema-completion",
+   "label": "스키마 완성",
+   "parent": "spurious-correlate-medical",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하위 라벨 추가로 계층화 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "chest-drain-confound",
+   "label": "흉관 교란",
+   "parent": "spurious-correlate-medical",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "치료 장치가 단서가 됨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "algorithmic-subclass-clustering",
+   "label": "알고리즘 하위집단 군집",
+   "parent": "spurious-correlate-medical",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비지도로 취약 집단 분리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "saliency-verification-spurious",
+   "label": "설명으로 허위 상관 검증",
+   "parent": "spurious-correlate-medical",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "saliency·반사실 실험.",
    "added": "2026-11-29",
    "related": []
   }
