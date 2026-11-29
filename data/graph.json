@@ -57852,11 +57852,14 @@
    "label": "4관점 주석",
    "parent": "ultrafeedback",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "지시·진실·정직·도움됨으로 분해해 채점.",
+   "summary": "지시 이행·진실성·정직성·도움됨으로 분해해 1~5점 기준 문서, 응답 4개 동시 채점, 근거 생성의 4기법으로 GPT-4 주석 잡음을 줄임.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "ultrarm"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "ai-feedback-critique-first",
@@ -106277,6 +106280,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "WebGPT에서 62.0으로 뒤처진 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotation-decomposition",
+   "label": "주석 분해",
+   "parent": "four-aspect-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 품질을 세부 관점으로 쪼개 모호성을 줄이는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "score-rubric-1-5",
+   "label": "1~5점 채점 기준 문서",
+   "parent": "four-aspect-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수별 정의로 주관적 기준을 줄이는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "joint-scoring-four-completions",
+   "label": "응답 4개 동시 채점",
+   "parent": "four-aspect-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 프롬프트로 여러 응답을 같이 채점해 일관성을 높임.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "honesty-aspect-definition",
+   "label": "정직성 관점의 정의",
+   "parent": "four-aspect-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모르는 것을 아는 척하지 않는 행동.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "aspect-score-aggregation",
+   "label": "관점 점수 합산 가중치",
+   "parent": "four-aspect-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "네 점수를 종합하는 방식과 가중치 선택.",
    "added": "2026-11-29",
    "related": []
   }
