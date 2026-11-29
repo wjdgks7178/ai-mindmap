@@ -57492,11 +57492,15 @@
    "label": "저자원 언어 확보",
    "parent": "cld3-language-id",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "71개 월간 스크랩 전부 사용한 이유.",
+   "summary": "mC4는 월간 스크랩 71개를 모두 쓰고 α=0.3 샘플링을 골랐다. α 0.7은 스와힐리어 75.4→70.6으로 하락, 줄 길이 필터 +2점.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "language-sampling-exponent",
+    "line-length-filter"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "language-aware-length-threshold",
@@ -105125,6 +105129,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기술 문서처럼 영어 용어가 섞인 한국어 글의 처리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mbert-xlm-r-alpha",
+   "label": "mBERT·XLM-R의 α 선택",
+   "parent": "low-resource-language-coverage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.7과 0.3 등 선행 모델의 샘플링 지수.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "all-71-snapshots",
+   "label": "월간 스크랩 71개 전부 사용",
+   "parent": "low-resource-language-coverage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "드문 언어 확보를 위해 쓴 원료 규모.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "overfit-underfit-tradeoff-languages",
+   "label": "언어 샘플링의 과적합·과소적합",
+   "parent": "low-resource-language-coverage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저자원을 많이 뽑으면 외우고 적게 뽑으면 못 배움.",
    "added": "2026-11-29",
    "related": []
   }
