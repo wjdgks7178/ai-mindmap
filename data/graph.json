@@ -57933,11 +57933,14 @@
    "label": "제3자 모델 LF",
    "parent": "lf-types",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "다른 과제 모델을 약한 신호로 활용.",
+   "summary": "다른 과제용 사전학습 모델 출력을 약한 신호로 쓰는 LF. TextBlob polarity>0.9·subjectivity>=0.5이면 HAM. 오탐 가능, LabelModel이 재가중.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "snorkel-preprocessor"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "label-matrix",
@@ -106622,6 +106625,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "캐시 키를 정해 서로 다른 설정이 섞이지 않게 함.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "textblob-sentiment-lf",
+   "label": "TextBlob 감성 LF",
+   "parent": "third-party-model-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "polarity·subjectivity 임계값으로 HAM에 표를 던지는 LF.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "related-task-model-signal",
+   "label": "관련 과제 모델의 신호",
+   "parent": "third-party-model-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 과제 모델의 출력 분포 차이를 약한 신호로 씀.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-threshold-choice",
+   "label": "LF 임계값 선택",
+   "parent": "third-party-model-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합리적으로 고르되 정답 표본으로 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "distant-supervision-lf",
+   "label": "원거리 감독 LF",
+   "parent": "third-party-model-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 지식베이스로 라벨을 붙이는 LF.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "crowdworker-as-lf",
+   "label": "크라우드워커를 LF로",
+   "parent": "third-party-model-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 워커를 일부 데이터에 라벨을 주는 블랙박스 함수로 취급.",
    "added": "2026-11-29",
    "related": []
   }
