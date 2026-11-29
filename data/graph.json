@@ -58575,11 +58575,12 @@
    "label": "연쇄 방정식(MICE)",
    "parent": "iterative-imputer",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "열마다 회귀로 반복 대체.",
+   "summary": "열마다 회귀로 돌려 채움(round robin). sklearn은 단일 대체, 수렴 보장 없음, 예측용엔 max_iter 10+결측 지시자 권장(문서).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "missing-indicator-serving-shape",
@@ -109475,6 +109476,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "공지로 본 대응 차이.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "missforest-regressor",
+   "label": "missForest식 대체",
+   "parent": "chained-equations-mice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "랜덤 포레스트 회귀기 사용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "imputation-convergence",
+   "label": "대체 수렴",
+   "parent": "chained-equations-mice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정점 보장 없음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "imputation-diminishing-returns",
+   "label": "대체 정확도의 수확 체감",
+   "parent": "chained-equations-mice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Le Morvan·Varoquaux.",
    "added": "2026-11-29",
    "related": []
   }
