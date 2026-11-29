@@ -57880,11 +57880,15 @@
    "label": "순서 교환 합의 판정",
    "parent": "ai-judge-position-bias",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "두 순서에서 모두 이길 때만 승리.",
+   "summary": "순서를 바꿔 두 번 판정해 모두 이길 때만 승리. GPT-4 일관성 65.0%, 사람과 S2 일치 85%. 시뮬레이션에서 판정한 건 정확도 상승, 무승부 증가.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "ai-judge-position-bias",
+    "random-position-assignment"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "repetitive-list-attack",
@@ -106393,6 +106397,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "기존 비평 모델과 UltraCM의 점수 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "swap-tie-rate-cost",
+   "label": "합의 판정의 무승부·비용",
+   "parent": "swap-and-agree-judging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불일치가 무승부로 빠지고 비용이 2배가 됨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mtbench-position-bias-table",
+   "label": "MT-Bench 위치 편향 표",
+   "parent": "swap-and-agree-judging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "심판별 일관성·첫 번째 편향 비율.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "judge-agreement-s1-s2",
+   "label": "S1·S2 일치도",
+   "parent": "swap-and-agree-judging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무승부 포함 여부로 달라지는 일치도.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "decided-accuracy-vs-coverage",
+   "label": "판정 정확도 대 커버리지",
+   "parent": "swap-and-agree-judging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판정한 건의 정확도와 판정 가능 비율의 교환.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "judge-bias-simulation-lab",
+   "label": "편향 심판 시뮬레이션 실습",
+   "parent": "swap-and-agree-judging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치 편향 확률을 바꿔 합의 판정 효과를 측정.",
    "added": "2026-11-29",
    "related": []
   }
