@@ -58107,11 +58107,12 @@
    "label": "멀티태스크 약한 지도",
    "parent": "pws-pipeline",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "관련 과제 소스를 행렬 완성식으로 결합.",
+   "summary": "MeTaL: 소스를 하위 과제 라벨러로 보고 행렬 완성으로 정확도 추정. 지도(정답 200~350건) +20.2점, 다수결 +6.8, DP +4.1.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "multi-instance-learning",
@@ -108104,6 +108105,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "비개발 SME가 LF를 배우는 데 필요한 조건.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "unipolar-labeling-source",
+   "label": "Unipolar 소스",
+   "parent": "multi-task-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 클래스만 라벨하는 약한 소스. 보정 시 +2.8점.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hierarchical-majority-vote",
+   "label": "계층 다수결",
+   "parent": "multi-task-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과제 트리를 따라 내려가는 다수결 기준선.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "matrix-completion-label-model",
+   "label": "행렬 완성 라벨 모델",
+   "parent": "multi-task-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공분산 일부에서 소스 정확도를 복원.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "multi-task-end-model",
+   "label": "멀티태스크 최종 모델",
+   "parent": "multi-task-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공유층+과제별 헤드 구조.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "metal-framework",
+   "label": "MeTaL 프레임워크",
+   "parent": "multi-task-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Snorkel의 멀티태스크 계보 구현.",
    "added": "2026-11-29",
    "related": []
   }
