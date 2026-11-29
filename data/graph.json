@@ -58197,11 +58197,12 @@
    "label": "공통 원인 편향",
    "parent": "annotator-independence-assumption",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 지침·배경이 낳는 동시 오류.",
+   "summary": "공통 지침·배경이 오류를 상관시킴. Geva 2019: 작업자 ID로 성능↑, 미지 작업자에선 최대 23점 하락(OpenBookQA).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "label-uncertainty-beta",
@@ -108447,6 +108448,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "일부 작업자가 대부분 작업.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-bias-nlu",
+   "label": "NLU 데이터셋 작업자 편향",
+   "parent": "common-cause-bias-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Geva 2019 실험 3종.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-disjoint-split",
+   "label": "작업자 분리 분할",
+   "parent": "common-cause-bias-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험셋 작업자를 훈련셋과 분리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "productive-annotator-dominance",
+   "label": "다작 작업자 편중",
+   "parent": "common-cause-bias-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소수가 데이터 대부분 작성.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "guideline-ambiguity-error",
+   "label": "지침 모호성 오류",
+   "parent": "common-cause-bias-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 문장을 같은 방식으로 오해.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-diversity-sampling",
+   "label": "라벨러 다양화",
+   "parent": "common-cause-bias-annotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배경·지침 버전 분산.",
    "added": "2026-11-29",
    "related": []
   }
