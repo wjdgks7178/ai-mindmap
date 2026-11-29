@@ -58043,11 +58043,12 @@
    "label": "약한 지도 재현성",
    "parent": "wrench-benchmark",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "비교가 어려운 이유와 표준화.",
+   "summary": "약한 지도 비교의 3대 문제(비공개 데이터·숨은 소스 변동·평가 단계 불일치)와 WRENCH 관찰: 항상 이기는 방법 없음, LF 품질 확인 필요, 깊은 모델엔 소프트 라벨.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "em-algorithm-basics",
@@ -107139,6 +107140,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Spouse·CDR·SemEval·ChemProt.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "private-custom-datasets",
+   "label": "비공개·자체 데이터셋 문제",
+   "parent": "ws-reproducibility",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실무 기반 데이터가 공개되지 않아 비교가 어려움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hidden-ws-source-variance",
+   "label": "약한 소스의 숨은 변동",
+   "parent": "ws-reproducibility",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 이름 데이터셋이 다른 약한 소스를 쓰는 경우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "two-stage-eval-protocol",
+   "label": "2단계 평가 프로토콜",
+   "parent": "ws-reproducibility",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라벨 모델과 최종 모델 중 어느 단계를 보고하나.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "no-single-best-ws-method",
+   "label": "항상 이기는 방법은 없다",
+   "parent": "ws-reproducibility",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터셋마다 최고 방법이 달라짐.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "soft-vs-hard-labels-end-model",
+   "label": "최종 모델 깊이와 소프트 라벨",
+   "parent": "ws-reproducibility",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깊은 모델일수록 소프트 라벨이 유리한 경향.",
    "added": "2026-11-29",
    "related": []
   }
