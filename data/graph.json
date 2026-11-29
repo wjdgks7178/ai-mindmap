@@ -58196,11 +58196,12 @@
    "label": "Presidio 연산자",
    "parent": "mask-before-labeling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "replace·mask·hash·encrypt 선택.",
+   "summary": "replace·redact·mask·hash·encrypt·custom·keep. 직접 실행: 솔트 없는 hash는 실행마다 값이 다르고, encrypt는 decrypt로만 복원, 복호화 대상은 암호화 개체만.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "korean-pii-recognizers",
@@ -107369,6 +107370,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습을 더 해도 점수가 오르지 않는 지점.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hash-salt-consistency",
+   "label": "해시 솔트의 일관성",
+   "parent": "presidio-operators",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "솔트가 없으면 같은 값도 매번 다른 해시가 됨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "reversible-pseudonymization",
+   "label": "되돌릴 수 있는 가명화",
+   "parent": "presidio-operators",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "encrypt와 decrypt, 키 관리의 책임.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "deanonymize-engine",
+   "label": "DeanonymizeEngine",
+   "parent": "presidio-operators",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "암호화한 개체만 골라 복호화하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "operator-config-default",
+   "label": "기본 연산자 설정",
+   "parent": "presidio-operators",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연산자를 안 주면 개체 종류로 replace.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pii-operator-choice-guide",
+   "label": "PII 연산자 선택 가이드",
+   "parent": "presidio-operators",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "되돌림·참조·문맥 필요성으로 고르는 기준.",
    "added": "2026-11-29",
    "related": []
   }
