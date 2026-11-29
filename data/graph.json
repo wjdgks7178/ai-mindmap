@@ -58133,11 +58133,14 @@
    "label": "라벨 노이즈 처리",
    "parent": "semi-vs-weak-vs-self-supervised",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "의심 샘플 제거·재라벨.",
+   "summary": "Confident Learning: 예측 확률로 confident joint를 세어 라벨 오류를 찾고 제거. CIFAR에서 7개 방법을 앞섬(저자 보고).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "multi-instance-learning"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "density-weighted-sampling",
@@ -108218,6 +108221,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "존재·임계값·개수 기반으로 완화.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "benchmark-label-errors",
+   "label": "벤치마크 라벨 오류",
+   "parent": "label-noise-handling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "MNIST·ImageNet의 오류 사례.",
    "added": "2026-11-29",
    "related": []
   }
