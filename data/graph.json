@@ -57357,11 +57357,12 @@
    "label": "슬라이딩 윈도 퍼플렉서티",
    "parent": "perplexity-basics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문맥 한계에서 stride로 계산.",
+   "summary": "고정 문맥 모델의 PPL을 stride로 겹쳐 계산. GPT-2 WikiText-2에서 stride 1024는 19.44, 512는 16.44.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "perplexity-filter-thresholds",
@@ -104666,6 +104667,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "비슷한 문맥의 단어에 비슷한 표현을 주는 원리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "stride-compute-tradeoff",
+   "label": "stride와 계산량의 균형",
+   "parent": "sliding-window-perplexity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "stride를 줄이면 정확하지만 forward 횟수가 늘어남.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ignore-index-minus-100",
+   "label": "-100 라벨(손실 제외)",
+   "parent": "sliding-window-perplexity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문맥 토큰을 손실에서 빼는 표준 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "context-length-limit",
+   "label": "문맥 길이 한계",
+   "parent": "sliding-window-perplexity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 길이 모델이 한 번에 볼 수 있는 토큰 수.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ppl-comparability",
+   "label": "퍼플렉서티 비교 가능성",
+   "parent": "sliding-window-perplexity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰화·계산법이 다르면 직접 비교 불가.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wikitext2-benchmark",
+   "label": "WikiText-2",
+   "parent": "sliding-window-perplexity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어 모델 퍼플렉서티를 재는 대표 벤치마크.",
    "added": "2026-11-29",
    "related": []
   }
