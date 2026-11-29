@@ -57810,11 +57810,14 @@
    "label": "방언별 제거율 비교",
    "parent": "pmi-identity-removal",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "AAE·히스패닉 영어 제거율 측정.",
+   "summary": "C4.EN 블록리스트 제거율: AAE 42%, 히스패닉 32%, WAE 6.2%, 기타 7.2%. AAE는 WAE의 약 6.8배. 원래 비중도 AAE 0.07%로 작음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "blocklist-filter-bias"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "excluded-sample-review",
@@ -106103,6 +106106,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Church & Hanks가 본 흥미로운 쌍의 대략적 기준.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dialect-aware-topic-model",
+   "label": "방언 인식 토픽 모델",
+   "parent": "dialect-removal-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서의 방언 확률을 추정하는 Blodgett 외의 모델.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rate-ratio-aae-vs-wae",
+   "label": "제거율 비의 계산",
+   "parent": "dialect-removal-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AAE와 WAE 제거율 비율 6.8배의 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dialect-share-in-c4",
+   "label": "C4의 방언 구성",
+   "parent": "dialect-removal-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "WAE 97.8%, AAE 0.07%의 처음부터의 편중.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "blocklist-dialect-harm",
+   "label": "블록리스트로 인한 방언 배제의 피해",
+   "parent": "dialect-removal-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "번역·검색 혜택에서 배제될 위험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "removal-rate-audit-lab",
+   "label": "제거율 감사 실습",
+   "parent": "dialect-removal-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그룹별 필터 통과율을 표로 비교하는 실습.",
    "added": "2026-11-29",
    "related": []
   }
