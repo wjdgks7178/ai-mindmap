@@ -58185,11 +58185,14 @@
    "label": "라벨 불확실성(Beta 사후)",
    "parent": "adaptive-redundancy",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "양·음 라벨 수로 확실성 측정.",
+   "summary": "양·음 라벨 수로 Beta 사후 P(θ>0.5)를 계산. 3:0은 0.938, 2:1은 0.687, 8:2는 0.967. 불확실한 항목에만 라벨을 더 받는다.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "adaptive-redundancy"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "presidio-operators",
@@ -107656,6 +107659,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "host-gateway가 가리키는 IP를 바꾸는 설정(미확인).",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "beta-posterior-label",
+   "label": "라벨의 Beta 사후",
+   "parent": "label-uncertainty-beta",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양·음 라벨 수로 클래스 확률의 사후 분포를 만듦.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "uniform-prior-plus-one",
+   "label": "균등 사전분포와 +1",
+   "parent": "label-uncertainty-beta",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Beta(L+ + 1, L- + 1)의 +1이 뜻하는 것.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "uncertainty-vs-entropy",
+   "label": "불확실성 vs 엔트로피",
+   "parent": "label-uncertainty-beta",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "600:400이 불순해도 클래스는 확실한 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "votes-needed-for-confidence",
+   "label": "확신에 필요한 표 수",
+   "parent": "label-uncertainty-beta",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "3:0·8:2·4:1이 주는 확률 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "beta-uncertainty-lab",
+   "label": "Beta 불확실성 계산 실습",
+   "parent": "label-uncertainty-beta",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수치 적분으로 P(θ>0.5)를 구하는 실습.",
    "added": "2026-11-29",
    "related": []
   }
