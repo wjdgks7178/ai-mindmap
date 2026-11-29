@@ -58183,11 +58183,14 @@
    "label": "크라우드 라벨 편향 보정",
    "parent": "mturk-annotation-2008",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "소량 골드로 작업자 혼동 행렬 추정.",
+   "summary": "골드로 작업자 혼동 행렬 추정 후 로그우도비 가중 투표. RTE +4.0%, 사건 주석 +3.4%(Snow 2008).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "label-noise-handling"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "common-cause-bias-annotation",
@@ -108389,6 +108392,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "시드 평균과 신뢰구간.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dawid-skene-em",
+   "label": "Dawid-Skene EM",
+   "parent": "crowd-label-bias-correction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 없이 작업자 편향·참 라벨 추정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "worker-confusion-matrix",
+   "label": "작업자 혼동 행렬",
+   "parent": "crowd-label-bias-correction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업자별 응답 확률표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "weighted-majority-vote-crowd",
+   "label": "가중 다수결(크라우드)",
+   "parent": "crowd-label-bias-correction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업자 품질로 표 가중.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "gold-standard-injection",
+   "label": "골드 문항 삽입",
+   "parent": "crowd-label-bias-correction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "품질 검증용 정답 문항.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-reliability-skew",
+   "label": "소수 작업자 편중",
+   "parent": "crowd-label-bias-correction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부 작업자가 대부분 작업.",
    "added": "2026-11-29",
    "related": []
   }
