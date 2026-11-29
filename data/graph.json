@@ -57205,11 +57205,12 @@
    "label": "패러프레이즈 유출",
    "parent": "test-set-filtering-13gram",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "표현만 바뀐 시험 유출은 n-gram으로 못 잡음.",
+   "summary": "표현만 바꾸거나 번역한 시험 사본은 n-gram 검사를 통과한다. 13B 모델이 MMLU 85.9를 얻은 실험, 임베딩 top-k+LLM 판정 탐지법.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "post-hoc-contamination-check",
@@ -104088,6 +104089,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Thai는 50→200 단어로 상향.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "translation-leak",
+   "label": "번역 유출",
+   "parent": "paraphrase-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 언어로 번역된 시험 문항은 임베딩도 놓침.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "llm-decontaminator-cost",
+   "label": "LLM 판정 탈오염의 비용",
+   "parent": "paraphrase-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "top-k 판정에 드는 호출 수와 판정 오류.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "synthetic-instruction-data-leak",
+   "label": "합성 지시 데이터 속 시험 사본",
+   "parent": "paraphrase-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPT 생성 지시 데이터에 시험 사본이 섞이는 경로.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "train-test-split-overlap",
+   "label": "자체 분할 간 겹침",
+   "parent": "paraphrase-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "MATH처럼 벤치마크 내부 train·test 중복.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "fresh-exam-evaluation",
+   "label": "일회용 새 시험",
+   "parent": "paraphrase-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매번 새 문항을 내는 평가로 오염을 피함.",
    "added": "2026-11-29",
    "related": []
   }
