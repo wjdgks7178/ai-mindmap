@@ -57951,11 +57951,14 @@
    "label": "라벨 행렬 L",
    "parent": "lf-summary-table",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "행=데이터·열=LF, 기권은 -1.",
+   "summary": "행=데이터·열=LF·칸=라벨(기권 -1)의 표. 장난감 8문장×4LF: 커버리지 0.125·0.625·0.125·0.375, 충돌 최대 0.125.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "uncovered-data"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "uncovered-sample-review",
@@ -106795,6 +106798,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "LF 사이의 상관을 의존 그래프로 지정하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "label-matrix-sparsity",
+   "label": "라벨 행렬의 희소성",
+   "parent": "label-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대부분의 칸이 기권(-1)인 구조와 의미.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pandas-lf-applier",
+   "label": "PandasLFApplier",
+   "parent": "label-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DataFrame에 LF를 적용해 라벨 행렬을 만드는 도구.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-conflict-fraction",
+   "label": "LF 충돌 비율",
+   "parent": "label-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "함께 라벨을 붙였는데 갈린 데이터 비율.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rows-with-no-label",
+   "label": "라벨 없는 행",
+   "parent": "label-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LF가 하나도 라벨을 안 붙인 데이터.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "label-matrix-toy-lab",
+   "label": "라벨 행렬 장난감 실습",
+   "parent": "label-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "8문장×4규칙으로 L과 지표를 손으로 계산.",
    "added": "2026-11-29",
    "related": []
   }
