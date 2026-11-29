@@ -58005,11 +58005,12 @@
    "label": "개발 세트 과적합",
    "parent": "lf-dev-set-accuracy",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "규칙을 개발 세트에 맞춰 과하게 고치는 위험.",
+   "summary": "후보를 많이 시험해 최고를 고르면 개발 점수가 부풀려짐. 시뮬레이션: 실제 0.60인 100개 중 최고는 n=50에서 0.769, n=200에서 0.687.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "probs-to-preds",
@@ -107027,6 +107028,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "불확실한 표본을 찾는 척도.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "optimistic-selection-bias",
+   "label": "낙관적 선택 편향",
+   "parent": "dev-set-overfitting-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 후보 중 최고를 고르면 점수가 부풀려지는 현상.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dev-set-size-effect",
+   "label": "개발 세트 크기의 영향",
+   "parent": "dev-set-overfitting-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "50건에서 200건이 되면 격차가 절반으로 줄어듦.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "holdout-test-for-lf",
+   "label": "LF용 홀드아웃 테스트",
+   "parent": "dev-set-overfitting-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막에 한 번만 보는 테스트 세트.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "number-of-rule-candidates",
+   "label": "규칙 후보 수의 영향",
+   "parent": "dev-set-overfitting-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보가 10→100개로 늘 때의 격차 증가.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "selection-bias-simulation-lab",
+   "label": "선택 편향 시뮬레이션 실습",
+   "parent": "dev-set-overfitting-lf",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 0.60인 규칙들로 최고 점수 부풀림 측정.",
    "added": "2026-11-29",
    "related": []
   }
