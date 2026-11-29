@@ -57243,11 +57243,14 @@
    "label": "책 비중 효과",
    "parent": "sampling-proportion-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "책 비율이 장문 언어 모델링에 미치는 영향.",
+   "summary": "Gopher 7가지 조합 실험: Books 비중이 높으면 LAMBADA 손실 감소, C4는 C4 검증에 유리. 최종 10 C4·50 웹·30 책·10 뉴스.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "data-mixture-ablation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "epochs-vs-subset-sampling",
@@ -104258,6 +104261,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "혼합 비율 효과는 스케일링 법칙으로 예측 어려움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lambada-benchmark",
+   "label": "LAMBADA",
+   "parent": "books-share-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "넓은 담화 문맥이 필요한 단어 예측 과제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "fixed-weight-subsets",
+   "label": "고정 비율 하위 집합",
+   "parent": "books-share-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Wikipedia 2%·GitHub 3%처럼 고정하는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "curation-corpus-eval",
+   "label": "Curation Corpus 평가",
+   "parent": "books-share-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요약 말뭉치로 본 하위 집합 조합 성능.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "subset-weight-sweep-design",
+   "label": "하위 집합 비율 스윕 설계",
+   "parent": "books-share-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "7가지 조합으로 네 하위 집합 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "gpt3-books-share",
+   "label": "GPT-3의 책 비중 16%",
+   "parent": "books-share-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Gopher 27%와 비교되는 책 비율.",
    "added": "2026-11-29",
    "related": []
   }
