@@ -58667,11 +58667,14 @@
    "label": "상위 도메인 제한 비율",
    "parent": "ai-data-commons",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "핵심 출처의 접근 제한 증가.",
+   "summary": "2023-04→2024-04 head 제한 3% 미만→20~33%, 전체 약 1%→5~7%. 뉴스 토큰 약 45% 완전 제한. head는 수익화·멀티모달 비중이 높음(Longpre 2024).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "crawler-user-agent-gaps"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "balanced-subsample",
@@ -109820,6 +109823,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "선호 신호 프로토콜 필요.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "headall-sample",
+   "label": "HeadAll 샘플",
+   "parent": "head-domain-restriction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상위 도메인 합집합.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tos-restricted-tokens",
+   "label": "ToS 제한 토큰",
+   "parent": "head-domain-restriction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "45~55% 사용 제한.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "news-site-ai-blocking",
+   "label": "뉴스 사이트의 AI 차단",
+   "parent": "head-domain-restriction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약 45% 제한.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sarima-restriction-forecast",
+   "label": "제한 증가 전망",
+   "parent": "head-domain-restriction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SARIMA 예측.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "data-diversity-freshness-loss",
+   "label": "다양성·신선도 손실",
+   "parent": "head-domain-restriction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "존중 크롤러의 편향.",
    "added": "2026-11-29",
    "related": []
   }
