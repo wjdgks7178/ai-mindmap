@@ -58640,11 +58640,14 @@
    "label": "평균 대체의 분산 축소",
    "parent": "single-imputation-underestimates",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "SD와 상관이 변하는 이유.",
+   "summary": "평균 대체는 평균 유지, SD·상관 축소. 책 예: SD 33→28.7, 상관 0.35→0.3. 직접 시뮬레이션: 결측 50%에서 SD·상관이 √(1−결측률) 근처로 감소.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "chained-equations-mice"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "crawler-user-agent-gaps",
@@ -109672,6 +109675,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "무작위로 좌/우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "regression-imputation-overfit-relations",
+   "label": "회귀 대체의 관계 과장",
+   "parent": "mean-imputation-variance-shrink",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관을 인위적으로 키움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "imputation-bimodal-spike",
+   "label": "대체값 스파이크",
+   "parent": "mean-imputation-variance-shrink",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 위치 막대.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "imputation-sim-spreadsheet",
+   "label": "대체 시뮬레이션 실습",
+   "parent": "mean-imputation-variance-shrink",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스프레드시트로 재현.",
    "added": "2026-11-29",
    "related": []
   }
