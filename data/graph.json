@@ -57383,11 +57383,12 @@
    "label": "교차 엔트로피 손실",
    "parent": "perplexity-basics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "퍼플렉서티와의 관계.",
+   "summary": "정답 토큰 확률의 평균 -log. exp를 취하면 퍼플렉서티. 확률 [0.5,0.25,0.125,0.125]는 손실 1.56·PPL 4.76.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "fasttext-language-id",
@@ -104838,6 +104839,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "등급 선택이 소형 모델 성능에 미치는 영향 시험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "log-base-nats-bits",
+   "label": "로그의 밑: nat과 비트",
+   "parent": "cross-entropy-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "e와 2는 단위만 다르고 PPL은 같음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "bpc-compression-view",
+   "label": "글자당 비트와 압축 관점",
+   "parent": "cross-entropy-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교차 엔트로피를 압축률로 읽는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "negative-log-likelihood",
+   "label": "음의 로그우도",
+   "parent": "cross-entropy-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 확률의 -log를 평균한 학습 목표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "label-shift-causal-lm",
+   "label": "인과 LM의 라벨 한 칸 이동",
+   "parent": "cross-entropy-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 내부에서 라벨을 왼쪽으로 한 칸 민다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "eval-loss-to-ppl",
+   "label": "eval loss를 PPL로 읽기",
+   "parent": "cross-entropy-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파인튜닝 로그의 손실을 지수 변환해 해석.",
    "added": "2026-11-29",
    "related": []
   }
