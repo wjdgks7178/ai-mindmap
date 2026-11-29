@@ -58443,11 +58443,12 @@
    "label": "Toloka 컨트롤 과제 규칙",
    "parent": "gold-question-ratio",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정답률 기준으로 접근 제한.",
+   "summary": "정답 아는 과제의 정답률로 스킬 부여·접근 제한. 공식 예시: 3개 이상 응답에 60% 미만이면 상실, 대안은 5개 이상·80% 미만이면 10일 상실.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "worker-share-cap",
@@ -108815,6 +108816,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "사전 라벨 없이 일부 샘플 재라벨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "toloka-skill-assignment",
+   "label": "Toloka 스킬 부여",
+   "parent": "control-task-rules-toloka",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답률을 스킬 값으로.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ban-vs-suspend-toloka",
+   "label": "차단 vs 일시 중지",
+   "parent": "control-task-rules-toloka",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프로젝트 차단과 풀 중지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "banned-worker-recompletion",
+   "label": "차단 작업자 응답 재배정",
+   "parent": "control-task-rules-toloka",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제출분 재작업 규칙.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "quick-answers-rule",
+   "label": "빠른 응답 규칙",
+   "parent": "control-task-rules-toloka",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 소요 시간 제한.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "majority-vote-rule-toloka",
+   "label": "다수결 규칙(Toloka)",
+   "parent": "control-task-rules-toloka",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답 일치로 품질 평가.",
    "added": "2026-11-29",
    "related": []
   }
