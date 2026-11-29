@@ -57636,11 +57636,14 @@
    "label": "검증 손실 vs 사람 선호",
    "parent": "sft-epochs-overfitting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "지표가 어긋나는 경우.",
+   "summary": "InstructGPT SFT: 검증 손실은 1에폭 후 과적합이지만 16에폭이 RM 점수·사람 선호에서 더 좋았다. RM 점수가 손실보다 선호를 잘 예측. 한 설정의 결과.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "model-selection-by-reward"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "model-selection-by-reward",
@@ -107940,6 +107943,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 이미지 50장으로 수정 시간을 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "metric-divergence-checklist",
+   "label": "지표가 어긋날 때 점검표",
+   "parent": "validation-loss-vs-preference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대리 지표와 목표 지표를 체크포인트별로 나란히 기록.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "val-loss-vs-human-eval",
+   "label": "검증 손실과 사람 평가의 괴리",
+   "parent": "validation-loss-vs-preference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실이 나빠져도 사람 평가가 좋아지는 경우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "proxy-metric-limits",
+   "label": "대리 지표의 한계",
+   "parent": "validation-loss-vs-preference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대리 지표가 목표와 어긋나는 이유와 점검법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sft-16-epoch-case",
+   "label": "SFT 16에폭 사례",
+   "parent": "validation-loss-vs-preference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "InstructGPT가 16에폭을 선택한 근거.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "target-metric-selection",
+   "label": "목표 지표 고르기",
+   "parent": "validation-loss-vs-preference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 평가·보상 점수·업무 지표 중 무엇을 따를지.",
    "added": "2026-11-29",
    "related": []
   }
