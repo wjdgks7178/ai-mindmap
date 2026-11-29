@@ -58888,11 +58888,14 @@
    "label": "분류기 결합과 의존성",
    "parent": "correlated-annotators",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "상관된 오류를 할인하는 결합.",
+   "summary": "독립 가정은 약한 상관 분류기 다수가 좋은 분류기를 이기게 함. EBCC(난이도)·DBCC(쌍별 마르코프)·EDBCC. 시뮬레이션: 공통 오류 약한 4+좋은 1의 다수결 0.603 vs 좋은 단독 0.85.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "error-overlap-matrix"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "van-buren-gates-up-or-down",
@@ -110699,6 +110702,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "텍스트·그래프에선 어려움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ibcc-model",
+   "label": "IBCC",
+   "parent": "classifier-combination-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 베이즈 분류기 결합.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "easy-hard-latent-variable",
+   "label": "쉬움·어려움 숨은 변수",
+   "parent": "classifier-combination-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "EBCC의 난이도 변수.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "markov-network-classifier-dependence",
+   "label": "마르코프 네트워크 의존 모델",
+   "parent": "classifier-combination-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DBCC의 쌍별 가중치.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "group-correlated-voters",
+   "label": "상관된 표 묶기",
+   "parent": "classifier-combination-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 군을 한 표로.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "vote-count-vs-information",
+   "label": "표 수와 정보량",
+   "parent": "classifier-combination-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공통 오류로 정보량 감소.",
    "added": "2026-11-29",
    "related": []
   }
