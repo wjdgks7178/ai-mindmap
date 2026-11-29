@@ -58016,11 +58016,14 @@
    "label": "확률을 하드 라벨로",
    "parent": "noise-aware-loss",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "argmax 변환과 정보 손실.",
+   "summary": "확률 라벨을 argmax 하드 라벨로 변환. 튜토리얼도 손실 있는 변환이라 경고. 0.99(엔트로피 0.081)와 0.51(1.0)이 같은 라벨이 됨.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "noise-aware-loss"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "wrench-datasets-tasks",
@@ -106969,6 +106972,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "독립 vs 상관 LF의 다수결 정확도 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hard-label-info-loss",
+   "label": "하드 라벨의 정보 손실",
+   "parent": "probs-to-preds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.51과 0.99가 같은 라벨이 되는 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "probability-near-half",
+   "label": "0.5 근처 확률의 처리",
+   "parent": "probs-to-preds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.49와 0.51이 정반대 라벨이 되는 경계 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sklearn-no-soft-labels",
+   "label": "scikit-learn과 확률 라벨",
+   "parent": "probs-to-preds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 타깃을 받지 못하는 모델을 쓰는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "confidence-weighting-sample",
+   "label": "확신도로 표본 가중",
+   "parent": "probs-to-preds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "sample_weight로 신뢰도를 반영하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "label-entropy-per-example",
+   "label": "표본별 라벨 엔트로피",
+   "parent": "probs-to-preds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불확실한 표본을 찾는 척도.",
    "added": "2026-11-29",
    "related": []
   }
