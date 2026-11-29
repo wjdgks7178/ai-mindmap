@@ -57647,11 +57647,14 @@
    "label": "보상 점수로 모델 고르기",
    "parent": "sft-epochs-overfitting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "검증 RM 점수로 체크포인트 선택.",
+   "summary": "InstructGPT는 검증 RM 점수로 SFT·FLAN·T0 체크포인트를 고르고 접두사도 RM 점수로 정했다. FLAN은 40만 예시 이후 포화, 896k·4e-6 선택.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "reward-hacking-safety-score"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "user-id-split",
@@ -107311,6 +107314,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "앞면 5·9·8·4·7번으로 θA 0.80·θB 0.52를 얻는 과정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rm-predictive-of-human-preference",
+   "label": "RM 점수가 사람 선호를 더 잘 예측",
+   "parent": "model-selection-by-reward",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 손실보다 RM 점수가 선호 결과와 맞았다는 주장.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "flan-t0-checkpoint-selection",
+   "label": "FLAN·T0 체크포인트 선택",
+   "parent": "model-selection-by-reward",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RM 점수가 포화되는 지점으로 학습 길이를 정함.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "prefix-competition-by-rm",
+   "label": "접두사 경쟁과 RM 점수",
+   "parent": "model-selection-by-reward",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "few-shot 접두사를 RM 점수로 고른 사례.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "geometric-search-hyperparams",
+   "label": "로그 간격 하이퍼파라미터 탐색",
+   "parent": "model-selection-by-reward",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습률·에폭을 기하급수 간격으로 탐색.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rm-score-saturation",
+   "label": "RM 점수의 포화",
+   "parent": "model-selection-by-reward",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습을 더 해도 점수가 오르지 않는 지점.",
    "added": "2026-11-29",
    "related": []
   }
