@@ -58247,11 +58247,12 @@
    "label": "SAM vs MobileSAM",
    "parent": "smart-tools-interactive-labeling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정확도·속도 선택.",
+   "summary": "MobileSAM은 SAM보다 60배 이상 작고 성능이 비슷하다고 주장(초록). 이미지 인코더 8ms+디코더 4ms, 분리된 증류로 하루 이내 학습. 정확도 차이는 직접 측정 필요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "docker-extra-hosts-linux",
@@ -107884,6 +107885,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "값 수와 방향성 표기를 정하는 요령.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "decoupled-distillation",
+   "label": "분리된 증류",
+   "parent": "sam-vs-mobilesam",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인코더 지식만 증류하고 디코더는 그대로 쓰는 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mobilesam-vs-fastsam",
+   "label": "MobileSAM vs FastSAM",
+   "parent": "sam-vs-mobilesam",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "5배 빠르고 7배 작다는 논문 주장.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sam-vit-h-encoder",
+   "label": "SAM ViT-H 이미지 인코더",
+   "parent": "sam-vs-mobilesam",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증류의 교사 역할을 하는 큰 인코더.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "cpu-labeling-deployment",
+   "label": "CPU 환경 라벨링 배포",
+   "parent": "sam-vs-mobilesam",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 없는 노트북에서 대화형 라벨링을 돌리는 경우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mobilesam-quality-check-lab",
+   "label": "MobileSAM 품질 점검 실습",
+   "parent": "sam-vs-mobilesam",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 이미지 50장으로 수정 시간을 비교.",
    "added": "2026-11-29",
    "related": []
   }
