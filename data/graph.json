@@ -57604,11 +57604,15 @@
    "label": "PPO 정책 최적화",
    "parent": "instructgpt-three-stage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "보상 점수를 올리는 강화학습.",
+   "summary": "밴딧 환경에서 보상 모델 점수에 토큰별 KL 벌점을 걸고 PPO. 사전학습 기울기를 섞은 PPO-ptx가 정렬세를 크게 줄임.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "ppo-ptx",
+    "reward-overoptimization"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "labeler-population-bias",
@@ -105336,6 +105340,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "69.6% 대 72.4%로 본 보상 모델의 일반화.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "per-token-kl-penalty",
+   "label": "토큰별 KL 벌점",
+   "parent": "ppo-policy-optimization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SFT 모델에서 멀어질수록 보상을 깎는 장치.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "bandit-environment-rlhf",
+   "label": "밴딧 환경으로 본 RLHF",
+   "parent": "ppo-policy-optimization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 하나에 응답 하나로 끝나는 환경.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "alignment-tax",
+   "label": "정렬세",
+   "parent": "ppo-policy-optimization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정렬 과정에서 일부 과제 성능이 떨어지는 현상.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "value-function-from-rm",
+   "label": "보상 모델로 초기화한 가치 함수",
+   "parent": "ppo-policy-optimization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PPO의 가치 함수를 보상 모델로 시작하는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "kl-coefficient-vs-pretrain-mix",
+   "label": "KL 계수 vs 사전학습 혼합",
+   "parent": "ppo-policy-optimization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "퇴행을 되돌리는 두 방법의 비교.",
    "added": "2026-11-29",
    "related": []
   }
