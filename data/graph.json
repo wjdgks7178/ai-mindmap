@@ -57466,11 +57466,14 @@
    "label": "목표별 필터 평가",
    "parent": "filtering-tradeoff-no-silver-bullet",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "점수·안전·다양성을 함께 측정.",
+   "summary": "품질 필터는 QA 1~6%·독성 식별 2% 개선하나 독성 생성 증가, 독성 필터는 반대 맞교환. 목표별 다지표로 평가.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "data-mixture-ablation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "code-switching-filter-loss",
@@ -105011,6 +105014,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "성능에 가장 도움이 되는 출처가 독성에도 기여.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "inverse-toxicity-filter",
+   "label": "역독성 필터",
+   "parent": "filter-goal-specific-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 덜 독한 글을 지워 독성 식별 능력을 높이는 필터.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "quality-classifier-threshold-sweep",
+   "label": "품질 분류기 임계값 스윕",
+   "parent": "filter-goal-specific-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.975~0.7 임계값별 효과 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "perspective-api-false-positives",
+   "label": "Perspective API 오탐",
+   "parent": "filter-goal-specific-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중립 글을 독성으로 분류하는 한계.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "multi-metric-filter-report",
+   "label": "다지표 필터 보고서",
+   "parent": "filter-goal-specific-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성능·독성·남은 양을 한 표로 보고.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "filter-before-after-ablation-log",
+   "label": "필터 전후 비교 기록",
+   "parent": "filter-goal-specific-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필터 적용 전후 실험을 남기는 방법.",
    "added": "2026-11-29",
    "related": []
   }
