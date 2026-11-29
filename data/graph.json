@@ -57343,11 +57343,14 @@
    "label": "N-그램 LM vs 신경망 LM",
    "parent": "kenlm",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "데이터 필터링 용도의 비교.",
+   "summary": "N-그램은 싸고 빠르지만 본 단어 묶음만 알고, 신경망은 임베딩으로 일반화하지만 추론이 비쌈. 대규모 1차는 N-그램 정밀 단계는 신경망.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "kneser-ney-smoothing"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "sliding-window-perplexity",
@@ -104608,6 +104611,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "대규모 웹 말뭉치용 단순 백오프 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wikipedia-trained-filter-bias",
+   "label": "위키 학습 필터의 편향",
+   "parent": "ngram-lm-vs-neural-lm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위키로 학습한 LM은 구어체·전문 글을 낯설다고 깎는다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lm-score-distillation",
+   "label": "LM 판정 증류",
+   "parent": "ngram-lm-vs-neural-lm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 모델 판정을 작은 분류기로 옮겨 대규모에 적용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ccnet-perplexity-buckets",
+   "label": "CCNet 퍼플렉서티 구간화",
+   "parent": "ngram-lm-vs-neural-lm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어별 파일을 퍼플렉서티 순으로 나누는 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "parameter-explosion-in-ngram",
+   "label": "N-그램 파라미터 폭증",
+   "parent": "ngram-lm-vs-neural-lm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차수가 오를수록 조합 수가 기하급수로 늘어남.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "embedding-generalization",
+   "label": "임베딩 일반화",
+   "parent": "ngram-lm-vs-neural-lm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비슷한 문맥의 단어에 비슷한 표현을 주는 원리.",
    "added": "2026-11-29",
    "related": []
   }
