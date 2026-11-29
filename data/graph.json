@@ -58754,11 +58754,12 @@
    "label": "robots.txt 응답 코드 처리",
    "parent": "rep-vs-contract",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "4xx 허용·5xx 전체 금지 규칙.",
+   "summary": "RFC 9309: 4xx는 모든 자원 접근 가능(MAY), 5xx·네트워크 오류는 전체 금지 가정(MUST), 30일 지속 시 unavailable 간주 가능. 리다이렉트 5회, 캐시 24시간, 파싱 500KiB 이상.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "verified-bots",
@@ -109981,6 +109982,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "동등성 강제 변형.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-redirect-limit",
+   "label": "robots.txt 리다이렉트 5회",
+   "parent": "robots-txt-status-codes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "5회 이내면 규칙 사용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-cache-24h",
+   "label": "robots.txt 24시간 캐시",
+   "parent": "robots-txt-status-codes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도달 불가 시 예외.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-parse-limit-500kib",
+   "label": "robots.txt 파싱 500KiB",
+   "parent": "robots-txt-status-codes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 파싱 한도.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-unintended-4xx",
+   "label": "의도치 않은 4xx",
+   "parent": "robots-txt-status-codes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙 소실 위험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-not-access-control",
+   "label": "robots.txt는 접근 통제 아님",
+   "parent": "robots-txt-status-codes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경로 노출 위험.",
    "added": "2026-11-29",
    "related": []
   }
