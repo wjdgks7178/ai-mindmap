@@ -58615,11 +58615,14 @@
    "label": "버전별 NaN 지원 변화",
    "parent": "nan-support-model-list",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문서의 지원 목록을 버전과 함께 확인.",
+   "summary": "NaN 지원: HGB 0.22, DecisionTree 1.3, RandomForest 1.4, ExtraTrees 1.6, absolute_error 1.9. 1.9.1에서 allow_nan 28개 확인.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "nan-split-direction"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "barnard-rubin-df",
@@ -109614,6 +109617,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "XGBoost·LightGBM과 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "allow-nan-tag",
+   "label": "allow_nan 태그",
+   "parent": "sklearn-version-nan-support",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추정기 태그로 지원 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "release-notes-reading",
+   "label": "릴리스 노트 읽기",
+   "parent": "sklearn-version-nan-support",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버전별 변경 확인 습관.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pipeline-nan-propagation",
+   "label": "파이프라인 NaN 전파",
+   "parent": "sklearn-version-nan-support",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 단계가 allow_nan이어야.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "criterion-nan-conditions",
+   "label": "criterion별 NaN 조건",
+   "parent": "sklearn-version-nan-support",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트리 criterion 조건.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "extratrees-random-missing-routing",
+   "label": "ExtraTrees 무작위 결측 라우팅",
+   "parent": "sklearn-version-nan-support",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무작위로 좌/우.",
    "added": "2026-11-29",
    "related": []
   }
