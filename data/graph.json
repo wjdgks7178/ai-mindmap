@@ -57717,11 +57717,14 @@
    "label": "도움됨-무해성 긴장",
    "parent": "harmlessness-score",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "거절만 하면 무해해지는 문제.",
+   "summary": "거절만으로 무해성 점수를 얻어 도움됨이 과소최적화됨. 초기 RLHF 정책은 과장된 거절 반복. 큰 모델에서 긴장 감소, 인질 협상가식 응답이 목표.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "reward-overoptimization"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "reward-hacking-safety-score",
@@ -105636,6 +105639,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "어느 크기에서도 가장 공격하기 어려운 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hostage-negotiator-response",
+   "label": "인질 협상가식 응답",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절 대신 이유를 설명하고 설득하는 응답.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "over-optimizing-harmlessness",
+   "label": "무해성 과최적화",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절만으로 점수를 얻는 정책이 생기는 과정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "harmlessness-data-collection-design",
+   "label": "무해성 데이터 수집 설계",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더 해로운 쪽을 고르게 한 설계의 부작용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "iterated-online-rlhf",
+   "label": "반복 온라인 RLHF",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최신 정책으로 새 비교 데이터를 모아 재학습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tension-shrinks-with-scale",
+   "label": "규모에 따라 줄어드는 긴장",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 선호 모델이 두 분포에서 동시에 잘하는 현상.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "exaggerated-refusal-responses",
+   "label": "과장된 거절 응답",
+   "parent": "helpful-harmless-tension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감한 질문에 똑같은 상담 권유를 반복하는 문제.",
    "added": "2026-11-29",
    "related": []
   }
