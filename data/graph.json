@@ -57480,11 +57480,12 @@
    "label": "코드 스위칭 글 손실",
    "parent": "cld3-language-id",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "혼용 문서가 판별기 임계값에 잘리는 문제.",
+   "summary": "두 언어가 섞인 문서는 단일 라벨·70% 임계값에 걸려 지워질 수 있다. MaskLID는 지배 언어를 마스킹해 둘째 언어를 찾는다.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "low-resource-language-coverage",
@@ -105069,6 +105070,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "필터 적용 전후 실험을 남기는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "masklid",
+   "label": "MaskLID",
+   "parent": "code-switching-filter-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지배 언어 특징을 마스킹해 둘째 언어를 찾는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "multi-label-fasttext",
+   "label": "멀티라벨 fastText",
+   "parent": "code-switching-filter-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어별 예/아니오를 내는 분류 방식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "document-level-lid-limit",
+   "label": "문서 단위 언어 판별의 한계",
+   "parent": "code-switching-filter-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 문서=한 언어 가정이 혼합 글을 지움.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "divers-bench",
+   "label": "DIVERS-Bench",
+   "parent": "code-switching-filter-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 이동·코드 스위칭 판별 평가 벤치마크.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "korean-english-mixed-docs",
+   "label": "한국어·영어 혼용 문서",
+   "parent": "code-switching-filter-loss",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기술 문서처럼 영어 용어가 섞인 한국어 글의 처리.",
    "added": "2026-11-29",
    "related": []
   }
