@@ -57315,11 +57315,14 @@
    "label": "Kneser-Ney 스무딩",
    "parent": "kenlm",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "N-그램에서 본 적 없는 조합의 확률을 보정.",
+   "summary": "못 본 N-그램에 확률을 주는 보정. 빈도 대신 앞 단어 종류 수(연속 확률)를 쓴다. 수정 KN이 표준 기준선, KenLM이 사용.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "kenlm"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "arpa-format",
@@ -104550,6 +104553,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "생성 글의 단어 분포가 사람 글과 얼마나 다른지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "continuation-probability",
+   "label": "연속 확률",
+   "parent": "kneser-ney-smoothing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단어 앞에 온 서로 다른 단어 수로 낮은 차수 확률을 정하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "absolute-discounting",
+   "label": "절대 할인",
+   "parent": "kneser-ney-smoothing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "본 조합 카운트에서 고정값 d를 빼는 스무딩.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "laplace-smoothing",
+   "label": "Laplace 스무딩",
+   "parent": "kneser-ney-smoothing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 카운트에 1을 더하는 가장 단순한 스무딩.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "modified-kneser-ney",
+   "label": "수정 Kneser-Ney",
+   "parent": "kneser-ney-smoothing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Chen·Goodman 표준 기준선, 차수별 할인값 사용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "stupid-backoff",
+   "label": "Stupid backoff",
+   "parent": "kneser-ney-smoothing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대규모 웹 말뭉치용 단순 백오프 방식.",
    "added": "2026-11-29",
    "related": []
   }
