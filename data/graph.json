@@ -58810,11 +58810,12 @@
    "label": "Group DRO",
    "parent": "worst-group-accuracy",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "집단별 손실의 최댓값 최소화.",
+   "summary": "집단별 손실의 최댓값 최소화. 과적합 시 ERM과 비슷해 강한 ℓ2·조기 종료 필요: Waterbirds 최악 집단 21.3→84.6%(ℓ2), 6.7→86.0%(조기 종료).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "domain-adaptation-vs-generalization",
@@ -110037,6 +110038,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "경로 노출 위험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "worst-group-generalization-gap",
+   "label": "최악 집단 일반화 격차",
+   "parent": "group-dro",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훈련-테스트 격차의 집단별 차이.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "group-adjustment-sqrt-n",
+   "label": "집단 크기 보정 C/√n",
+   "parent": "group-dro",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 집단 가산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "strong-l2-regularization-group",
+   "label": "강한 ℓ2와 집단 견고성",
+   "parent": "group-dro",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훈련 완벽 적합을 막음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "waterbirds-dataset",
+   "label": "Waterbirds 데이터셋",
+   "parent": "group-dro",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배경 허위 상관 벤치마크.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "spurious-correlation-groups",
+   "label": "허위 상관 집단",
+   "parent": "group-dro",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관이 깨지는 집단.",
    "added": "2026-11-29",
    "related": []
   }
