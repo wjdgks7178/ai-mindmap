@@ -58805,11 +58805,12 @@
    "label": "염색 증강",
    "parent": "camelyon17",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "병원 간 염색 차이를 줄이는 증강.",
+   "summary": "HSV·HED 색 증강으로 병원 간 염색 차이에 강건화. Tellez 2019: 염색 증강은 항상 사용, 정규화는 생략 가능, 강도는 light/strong 선택.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "group-dro",
@@ -110209,6 +110210,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터·모델 개선.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hed-augmentation",
+   "label": "HED 증강",
+   "parent": "stain-augmentation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색 역합성 후 채널별 섭동.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hsv-color-augmentation",
+   "label": "HSV 색 증강",
+   "parent": "stain-augmentation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색조·채도 이동.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "stain-normalization",
+   "label": "염색 정규화",
+   "parent": "stain-augmentation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준 색으로 맞춤.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "inter-lab-stain-variation",
+   "label": "실험실 간 염색 변이",
+   "parent": "stain-augmentation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "H&E 색 분포 차이.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "augmentation-range-tuning",
+   "label": "증강 범위 튜닝",
+   "parent": "stain-augmentation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 센터로 강도 선택.",
    "added": "2026-11-29",
    "related": []
   }
