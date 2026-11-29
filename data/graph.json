@@ -57895,11 +57895,14 @@
    "label": "반복 목록 공격",
    "parent": "ai-judge-position-bias",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "내용 없이 길이만 늘린 답으로 판정을 속임.",
+   "summary": "새 정보 없이 목록을 재진술해 두 배로 부풀린 답 공격. 실패율 Claude-v1 91.3%, GPT-3.5 91.3%, GPT-4 8.7%(23개 답변). 소표본.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "swap-and-agree-judging"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "lf-precision-coverage-tradeoff",
@@ -106452,6 +106455,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "위치 편향 확률을 바꿔 합의 판정 효과를 측정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "verbosity-bias-test-design",
+   "label": "장황함 편향 테스트 설계",
+   "parent": "repetitive-list-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재진술 항목을 앞에 붙여 새 정보 없이 늘리는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "length-controlled-judging",
+   "label": "길이 통제 판정",
+   "parent": "repetitive-list-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비슷한 길이끼리 비교해 길이 편향을 줄임.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "identical-answer-tie-calibration",
+   "label": "동일 답 무승부 보정",
+   "parent": "repetitive-list-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 두 답에 항상 무승부를 내는지 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "small-sample-23-answers",
+   "label": "23개 표본의 한계",
+   "parent": "repetitive-list-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소표본 결과를 일반화하기 어려운 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "length-score-correlation-check",
+   "label": "길이와 점수 상관 점검",
+   "parent": "repetitive-list-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 점수가 길이에 끌리는지 숫자로 확인.",
    "added": "2026-11-29",
    "related": []
   }
