@@ -58159,11 +58159,12 @@
    "label": "스트림 기반 선택 샘플링",
    "parent": "pool-based-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "하나씩 질의 여부 결정.",
+   "summary": "샘플이 하나씩 올 때 즉시 질의/폐기 결정. 정보량 비례 무작위·불확실성 영역·버전 공간.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "random-baseline-in-active-learning",
@@ -108288,6 +108289,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "경계 위 외톨이 선택.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "region-of-uncertainty",
+   "label": "불확실성 영역",
+   "parent": "stream-based-selective-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아직 모호한 입력 공간 부분.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "query-threshold-selection",
+   "label": "질의 임계값 정하기",
+   "parent": "stream-based-selective-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값과 라벨 예산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "membership-query-synthesis",
+   "label": "질의 합성",
+   "parent": "stream-based-selective-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 샘플을 만들어 질의.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "word-sense-disambiguation-al",
+   "label": "단어 의미 중의성 해소와 능동 학습",
+   "parent": "stream-based-selective-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Fujii 1998 사례.",
    "added": "2026-11-29",
    "related": []
   }
