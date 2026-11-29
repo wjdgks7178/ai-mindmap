@@ -58266,11 +58266,15 @@
    "label": "선택지 섞기와 위치 편향",
    "parent": "label-studio-choices-attributes",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "randomize로 순서 효과 줄이기.",
+   "summary": "Choices randomize=true로 선택지 순서를 매번 섞음. 시뮬레이션(b=0.4): 맨 위 선택지 쏠림 0.401→0.101, 편향은 체계적 오류에서 잡음으로. 척도형엔 금지.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "ai-judge-position-bias",
+    "swap-and-agree-judging"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "label-studio-relations-tag",
@@ -107541,6 +107545,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "민감도와 특이도의 평균으로 불균형에 강한 지표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ephemeral-shuffle",
+   "label": "일시적 섞기",
+   "parent": "choices-randomize-position-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "태스크를 열 때마다 새 순서로 섞고 결과는 그대로 저장.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hotkey-with-randomize",
+   "label": "randomize와 단축키",
+   "parent": "choices-randomize-position-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 단축키는 보이는 순서, 명시 hotkey는 유지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "position-bias-noise-vs-systematic",
+   "label": "위치 편향: 체계적 오류 vs 잡음",
+   "parent": "choices-randomize-position-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "섞기는 편향을 잡음으로 바꿔 다수결로 상쇄.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "randomize-scope-top-level-choice",
+   "label": "randomize의 적용 범위",
+   "parent": "choices-randomize-position-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최상위 Choice만 섞이고 중첩·형제 요소는 제자리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "randomize-simulation-lab",
+   "label": "선택지 섞기 시뮬레이션 실습",
+   "parent": "choices-randomize-position-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "b=0.4에서 A 쏠림 0.401→0.101을 확인.",
    "added": "2026-11-29",
    "related": []
   }
