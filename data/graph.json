@@ -58066,11 +58066,14 @@
    "label": "다수결 vs Dawid-Skene",
    "parent": "dawid-skene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스패머 비율에 따른 차이.",
+   "summary": "시뮬레이션: 스패머 80%에서 다수결 0.648 vs Dawid-Skene 0.846, 0%에서는 동일. 가정이 깨지면 다수결이 견고할 수 있음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "data-programming-paper"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "snorkel-user-study",
@@ -107195,6 +107198,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "깊은 모델일수록 소프트 라벨이 유리한 경향.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "spammer-fraction-effect",
+   "label": "스패머 비율의 영향",
+   "parent": "majority-vote-vs-dawid-skene",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스패머가 늘수록 다수결이 급락하는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sensitivity-specificity-per-worker",
+   "label": "작업자별 민감도·특이도",
+   "parent": "majority-vote-vs-dawid-skene",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이진 라벨에서 작업자 신뢰도를 두 수로 표현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "majority-init-for-em",
+   "label": "다수결 초기화",
+   "parent": "majority-vote-vs-dawid-skene",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "EM이 국소 최적에 빠지지 않게 다수결로 시작.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "model-assumption-violation",
+   "label": "모델 가정 위반",
+   "parent": "majority-vote-vs-dawid-skene",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관된 작업자·적은 항목에서 Dawid-Skene이 불안정한 경우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ds-simulation-lab",
+   "label": "Dawid-Skene 시뮬레이션 실습",
+   "parent": "majority-vote-vs-dawid-skene",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스패머 비율별 다수결과의 비교 구현.",
    "added": "2026-11-29",
    "related": []
   }
