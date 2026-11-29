@@ -57271,11 +57271,14 @@
    "label": "n-그램 세기 실습",
    "parent": "top-ngram-fraction",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "Counter로 반복 점유율 직접 측정.",
+   "summary": "Counter로 상위·중복 n-gram 비율을 직접 계산. 정상 문장 0.07~0.16 vs 스팸 0.25~0.52, 짧은 문서는 점유율이 부풀려짐.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "near-duplicate-removal"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "within-vs-cross-document-dedup",
@@ -104374,6 +104377,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Wikipedia 2%처럼 한 에폭을 채우도록 고정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "short-document-ngram-inflation",
+   "label": "짧은 문서의 n-gram 점유율 착시",
+   "parent": "ngram-counter-lab",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n-gram이 모두 1회여도 한 개 점유율이 커 보임.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "word-vs-char-ngram",
+   "label": "단어 n-gram vs 글자 n-gram",
+   "parent": "ngram-counter-lab",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단위에 따라 같은 한도가 다르게 작동.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tokenizer-effect-on-repetition",
+   "label": "토크나이저가 반복 수치에 미치는 영향",
+   "parent": "ngram-counter-lab",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한국어는 조사 분리 여부로 값이 달라짐.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "template-document-detection",
+   "label": "템플릿 문서 탐지",
+   "parent": "ngram-counter-lab",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복붙 서식 문서를 반복 비율로 찾기.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "repetition-filter-false-positive",
+   "label": "반복 필터의 오탐",
+   "parent": "ngram-counter-lab",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가사·표·목록처럼 정당한 반복을 지우는 문제.",
    "added": "2026-11-29",
    "related": []
   }
