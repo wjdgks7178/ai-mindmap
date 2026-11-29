@@ -57231,11 +57231,12 @@
    "label": "데이터 혼합 비율 ablation",
    "parent": "sampling-proportion-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "후보 비율을 작은 모델로 비교.",
+   "summary": "후보 비율을 작은 모델로 학습·비교. DoReMi는 280M 프록시로 8B에 적용, RegMix는 1M 모델 512개와 회귀로 10% 계산량.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "books-share-effect",
@@ -104202,6 +104203,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "기존·새 동형 문항 점수 차로 오염을 의심.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "doremi",
+   "label": "DoReMi",
+   "parent": "data-mixture-ablation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프록시 모델과 group DRO로 영역 가중치 산출.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "regmix",
+   "label": "RegMix",
+   "parent": "data-mixture-ablation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초소형 모델 다수와 회귀로 최적 혼합 예측.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "proxy-model-size-instability",
+   "label": "프록시 크기 불안정",
+   "parent": "data-mixture-ablation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프록시 크기에 따라 가중치가 크게 달라질 수 있음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "web-vs-wikipedia-correlation",
+   "label": "웹 vs 위키백과 상관",
+   "parent": "data-mixture-ablation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고품질 직관과 하위 과제 성능의 불일치.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mixture-effects-beyond-scaling-laws",
+   "label": "스케일링 법칙 너머의 혼합 효과",
+   "parent": "data-mixture-ablation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "혼합 비율 효과는 스케일링 법칙으로 예측 어려움.",
    "added": "2026-11-29",
    "related": []
   }
