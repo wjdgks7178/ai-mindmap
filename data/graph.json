@@ -57590,11 +57590,14 @@
    "label": "보상 모델 학습",
    "parent": "instructgpt-three-stage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "순위 비교 데이터로 선호를 예측.",
+   "summary": "6B 보상 모델, 프롬프트당 K=4~9 순위의 C(K,2)쌍을 한 배치로 1 에폭 학습. 손실 -log σ(r_w-r_l). 보류 라벨러 예측 69.6%.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "bradley-terry-model"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "ppo-policy-optimization",
@@ -105278,6 +105281,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "엑셀·파이썬으로 α별 언어 비중 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pairwise-preference-loss",
+   "label": "쌍 선호 손실",
+   "parent": "reward-model-training",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보상 차의 시그모이드 로그로 선호를 맞히는 손실.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "k-way-ranking-batching",
+   "label": "K개 순위의 배치 묶기",
+   "parent": "reward-model-training",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 프롬프트의 모든 비교쌍을 한 배치 원소로 학습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rm-overfit-single-epoch",
+   "label": "보상 모델의 1 에폭 과적합",
+   "parent": "reward-model-training",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관된 쌍 때문에 1 에폭 이후 과적합.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "reward-normalization-bias",
+   "label": "보상 정규화 편향",
+   "parent": "reward-model-training",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시범 응답 평균 0으로 맞추는 보정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rm-held-out-labeler-accuracy",
+   "label": "보류 라벨러 예측 정확도",
+   "parent": "reward-model-training",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "69.6% 대 72.4%로 본 보상 모델의 일반화.",
    "added": "2026-11-29",
    "related": []
   }
