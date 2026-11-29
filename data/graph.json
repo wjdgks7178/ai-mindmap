@@ -58834,11 +58834,14 @@
    "label": "도메인 적응 vs 일반화",
    "parent": "domain-generalization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "대상 도메인 데이터 사용 여부.",
+   "summary": "일반화: D_train∩D_test=∅, 적응: 타깃 비라벨 데이터 사용. WILDS 2.0에서 대부분 방법이 ERM을 못 넘음, Camelyon17 ERM 70.8→증강 82.0%.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "stain-augmentation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "spurious-correlate-medical",
@@ -110652,6 +110655,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "saliency·반사실 실험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wilds-2-unlabeled",
+   "label": "WILDS 2.0 비라벨 확장",
+   "parent": "domain-adaptation-vs-generalization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1,450만 비라벨 예시.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "noisy-student-vs-fixmatch",
+   "label": "Noisy Student vs FixMatch",
+   "parent": "domain-adaptation-vs-generalization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의사 라벨 갱신 속도 차이.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "coral-dann-invariance",
+   "label": "CORAL·DANN 도메인 불변 표현",
+   "parent": "domain-adaptation-vs-generalization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불변 표현 학습 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "augmentation-dependence-adaptation",
+   "label": "증강 의존성",
+   "parent": "domain-adaptation-vs-generalization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텍스트·그래프에선 어려움.",
    "added": "2026-11-29",
    "related": []
   }
