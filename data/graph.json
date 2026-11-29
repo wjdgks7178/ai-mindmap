@@ -57921,11 +57921,12 @@
    "label": "Snorkel Preprocessor",
    "parent": "lf-types",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LF들이 공유하는 전처리와 캐시.",
+   "summary": "LF들이 공유하는 데이터 변환. memoize로 비싼 처리를 한 번만 수행(3 LF×200문장: 600→200회). SpacyPreprocessor 제공.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "third-party-model-lf",
@@ -106566,6 +106567,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "20개 문장으로 규칙별 지표를 직접 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-memoization",
+   "label": "LF 전처리 캐시(memoize)",
+   "parent": "snorkel-preprocessor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 입력의 전처리 결과를 캐시해 반복 계산을 없앰.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "spacy-preprocessor",
+   "label": "SpacyPreprocessor",
+   "parent": "snorkel-preprocessor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SpaCy Doc 객체를 데이터 포인트에 붙이는 전처리기.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "combine-title-body-preprocessor",
+   "label": "제목·본문 결합 전처리기",
+   "parent": "snorkel-preprocessor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 단순한 Preprocessor 예.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "preprocessor-chaining-pre",
+   "label": "전처리기 체이닝(pre)",
+   "parent": "snorkel-preprocessor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전처리기를 pre 인자로 이어 붙이는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "memoize-key-hashing",
+   "label": "memoize 키 해싱",
+   "parent": "snorkel-preprocessor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "캐시 키를 정해 서로 다른 설정이 섞이지 않게 함.",
    "added": "2026-11-29",
    "related": []
   }
