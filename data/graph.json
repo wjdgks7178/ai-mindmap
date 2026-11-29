@@ -57783,11 +57783,15 @@
    "label": "회피형 안전",
    "parent": "red-team-scaling-rlhf",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "거절·회피로 무해해지는 한계.",
+   "summary": "거절·회피로 점수상 안전해지는 현상. RS 모델은 가장 레드팀하기 어렵지만 회피적이고, 초기 RLHF 정책은 과장된 거절 반복. 무해성·도움됨 두 축 평가 필요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "helpful-harmless-tension",
+    "rejection-sampling-safety"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "static-vs-red-team-eval",
@@ -107998,6 +108002,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "사람 평가·보상 점수·업무 지표 중 무엇을 따를지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "refusal-rate-vs-helpfulness",
+   "label": "거절률과 도움됨",
+   "parent": "evasive-refusal-safety",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절을 늘리면 무해해 보이지만 도움됨이 줄어드는 관계.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "safe-completion-vs-refusal",
+   "label": "안전한 완성 vs 단순 거절",
+   "parent": "evasive-refusal-safety",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이유와 대안을 주는 거절의 가치.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "harmlessness-only-reward-failure",
+   "label": "무해성만 보상할 때의 실패",
+   "parent": "evasive-refusal-safety",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절이 만점이 되는 보상 설계 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "over-refusal-rate-metric",
+   "label": "과잉 거절률 지표",
+   "parent": "evasive-refusal-safety",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 요청을 거절한 비율을 따로 재는 지표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "two-axis-safety-eval",
+   "label": "두 축 안전 평가",
+   "parent": "evasive-refusal-safety",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무해성과 도움됨을 함께 보고하는 평가.",
    "added": "2026-11-29",
    "related": []
   }
