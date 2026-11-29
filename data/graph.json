@@ -57217,11 +57217,14 @@
    "label": "사후 오염 검사",
    "parent": "test-set-filtering-13gram",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "학습 후 새 시험 세트로 점검.",
+   "summary": "학습 후 모델 행동으로 오염 확인: Min-K% Prob(낮은 확률 20% 토큰 평균), WikiMIA, 새 문항과 점수 비교. 최신 모델에서는 방법 간 불일치.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "paraphrase-leak"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "data-mixture-ablation",
@@ -104144,6 +104147,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "매번 새 문항을 내는 평가로 오염을 피함.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "min-k-percent-prob",
+   "label": "Min-K% Prob",
+   "parent": "post-hoc-contamination-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 낮은 k% 토큰 확률 평균으로 학습 포함 여부 추정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wikimia-benchmark",
+   "label": "WikiMIA",
+   "parent": "post-hoc-contamination-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 시점 전후 글로 만든 멤버십 탐지 평가셋.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "detection-threshold-problem",
+   "label": "탐지 임계값 문제",
+   "parent": "post-hoc-contamination-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전에 정한 임계값을 고르기 어렵다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "instruction-tuning-contamination",
+   "label": "지시 미세조정 오염",
+   "parent": "post-hoc-contamination-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 증강으로 섞인 오염은 탐지가 특히 어렵다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "perf-gap-on-fresh-benchmark",
+   "label": "새 벤치마크 성능 격차",
+   "parent": "post-hoc-contamination-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기존·새 동형 문항 점수 차로 오염을 의심.",
    "added": "2026-11-29",
    "related": []
   }
