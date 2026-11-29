@@ -58777,11 +58777,14 @@
    "label": "후처리 공정성 조정",
    "parent": "equality-of-opportunity",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "학습 후 집단별 임계값 조정.",
+   "summary": "점수 R과 보호 속성 A로 집단별(무작위) 임계값을 정해 equalized odds/equal opportunity 만족. 재학습 불필요. FICO 301,536건 사례.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "roc-convex-hull-intersection"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "roc-convex-hull-intersection",
@@ -110093,6 +110096,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "상관이 깨지는 집단.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "derived-predictor",
+   "label": "파생 예측기",
+   "parent": "post-processing-fairness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "(R,A)만의 무작위 함수.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "oblivious-fairness-measure",
+   "label": "불가지 공정성 척도",
+   "parent": "post-processing-fairness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결합분포에만 의존.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "direct-treatment-threshold-legal",
+   "label": "집단별 임계값의 법적 쟁점",
+   "parent": "post-processing-fairness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "직접 처우 위험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "fico-case-study",
+   "label": "FICO 사례 연구",
+   "parent": "post-processing-fairness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "5가지 제약 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "asymmetric-loss-lender",
+   "label": "비대칭 손실(대출자)",
+   "parent": "post-processing-fairness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거짓 양성 82/18배 비용.",
    "added": "2026-11-29",
    "related": []
   }
