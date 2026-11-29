@@ -57965,11 +57965,14 @@
    "label": "미커버 표본 열람",
    "parent": "uncovered-data",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "미커버를 읽어 새 LF를 만드는 방법.",
+   "summary": "미커버 데이터를 읽어 새 LF를 만든다. 장난감 18문장: 미커버 83%→click link LF 추가로 커버리지 0.17→0.44.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "excluded-sample-review"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "data-programming-paper",
@@ -106853,6 +106856,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "8문장×4규칙으로 L과 지표를 손으로 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "uncovered-token-frequency",
+   "label": "미커버 문장의 단어 빈도",
+   "parent": "uncovered-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미커버에서 반복되는 단어로 새 LF 후보를 찾음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "candidate-lf-from-uncovered",
+   "label": "미커버에서 나온 후보 LF",
+   "parent": "uncovered-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "click link 같은 반복 패턴을 규칙으로 만듦.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "coverage-gain-tracking",
+   "label": "커버리지 증가 추적",
+   "parent": "uncovered-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LF 추가 전후 커버리지를 기록하는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "uncovered-bias-check",
+   "label": "미커버 편향 점검",
+   "parent": "uncovered-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 주제·언어·길이에 미커버가 몰렸는지 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ham-lf-for-short-positive",
+   "label": "짧은 긍정 글용 HAM LF",
+   "parent": "uncovered-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 댓글을 잡는 LF의 필요성.",
    "added": "2026-11-29",
    "related": []
   }
