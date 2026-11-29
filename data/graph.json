@@ -57576,11 +57576,14 @@
    "label": "α에 따른 한국어 비중",
    "parent": "language-sampling-exponent",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "중간 자원 언어의 비중 계산.",
+   "summary": "mC4 표 6으로 계산: 한국어 비중 α=1.0 0.24%, α=0.3 1.16%, α=0.2 1.16%(정점), α=0 0.94%. 중간 자원 언어는 α를 낮춰도 계속 늘지 않음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "alpha-ablation-results"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "reward-model-training",
@@ -105220,6 +105223,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "0.4점 차이가 우연일 수 있는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mc4-page-share-table",
+   "label": "mC4 언어별 페이지 표",
+   "parent": "korean-share-under-alpha",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "107개 언어의 페이지·토큰·학습 비중 통계표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "middle-resource-language-peak",
+   "label": "중간 자원 언어의 비중 정점",
+   "parent": "korean-share-under-alpha",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "α를 낮추면 오히려 줄어드는 중간 크기 언어.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "uniform-sampling-limit",
+   "label": "균등 샘플링의 한계",
+   "parent": "korean-share-under-alpha",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "α=0이면 모든 언어가 같은 비중이 됨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "korean-token-per-page",
+   "label": "한국어 페이지당 토큰 수",
+   "parent": "korean-share-under-alpha",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한국어 260억 토큰 대 1,600만 페이지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "alpha-share-calculator",
+   "label": "α별 비중 계산기 실습",
+   "parent": "korean-share-under-alpha",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "엑셀·파이썬으로 α별 언어 비중 계산.",
    "added": "2026-11-29",
    "related": []
   }
