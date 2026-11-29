@@ -57299,11 +57299,16 @@
    "label": "nucleus(top-p) 샘플링",
    "parent": "model-repetition-failure",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "확률 꼬리를 잘라 샘플링.",
+   "summary": "누적 확률 p(0.95)까지의 최소 후보 집합에서 샘플링. 표 1: Greedy 반복 73.7%, nucleus 0.36%·HUSE 0.97로 사람 글에 가장 가까움.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "top-k-sampling",
+    "temperature-sampling",
+    "self-bleu"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "kneser-ney-smoothing",
@@ -104490,6 +104495,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 공지·푸터가 여러 문서에 반복되는 경우.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "beam-search-repetition",
+   "label": "빔 탐색과 반복",
+   "parent": "nucleus-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가능도 극대화 디코딩이 반복을 낳는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "huse-metric",
+   "label": "HUSE",
+   "parent": "nucleus-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람·통계 종합 평가 지표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "perplexity-not-quality",
+   "label": "낮은 퍼플렉서티가 좋은 글은 아님",
+   "parent": "nucleus-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Greedy의 1.5 퍼플렉서티와 73.7% 반복.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "top-p-with-temperature",
+   "label": "top-p와 temperature 함께 쓰기",
+   "parent": "nucleus-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 파라미터를 같이 조절할 때의 관례와 주의.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "zipf-coefficient-text",
+   "label": "지프 계수로 본 생성 텍스트",
+   "parent": "nucleus-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성 글의 단어 분포가 사람 글과 얼마나 다른지.",
    "added": "2026-11-29",
    "related": []
   }
