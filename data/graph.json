@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-28",
+ "updated": "2026-11-29",
  "nodes": [
   {
    "id": "ai",
@@ -57146,11 +57146,14 @@
    "label": "비영어 휴리스틱 조정",
    "parent": "gopher-quality-heuristics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한국어 등에 규칙을 맞추기.",
+   "summary": "영어 품질 규칙을 언어별로 재조정: 불용어 목록·단어 분절기·구두점 규칙·임계값(Quantile·10Tail·MeanStd) 교체. FineWeb2·Mangosteen 사례.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "near-duplicate-removal"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "trafilatura-extractor",
@@ -104031,6 +104034,61 @@
    "priority": 3,
    "summary": "마크다운 기호가 토큰을 늘리는 문제.",
    "added": "2026-11-28",
+   "related": []
+  },
+  {
+   "id": "korean-stopword-list",
+   "label": "한국어 불용어 목록 만들기",
+   "parent": "non-english-heuristic-adaptation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈도 상위 조사·어미로 목록 구성.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "threshold-selection-methods",
+   "label": "임계값 선택 방법 비교",
+   "parent": "non-english-heuristic-adaptation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Quantile·10Tail·MeanStd·MedianRatio 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "no-space-script-segmentation",
+   "label": "공백 없는 문자 분절",
+   "parent": "non-english-heuristic-adaptation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중·일·태 문서의 단어 수 계산 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "truncation-marker-rule",
+   "label": "잘림 문구 규칙",
+   "parent": "non-english-heuristic-adaptation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더 보기·continue reading 문구 포함 문서 제거.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "short-document-cutoff-by-language",
+   "label": "언어별 최소 길이 기준",
+   "parent": "non-english-heuristic-adaptation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Thai는 50→200 단어로 상향.",
+   "added": "2026-11-29",
    "related": []
   }
  ]
