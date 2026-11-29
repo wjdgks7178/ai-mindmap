@@ -58321,11 +58321,14 @@
    "label": "민감도·특이도(이진)",
    "parent": "confusion-matrix-annotator",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이진에서 혼동 행렬의 두 숫자.",
+   "summary": "이진 혼동 행렬은 민감도·특이도 두 숫자. 항상 양성(1.0·0.0)과 무작위(0.5·0.5)는 정확도가 같은 0.50이지만 구조가 다름.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "majority-vote-vs-dawid-skene"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "risk-coverage-curve",
@@ -107483,6 +107486,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "정규식으로 못 잡는 이름·주소는 모델이 필요.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "accuracy-hides-bias",
+   "label": "정확도가 가리는 치우침",
+   "parent": "annotator-sensitivity-specificity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양성 5%에서 항상 음성이 정확도 0.95인 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "always-positive-worker",
+   "label": "항상 양성이라 답하는 작업자",
+   "parent": "annotator-sensitivity-specificity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감도 1.0·특이도 0.0의 치우친 작업자.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "worker-bias-direction",
+   "label": "작업자 편향의 방향",
+   "parent": "annotator-sensitivity-specificity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양성·음성 중 어느 쪽으로 치우쳤는지 해석.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "confusion-matrix-2x2-lab",
+   "label": "2×2 혼동 행렬 실습",
+   "parent": "annotator-sensitivity-specificity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라벨러 유형 4가지를 직접 채우는 실습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "balanced-accuracy-annotator",
+   "label": "균형 정확도",
+   "parent": "annotator-sensitivity-specificity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감도와 특이도의 평균으로 불균형에 강한 지표.",
    "added": "2026-11-29",
    "related": []
   }
