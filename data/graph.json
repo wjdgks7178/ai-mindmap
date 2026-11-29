@@ -58376,11 +58376,12 @@
    "label": "위험-커버리지 곡선",
    "parent": "selective-classification",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "커버리지별 위험을 그린 곡선.",
+   "summary": "커버리지 대 선택적 위험 곡선. ImageNet top-5 오류 2%를 99.9% 확률로 보장하며 커버리지 약 60%(Geifman 2017 보고).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "cognitive-forcing-functions",
@@ -108561,6 +108562,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "정확도 하나로 작업자 표현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "softmax-response-confidence",
+   "label": "소프트맥스 응답 신뢰도",
+   "parent": "risk-coverage-curve",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대 확률을 신뢰도로.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mc-dropout-confidence",
+   "label": "MC-dropout 신뢰도",
+   "parent": "risk-coverage-curve",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플링 분산으로 불확실성.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "selective-guaranteed-risk",
+   "label": "SGR 위험 보장",
+   "parent": "risk-coverage-curve",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표 위험을 확률로 보장.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "human-in-the-loop-deferral",
+   "label": "사람 검토로 넘기기",
+   "parent": "risk-coverage-curve",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기권 샘플 처리 경로.",
    "added": "2026-11-29",
    "related": []
   }
