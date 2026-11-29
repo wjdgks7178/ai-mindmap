@@ -58523,11 +58523,12 @@
    "label": "작은 칸의 신뢰구간",
    "parent": "intersectional-evaluation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "교차 집단 표본이 작을 때의 불확실성.",
+   "summary": "작은 칸은 Wald보다 Wilson(score) 구간. 예: 3/30 오류의 95% 구간 3.5~25.6%(직접 계산). 칸별 n 표기·병합.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "benchmark-representativeness",
@@ -109314,6 +109315,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "기존 데이터셋 분포 점검.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wald-interval-problem",
+   "label": "Wald 구간의 문제",
+   "parent": "small-cell-confidence-interval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 n에서 포함 확률 부족.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "clopper-pearson-conservative",
+   "label": "Clopper-Pearson 구간",
+   "parent": "small-cell-confidence-interval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확하지만 보수적.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "cell-merging-rule",
+   "label": "칸 병합 규칙",
+   "parent": "small-cell-confidence-interval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n이 작은 칸 처리.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "multiple-comparison-subgroups",
+   "label": "집단 다중 비교",
+   "parent": "small-cell-confidence-interval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 칸 비교의 오류.",
    "added": "2026-11-29",
    "related": []
   }
