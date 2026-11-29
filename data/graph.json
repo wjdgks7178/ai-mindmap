@@ -58601,11 +58601,14 @@
    "label": "NaN 분기 방향",
    "parent": "hist-gradient-boosting-nan",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "분할마다 학습되는 결측 경로.",
+   "summary": "분할마다 NaN을 좌/우 어디로 보낼지 이득 기준으로 학습. 학습에 결측이 없으면 표본 많은 자식으로. 장난감 실험으로 확인(sklearn 1.9.1).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "missing-indicator-serving-shape"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "sklearn-version-nan-support",
@@ -109567,6 +109570,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "열별 결측 비율 추적.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "missing-as-leakage",
+   "label": "결측이 만드는 누수·편향",
+   "parent": "nan-split-direction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수집 오류를 신호로 학습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "hgbt-vs-imputation",
+   "label": "HGB 직접 처리 vs 대체",
+   "parent": "nan-split-direction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성능·해석 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "unseen-missing-column-routing",
+   "label": "학습에 없던 결측 라우팅",
+   "parent": "nan-split-direction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 많은 자식으로 이동.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tree-missing-value-handling-others",
+   "label": "다른 트리의 결측 처리",
+   "parent": "nan-split-direction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "XGBoost·LightGBM과 비교.",
    "added": "2026-11-29",
    "related": []
   }
