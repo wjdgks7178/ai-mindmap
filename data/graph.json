@@ -58483,11 +58483,14 @@
    "label": "배포 후 임계값 재점검",
    "parent": "threshold-curve-selection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "분포 이동 시 θ 재설정.",
+   "summary": "분포 이동 시 검증 보정은 보장되지 않음(Ovadia 2019). 확신 구간별 정확도 모니터링으로 θ 재설정.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "risk-coverage-curve"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "llama-guard-taxonomy",
@@ -109153,6 +109156,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "범주 누락 점검.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dataset-shift-calibration",
+   "label": "분포 이동과 보정",
+   "parent": "deployment-threshold-recheck",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보정이 깨지는 조건.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "deep-ensembles-uncertainty",
+   "label": "딥 앙상블 불확실성",
+   "parent": "deployment-threshold-recheck",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이동 하에서 강한 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "input-drift-monitoring",
+   "label": "입력 드리프트 모니터링",
+   "parent": "deployment-threshold-recheck",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이·언어·카테고리 비율.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "confidence-bin-accuracy",
+   "label": "확신 구간별 정확도",
+   "parent": "deployment-threshold-recheck",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신뢰도 대 정확도 표.",
    "added": "2026-11-29",
    "related": []
   }
