@@ -57369,11 +57369,14 @@
    "label": "퍼플렉서티 필터 임계값",
    "parent": "perplexity-basics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "상·하위를 모두 걸러야 하는 이유.",
+   "summary": "상위·하위 PPL 모두 의심. 퍼플렉서티 가지치기로 데이터 30%만 써도 기준선 능가, 125M 참조 모델로 3B 성능 +2.04. 절대값 대신 분위수.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "data-mixture-ablation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "cross-entropy-loss",
@@ -104722,6 +104725,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "언어 모델 퍼플렉서티를 재는 대표 벤치마크.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "small-reference-model-pruning",
+   "label": "소형 참조 모델 가지치기",
+   "parent": "perplexity-filter-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "125M 모델로 3B 학습 데이터를 고르는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "quantile-based-threshold",
+   "label": "분위수 기반 임계값",
+   "parent": "perplexity-filter-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "절대 PPL 대신 분포의 분위수로 자르기.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "el2n-memorization-score",
+   "label": "EL2N·암기 점수",
+   "parent": "perplexity-filter-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "퍼플렉서티와 비교된 비싼 데이터 점수.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ppl-filter-ood-weakness",
+   "label": "퍼플렉서티 필터의 분포 밖 취약성",
+   "parent": "perplexity-filter-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노이즈·OOD 문서에 대한 신뢰도 문제.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "prune-70-percent",
+   "label": "데이터 70% 가지치기",
+   "parent": "perplexity-filter-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "30%만으로 기준선을 넘은 결과.",
    "added": "2026-11-29",
    "related": []
   }
