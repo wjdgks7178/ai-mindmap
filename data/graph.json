@@ -58681,11 +58681,12 @@
    "label": "balanced_subsample",
    "parent": "class-weight-balanced",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "트리별 부트스트랩 기준 가중치.",
+   "summary": "트리별 부트스트랩 표본 기준으로 balanced 가중치를 다시 계산. 시뮬레이션: balanced는 트리마다 클래스 총 가중치가 흔들리고 balanced_subsample은 매번 균등.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "fairness-through-awareness",
@@ -109878,6 +109879,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "존중 크롤러의 편향.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "bootstrap-class-variance",
+   "label": "부트스트랩 클래스 변동",
+   "parent": "balanced-subsample",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소수 클래스 개수가 트리마다 흔들림.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sample-weight-multiplication",
+   "label": "sample_weight 곱셈",
+   "parent": "balanced-subsample",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "class_weight와 곱해짐.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "extreme-minority-weight",
+   "label": "극단적 소수 가중치",
+   "parent": "balanced-subsample",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 가중치의 민감성.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pr-curve-after-weighting",
+   "label": "가중 후 PR 곡선 점검",
+   "parent": "balanced-subsample",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값은 따로 점검.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "bootstrap-false-weighting",
+   "label": "bootstrap=False일 때 가중치",
+   "parent": "balanced-subsample",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트리별 표본이 전체와 같음.",
    "added": "2026-11-29",
    "related": []
   }
