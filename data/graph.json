@@ -58255,11 +58255,12 @@
    "label": "리눅스 extra_hosts",
    "parent": "docker-host-networking-ls",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "host-gateway 설정(미확인).",
+   "summary": "--add-host의 host-gateway는 호스트 내부 IP로 해석, 권장 이름 host.docker.internal. 리눅스 자동 해석 여부와 Compose 문법은 문서에서 확인하지 못함.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "choices-randomize-position-bias",
@@ -107600,6 +107601,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "b=0.4에서 A 쏠림 0.401→0.101을 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "host-gateway-value",
+   "label": "host-gateway 특수 값",
+   "parent": "docker-extra-hosts-linux",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호스트의 내부 IP로 해석되는 --add-host 값.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "host-docker-internal-hostname",
+   "label": "host.docker.internal 호스트 이름",
+   "parent": "docker-extra-hosts-linux",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호스트 접속용 권장 이름과 자동 해석 범위.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "compose-extra-hosts-syntax",
+   "label": "Compose extra_hosts 문법",
+   "parent": "docker-extra-hosts-linux",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "compose 파일에서 호스트 매핑을 쓰는 법(미확인).",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "linux-vs-desktop-host-access",
+   "label": "리눅스 vs 도커 데스크톱의 호스트 접속",
+   "parent": "docker-extra-hosts-linux",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 해석 여부 차이와 확인 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "dockerd-host-gateway-ip-setting",
+   "label": "dockerd의 호스트 게이트웨이 IP 설정",
+   "parent": "docker-extra-hosts-linux",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "host-gateway가 가리키는 IP를 바꾸는 설정(미확인).",
    "added": "2026-11-29",
    "related": []
   }
