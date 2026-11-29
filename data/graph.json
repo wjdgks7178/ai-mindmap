@@ -58055,11 +58055,14 @@
    "label": "EM 알고리즘 기초",
    "parent": "dawid-skene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "숨은 변수가 있을 때의 반복 추정.",
+   "summary": "E단계(숨은 값 사후확률)와 M단계(가중 최대우도)를 반복. 동전 두 개 예에서 θA 0.6→0.797, θB 0.5→0.520으로 수렴. 비볼록이라 시작점 중요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "majority-vote-vs-dawid-skene"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "majority-vote-vs-dawid-skene",
@@ -107253,6 +107256,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "스패머 비율별 다수결과의 비교 구현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "e-step-posterior",
+   "label": "E단계: 사후확률",
+   "parent": "em-algorithm-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 파라미터로 숨은 변수의 확률을 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "m-step-weighted-mle",
+   "label": "M단계: 가중 최대우도",
+   "parent": "em-algorithm-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사후확률을 가중치로 파라미터를 갱신.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "local-optimum-em",
+   "label": "EM의 국소 최적",
+   "parent": "em-algorithm-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비볼록 가능도에서 시작점에 따라 다른 해.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "latent-variable-intuition",
+   "label": "숨은 변수 직관",
+   "parent": "em-algorithm-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측되지 않은 값이 추정을 어렵게 하는 구조.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "two-coin-em-lab",
+   "label": "동전 두 개 EM 실습",
+   "parent": "em-algorithm-basics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞면 5·9·8·4·7번으로 θA 0.80·θB 0.52를 얻는 과정.",
    "added": "2026-11-29",
    "related": []
   }
