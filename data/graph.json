@@ -58629,11 +58629,12 @@
    "label": "Barnard–Rubin 자유도",
    "parent": "rubin-rules",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "작은 표본에서의 자유도 보정.",
+   "summary": "ν=ν_old·ν_obs/(ν_old+ν_obs), ν_obs=(ν_com+1)/(ν_com+3)·ν_com·(1−λ). 항상 ν≤ν_com. 예: m=5, λ=0.3, ν_com=20이면 44.4→9.9(직접 계산).",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "mean-imputation-variance-shrink",
@@ -109708,6 +109709,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "스프레드시트로 재현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "fraction-missing-information",
+   "label": "결측 정보 비율",
+   "parent": "barnard-rubin-df",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "λ·γ 해석 기준.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "relative-increase-variance",
+   "label": "분산 상대 증가 r",
+   "parent": "barnard-rubin-df",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측으로 늘어난 분산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mice-pool-function",
+   "label": "mice pool 함수",
+   "parent": "barnard-rubin-df",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "dfcom·df 출력 읽기.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "reiter-df-correction",
+   "label": "Reiter 자유도 보정",
+   "parent": "barnard-rubin-df",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대안 보정식.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "df-below-one-no-test",
+   "label": "자유도 1 미만 검정 금지",
+   "parent": "barnard-rubin-df",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정보 부족 판단.",
    "added": "2026-11-29",
    "related": []
   }
