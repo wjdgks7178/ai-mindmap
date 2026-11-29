@@ -58707,11 +58707,14 @@
    "label": "속성 예측 테스트",
    "parent": "redundant-encoding",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "남은 특징으로 민감 속성을 예측해 보기.",
+   "summary": "남은 특징으로 민감 속성을 예측해 BER 측정. 차별적 영향 ⇔ (1/2−β/8)-예측 가능(Feldman 2015). 장난감 예: 대리 변수 추가로 BER 0.486→0.272.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "fairness-through-awareness"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "c4-cleaning-rules",
@@ -110265,6 +110268,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증 센터로 강도 선택.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "disparate-impact-80-rule",
+   "label": "80% 규칙",
+   "parent": "proxy-prediction-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "EEOC 차별적 영향 기준.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "epsilon-fairness",
+   "label": "ε-공정성",
+   "parent": "proxy-prediction-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 불가능한 데이터.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "proxy-variable-ablation",
+   "label": "대리 변수 소거 실험",
+   "parent": "proxy-prediction-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수를 빼며 BER 변화.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "business-necessity-defense",
+   "label": "업무상 필요 항변",
+   "parent": "proxy-prediction-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차별적 영향의 예외 주장.",
    "added": "2026-11-29",
    "related": []
   }
