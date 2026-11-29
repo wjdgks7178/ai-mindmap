@@ -58856,11 +58856,14 @@
    "label": "MACE 모델",
    "parent": "annotator-quality-score",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스패밍 지시자와 EM·VB 학습.",
+   "summary": "작업자별 성실 확률 θ와 스패밍 전략 ξ를 EM·VB로 추정. 불확실한 10% 제외 시 RTE 0.93→0.95, Temporal 0.94→0.97(Hovy 2013).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "dawid-skene-em"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "soft-label-expected-cost",
@@ -110424,6 +110427,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "검색·에이전트·학습 등.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "annotator-spamming-strategy",
+   "label": "스패밍 전략 ξ",
+   "parent": "mace-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "찍을 때의 선택 분포.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "variational-bayes-beta-prior",
+   "label": "VB와 Beta 사전분포",
+   "parent": "mace-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "극단 선호 사전.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "posterior-entropy-threshold",
+   "label": "사후 엔트로피 임계값",
+   "parent": "mace-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "커버리지-정확도 교환.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "item-response-annotation",
+   "label": "항목 반응 모형(라벨링)",
+   "parent": "mace-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문항·작업자 능력 모형.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "adversarial-annotators-robustness",
+   "label": "적대적 작업자 강건성",
+   "parent": "mace-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무작위·고정 스패머.",
    "added": "2026-11-29",
    "related": []
   }
