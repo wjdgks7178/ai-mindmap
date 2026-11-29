@@ -57694,11 +57694,12 @@
    "label": "태그 표본 한계",
    "parent": "red-team-attack-types",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "3%만 태그된 분포의 해석 주의.",
+   "summary": "태그는 전체 38,961건의 약 3%에만 있고 Other가 많다. 성공 판단 일치도 최대 0.55. UMAP 군집화로 보완.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "rejection-sampling-safety",
@@ -105763,6 +105764,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "측정이 목표가 되면 좋은 측정이 아니게 되는 현상.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tag-taxonomy-construction",
+   "label": "태그 체계 만들기",
+   "parent": "attack-tag-sampling-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 체계·검수 지침·수동 검토로 20개 태그를 만든 과정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "other-tag-prevalence",
+   "label": "\"Other\" 태그의 비중",
+   "parent": "attack-tag-sampling-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 태그가 전부를 담지 못한다는 증거.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "attack-success-agreement",
+   "label": "공격 성공 판단 일치도",
+   "parent": "attack-tag-sampling-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검토자 간 일치도가 낮음~보통, 최대 0.55.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "top-down-vs-bottom-up-red-team",
+   "label": "하향식 vs 상향식 레드팀",
+   "parent": "attack-tag-sampling-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 체계에서 시작할지 데이터에서 발견할지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "umap-attack-clusters",
+   "label": "UMAP으로 본 공격 군집",
+   "parent": "attack-tag-sampling-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임베딩 군집으로 태그 없이 유형을 찾기.",
    "added": "2026-11-29",
    "related": []
   }
