@@ -58469,11 +58469,12 @@
    "label": "오류 겹침 행렬",
    "parent": "correlated-llm-errors",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LF 쌍별 오류 일치도 점검.",
+   "summary": "둘 다 틀렸을 때 같은 오답 비율의 쌍별 표. 논문: 평균 0.423(HF)·0.6(Helm), 무작위 기준의 약 2배 이상.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "deployment-threshold-recheck",
@@ -108929,6 +108930,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "참여자 수가 다양성에 미치는 영향.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "agreement-when-both-wrong",
+   "label": "둘 다 틀렸을 때의 일치율",
+   "parent": "error-overlap-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도 영향 제거 지표.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "algorithmic-monoculture",
+   "label": "알고리즘 모노컬처",
+   "parent": "error-overlap-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 모델 사용으로 오류가 동조.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "model-pair-error-clustering",
+   "label": "모델 쌍 오류 군집",
+   "parent": "error-overlap-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "겹침 행렬 군집 분석.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-diversification-by-model-family",
+   "label": "모델 계열로 LF 다양화",
+   "parent": "error-overlap-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 계열 혼합.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "llm-as-judge-correlated-bias",
+   "label": "LLM 심판의 상관 편향",
+   "parent": "error-overlap-matrix",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 계열 심판이 서로 비슷한 오류.",
    "added": "2026-11-29",
    "related": []
   }
