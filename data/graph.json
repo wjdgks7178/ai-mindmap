@@ -58693,11 +58693,14 @@
    "label": "Fairness through awareness",
    "parent": "fairness-through-unawareness",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "유사 개인에 유사 처우 원칙.",
+   "summary": "유사도 거리 d와 립시츠 조건(거리 d면 결과 분포 차이 ≤ d), LP로 최적화. 보호 속성 삭제는 중복 인코딩 때문에 불충분(Dwork 2011).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "fairness-through-unawareness"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "proxy-prediction-test",
@@ -109934,6 +109937,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "트리별 표본이 전체와 같음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lipschitz-fairness-condition",
+   "label": "립시츠 공정성 조건",
+   "parent": "fairness-through-awareness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거리 d면 분포 차이 ≤ d.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "task-specific-similarity-metric",
+   "label": "과제별 유사도 거리",
+   "parent": "fairness-through-awareness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공정성의 핵심이자 난점.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "earthmover-parity-link",
+   "label": "Earthmover 거리와 통계적 동등성",
+   "parent": "fairness-through-awareness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단 공정성과의 연결.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "fair-affirmative-action",
+   "label": "공정한 우대 조치",
+   "parent": "fairness-through-awareness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동등성 강제 변형.",
    "added": "2026-11-29",
    "related": []
   }
