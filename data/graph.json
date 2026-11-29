@@ -57991,11 +57991,14 @@
    "label": "LF 다양화",
    "parent": "correlated-lf-risk",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "서로 다른 근거로 규칙을 만들기.",
+   "summary": "다른 근거로 LF를 만들어 오류를 분산. 시뮬레이션: 개별 0.75일 때 독립 3개 다수결 0.844, 상관 3개 0.751.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "correlated-lf-risk"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "dev-set-overfitting-lf",
@@ -106911,6 +106914,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "정상 댓글을 잡는 LF의 필요성.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "condition-independence-assumption",
+   "label": "조건부 독립 가정",
+   "parent": "lf-diversification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "참 라벨이 주어지면 LF가 서로 독립이라는 가정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "shared-hidden-cue",
+   "label": "공유된 숨은 단서",
+   "parent": "lf-diversification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 LF가 같은 단서에 기대는 상관의 원인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "evidence-source-types",
+   "label": "LF 근거의 종류",
+   "parent": "lf-diversification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키워드·패턴·모델·지식베이스·워커 라벨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-error-overlap-check",
+   "label": "LF 오류 겹침 점검",
+   "parent": "lf-diversification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개발 세트에서 LF 쌍의 오류가 겹치는 정도를 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "diversification-simulation-lab",
+   "label": "다양화 시뮬레이션 실습",
+   "parent": "lf-diversification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 vs 상관 LF의 다수결 정확도 비교.",
    "added": "2026-11-29",
    "related": []
   }
