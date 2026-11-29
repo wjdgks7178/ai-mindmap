@@ -57838,11 +57838,14 @@
    "label": "UltraRM",
    "parent": "ultrafeedback",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "UltraFeedback으로 학습한 보상 모델.",
+   "summary": "LLaMA2-13B 보상 모델. 4개 선호 데이터 평균 정확도 71.0(공개 모델 최고). UltraLM best-of-16 AlpacaEval 승률 91.54%.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "reward-model-training"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "four-aspect-annotation",
@@ -106219,6 +106222,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "ID·이유·판정·메모와 이중 판정.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "rm-benchmark-accuracy-table",
+   "label": "보상 모델 정확도 표 읽기",
+   "parent": "ultrarm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "4개 선호 데이터에서의 두 응답 선택 정확도.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "mixed-open-datasets-rm",
+   "label": "공개 선호 데이터 혼합 학습",
+   "parent": "ultrarm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "UltraFeedback에 SHP 등을 섞어 학습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "best-of-n-alpacaeval",
+   "label": "AlpacaEval에서의 best-of-n",
+   "parent": "ultrarm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "76.53%→84.64%→91.54% 승률 변화.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "open-vs-closed-reward-model",
+   "label": "공개 vs 비공개 보상 모델",
+   "parent": "ultrarm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLaMA2 70B 보상 모델과의 비교 한계.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ultrarm-overall-score-ablation",
+   "label": "세부 점수 vs 전체 점수 ablation",
+   "parent": "ultrarm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "WebGPT에서 62.0으로 뒤처진 이유.",
    "added": "2026-11-29",
    "related": []
   }
