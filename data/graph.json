@@ -57909,11 +57909,12 @@
    "label": "정밀도·커버리지 절충",
    "parent": "lf-abstain",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LF 규칙을 넓히고 좁히는 판단.",
+   "summary": "넓은 LF는 커버리지↑·정밀도↓. 장난감: check out 0.15/1.00, check 0.60/0.58, 정규식 0.35/0.86. 오탐 표본을 읽고 규칙을 조정.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "snorkel-preprocessor",
@@ -106510,6 +106511,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "평가 점수가 길이에 끌리는지 숫자로 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-empirical-accuracy",
+   "label": "LF 경험적 정확도",
+   "parent": "lf-precision-coverage-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기권을 제외하고 라벨 붙인 데이터에서만 정확도를 계산.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "regex-lf-widening",
+   "label": "정규식으로 LF 넓히기",
+   "parent": "lf-precision-coverage-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "check.*out처럼 변형을 잡아 커버리지를 높임.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-false-positive-review",
+   "label": "LF 오탐 표본 읽기",
+   "parent": "lf-precision-coverage-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라벨 붙은 표본을 읽어 오탐을 직접 세는 단계.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "get-label-buckets",
+   "label": "get_label_buckets",
+   "parent": "lf-precision-coverage-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 LF의 라벨 조합별로 데이터를 묶어 보는 도구.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "lf-toy-precision-lab",
+   "label": "LF 정밀도·커버리지 장난감 실습",
+   "parent": "lf-precision-coverage-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "20개 문장으로 규칙별 지표를 직접 계산.",
    "added": "2026-11-29",
    "related": []
   }
