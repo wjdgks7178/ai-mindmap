@@ -58791,11 +58791,14 @@
    "label": "ROC 볼록 껍질 교집합",
    "parent": "equalized-odds",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "equalized odds가 가능한 영역.",
+   "summary": "집단별 달성 영역 P_a(볼록 껍질)의 교집합이 equalized odds 실현 영역. 경계는 집단별 ROC의 점별 최솟값(Hardt 2016). 장난감 예로 확인.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "post-processing-fairness"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "stain-augmentation",
@@ -110151,6 +110154,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "거짓 양성 82/18배 비용.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "leveling-down",
+   "label": "수준 낮추기(leveling down)",
+   "parent": "roc-convex-hull-intersection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공정성이 성능 하락을 낳음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "pointwise-minimum-roc",
+   "label": "ROC 점별 최솟값",
+   "parent": "roc-convex-hull-intersection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단별 ROC의 최소.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "randomized-threshold-mixture",
+   "label": "임계값 혼합",
+   "parent": "roc-convex-hull-intersection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 임계값을 동전으로 혼합.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "binormal-roc-model",
+   "label": "이진정규 ROC 모델",
+   "parent": "roc-convex-hull-intersection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "d로 구분력 표현.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "improve-weak-group-accuracy",
+   "label": "취약 집단 정확도 개선",
+   "parent": "roc-convex-hull-intersection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터·모델 개선.",
    "added": "2026-11-29",
    "related": []
   }
