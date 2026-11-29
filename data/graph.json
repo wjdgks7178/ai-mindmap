@@ -58261,11 +58261,12 @@
    "label": "contextlog 전송 항목",
    "parent": "collect-analytics-setting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "소스 코드 기준 전송 필드.",
+   "summary": "contextlog.py: user_id·email·IP·URL·요청/응답 JSON 등을 tele.labelstud.io로 전송(큐 256, gzip, 3초). 로그인·가입·4xx는 가림, 주석 result는 필드만.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "sam-vs-mobilesam",
@@ -109041,6 +109042,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "타임아웃 회피 패턴.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "all-urls-json-log-payloads",
+   "label": "all_urls.json 로그 설정",
+   "parent": "contextlog-payload",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 뷰를 얼마나 보내는지.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "debug-contextlog",
+   "label": "DEBUG_CONTEXTLOG",
+   "parent": "contextlog-payload",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전송 대신 로그로 확인.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "contextlog-secure-data",
+   "label": "contextlog 가림 처리",
+   "parent": "contextlog-payload",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그인·주석 result 축소.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "contextlog-sender-queue",
+   "label": "contextlog 전송 큐",
+   "parent": "contextlog-payload",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큐 256·keep-alive.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "server-id-uuid",
+   "label": "server_id UUID",
+   "parent": "contextlog-payload",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정 폴더 user_id 파일.",
    "added": "2026-11-29",
    "related": []
   }
