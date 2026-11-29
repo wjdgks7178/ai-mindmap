@@ -58655,11 +58655,12 @@
    "label": "크롤러 User-Agent 허점",
    "parent": "tos-vs-robots-txt",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "미등록 에이전트만 차단하는 문제.",
+   "summary": "14,000개 도메인 감사: 4.5%가 인식되지 않는 anthropic-ai·Claude-Web만 막고 ClaudeBot은 안 막음. 현재 Anthropic 공식: ClaudeBot·Claude-User·Claude-SearchBot.",
    "added": "2026-11-21",
-   "related": []
+   "related": [],
+   "done": "2026-11-29"
   },
   {
    "id": "head-domain-restriction",
@@ -109764,6 +109765,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "정보 부족 판단.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "false-anthropic-agents",
+   "label": "False Anthropic 에이전트",
+   "parent": "crawler-user-agent-gaps",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비공식 이름 차단 사례.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "claudebot-user-search-bots",
+   "label": "ClaudeBot·Claude-User·Claude-SearchBot",
+   "parent": "crawler-user-agent-gaps",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역할별 크롤러.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "robots-txt-audit-routine",
+   "label": "robots.txt 정기 점검",
+   "parent": "crawler-user-agent-gaps",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 이름과 대조.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "crawler-ip-block-limit",
+   "label": "IP 차단의 한계",
+   "parent": "crawler-user-agent-gaps",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "robots.txt 접근 차단 위험.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "ai-crawler-standardization",
+   "label": "AI 크롤러 표준화",
+   "parent": "crawler-user-agent-gaps",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선호 신호 프로토콜 필요.",
    "added": "2026-11-29",
    "related": []
   }
