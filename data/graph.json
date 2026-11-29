@@ -58870,11 +58870,14 @@
    "label": "소프트 라벨 기대 비용",
    "parent": "worker-bias-recalibration",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "확률 라벨로 작업자 가치 평가.",
+   "summary": "혼동 행렬로 하드 라벨을 소프트 라벨로 바꾸고 ExpCost(p)=min_j Σ p_i c_ij로 작업자 가치 평가. 반대로 답하는 작업자 비용 0, 스패머 0.5.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "dawid-skene-em"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "classifier-combination-dependence",
@@ -110482,6 +110485,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "무작위·고정 스패머.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "misclassification-cost-matrix",
+   "label": "오분류 비용 행렬",
+   "parent": "soft-label-expected-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비용 구조가 작업자 가치를 바꿈.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "selective-repeated-labeling",
+   "label": "선택적 반복 라벨링",
+   "parent": "soft-label-expected-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비용 높은 객체에만 추가 라벨.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "quality-adjusted-pricing",
+   "label": "품질 조정 보수",
+   "parent": "soft-label-expected-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가치에 비례한 지급.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "reversible-vs-irreversible-errors",
+   "label": "되돌릴 수 있는 오류 vs 없는 오류",
+   "parent": "soft-label-expected-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체계적 편향 vs 노이즈.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "worker-posterior-label",
+   "label": "작업자 사후 라벨",
+   "parent": "soft-label-expected-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "혼동 행렬 기반 변환.",
    "added": "2026-11-29",
    "related": []
   }
