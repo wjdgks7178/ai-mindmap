@@ -57824,11 +57824,14 @@
    "label": "제외 표본 열람",
    "parent": "filter-removal-audit",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "지운 문서를 직접 읽는 감사 단계.",
+   "summary": "제외 문서 표본을 사람이 읽는 감사. 50건 중 22%의 95% 구간 12.8~35.2%. ±5%p면 385건, ±10%p면 97건 필요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "content-moderation-wellbeing"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "ultrarm",
@@ -106161,6 +106164,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "그룹별 필터 통과율을 표로 비교하는 실습.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "wilson-interval-review",
+   "label": "윌슨 신뢰구간으로 읽는 열람 결과",
+   "parent": "excluded-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "50건 중 22%의 오차 범위를 계산하는 법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "sample-size-for-manual-review",
+   "label": "열람 표본 크기",
+   "parent": "excluded-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "±5%p면 385건, ±10%p면 97건.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "kmeans-cluster-excluded-docs",
+   "label": "제외 문서 군집화",
+   "parent": "excluded-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TF-IDF+PCA+k-means 50개로 주제를 보는 방법.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "stratified-review-sampling",
+   "label": "층화 열람 표본",
+   "parent": "excluded-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주제·방언별로 나눠 뽑는 표본.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "review-protocol-sheet",
+   "label": "열람 판정 시트",
+   "parent": "excluded-sample-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ID·이유·판정·메모와 이중 판정.",
    "added": "2026-11-29",
    "related": []
   }
