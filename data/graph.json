@@ -57422,11 +57422,14 @@
    "label": "퍼플렉서티 3분위",
    "parent": "ccnet",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "head·middle·tail로 나눠 쓰기.",
+   "summary": "CCNet이 언어별 PPL로 같은 크기 3등분. 영어 fastText 임베딩 정확도 head 77.9·middle 74.2·tail 62.0. tail은 지우지 않음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "quantile-based-threshold"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "data-age-temporal-shift",
@@ -104780,6 +104783,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "30%만으로 기준선을 넘은 결과.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "per-language-ppl-distribution",
+   "label": "언어별 퍼플렉서티 분포 차이",
+   "parent": "perplexity-terciles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위키 크기 차이가 PPL 분포를 가른다.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "tail-content-value",
+   "label": "tail 구간의 쓸모",
+   "parent": "perplexity-terciles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전문 포럼·댓글 같은 위키와 다른 유효 글.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "keyword-stuffed-pages",
+   "label": "키워드 도배 페이지",
+   "parent": "perplexity-terciles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중복·언어 식별은 통과하지만 PPL 높음.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "bucket-embedding-quality",
+   "label": "등급별 임베딩 품질",
+   "parent": "perplexity-terciles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영어 head 77.9, tail 62.0.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "head-only-vs-all-training",
+   "label": "head만 vs 전체 학습",
+   "parent": "perplexity-terciles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "등급 선택이 소형 모델 성능에 미치는 영향 시험.",
    "added": "2026-11-29",
    "related": []
   }
