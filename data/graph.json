@@ -57451,11 +57451,15 @@
    "label": "도메인 혼합 다양성",
    "parent": "filtering-tradeoff-no-silver-bullet",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "책·웹 등 섞기의 이점.",
+   "summary": "Pile 9개 도메인을 하나씩 뺀 실험: CC·OpenWeb·Books 제거가 가장 큰 하락. 이질성이 품질·크기보다 중요하나 책·웹이 독성에도 기여.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "books-share-effect",
+    "data-mixture-ablation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "filter-goal-specific-eval",
@@ -104952,6 +104956,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "서비스가 학습 데이터 시점을 밝히는 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "one-at-a-time-domain-ablation",
+   "label": "도메인 하나씩 제거 ablation",
+   "parent": "domain-mix-diversity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 9개를 각각 빼고 모델 9개를 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "heterogeneity-over-quality-size",
+   "label": "이질성이 품질·크기보다 중요",
+   "parent": "domain-mix-diversity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출처 다양성의 효과가 품질·규모를 앞섰다는 요약.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "targeted-data-vs-web",
+   "label": "표적 데이터 vs 이질적 웹",
+   "parent": "domain-mix-diversity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 분야 데이터와 웹 포함의 효과 비교.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "include-irrelevant-sources",
+   "label": "관련 없어 보이는 출처도 포함",
+   "parent": "domain-mix-diversity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하위 과제와 무관해 보이는 출처를 넣는 이점.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "books-web-toxicity-tradeoff",
+   "label": "책·웹의 독성 기여",
+   "parent": "domain-mix-diversity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성능에 가장 도움이 되는 출처가 독성에도 기여.",
    "added": "2026-11-29",
    "related": []
   }
