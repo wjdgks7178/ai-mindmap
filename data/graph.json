@@ -58414,11 +58414,15 @@
    "label": "프롬프트 약한 지도",
    "parent": "prompt-diversity-for-lf",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "프롬프트 출력을 LF로 쓰는 약한 지도.",
+   "summary": "프롬프트 응답→label map→라벨 모델. WRENCH에서 제로샷 대비 평균 +20.2점, 코드 LF의 프롬프트화로 +7.1점(저자 보고).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "prompt-chain-question-answer",
+    "snorkel-user-study"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "pre-label-anchoring",
@@ -108709,6 +108713,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "다수결이 약한 이유.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "label-map-prompt",
+   "label": "label map",
+   "parent": "prompted-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답을 투표·기권으로 변환.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "prompt-calibration-lf",
+   "label": "프롬프트 LF 보정",
+   "parent": "prompted-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 스케일링 가중치.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "regex-vs-prompt-lf",
+   "label": "정규식 LF vs 프롬프트 LF",
+   "parent": "prompted-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정밀도·재현율 교환.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "t0pp-model",
+   "label": "T0++",
+   "parent": "prompted-weak-supervision",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다중 과제 프롬프트 튜닝 모델.",
    "added": "2026-11-29",
    "related": []
   }
