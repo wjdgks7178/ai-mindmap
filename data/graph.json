@@ -57507,11 +57507,14 @@
    "label": "언어별 길이 임계값",
    "parent": "line-length-filter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문자 체계에 맞춘 줄 길이 기준.",
+   "summary": "같은 뜻이 영어 170자·한국어 87자·중국어 43자. 200자 규칙은 한국어에 영어 약 391자, 중국어에 약 791자 분량을 요구. 병렬 문서로 환산.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "non-english-heuristic-adaptation"
+   ],
+   "done": "2026-11-29"
   },
   {
    "id": "language-id-threshold-tradeoff",
@@ -105464,6 +105467,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 명만 라벨링한 비교의 한계와 개선.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "chars-per-content-by-language",
+   "label": "내용 대비 글자 수",
+   "parent": "language-aware-length-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 뜻을 담는 글자 수가 언어마다 다름.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "byte-vs-char-length",
+   "label": "바이트 길이 vs 글자 길이",
+   "parent": "language-aware-length-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한·일은 글자당 3바이트로 바이트 기준이 뒤집힘.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "cjk-length-threshold",
+   "label": "한·중·일 길이 임계값",
+   "parent": "language-aware-length-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표의·음절 문자 언어의 최소 길이 기준.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "udhr-parallel-text",
+   "label": "세계인권선언 병렬 문서",
+   "parent": "language-aware-length-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어 간 길이를 비교하기 쉬운 공개 병렬 텍스트.",
+   "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "quantile-length-conversion",
+   "label": "분위수로 환산하는 길이 임계값",
+   "parent": "language-aware-length-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영어 분위수에 맞춰 언어별 기준을 정하는 법.",
    "added": "2026-11-29",
    "related": []
   }
