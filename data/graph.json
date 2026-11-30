@@ -59008,11 +59008,14 @@
    "label": "지시자 방법의 편향",
    "parent": "informative-missingness",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "추론 목적에서의 위험.",
+   "summary": "FIMD 1.3.7: 지시자 방법은 MCAR에서도 회귀계수 편향, 표준오차 과소. 무작위 시험 기준선 공변량 결측만 예외(White&Thompson 2005).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "informative-missingness"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "mia-missing-incorporated-attributes",
@@ -111126,6 +111129,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "단방향 합치기 조건.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "white-thompson-trial-covariate",
+   "label": "시험 기준선 공변량 결측",
+   "parent": "indicator-method-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지시자 방법이 처치 효과에 불편인 좁은 조건.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "complete-case-analysis",
+   "label": "완전 사례 분석",
+   "parent": "indicator-method-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 행을 지우고 분석하는 방법과 편향.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "prediction-vs-inference-missing",
+   "label": "예측 대 추론의 결측 처리",
+   "parent": "indicator-method-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목적에 따라 대체 방법이 달라지는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "missing-indicator-interaction",
+   "label": "지시자와 상호작용",
+   "parent": "indicator-method-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지시자를 상호작용에 넣을 때의 문제.",
    "added": "2026-11-30",
    "related": []
   }
