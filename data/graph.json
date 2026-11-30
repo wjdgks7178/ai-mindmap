@@ -59730,11 +59730,14 @@
    "label": "Write-Audit-Publish",
    "parent": "lakefs-data-versioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "검증 통과 데이터만 운영 반영.",
+   "summary": "브랜치에 쓰고(Write) 검사(Audit) 후 통과분만 main 반영(Publish). lakeFS pre-merge 훅은 2xx일 때만 병합. Iceberg는 브랜치 fast-forward(검색 요약).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "lakefs-data-versioning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "half-life-tuning",
@@ -113685,6 +113688,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "n·평균±표준편차·시드 목록 기록.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lakefs-pre-merge-hook",
+   "label": "lakeFS pre-merge 훅",
+   "parent": "write-audit-publish",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병합 직전 검증 관문과 2xx 응답 규칙.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "iceberg-branch-wap",
+   "label": "Iceberg 브랜치 WAP",
+   "parent": "write-audit-publish",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브랜치에 쓰고 fast-forward로 게시.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lakefs-hooks-yaml",
+   "label": "lakeFS 훅 YAML",
+   "parent": "write-audit-publish",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "_lakefs_hooks/ 설정 파일 형식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "data-audit-checks-catalog",
+   "label": "데이터 감사 검사 목록",
+   "parent": "write-audit-publish",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마·PII·형식·중복·파티션 검사.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "wap-failure-handling",
+   "label": "WAP 실패 처리",
+   "parent": "write-audit-publish",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브랜치 폐기·알림·재처리 절차.",
    "added": "2026-11-30",
    "related": []
   }
