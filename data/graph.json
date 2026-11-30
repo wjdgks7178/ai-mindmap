@@ -60647,11 +60647,12 @@
    "label": "결측 마스크 순열 중요도",
    "parent": "nan-interpretability",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "값만 섞기와 결측 위치까지 섞기를 나눠 중요도의 원천을 구분.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "missing-go-to-left-inspection",
@@ -116626,6 +116627,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본이 적은 구간의 점추정이 오해를 부르는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "model-reliance-vs-intrinsic-value",
+   "label": "모델 의존도 vs 내재적 가치",
+   "parent": "permutation-importance-missing-mask",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순열 중요도는 특정 모델의 의존도이지 변수의 본질적 가치가 아니다.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "correlated-feature-permutation-pitfall",
+   "label": "상관 변수와 순열 중요도",
+   "parent": "permutation-importance-missing-mask",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관된 변수가 서로를 가려 중요도가 낮게 나오는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "held-out-permutation-importance",
+   "label": "보류 데이터에서의 순열 중요도",
+   "parent": "permutation-importance-missing-mask",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 데이터가 아닌 보류 데이터에서 의존도를 재는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "missingness-proxy-audit",
+   "label": "결측 대리 변수 점검",
+   "parent": "permutation-importance-missing-mask",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 위치가 집단의 대리 변수로 쓰이는지 점검.",
    "added": "2026-11-30",
    "related": []
   }
