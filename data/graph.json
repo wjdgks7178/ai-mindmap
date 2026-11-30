@@ -59708,11 +59708,14 @@
    "label": "컨테이너로 환경 고정",
    "parent": "environment-pinning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "OS·시스템 라이브러리까지 고정.",
+   "summary": "Docker 문서: 태그는 가변, @sha256 다이제스트로 고정하면 같은 베이스. 대가는 자동 보안 수정 포기 → Dependabot docker 생태계·Scout 정책. 드라이버·GPU는 별도 기록.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "environment-pinning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "error-bars-not-applicable",
@@ -113791,6 +113794,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "오차 막대·신뢰구간 보고 관행.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "docker-image-digest",
+   "label": "Docker 이미지 다이제스트",
+   "parent": "container-environment-pinning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "태그 대신 내용 해시로 이미지를 고정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dependabot-docker-updates",
+   "label": "Dependabot docker 업데이트",
+   "parent": "container-environment-pinning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "베이스 이미지 갱신 PR 자동화.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "docker-scout-outdated-policy",
+   "label": "Docker Scout 오래된 베이스 정책",
+   "parent": "container-environment-pinning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 이미지의 최신성 점검.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "image-digest-experiment-log",
+   "label": "실험 기록에 이미지 다이제스트",
+   "parent": "container-environment-pinning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실험과 이미지 버전 연결.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "driver-gpu-hardware-record",
+   "label": "드라이버·GPU 기록",
+   "parent": "container-environment-pinning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨테이너가 고정하지 못하는 항목 기록.",
    "added": "2026-11-30",
    "related": []
   }
