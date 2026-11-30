@@ -59557,11 +59557,14 @@
    "label": "LFS용 .gitattributes",
    "parent": "git-lfs-pointer-file",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "추적 패턴과 필터 설정.",
+   "summary": ".gitattributes의 filter=lfs -text 줄이 clean/smudge 필터를 켠다. git lfs track이 줄을 쓰고 install이 전역 필터·pre-push 훅을 설정. clean은 SHA-256 포인터 생성.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "git-lfs-pointer-file"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "lfs-history-rewrite-risk",
@@ -113116,6 +113119,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "위협 모델에 따른 해시 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lfs-clean-smudge-filter",
+   "label": "LFS clean/smudge 필터",
+   "parent": "gitattributes-lfs-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "add 시 포인터 생성, 체크아웃 시 내용 복원.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lfs-pre-push-hook",
+   "label": "LFS pre-push 훅",
+   "parent": "gitattributes-lfs-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "git push 전에 LFS 객체를 먼저 업로드.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lfs-lockable-files",
+   "label": "LFS 잠금 파일",
+   "parent": "gitattributes-lfs-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "--lockable로 편집 충돌 방지.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lfs-skip-smudge",
+   "label": "skip-smudge와 선택적 다운로드",
+   "parent": "gitattributes-lfs-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "clone 시 큰 파일 내려받기 건너뛰기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lfs-pattern-scope-design",
+   "label": "LFS 추적 패턴 설계",
+   "parent": "gitattributes-lfs-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경로·확장자 단위로 범위 좁히기.",
    "added": "2026-11-30",
    "related": []
   }
