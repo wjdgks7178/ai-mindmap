@@ -60467,11 +60467,12 @@
    "label": "작은 모델 먼저, 큰 모델 재판정",
    "parent": "llm-lf-cost-latency",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "싼 모델로 전체를 라벨링하고 불확실한 것만 큰 모델로 재판정.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "prompt-cache-ordering",
@@ -116039,6 +116040,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 라벨러의 항목이 독립이 아니라 구간이 넓어지는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "generation-scoring-function",
+   "label": "생성 점수 함수",
+   "parent": "cascade-small-then-large-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "답의 신뢰도를 0~1로 매기는 작은 모델.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "llm-router-budget-optimization",
+   "label": "LLM 라우터와 예산 최적화",
+   "parent": "cascade-small-then-large-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 모델을 어떤 순서·임계값으로 쓸지 예산 아래 학습.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "frugalgpt",
+   "label": "FrugalGPT",
+   "parent": "cascade-small-then-large-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 적응·LLM 근사·캐스케이드로 LLM 비용을 줄이는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "confidence-calibration-for-routing",
+   "label": "라우팅을 위한 신뢰도 보정",
+   "parent": "cascade-small-then-large-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "틀린 답에도 과신하는 모델은 재판정 대상을 못 고른다.",
    "added": "2026-11-30",
    "related": []
   }
