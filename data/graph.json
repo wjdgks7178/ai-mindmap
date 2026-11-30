@@ -60380,11 +60380,12 @@
    "label": "배정 비율 점검",
    "parent": "hidden-control-randomization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배정률이 목표와 어긋나면 규칙 오류를 의심하는 표본 비율 점검.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "stratified-hidden-control",
@@ -115644,6 +115645,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본이 작으면 목표 비율에서 크게 어긋나는 현상.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "sample-ratio-mismatch",
+   "label": "SRM 표본 비율 불일치",
+   "parent": "assignment-ratio-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "처리·대조군 크기가 의도한 비율과 유의하게 다른 현상.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "chi-square-goodness-of-fit",
+   "label": "카이제곱 적합도 검정",
+   "parent": "assignment-ratio-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측 빈도가 기대 빈도와 맞는지 검정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "srm-root-cause-taxonomy",
+   "label": "SRM 원인 분류",
+   "parent": "assignment-ratio-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배정·실행·로그·분석 단계별 원인.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "strict-alpha-for-srm",
+   "label": "SRM에 엄격한 유의수준을 쓰는 이유",
+   "parent": "assignment-ratio-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오탐 경보를 줄이려는 p<0.0005 같은 기준.",
    "added": "2026-11-30",
    "related": []
   }
