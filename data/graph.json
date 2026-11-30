@@ -59276,11 +59276,14 @@
    "label": "벡터 DB 차원 제한",
    "parent": "embedding-dimensions-parameter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "저장소 최대 차원에 맞춰 축소.",
+   "summary": "pgvector: vector 저장 16,000·HNSW 2,000, halfvec 4,000, bit 64,000. 3072차원은 인덱스 불가라 dimensions·halfvec·이진 양자화+재순위. 수동 축소는 L2 정규화.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "embedding-dimensions-parameter"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "indexing-batch-size-redundancy",
@@ -112087,6 +112090,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "배포 후 분포 변화 추적.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "pgvector-halfvec",
+   "label": "pgvector halfvec",
+   "parent": "vector-db-dimension-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반정밀도 벡터로 인덱스 한도 늘리기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "binary-quantization-rerank",
+   "label": "이진 양자화와 재순위",
+   "parent": "vector-db-dimension-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "bit 인덱스 후보를 원본으로 재순위.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "subvector-index",
+   "label": "부분 벡터 인덱스",
+   "parent": "vector-db-dimension-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞부분만 인덱스하고 전체로 재순위.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "matryoshka-embeddings",
+   "label": "마트료시카 임베딩",
+   "parent": "vector-db-dimension-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞부분만 잘라 써도 의미가 유지되는 학습.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "embedding-storage-cost",
+   "label": "임베딩 저장 비용",
+   "parent": "vector-db-dimension-limit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원과 정밀도에 따른 메모리 계산.",
    "added": "2026-11-30",
    "related": []
   }
