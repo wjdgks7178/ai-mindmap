@@ -60275,11 +60275,12 @@
    "label": "과교정 vs 과소교정",
    "parent": "reviewer-selection-ai-attitude",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "맞는 것을 고치는 오류와 틀린 것을 못 고치는 오류를 나눠 추적.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "disagreement-as-difficulty-signal",
@@ -114828,17 +114829,6 @@
    "related": []
   },
   {
-   "id": "undercorrection-overcorrection",
-   "label": "과소교정과 과교정",
-   "parent": "seeded-error-detection-rate",
-   "domain": "ai-data",
-   "status": "planned",
-   "priority": 3,
-   "summary": "틀린 것을 못 고침 vs 맞는 것을 괜히 고침.",
-   "added": "2026-11-30",
-   "related": []
-  },
-  {
    "id": "seeding-rate-design",
    "label": "오류 심는 비율 설계",
    "parent": "seeded-error-detection-rate",
@@ -115407,6 +115397,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "오류 1건의 손해로 p0·p1을 정하는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "error-type-difficulty-gradient",
+   "label": "오류 유형별 난이도 기울기",
+   "parent": "overcorrection-vs-undercorrection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "철자·위치·규칙 이해 순으로 놓치기 쉬워지는 정도.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "review-metrics-report",
+   "label": "검수 지표 보고서",
+   "parent": "overcorrection-vs-undercorrection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과교정률·과소교정률·정확도를 함께 싣는 보고 양식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "quasi-binomial-regression",
+   "label": "준이항 회귀",
+   "parent": "overcorrection-vs-undercorrection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0~1 비율 지표를 과산포를 허용해 분석하는 회귀.",
    "added": "2026-11-30",
    "related": []
   }
