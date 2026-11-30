@@ -59641,11 +59641,14 @@
    "label": "날짜 누락 감쇠 함정",
    "parent": "temporal-decay-scoring",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "날짜 없는 문서는 감쇠 안 됨.",
+   "summary": "ES 문서: 숫자 필드 없으면 함수가 1 반환 → 날짜 없는 문서는 감쇠 안 돼 상위 노출 위험. 수집 시 날짜 채우기·낮은 감쇠값·누락률 모니터링. Azure의 누락 처리는 미확인.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "temporal-decay-scoring"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "scoring-profile-per-corpus",
@@ -113453,6 +113456,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "기울기를 가리는 방어를 우회하는 공격.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "timeless-document-flag",
+   "label": "시간 무관 문서 플래그",
+   "parent": "decay-missing-date-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "감쇠하지 않을 문서를 명시하는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "date-backfill-estimated",
+   "label": "추정 날짜 채우기",
+   "parent": "decay-missing-date-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수집일을 기본값으로 쓰고 추정 표시.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "missing-date-rate-metric",
+   "label": "날짜 누락률 지표",
+   "parent": "decay-missing-date-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 품질 지표로 모니터링.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "es-multi-value-mode",
+   "label": "multi_value_mode",
+   "parent": "decay-missing-date-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다중 날짜 값 중 어느 것을 쓸지.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "recency-test-queries",
+   "label": "최신성 테스트 질의",
+   "parent": "decay-missing-date-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "날짜 누락 문서가 상위에 오르는지 점검.",
    "added": "2026-11-30",
    "related": []
   }
