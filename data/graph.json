@@ -59514,11 +59514,14 @@
    "label": "DVC 로컬 설정",
    "parent": "dvc-remote-storage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "비밀 키를 커밋하지 않는 --local.",
+   "summary": ".dvc/config.local은 Git 무시. 설정 4단계 local>project>global>system. 프로젝트 설정에는 비밀 금지, 키는 --local. 이미 커밋된 비밀은 폐기 필요.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "dvc-remote-storage"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "dvc-params-yaml",
@@ -112952,6 +112955,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 커밋의 역할 구분.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "config-secrets-leak-response",
+   "label": "커밋된 비밀 대응",
+   "parent": "dvc-local-config",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미 Git에 올라간 키를 폐기하고 교체하는 절차.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-remote-credentials-env",
+   "label": "DVC 원격 자격 증명과 환경 변수",
+   "parent": "dvc-local-config",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정 파일 대신 환경·IAM 사용.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "team-onboarding-local-values",
+   "label": "팀 온보딩의 로컬 설정 목록",
+   "parent": "dvc-local-config",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각자 설정해야 하는 값 문서화.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gitignore-vs-config-local",
+   "label": ".gitignore와 config.local",
+   "parent": "dvc-local-config",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Git 무시 파일 두 종류의 역할.",
    "added": "2026-11-30",
    "related": []
   }
