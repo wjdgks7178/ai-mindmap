@@ -59304,11 +59304,14 @@
    "label": "안정적인 소스 ID 설계",
    "parent": "source-id-key",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "경로·URL 변경에도 유지되는 ID.",
+   "summary": "소스 ID는 청크 그룹 키, uid는 본문+메타데이터 해시. 경로가 소스 ID면 이동 시 incremental이 옛 청크를 못 지워 고아 발생(해석). 영구 ID 사용.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "source-id-key"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "pgd-attack",
@@ -112192,6 +112195,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "소스 단위로 배치를 구성하는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "orphan-chunk-cleanup",
+   "label": "고아 청크 정리",
+   "parent": "stable-source-id-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛 소스 ID의 남은 청크를 찾아 지우기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "metadata-hash-reindex",
+   "label": "메타데이터 해시와 재색인",
+   "parent": "stable-source-id-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자주 변하는 메타데이터가 재임베딩을 부르는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "custom-key-encoder",
+   "label": "커스텀 key_encoder",
+   "parent": "stable-source-id-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내용 지문을 직접 정의하는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "permanent-document-id",
+   "label": "영구 문서 ID",
+   "parent": "stable-source-id-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB 키·UUID 등 이동에 불변인 식별자.",
    "added": "2026-11-30",
    "related": []
   }
