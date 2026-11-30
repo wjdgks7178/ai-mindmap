@@ -58991,11 +58991,14 @@
    "label": "확률적 회귀 대체",
    "parent": "regression-imputation-limits",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "잔차를 더해 변동 복원.",
+   "summary": "회귀 예측값에 잔차 난수를 더해 변동 회복. mice norm.nob. 단일 대체라 표준오차 과소, 음수값·이분산 문제(FIMD 1.3.5).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "regression-imputation-limits"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "indicator-method-bias",
@@ -111032,6 +111035,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "변수 간 피드백으로 커지는 효과를 보정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "norm-nob-vs-norm",
+   "label": "norm.nob와 norm 차이",
+   "parent": "stochastic-regression-imputation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파라미터 추첨 유무로 갈리는 mice 정규 대체.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "heteroscedastic-imputation",
+   "label": "이분산 데이터의 대체",
+   "parent": "stochastic-regression-imputation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잔차 분산이 일정하지 않을 때의 대체 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "predictive-mean-matching",
+   "label": "예측 평균 매칭",
+   "parent": "stochastic-regression-imputation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비현실 값을 피하는 donor 기반 대체.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "implausible-imputed-values",
+   "label": "비현실적 대체값",
+   "parent": "stochastic-regression-imputation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "음수 농도처럼 범위를 벗어난 대체값 처리.",
    "added": "2026-11-30",
    "related": []
   }
