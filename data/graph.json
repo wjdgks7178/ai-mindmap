@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29",
+ "updated": "2026-11-30",
  "nodes": [
   {
    "id": "ai",
@@ -58963,11 +58963,14 @@
    "label": "Little의 MCAR 검정",
    "parent": "mechanism-diagnosis",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "MCAR 여부를 검정(원문 미확인).",
+   "summary": "MCAR 귀무가설의 카이제곱 우도비 검정. 패턴별 평균 비교, 정규성·동일 공분산 가정, 기각만 가능(Little 1988 경유 확인).",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "mechanism-diagnosis"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "delta-adjustment",
@@ -110928,6 +110931,50 @@
    "priority": 3,
    "summary": "일부 성립한 청구.",
    "added": "2026-11-29",
+   "related": []
+  },
+  {
+   "id": "missmech-jamshidian-jalal",
+   "label": "Jamshidian–Jalal MCAR 검정",
+   "parent": "littles-mcar-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공분산 차이까지 보는 비모수적 MCAR 검정(MissMech).",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "mcar-missing-indicator-regression",
+   "label": "결측 지시자 회귀 탐색",
+   "parent": "littles-mcar-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 여부를 종속변수로 로지스틱 회귀해 MAR 단서를 찾는 법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "em-algorithm-missing",
+   "label": "EM 알고리즘과 결측",
+   "parent": "littles-mcar-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Little 검정이 평균·공분산을 추정할 때 쓰는 반복 추정법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "overpowered-test-large-n",
+   "label": "큰 표본의 과검정력",
+   "parent": "littles-mcar-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본이 크면 사소한 차이도 기각하는 문제.",
+   "added": "2026-11-30",
    "related": []
   }
  ]
