@@ -58977,11 +58977,14 @@
    "label": "델타 조정",
    "parent": "sensitivity-analysis-mnar",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "대체값에 상수를 더하는 MNAR 시나리오.",
+   "summary": "MAR 대체값에 상수 δ를 더해 MNAR 시나리오 생성. FIMD Leiden 85+ 예 δ=0~−20, 피드백 효과와 감쇠 계수.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "mechanism-diagnosis"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "stochastic-regression-imputation",
@@ -110974,6 +110977,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본이 크면 사소한 차이도 기각하는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "tipping-point-analysis",
+   "label": "티핑 포인트 분석",
+   "parent": "delta-adjustment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결론이 뒤집히는 δ를 찾는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "pattern-mixture-model",
+   "label": "패턴 혼합 모형",
+   "parent": "delta-adjustment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 패턴별로 분포를 따로 두는 정식 MNAR 모형.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "selection-model-mnar",
+   "label": "선택 모형",
+   "parent": "delta-adjustment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과값이 결측 확률에 영향을 주는 MNAR 모형.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "mice-post-argument",
+   "label": "mice post 인자",
+   "parent": "delta-adjustment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 중 대체값을 수정하는 mice 훅.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "delta-damping-factor",
+   "label": "δ 감쇠 계수",
+   "parent": "delta-adjustment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수 간 피드백으로 커지는 효과를 보정.",
    "added": "2026-11-30",
    "related": []
   }
