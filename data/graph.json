@@ -59765,11 +59765,14 @@
    "label": "Recall@k와 MRR",
    "parent": "golden-query-set",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "검색 순위 평가 지표.",
+   "summary": "Weaviate 예: 정답 3개 중 상위 4에 2개면 Recall@4=2/3, 첫 정답 순위 1과 2의 MRR=0.75. Recall은 놓침 비용, MRR은 첫 정답 위치. 둘 다 이진 라벨 가정.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "golden-query-set"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "inner-product-vs-cosine",
@@ -113907,6 +113910,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "백엔드별 수치 차이.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "map-mean-average-precision",
+   "label": "MAP",
+   "parent": "recall-at-k-mrr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답을 위쪽에 많이 놓았는지 보는 지표.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "ndcg-metric",
+   "label": "NDCG",
+   "parent": "recall-at-k-mrr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "등급 있는 관련성과 순위를 반영.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "choose-k-by-llm-context",
+   "label": "LLM에 넣는 청크 수에 맞춘 k",
+   "parent": "recall-at-k-mrr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RAG에서 k를 정하는 기준.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "metric-definition-mismatch",
+   "label": "지표 정의 불일치",
+   "parent": "recall-at-k-mrr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구현체마다 다른 분모·컷오프.",
    "added": "2026-11-30",
    "related": []
   }
