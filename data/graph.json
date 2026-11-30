@@ -59178,11 +59178,14 @@
    "label": "평가 조건 기록",
    "parent": "evaluation-report",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "안전장치·프롬프트·버전을 함께 적기.",
+   "summary": "점수 옆에 버전·프롬프트·few-shot·시스템 프롬프트·디코딩·추출 규칙·분모 규칙 기록. MMLU 구현별 10점 이상 차이, GSM8K 길이 제한 사례.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "evaluation-report"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "model-registry-card-link",
@@ -111725,6 +111728,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "이름만 바꿔 편향 점검.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "answer-extraction-filters",
+   "label": "답 추출 필터",
+   "parent": "evaluation-conditions-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "strict-match와 flexible-extract가 다른 점수를 내는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "denominator-rules-eval",
+   "label": "평가 분모 규칙",
+   "parent": "evaluation-conditions-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류·무점수 표본 처리로 달라지는 정확도.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "chat-template-in-eval",
+   "label": "평가 시 채팅 템플릿 효과",
+   "parent": "evaluation-conditions-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "템플릿 적용 여부가 입력을 바꾸는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "log-samples-per-item",
+   "label": "표본별 로그",
+   "parent": "evaluation-conditions-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트·응답·점수를 남기는 습관.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "agent-eval-sandbox-config",
+   "label": "에이전트 평가 샌드박스 설정",
+   "parent": "evaluation-conditions-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "네트워크·자원·턴 제한 기록.",
    "added": "2026-11-30",
    "related": []
   }
