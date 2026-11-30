@@ -59500,11 +59500,14 @@
    "label": "DVC 자동 스테이징",
    "parent": "dvc-pointer-files",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "core.autostage 설정.",
+   "summary": "core.autostage 기본 false. true면 DVC가 만든·바꾼 DVC 파일을 자동 git add, 커밋은 안 함. dvc config core.autostage true.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "dvc-pointer-files"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "dvc-local-config",
@@ -112905,6 +112908,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터가 커질수록 점 하나의 효과가 줄어드는 현상.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-add-gitignore",
+   "label": "dvc add와 .gitignore",
+   "parent": "dvc-autostage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대상 데이터를 Git에서 제외하는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-cache-layout",
+   "label": "DVC 캐시 구조",
+   "parent": "dvc-autostage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": ".dvc/cache/files/md5 배치와 .dir 파일.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-config-scopes",
+   "label": "DVC 설정 범위",
+   "parent": "dvc-autostage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "project·--local·--global 차이.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-commit-vs-git-commit",
+   "label": "dvc commit vs git commit",
+   "parent": "dvc-autostage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 커밋의 역할 구분.",
    "added": "2026-11-30",
    "related": []
   }
