@@ -60563,11 +60563,12 @@
    "label": "서빙 결측률 모니터링",
    "parent": "missing-pattern-drift",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 대비 서빙의 변수별 결측률을 일·주 단위로 비교·경보.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "tfdv-skew-drift-comparators",
@@ -116400,6 +116401,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "변수 값별로 통계를 내서 집단별 점검에 쓰기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "weekly-vs-daily-aggregation",
+   "label": "일 단위 vs 주 단위 집계",
+   "parent": "serving-missing-rate-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "건수가 적을 때 합산해 탐지력을 높이는 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "missing-alert-payload",
+   "label": "결측 경보에 담을 정보",
+   "parent": "serving-missing-rate-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수·변화폭·시작일·원인 단서를 포함한 경보 설계.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "upstream-pipeline-change-log",
+   "label": "상류 파이프라인 변경 이력",
+   "parent": "serving-missing-rate-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 경보 때 가장 먼저 대조하는 배포·스키마 변경 기록.",
    "added": "2026-11-30",
    "related": []
   }
