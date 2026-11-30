@@ -59655,11 +59655,14 @@
    "label": "코퍼스별 스코어링 프로필",
    "parent": "azure-freshness-policy",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시간 민감 문서군만 신선도 적용.",
+   "summary": "Azure AI Search: 색인당 최대 100개 프로필, 쿼리당 1개 지정, defaultScoringProfile, 재색인 불필요, functionAggregation. 문서군·질의 의도별 프로필 분리는 설계 제안.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "azure-freshness-policy"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "hf-xet-storage",
@@ -113511,6 +113514,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "날짜 누락 문서가 상위에 오르는지 점검.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "azure-function-aggregation",
+   "label": "functionAggregation",
+   "parent": "scoring-profile-per-corpus",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "sum·average·minimum·maximum·firstMatching·product.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "query-intent-profile-routing",
+   "label": "질의 의도별 프로필 라우팅",
+   "parent": "scoring-profile-per-corpus",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 민감 질의에만 신선도 프로필 적용.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "azure-default-scoring-profile",
+   "label": "defaultScoringProfile",
+   "parent": "scoring-profile-per-corpus",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지정하지 않은 쿼리의 기본 프로필.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "index-split-by-doc-type",
+   "label": "문서 유형별 색인 분리",
+   "parent": "scoring-profile-per-corpus",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 민감 문서군을 별도 색인으로.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "profile-ab-evaluation",
+   "label": "프로필 A/B 평가",
+   "parent": "scoring-profile-per-corpus",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 민감·무관 질의로 프로필 비교.",
    "added": "2026-11-30",
    "related": []
   }
