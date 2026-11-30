@@ -59669,11 +59669,14 @@
    "label": "HF Xet 저장소",
    "parent": "huggingface-hub-versioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "청크 기반 중복 제거 저장.",
+   "summary": "Xet: Git LFS 대체, CDC로 ~64KB 청크 바이트 수준 중복 제거, 새 청크는 64MB 블록으로 CAS 저장. 20GB=312,500청크. 2024-08 XetHub 인수.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "huggingface-hub-versioning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "multi-seed-reporting",
@@ -113569,6 +113572,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "시간 민감·무관 질의로 프로필 비교.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "content-defined-chunking",
+   "label": "내용 기반 청킹(CDC)",
+   "parent": "hf-xet-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "롤링 해시로 경계를 정하는 청킹.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "xet-64mb-blocks",
+   "label": "Xet 64MB 블록과 CAS",
+   "parent": "hf-xet-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 청크를 블록으로 묶어 내용 주소 저장.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "git-lfs-vs-xet",
+   "label": "Git LFS vs Xet",
+   "parent": "hf-xet-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일 수준과 바이트 수준 중복 제거 비교.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "xet-global-dedup-query",
+   "label": "전역 중복 제거 질의",
+   "parent": "hf-xet-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "업로드 시 저장소 전체와 청크 비교.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "xet-pointer-backward-compat",
+   "label": "Xet 포인터 하위 호환",
+   "parent": "hf-xet-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LFS 포인터 필드 + Xet 해시.",
    "added": "2026-11-30",
    "related": []
   }
