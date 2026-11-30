@@ -59840,11 +59840,14 @@
    "label": "문서 유형별 반복 한도",
    "parent": "repetition-false-positives",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시·표·법률·코드를 분류해 서로 다른 반복 한도를 쓰는 방법.",
+   "summary": "유형 분류 후 유형별 한도: 장난감 5문서 실험에서 전역 0.30은 동요·계약을 오탐 제거, 유형별(시 0.95·법률 0.60·웹 0.30)은 살리고 스팸 제거. 분류 오류 위험.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "repetition-false-positives"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "repetition-trim-instead-of-drop",
@@ -114142,6 +114145,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "통과 문서의 저품질 비율 재기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "doc-type-classifier",
+   "label": "문서 유형 분류기",
+   "parent": "doc-type-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구조 토큰·줄 길이로 시·법률·표·코드 분류.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "type-threshold-calibration",
+   "label": "유형별 한도 보정",
+   "parent": "doc-type-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 분포와 스팸 분리 지점에 한도 설정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "type-misclassification-risk",
+   "label": "유형 오분류 위험",
+   "parent": "doc-type-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스팸이 느슨한 유형으로 분류될 때.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "structured-doc-exclusion",
+   "label": "구조 문서 제외 규칙",
+   "parent": "doc-type-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표·코드를 반복 필터에서 제외.",
    "added": "2026-11-30",
    "related": []
   }
