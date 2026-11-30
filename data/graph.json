@@ -60263,11 +60263,12 @@
    "label": "자동 통과 중단 기준",
    "parent": "auto-pass-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오류율 상한이 목표를 넘을 때 임계값 상향·중단하는 규칙.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "overcorrection-vs-undercorrection",
@@ -115362,6 +115363,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "오류 0건 층을 상한 값으로 보고하는 법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "sprt",
+   "label": "순차 확률비 검정",
+   "parent": "auto-pass-pause-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 올 때마다 증거를 누적해 일찍 판정하는 검정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "indifference-region",
+   "label": "무차별 구간",
+   "parent": "auto-pass-pause-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용·불허 사이에서 어느 판정도 무방한 오류율 범위.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "resume-conditions-after-pause",
+   "label": "중단 후 재개 조건",
+   "parent": "auto-pass-pause-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원인 분석과 연속 정상 건수로 자동 통과를 다시 켜는 기준.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "error-cost-to-threshold",
+   "label": "오류 비용으로 허용 오류율 정하기",
+   "parent": "auto-pass-pause-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 1건의 손해로 p0·p1을 정하는 방법.",
    "added": "2026-11-30",
    "related": []
   }
