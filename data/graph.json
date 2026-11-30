@@ -59318,11 +59318,14 @@
    "label": "PGD 공격",
    "parent": "fgsm",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 걸음 반복 적대적 공격.",
+   "summary": "Madry 2017: 무작위 시작+반복 기울기 부호 이동+ε-공 투영. MNIST 40걸음·0.01·ε0.3, CIFAR 7걸음·2·ε8. 1차 범용 공격, PGD 적대적 학습.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "fgsm"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "accidental-steganography",
@@ -112239,6 +112242,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "DB 키·UUID 등 이동에 불변인 식별자.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "madry-adversarial-training",
+   "label": "Madry 적대적 학습",
+   "parent": "pgd-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PGD로 내부 최대화, 일반 학습으로 외부 최소화.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cw-attack",
+   "label": "CW 공격",
+   "parent": "pgd-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로짓 차이를 직접 최적화하는 공격.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "random-restart-pgd",
+   "label": "무작위 재시작 PGD",
+   "parent": "pgd-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 시작점으로 더 강한 공격 찾기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "transfer-black-box-attack",
+   "label": "전이 블랙박스 공격",
+   "parent": "pgd-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 모델에서 만든 적대적 사례로 공격.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "robust-evaluation-checklist",
+   "label": "견고성 평가 체크리스트",
+   "parent": "pgd-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FGSM만으로 평가하면 안 되는 이유와 필수 공격.",
    "added": "2026-11-30",
    "related": []
   }
