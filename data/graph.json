@@ -59952,11 +59952,14 @@
    "label": "LF 하나씩 빼 보기",
    "parent": "lf-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LF를 하나씩 제외하며 합친 라벨 정확도 변화를 측정.",
+   "summary": "LF를 하나씩 빼 합친 정확도·커버리지 변화 측정. 직접 시뮬레이션: 강한 LF 제외 시 정확도 하락, 약한 LF 제외 시 상승하나 동점 기권으로 커버리지가 줄어 착시 포함.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "lf-pruning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "lf-correlation-pruning",
@@ -114402,6 +114405,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "자기 코퍼스에 맞춰 조정하는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "tie-abstain-accuracy-artifact",
+   "label": "동점 기권의 정확도 착시",
+   "parent": "lf-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기권이 늘어 정확도가 높아 보이는 효과.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-contribution-table",
+   "label": "LF 기여 표",
+   "parent": "lf-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제외 전후 정확도·커버리지 비교 표.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "abstain-as-wrong-accuracy",
+   "label": "기권을 오답으로 친 정확도",
+   "parent": "lf-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공정한 비교 기준.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "probabilistic-label-model-vs-majority",
+   "label": "확률적 라벨 모델 vs 다수결",
+   "parent": "lf-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동점·상관 처리 방식 차이.",
    "added": "2026-11-30",
    "related": []
   }
