@@ -59472,11 +59472,14 @@
    "label": "Kernel SHAP",
    "parent": "shap-feature-attribution",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가중 선형 회귀로 SHAP 근사.",
+   "summary": "Theorem 2: π(z′)=(M−1)/[C(M,|z′|)|z′|(M−|z′|)], Ω=0, 제곱 손실이면 가중 선형 회귀 해=샤플리 값. 극단 조합에 무한 가중. 샤플리 샘플링보다 표본 효율 좋음.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "shap-feature-attribution"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "tmc-shapley-truncation",
@@ -112811,6 +112814,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "프롬프트 구가 앞에 올 때만 영향이 크다는 관찰.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "shapley-kernel-weights",
+   "label": "샤플리 커널 가중치",
+   "parent": "kernel-shap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조합 크기별 가중치의 모양과 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lime-vs-shap-kernel",
+   "label": "LIME vs SHAP 커널",
+   "parent": "kernel-shap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경험적 커널과 샤플리 커널의 차이.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "shap-background-data",
+   "label": "SHAP 배경 데이터",
+   "parent": "kernel-shap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "꺼진 특징을 채우는 기준 분포 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "linear-shap",
+   "label": "Linear SHAP",
+   "parent": "kernel-shap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형 모델의 닫힌 형태 SHAP.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "deep-shap",
+   "label": "Deep SHAP",
+   "parent": "kernel-shap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DeepLIFT 방식으로 신경망 SHAP 근사.",
    "added": "2026-11-30",
    "related": []
   }
