@@ -59542,11 +59542,15 @@
    "label": "MD5 충돌 고려",
    "parent": "content-addressable-storage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "해시 알고리즘 선택.",
+   "summary": "CWI: 2007 선택 접두사 충돌, 2008 rogue CA, 2012 Flame 가짜 코드서명 인증서. DVC 캐시는 보통 MD5. 중복 감지엔 충분, 악의 환경엔 SHA-256+.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "content-addressable-storage",
+    "data-poisoning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "gitattributes-lfs-filter",
@@ -113057,6 +113061,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "불필요한 재실행을 줄이는 키 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "chosen-prefix-collision",
+   "label": "선택 접두사 충돌",
+   "parent": "hash-collision-md5",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공격자가 두 접두사를 골라 같은 해시를 만드는 공격.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "flame-malware-md5",
+   "label": "Flame과 MD5 인증서",
+   "parent": "hash-collision-md5",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가짜 Microsoft 코드서명 인증서 사례.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "sha256-checksum-record",
+   "label": "SHA-256 체크섬 기록",
+   "parent": "hash-collision-md5",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다운로드 데이터 무결성 확인 습관.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "git-sha1-to-sha256",
+   "label": "Git의 SHA-1에서 SHA-256로",
+   "parent": "hash-collision-md5",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Git이 해시를 바꾸는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "accidental-vs-malicious-collision",
+   "label": "우연 vs 악의적 충돌",
+   "parent": "hash-collision-md5",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위협 모델에 따른 해시 선택.",
    "added": "2026-11-30",
    "related": []
   }
