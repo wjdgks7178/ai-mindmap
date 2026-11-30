@@ -59430,11 +59430,14 @@
    "label": "데이터 중독",
    "parent": "training-set-attack",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "훈련 데이터 조작 공격.",
+   "summary": "Carlini 2023: split-view(만료 도메인, 60달러로 LAION-400M 0.01% 주장)와 frontrunning(위키 스냅샷 직전 편집). 해시 검증·시점 방어. 10개 데이터셋.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "training-set-attack"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "gauss-newton-hessian",
@@ -112637,6 +112640,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "LOO 재학습과 영향 추정 비교.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "split-view-poisoning",
+   "label": "split-view 중독",
+   "parent": "data-poisoning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수집 시점과 훈련 시점의 웹 내용 차이를 이용.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "frontrunning-poisoning",
+   "label": "frontrunning 중독",
+   "parent": "data-poisoning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스냅샷 직전 악성 편집으로 학습 데이터에 남김.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dataset-integrity-hash",
+   "label": "데이터셋 무결성 해시",
+   "parent": "data-poisoning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "콘텐츠 해시 배포와 한계.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "backdoor-trigger-poisoning",
+   "label": "백도어 트리거 중독",
+   "parent": "data-poisoning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 트리거에서만 작동하는 오염.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "expired-domain-hijack",
+   "label": "만료 도메인 탈취",
+   "parent": "data-poisoning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터셋 URL의 만료 도메인 구입 공격.",
    "added": "2026-11-30",
    "related": []
   }
