@@ -60035,11 +60035,12 @@
    "label": "확신 높은 것만 하드 라벨",
    "parent": "soft-labels-from-label-model",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확률이 임계값 이상인 것만 남겨 하드 라벨로 쓰는 방식.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "ws-vs-few-label-finetune",
@@ -114650,6 +114651,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터 크기에 따른 두 보정법 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dynamic-threshold-ssl",
+   "label": "동적 임계값",
+   "parent": "confidence-threshold-hard-labels",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 단계·클래스에 따라 임계값을 바꾸는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "threshold-coverage-tradeoff",
+   "label": "임계값과 남는 데이터 비율",
+   "parent": "confidence-threshold-hard-labels",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값별 정확도와 커버리지 표로 적정점 찾기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "fixmatch",
+   "label": "FixMatch",
+   "parent": "confidence-threshold-hard-labels",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약한·강한 변형 일관성과 고확신 의사 라벨을 합친 준지도 학습.",
    "added": "2026-11-30",
    "related": []
   }
