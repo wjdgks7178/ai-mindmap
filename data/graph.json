@@ -59136,11 +59136,14 @@
    "label": "γ: 일관성-저성능 균형",
    "parent": "error-aware-mixture-model",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "슬라이스 성격을 조절하는 계수.",
+   "summary": "Domino 식(1): 라벨·예측 확률에 γ제곱. γ>1 저성능 위주(일관성↓), γ<1 일관성 위주. 논문 γ=10, k̄=25, PCA 128.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "error-aware-mixture-model"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "slice-prototype",
@@ -111584,6 +111587,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 내용이 틀린 짝으로 취급되는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "confusion-matrix-initialization",
+   "label": "혼동 행렬 초기화",
+   "parent": "gamma-coherence-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k-means 대신 혼동 행렬 칸으로 슬라이스 초기화.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "slice-selection-top-k",
+   "label": "상위 k 슬라이스 선택",
+   "parent": "gamma-coherence-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p̂−p 차이가 큰 슬라이스를 고르는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "pca-before-mixture",
+   "label": "혼합 모델 전 PCA",
+   "parent": "gamma-coherence-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고차원 임베딩을 128차원으로 축소.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "em-algorithm-mixture",
+   "label": "EM 알고리즘(혼합 모델)",
+   "parent": "gamma-coherence-tradeoff",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잠재 성분을 반복 추정하는 법.",
    "added": "2026-11-30",
    "related": []
   }
