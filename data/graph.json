@@ -59896,11 +59896,14 @@
    "label": "출처 도메인별 한국어 한도",
    "parent": "korean-text-filter-design",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "블로그·위키·뉴스마다 필터 한도를 따로 잡는 이유.",
+   "summary": "장난감 예: 종결 부호 줄 비율 뉴스 1.00·위키 1.00·블로그 0.00. 한 한도로는 블로그 전부 오탐. 도메인 분류→표본 라벨링→도메인별 한도→오탐 점검.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "korean-text-filter-design"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "korean-colloquial-terminal-forms",
@@ -114283,6 +114286,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "반복·길이 기준과 함께 쓰기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "source-domain-classification",
+   "label": "출처 도메인 분류",
+   "parent": "domain-specific-korean-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "URL·메타데이터로 뉴스·블로그·위키 구분.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "domain-sample-labeling",
+   "label": "도메인별 표본 라벨링",
+   "parent": "domain-specific-korean-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상·저품질 분포 추정용 라벨.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "domain-split-granularity",
+   "label": "도메인 분할의 세밀도",
+   "parent": "domain-specific-korean-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "너무 잘게 나누면 표본 부족.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "domain-specific-spam-shapes",
+   "label": "도메인별 저품질 형태",
+   "parent": "domain-specific-korean-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뉴스 템플릿 반복 vs 블로그 광고.",
    "added": "2026-11-30",
    "related": []
   }
