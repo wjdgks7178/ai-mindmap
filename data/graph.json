@@ -59851,11 +59851,14 @@
    "label": "반복 구간만 잘라내기",
    "parent": "repetition-false-positives",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문서를 버리지 않고 반복 구간만 제거해 살리는 대안.",
+   "summary": "같은 줄을 keep번까지만 남기는 트림. 장난감 문서 5개 직접 실험: 시+후렴 0.88·계약 0.75 보존, 동요 후렴 0.20·스팸 0.60 남음 → 트림은 살리는 도구이지 거르는 도구가 아님.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "repetition-false-positives"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "filter-false-positive-audit",
@@ -114048,6 +114051,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 출력이 길이 1인지 확인.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "trim-keep-parameter",
+   "label": "트림 keep 값",
+   "parent": "repetition-trim-instead-of-drop",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후렴 보존과 스팸 축소 사이 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "post-trim-information-check",
+   "label": "트림 후 정보량 점검",
+   "parent": "repetition-trim-instead-of-drop",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트림 뒤 남는 정보로 버릴지 결정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "trim-audit-log",
+   "label": "트림 로그 기록",
+   "parent": "repetition-trim-instead-of-drop",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 줄이 지워졌는지 추적.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "ngram-repetition-trim-limits",
+   "label": "n-그램 반복 트림의 한계",
+   "parent": "repetition-trim-instead-of-drop",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표 구분자 같은 토큰 반복 문제.",
    "added": "2026-11-30",
    "related": []
   }
