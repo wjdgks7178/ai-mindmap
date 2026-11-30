@@ -59486,11 +59486,14 @@
    "label": "TMC 절단",
    "parent": "training-noise-in-valuation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "허용 오차 내에서 스캔 중단.",
+   "summary": "Alg.1: |V(D)−V(S)|<성능 허용 오차(시험 부트스트랩 변동)이면 순열 나머지 한계 기여 0. 작은 데이터에서 정확 샤플리와 상관 98.4~99.5%, 절단 25% 순위 상관 ~0.8.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "training-noise-in-valuation"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "dvc-autostage",
@@ -112869,6 +112872,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "DeepLIFT 방식으로 신경망 SHAP 근사.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "performance-tolerance-bootstrap",
+   "label": "성능 허용 오차와 부트스트랩",
+   "parent": "tmc-shapley-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험 세트 부트스트랩으로 절단 기준 정하기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "permutation-sampling-shapley",
+   "label": "순열 표집 샤플리",
+   "parent": "tmc-shapley-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순열 평균으로 샤플리 값 추정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "diminishing-marginal-contribution",
+   "label": "한계 기여 체감",
+   "parent": "tmc-shapley-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 커질수록 점 하나의 효과가 줄어드는 현상.",
    "added": "2026-11-30",
    "related": []
   }
