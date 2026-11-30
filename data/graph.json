@@ -59416,11 +59416,14 @@
    "label": "LiSSA 추정기",
    "parent": "hessian-vector-product",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "확률적 테일러 재귀로 H⁻¹v 추정.",
+   "summary": "Agarwal 2016: H⁻¹ 노이만 급수 재귀 H_j⁻¹=I+(I−H)H_{j−1}⁻¹에 표본 헤시안 대입, t·r 반복. 총 O(np+rtp). MNIST r=10 t=5000 정확, r=1도 작동.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "hessian-vector-product"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "data-poisoning",
@@ -112579,6 +112582,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "금액·대상 편수·보수·항소(2차 자료).",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "neumann-series-inverse",
+   "label": "노이만 급수와 역행렬",
+   "parent": "lissa-estimator",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "(I−H)의 거듭제곱 합으로 H⁻¹ 근사.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "unbiased-hessian-estimator",
+   "label": "불편 헤시안 추정량",
+   "parent": "lissa-estimator",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 하나의 헤시안으로 H를 대체.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "loss-scaling-convergence",
+   "label": "손실 스케일링과 수렴",
+   "parent": "lissa-estimator",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "급수가 수렴하도록 H를 I 이하로 축소.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "influence-function-damping",
+   "label": "영향 함수의 감쇠 항",
+   "parent": "lissa-estimator",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비볼록 모델의 음의 고유값 처리.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "influence-matches-loo",
+   "label": "영향과 하나 빼고 재학습의 일치",
+   "parent": "lissa-estimator",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LOO 재학습과 영향 추정 비교.",
    "added": "2026-11-30",
    "related": []
   }
