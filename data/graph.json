@@ -59907,11 +59907,14 @@
    "label": "구어체 종결 표현 처리",
    "parent": "korean-text-filter-design",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "…, ~, ㅋㅋ, 개조식 문장이 종결 부호 규칙에 미치는 영향.",
+   "summary": "장난감 8줄 실험: 엄격 종결 규칙(.?!) 통과 3/8, …·~·ㅋㅋ·어미 허용 확장 규칙 7/8. 개조식은 별도 처리. 확장 시 스팸 통과 위험은 반복 필터로 보완.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "korean-text-filter-design"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "fineweb2-per-language-config",
@@ -114236,6 +114239,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "빠른 1차 + 의심 구간 형태소 분석.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "ending-based-sentence-rule",
+   "label": "어미 기반 문장 종결 규칙",
+   "parent": "korean-colloquial-terminal-forms",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마침표 대신 용언 어미로 문장 판정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "keyboard-jamo-expressions",
+   "label": "자음·모음 단독 표현",
+   "parent": "korean-colloquial-terminal-forms",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ㅋㅋ·ㅎㅎ·ㅠㅠ 처리.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "nominal-ending-bulleted-text",
+   "label": "개조식·명사형 종결",
+   "parent": "korean-colloquial-terminal-forms",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명사형으로 끝나는 문장의 처리.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "colloquial-spam-guard",
+   "label": "구어체 규칙 완화 시 스팸 보호",
+   "parent": "korean-colloquial-terminal-forms",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복·길이 기준과 함께 쓰기.",
    "added": "2026-11-30",
    "related": []
   }
