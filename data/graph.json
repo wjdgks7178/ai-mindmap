@@ -59346,11 +59346,14 @@
    "label": "상대 mCE",
    "parent": "mean-corruption-error",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "깨끗한 오류를 뺀 손상 견고성.",
+   "summary": "(손상 오류−깨끗한 오류)/(AlexNet의 같은 값) 평균. mCE는 개선돼도 상대 mCE는 AlexNet→ResNet에서 거의 불변 → 견고성 개선 대부분이 정확도 효과. ResNet-50 상대 105.0.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "mean-corruption-error"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "top5-distance",
@@ -112344,6 +112347,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "최대 노름 제약에서 활성을 최대화하는 η.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "imagenet-p-mfr",
+   "label": "ImageNet-P와 mFR",
+   "parent": "relative-mce",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "섭동 시퀀스에서 예측 뒤집힘 비율.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "robustness-vs-accuracy-correlation",
+   "label": "견고성과 정확도의 상관",
+   "parent": "relative-mce",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도 향상이 견고성 개선을 설명하는 정도.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "alexnet-baseline-dependence",
+   "label": "AlexNet 기준 의존성",
+   "parent": "relative-mce",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준 모델에 따라 달라지는 상대 지표.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "robustness-intervention-methods",
+   "label": "견고성 개선 방법",
+   "parent": "relative-mce",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증강·전처리·구조 변경의 효과.",
    "added": "2026-11-30",
    "related": []
   }
