@@ -59374,11 +59374,14 @@
    "label": "JS 일관성 손실",
    "parent": "augmix",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "원본·증강 예측 분포를 일치시키는 손실.",
+   "summary": "AugMix 식: L+λ·JS(p_orig;p_aug1;p_aug2), M=평균 분포, JS=KL 평균, 상한 log C. CIFAR-10-C 오류 증강 17.0 → JS 14.7, 혼합 13.1 → AugMix 11.2.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "augmix"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "threat-model-first",
@@ -112438,6 +112441,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "시퀀스 섭동 유형과 설정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "manifold-intrusion",
+   "label": "다양체 침범",
+   "parent": "jensen-shannon-consistency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Mixup류 혼합이 라벨과 어긋나는 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "augmix-ablation",
+   "label": "AugMix 구성요소 기여",
+   "parent": "jensen-shannon-consistency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다양성·JS·혼합의 기여 분해.",
    "added": "2026-11-30",
    "related": []
   }
