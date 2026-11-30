@@ -59935,11 +59935,14 @@
    "label": "다중 클래스의 랜덤 기준",
    "parent": "lf-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "클래스가 K개면 찍기 수준은 1/K — 제거 기준 계산.",
+   "summary": "찍기 정확도=1/K(K=5면 0.2). 시뮬레이션: 찍기 수준 LF 2개 추가 시 정확도 97.0→92.1, 정확도 0.5 LF도 96.3으로 소폭 하락 → 1/K는 하한, 제거 전후 직접 비교.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "lf-pruning"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "lf-leave-one-out",
@@ -114330,6 +114333,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "뉴스 템플릿 반복 vs 블로그 광고.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "per-class-lf-accuracy",
+   "label": "클래스별 LF 정확도",
+   "parent": "lf-accuracy-threshold-multiclass",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균에 가려진 클래스별 차이.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-correlation-effect",
+   "label": "LF 상관의 영향",
+   "parent": "lf-accuracy-threshold-multiclass",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 가정이 깨질 때의 결과 변화.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-ablation-leave-one-out",
+   "label": "LF 하나씩 빼 보기",
+   "parent": "lf-accuracy-threshold-multiclass",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개발 세트로 제거 전후 비교.",
    "added": "2026-11-30",
    "related": []
   }
