@@ -60623,11 +60623,12 @@
    "label": "범주형 결측 범주 처리",
    "parent": "nan-baseline-first",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "HGB가 결측을 하나의 범주로 다루고 미지 범주를 결측으로 취급하는 방식.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "missing-rate-bucket-evaluation",
@@ -116547,6 +116548,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "겹 간 표준편차보다 작은 차이는 우연일 수 있다는 점.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "unknown-category-rate-monitoring",
+   "label": "미지 범주 비율 감시",
+   "parent": "hgb-categorical-missing-category",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서빙에서 학습에 없던 범주가 늘어나는 정도를 감시.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "explicit-unknown-category",
+   "label": "명시적 UNKNOWN 범주",
+   "parent": "hgb-categorical-missing-category",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미지 범주를 결측과 구분하려고 전처리에서 따로 만드는 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "max-bins-cardinality-limit",
+   "label": "max_bins와 범주 수 제한",
+   "parent": "hgb-categorical-missing-category",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HGB 범주형 변수는 범주 수가 max_bins보다 작아야 함.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "rare-category-grouping",
+   "label": "희귀 범주 묶기",
+   "parent": "hgb-categorical-missing-category",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "범주 수를 줄이려고 드문 범주를 기타로 묶는 방법.",
    "added": "2026-11-30",
    "related": []
   }
