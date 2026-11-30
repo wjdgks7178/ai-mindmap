@@ -60479,11 +60479,12 @@
    "label": "프롬프트 캐시와 앞쪽 배치",
    "parent": "llm-lf-cost-latency",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공통 지시문을 앞에 두어 캐시 읽기 할인을 받는 구성.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "batch-vs-realtime-labeling",
@@ -116084,6 +116085,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "틀린 답에도 과신하는 모델은 재판정 대상을 못 고른다.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cache-control-breakpoint",
+   "label": "cache_control 지점",
+   "parent": "prompt-cache-ordering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "캐시할 접두사의 끝을 표시하는 API 설정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cache-ttl-5min-vs-1hour",
+   "label": "캐시 TTL 5분 vs 1시간",
+   "parent": "prompt-cache-ordering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기 비용과 유지 시간의 선택.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cache-invalidation-rules",
+   "label": "캐시 무효화 규칙",
+   "parent": "prompt-cache-ordering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구·tool_choice·이미지 변경이 캐시를 깨는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cache-hit-rate-monitoring",
+   "label": "캐시 적중률 모니터링",
+   "parent": "prompt-cache-ordering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "usage의 읽기·쓰기 토큰으로 캐시가 작동하는지 확인.",
    "added": "2026-11-30",
    "related": []
   }
