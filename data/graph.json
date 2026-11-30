@@ -59022,11 +59022,15 @@
    "label": "MIA",
    "parent": "imputation-for-prediction",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "트리 분기에 결측을 포함하는 방식.",
+   "summary": "트리 분기에서 결측을 왼쪽/오른쪽/분리 중 최선으로 보내는 방식. Twala 2008, sklearn HistGradientBoosting 구현.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "informative-missingness",
+    "indicator-method-bias"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "automation-bias-commission-omission",
@@ -111173,6 +111177,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "지시자를 상호작용에 넣을 때의 문제.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "cart-surrogate-splits",
+   "label": "대리 분기",
+   "parent": "mia-missing-incorporated-attributes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CART가 결측 샘플을 보내는 전통적 방법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "histgradientboosting-nan",
+   "label": "HistGradientBoosting 결측 처리",
+   "parent": "mia-missing-incorporated-attributes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "sklearn 구현의 이득 기반 방향 학습.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "xgboost-missing-default-direction",
+   "label": "XGBoost 기본 방향",
+   "parent": "mia-missing-incorporated-attributes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측의 기본 분기 방향을 학습하는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "missing-as-category",
+   "label": "결측을 범주로",
+   "parent": "mia-missing-incorporated-attributes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측을 별도 범주로 두는 방식과 한계.",
    "added": "2026-11-30",
    "related": []
   }
