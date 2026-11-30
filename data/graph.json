@@ -59882,11 +59882,14 @@
    "label": "어절 vs 형태소 길이 기준",
    "parent": "korean-text-filter-design",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "필터의 단어 길이를 공백 어절로 셀지 형태소로 셀지 비교.",
+   "summary": "어절 기준은 빠르나 띄어쓰기·교착어 특성에 민감(직접 센 예: 띄어쓰기 오류 문장 평균 6.0자). 형태소 기준은 안정적이나 비용(제안). 1차 글자 수·어절, 의심 구간만 형태소.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "korean-text-filter-design"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "domain-specific-korean-thresholds",
@@ -114189,6 +114192,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표·코드를 반복 필터에서 제외.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "spacing-error-robustness",
+   "label": "띄어쓰기 오류 견고성",
+   "parent": "eojeol-vs-morpheme-length",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "띄어쓰기가 무너져도 안정적인 지표.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "char-count-baseline",
+   "label": "글자 수 기준 필터",
+   "parent": "eojeol-vs-morpheme-length",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "띄어쓰기와 무관한 단순 기준.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "morpheme-analyzer-cost",
+   "label": "형태소 분석기 비용",
+   "parent": "eojeol-vs-morpheme-length",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대규모 코퍼스에서의 속도와 정확도.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "two-stage-korean-filter",
+   "label": "2단계 한국어 필터",
+   "parent": "eojeol-vs-morpheme-length",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빠른 1차 + 의심 구간 형태소 분석.",
    "added": "2026-11-30",
    "related": []
   }
