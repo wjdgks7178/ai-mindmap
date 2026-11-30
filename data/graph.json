@@ -59627,11 +59627,14 @@
    "label": "대리 모델 블랙박스 공격",
    "parent": "adversarial-transferability",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이전성을 이용한 공격.",
+   "summary": "Papernot 2017: 라벨 질의로 대리 모델 학습(야코비안 증강, 초기 150샘플) 후 이전성으로 공격. MetaMind 84.24%, Amazon 96.19%, Google 88.94% 오분류.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "adversarial-transferability"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "decay-missing-date-pitfall",
@@ -113395,6 +113398,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "환경 변수로 비밀을 안전하게 전달.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "jacobian-dataset-augmentation",
+   "label": "야코비안 기반 데이터 증강",
+   "parent": "black-box-surrogate-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의를 줄이며 결정 경계를 근사하는 합성 입력 생성.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "oracle-label-only-threat",
+   "label": "라벨만 관찰하는 위협 모델",
+   "parent": "black-box-surrogate-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 없이 라벨만 아는 공격자.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "model-extraction-attack",
+   "label": "모델 추출 공격",
+   "parent": "black-box-surrogate-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대상 모델 복제를 목표로 하는 공격.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "query-monitoring-defense",
+   "label": "질의 모니터링 방어",
+   "parent": "black-box-surrogate-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의 패턴으로 공격을 탐지.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gradient-masking-evasion",
+   "label": "gradient masking 회피",
+   "parent": "black-box-surrogate-attack",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기를 가리는 방어를 우회하는 공격.",
    "added": "2026-11-30",
    "related": []
   }
