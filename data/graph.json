@@ -59754,11 +59754,14 @@
    "label": "반감기 튜닝",
    "parent": "half-life-recency-prior",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "골든 질의로 반감기 선택.",
+   "summary": "골든 질의로 반감기 후보(3~365일)를 비교해 정답 순위를 본다. 가상 계산 예: 짧으면 최신 오답이, 감쇠 없으면 오래된 유사 문서가 이김, 90~365일에서 1위.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "half-life-recency-prior"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "recall-at-k-mrr",
@@ -113954,6 +113957,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "구현체마다 다른 분모·컷오프.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "half-life-per-doc-type",
+   "label": "문서군별 반감기",
+   "parent": "half-life-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뉴스·정책·원리별 다른 값.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "time-sensitive-vs-timeless-queries",
+   "label": "시간 민감 vs 무관 질의",
+   "parent": "half-life-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "골든 세트를 질의 성격으로 나누기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "recency-config-recording",
+   "label": "반감기 설정 기록",
+   "parent": "half-life-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선택값과 평가 결과를 함께 저장.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "half-life-overfitting",
+   "label": "반감기 튜닝의 과적합",
+   "parent": "half-life-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의 수가 적을 때의 위험.",
    "added": "2026-11-30",
    "related": []
   }
