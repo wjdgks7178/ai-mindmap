@@ -59262,11 +59262,14 @@
    "label": "도메인별 임베딩 평가",
    "parent": "mteb-benchmark",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "내 데이터로 재평가하는 방법.",
+   "summary": "MTEB 한계 때문에 내 질의·문서·정답으로 Recall@k·MRR·nDCG·p95 지연 재평가. 생성형 벤치마킹: 약 300청크 사람 라벨로 LLM 판사 보정.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "mteb-benchmark"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "vector-db-dimension-limit",
@@ -112029,6 +112032,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "15~20% 미만 경험칙과 한계.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "generative-benchmarking",
+   "label": "생성형 벤치마킹",
+   "parent": "domain-specific-embedding-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서에서 질의를 생성해 평가 세트 만들기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "retrieval-metrics-recall-mrr-ndcg",
+   "label": "검색 지표: Recall·MRR·nDCG",
+   "parent": "domain-specific-embedding-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세 지표의 의미와 함께 보는 이유.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "llm-judge-relevance-labels",
+   "label": "LLM 판사 관련성 라벨",
+   "parent": "domain-specific-embedding-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM으로 정답 라벨 만들고 사람이 점검.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "p95-latency-embedding",
+   "label": "p95 지연",
+   "parent": "domain-specific-embedding-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균이 아닌 꼬리 지연 측정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "embedding-drift-monitoring",
+   "label": "임베딩 드리프트 감시",
+   "parent": "domain-specific-embedding-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배포 후 분포 변화 추적.",
    "added": "2026-11-30",
    "related": []
   }
