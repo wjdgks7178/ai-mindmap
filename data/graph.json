@@ -60491,11 +60491,12 @@
    "label": "배치 vs 실시간 라벨링",
    "parent": "llm-lf-cost-latency",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오프라인 대량은 배치, 대화형 사전 라벨링은 실시간으로 나누는 기준.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "labeling-cost-pilot-run",
@@ -116129,6 +116130,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "usage의 읽기·쓰기 토큰으로 캐시가 작동하는지 확인.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "batch-result-types",
+   "label": "배치 결과 유형",
+   "parent": "batch-vs-realtime-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "succeeded·errored·canceled·expired와 과금 규칙.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "batch-limits-and-expiry",
+   "label": "배치 한도와 24시간 만료",
+   "parent": "batch-vs-realtime-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "10만 건·256MB 한도와 만료된 요청 재제출.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "precompute-prelabels-overnight",
+   "label": "야간 사전 라벨 미리 계산",
+   "parent": "batch-vs-realtime-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치로 만든 제안을 저장해 낮에 화면에 쓰는 패턴.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "zero-data-retention-check",
+   "label": "ZDR 요건 확인",
+   "parent": "batch-vs-realtime-labeling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비밀 데이터를 배치로 보내도 되는지 보존 정책 확인.",
    "added": "2026-11-30",
    "related": []
   }
