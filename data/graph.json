@@ -59585,11 +59585,14 @@
    "label": "GX 예상 밖 비율",
    "parent": "gx-mostly",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "결과의 unexpected_percent.",
+   "summary": "total=unexpected÷element_count, nonmissing=unexpected÷(element−missing). 이슈 #10778: 921,750/600,924/211,608 → 22.95% vs 65.96%. 분모가 달라 mostly 해석 주의.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "gx-mostly"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "gx-unexpected-index-list",
@@ -113221,6 +113224,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "크기 기준으로 LFS 후보 파악.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gx-missing-percent",
+   "label": "GX missing_percent",
+   "parent": "gx-unexpected-percent",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 비율 필드와 함께 읽기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gx-partial-unexpected-list",
+   "label": "partial_unexpected_list",
+   "parent": "gx-unexpected-percent",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위반 값 최대 20개 예시.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gx-result-format-levels",
+   "label": "GX result_format 단계",
+   "parent": "gx-unexpected-percent",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BOOLEAN_ONLY·BASIC·SUMMARY·COMPLETE 차이.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gx-mostly-denominator-choice",
+   "label": "mostly의 분모 선택",
+   "parent": "gx-unexpected-percent",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 취급에 따른 합격 판정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "gx-version-result-differences",
+   "label": "GX 버전별 결과 차이",
+   "parent": "gx-unexpected-percent",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.18과 1.x 결과 객체 확인.",
    "added": "2026-11-30",
    "related": []
   }
