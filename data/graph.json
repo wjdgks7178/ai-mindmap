@@ -59683,11 +59683,14 @@
    "label": "다중 시드 보고",
    "parent": "nondeterministic-gpu-training",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 시드의 평균·분산 보고.",
+   "summary": "Bouthillier 2021: 초기화·데이터 샘플링·HPO 분산이 결과에 영향. 권고: 변동 요인 무작위화, P(A>B) 기준(γ=0.75), out-of-bootstrap. 변동 요인 추가 시 51배 비용 절감.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "nondeterministic-gpu-training"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "seed-logging-template",
@@ -113627,6 +113630,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "LFS 포인터 필드 + Xet 해시.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "probability-of-improvement",
+   "label": "개선 확률 P(A>B)",
+   "parent": "multi-seed-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 A가 B를 이길 확률로 우열 판정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "out-of-bootstrap-eval",
+   "label": "out-of-bootstrap 평가",
+   "parent": "multi-seed-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 홀드아웃 대신 재표집으로 평가.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "hpo-variance-benchmark",
+   "label": "하이퍼파라미터 탐색의 분산",
+   "parent": "multi-seed-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HPO 자체가 결과를 흔드는 정도.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "test-set-binomial-variance",
+   "label": "시험 세트 이항 분산",
+   "parent": "multi-seed-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험 세트 크기가 만드는 점수 불확실성.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "seed-reporting-template",
+   "label": "시드 보고 양식",
+   "parent": "multi-seed-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n·평균±표준편차·시드 목록 기록.",
    "added": "2026-11-30",
    "related": []
   }
