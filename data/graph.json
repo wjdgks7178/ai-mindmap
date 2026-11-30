@@ -59966,11 +59966,15 @@
    "label": "상관된 LF 정리",
    "parent": "lf-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 방식으로 틀리는 LF가 중복 투표로 편향을 키우는 문제.",
+   "summary": "시뮬레이션: 정확도 0.6 LF를 1→5개 복제하면 합친 정확도 85.4→60.6%. 상관 LF는 오류를 중복 투표. 쌍별 일치율·동시 오류 점검, 그룹당 한 표.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "lf-pruning",
+    "lf-leave-one-out"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "wilson-interval-for-accuracy",
@@ -114497,6 +114501,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "0.90 (95% CI, n) 쓰는 법.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-pairwise-agreement",
+   "label": "LF 쌍별 일치율",
+   "parent": "lf-correlation-pruning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공통 라벨 데이터에서 일치 비율 측정.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-joint-error-rate",
+   "label": "LF 동시 오류 비율",
+   "parent": "lf-correlation-pruning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개발 세트에서 함께 틀리는 비율.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-group-single-vote",
+   "label": "상관 LF 그룹당 한 표",
+   "parent": "lf-correlation-pruning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중복 투표를 막는 규칙.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "lf-derived-from-same-source",
+   "label": "같은 출처에서 파생한 LF",
+   "parent": "lf-correlation-pruning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키워드·사전·모델 공유로 생기는 상관.",
    "added": "2026-11-30",
    "related": []
   }
