@@ -60599,11 +60599,12 @@
    "label": "표시 열 없는 대체 모델",
    "parent": "missing-pattern-drift",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결측 패턴 변화에 안정적인 백업 모델 준비.",
    "added": "2026-11-22",
-   "related": []
+   "related": [],
+   "done": "2026-11-30"
   },
   {
    "id": "baseline-before-complex-imputation",
@@ -116479,6 +116480,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "결측일 때의 정답 비율을 전체와 비교해 정보성을 가늠.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "shadow-mode-model-comparison",
+   "label": "그림자 모드 모델 비교",
+   "parent": "indicator-free-fallback-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백업 모델을 실제 입력으로 병행 실행해 격차를 관찰하는 방식.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "fallback-switch-rule",
+   "label": "백업 전환 규칙",
+   "parent": "indicator-free-fallback-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측 지표가 임계값을 넘으면 모델을 갈아타는 사전 정의 규칙.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "sparse-vs-dense-missing-pitfall",
+   "label": "희소·밀집 입력의 결측 함정",
+   "parent": "indicator-free-fallback-model",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0과 미저장 원소를 다르게 취급해 결과가 달라지는 문제.",
    "added": "2026-11-30",
    "related": []
   }
