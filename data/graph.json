@@ -59528,11 +59528,14 @@
    "label": "DVC params",
    "parent": "dvc-pipelines",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "매개변수 변화로 단계 재실행.",
+   "summary": "dvc.yaml 단계가 params.yaml의 키(점 표기)를 의존성으로 선언, dvc.lock에 값 저장, 키 값 변경 시 해당 단계만 재실행(추론). dvc params diff.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "dvc-pipelines"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "hash-collision-md5",
@@ -112999,6 +113002,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Git 무시 파일 두 종류의 역할.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-params-diff",
+   "label": "dvc params diff",
+   "parent": "dvc-params-yaml",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "워크스페이스와 HEAD의 매개변수 비교.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-lock-file",
+   "label": "dvc.lock 파일",
+   "parent": "dvc-params-yaml",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계 해시·매개변수 기록으로 변경 감지.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-templating-params",
+   "label": "dvc.yaml 템플릿화",
+   "parent": "dvc-params-yaml",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "params로 dvc.yaml 값 채우기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "dvc-api-params-show",
+   "label": "dvc.api.params_show",
+   "parent": "dvc-params-yaml",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이썬에서 매개변수 불러오기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "params-granularity-design",
+   "label": "params 선언 최소화 설계",
+   "parent": "dvc-params-yaml",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불필요한 재실행을 줄이는 키 선택.",
    "added": "2026-11-30",
    "related": []
   }
