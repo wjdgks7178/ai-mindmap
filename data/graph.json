@@ -59290,11 +59290,14 @@
    "label": "배치 크기와 중복 작업",
    "parent": "index-cleanup-modes",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 소스 ID가 여러 배치에 걸릴 때.",
+   "summary": "LangChain incremental 정리: 같은 소스 ID가 여러 배치에 걸리면 정리 작업 반복(결과는 정상). 배치를 크게 하거나 scoped_full 사용. 15청크/배치5 예.",
    "added": "2026-11-21",
-   "related": []
+   "related": [
+    "index-cleanup-modes"
+   ],
+   "done": "2026-11-30"
   },
   {
    "id": "stable-source-id-design",
@@ -112145,6 +112148,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "차원과 정밀도에 따른 메모리 계산.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "record-manager-langchain",
+   "label": "LangChain 기록 관리자",
+   "parent": "indexing-batch-size-redundancy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인한 문서의 해시·소스 ID·시각 기록.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "index-start-dt-cleanup",
+   "label": "색인 시작 시각 기준 정리",
+   "parent": "indexing-batch-size-redundancy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "before=index_start_dt로 옛 기록만 지우기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "index-return-counts",
+   "label": "색인 결과 카운터",
+   "parent": "indexing-batch-size-redundancy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "num_added·updated·skipped·deleted 읽기.",
+   "added": "2026-11-30",
+   "related": []
+  },
+  {
+   "id": "chunk-batch-grouping",
+   "label": "청크를 소스별로 묶어 배치",
+   "parent": "indexing-batch-size-redundancy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소스 단위로 배치를 구성하는 방법.",
    "added": "2026-11-30",
    "related": []
   }
