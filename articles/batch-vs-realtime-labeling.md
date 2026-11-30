@@ -49,7 +49,7 @@ sequenceDiagram
 | 배치 API | 비동기, 50% 할인, 24시간 만료 |
 | 실시간 API | 즉시 응답, 표준 가격 |
 | 프롬프트 캐싱 | 입력 접두사 재사용 할인(별개 메커니즘) |
-| [LLM 라벨링 함수의 비용·지연](#llm-lf-cost-latency) | 상위 노드. 이 노드는 그 선택 기준 |
+| [LLM LF 비용과 지연](#llm-lf-cost-latency) | 상위 노드. 이 노드는 그 선택 기준 |
 
 ## 더 읽을거리
 - [Anthropic: Batch processing](https://platform.claude.com/docs/en/build-with-claude/batch-processing) — 한도, 가격표, 결과 유형, 지원 여부. 앞부분 약 2만 자를 읽음.
