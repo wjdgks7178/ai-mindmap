@@ -61577,11 +61577,14 @@
    "label": "군집 표준오차",
    "parent": "eval-error-bars",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 지문의 문항처럼 묶인 평가에서 유효 표본이 줄어드는 문제와 보정.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "paired-difference-eval"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "eval-power-analysis",
@@ -119382,6 +119385,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 모델의 문항별 점수 상관이 오차에 미치는 영향.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cluster-bootstrap-eval",
+   "label": "군집 부트스트랩",
+   "parent": "clustered-standard-error-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "군집 단위로 재표본을 뽑아 평가 오차를 추정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "effective-sample-size-eval",
+   "label": "평가의 유효 표본 크기",
+   "parent": "clustered-standard-error-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문항 상관 때문에 실제 정보량이 줄어드는 정도.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "eval-unit-of-randomization",
+   "label": "평가의 무작위화 단위",
+   "parent": "clustered-standard-error-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "군집 기준이 되는 단위를 정하는 법.",
    "added": "2026-12-01",
    "related": []
   }
