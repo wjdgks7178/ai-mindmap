@@ -5709,11 +5709,17 @@
    "label": "스키마 검증",
    "parent": "gate-check",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "JSON 스키마로 출력 형식을 기계적으로 확인.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "gate-check",
+    "retry-budget",
+    "fail-fast",
+    "llm-gate"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "fail-fast",
@@ -121818,6 +121824,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "법률·코딩 등 유형별로 PGR을 따로 보는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "structured-outputs-strict",
+   "label": "Structured Outputs strict 모드",
+   "parent": "schema-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성 단계에서 스키마 준수를 강제하는 기능.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "semantic-validation-rules",
+   "label": "의미·업무 규칙 검증",
+   "parent": "schema-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마로 표현 못 하는 값 사이의 관계 검사.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "validation-error-feedback",
+   "label": "검증 오류를 프롬프트에 되먹임",
+   "parent": "schema-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 메시지를 재시도 프롬프트에 넣어 복구율 높이기.",
    "added": "2026-12-01",
    "related": []
   }
