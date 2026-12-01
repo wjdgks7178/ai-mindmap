@@ -3713,11 +3713,16 @@
    "label": "역할 기반 접근 제어(RBAC)",
    "parent": "access-control",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "역할에 권한을 묶어 관리하는 인가 모델.",
    "added": "2026-11-01",
-   "related": []
+   "related": [
+    "access-control",
+    "passkeys",
+    "idor"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "vla-model",
@@ -122127,6 +122132,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "설정을 코드와 분리해 환경 변수로 두는 원칙.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "deny-by-default",
+   "label": "기본 거부 원칙",
+   "parent": "rbac",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명시적으로 허용한 것만 접근 가능하게 하는 설계.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "abac",
+   "label": "ABAC 속성 기반 접근 제어",
+   "parent": "rbac",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속성 조건으로 접근을 판단하는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "server-side-authorization",
+   "label": "서버 측 권한 검사",
+   "parent": "rbac",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "화면이 아닌 서버에서 역할과 소유권을 확인.",
    "added": "2026-12-01",
    "related": []
   }
