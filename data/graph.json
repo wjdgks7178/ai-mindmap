@@ -61769,11 +61769,15 @@
    "label": "OOD 탐지용 입력 섭동",
    "parent": "odin-ood-detection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "예측 점수를 키우는 방향의 작은 섭동이 분포 안 입력에 더 크게 작용한다는 아이디어.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "odin-ood-detection",
+    "ood-validation-for-hyperparameters"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "ood-validation-for-hyperparameters",
@@ -119827,6 +119831,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "슬라이스별 변화를 한 표로 보고하는 형식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "gradient-norm-ood-signal",
+   "label": "기울기 노름 신호",
+   "parent": "input-perturbation-for-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분포 안 입력의 입력 기울기가 더 크다는 관찰.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "adversarial-examples-basics",
+   "label": "적대적 예시",
+   "parent": "input-perturbation-for-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수를 낮추는 작은 섭동으로 오분류를 유도하는 공격.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "fgsm-sign-gradient",
+   "label": "FGSM과 부호 기울기",
+   "parent": "input-perturbation-for-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기 부호 방향으로 ε만큼 이동하는 기본 기법.",
    "added": "2026-12-01",
    "related": []
   }
