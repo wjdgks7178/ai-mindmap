@@ -62059,11 +62059,18 @@
    "label": "가중 후 유효 표본 크기",
    "parent": "covariate-shift-reweighting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가중치 쏠림으로 실질 표본이 줄어드는 정도를 Kish ESS로 점검.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "covariate-shift-reweighting",
+    "weight-clipping-flattening",
+    "common-support-condition",
+    "effective-sample-size-eval",
+    "kish-design-effect"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "weight-clipping-flattening",
@@ -120544,6 +120551,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "원천·대상을 구별하는 분류기로 이동을 정성 분석.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "importance-weight-in-deep-nets",
+   "label": "심층망에서 중요도 가중의 효과",
+   "parent": "effective-sample-size-weights",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과매개망에서 가중 효과가 사라지는 현상.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "largest-weight-inspection",
+   "label": "최대 가중치 샘플 점검",
+   "parent": "effective-sample-size-weights",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 큰 가중치를 받은 샘플을 눈으로 확인.",
    "added": "2026-12-01",
    "related": []
   }
