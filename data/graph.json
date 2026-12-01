@@ -62109,11 +62109,16 @@
    "label": "라벨 변화 검출 검정",
    "parent": "label-shift-estimation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "BBSE를 이용해 라벨 변화가 있는지 통계적으로 검정.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "bbse-confusion-matrix-inversion",
+    "bbsds-softmax-shift-detection",
+    "label-shift-estimation"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "confusion-matrix-estimation-noise",
@@ -120431,6 +120436,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "혼동행렬이 퇴화할 때 softmax 출력을 쓰는 변형.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "two-sample-test-basics",
+   "label": "이표본 검정 기초",
+   "parent": "label-shift-detection-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 표본이 같은 분포인지 확인하는 검정(KS·MMD).",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "test-power-vs-classifier",
+   "label": "검정력과 분류기 성능",
+   "parent": "label-shift-detection-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좋은 분류기가 이동을 더 잘 잡는 이유.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "shift-alarm-triage",
+   "label": "이동 경보 후 분류",
+   "parent": "label-shift-detection-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라벨 이동과 공변량 이동을 구분하는 확인 순서.",
    "added": "2026-12-01",
    "related": []
   }
