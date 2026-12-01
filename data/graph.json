@@ -62554,11 +62554,18 @@
    "label": "recourse 가능 비율",
    "parent": "recourse-vs-regularization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "불리한 예측을 받은 사람 중 대안이 있는 비율.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "recourse-vs-regularization",
+    "recourse-in-model-selection",
+    "median-recourse-cost",
+    "feature-mutability-ablation-audit",
+    "recourse-no-recourse-share"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-01"
   },
   {
    "id": "median-recourse-cost",
@@ -121459,6 +121466,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "척도가 다른 특징에 공평한 벌점을 주는 전처리.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "universal-recourse-conditions",
+   "label": "보편적 recourse의 충분 조건",
+   "parent": "recourse-feasibility-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실행 가능한 특징만 쓰는 모델은 모두에게 recourse를 준다는 결과.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "denominator-definition-audit",
+   "label": "감사 분모 정의",
+   "parent": "recourse-feasibility-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절자 전체·기간·집단 중 무엇을 분모로 쓸지 정하기.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "train-vs-deployment-recourse",
+   "label": "학습 vs 배포 데이터의 recourse",
+   "parent": "recourse-feasibility-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모집단이 달라질 때 recourse가 달라지는 문제.",
    "added": "2026-12-01",
    "related": []
   }
