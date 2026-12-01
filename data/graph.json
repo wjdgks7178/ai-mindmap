@@ -62448,11 +62448,17 @@
    "label": "불가능 인증",
    "parent": "action-set-definition",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최적화가 불가능일 때 어떤 행동으로도 결정을 못 바꾼다는 증명으로 쓰기.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "action-set-definition",
+    "recourse-no-recourse-share",
+    "unconstrained-counterfactual-pitfall",
+    "threshold-effect-on-recourse"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "action-set-stakeholder-agreement",
@@ -121265,6 +121271,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "이유를 말하는 것과 방법을 알려 주는 것의 차이.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "loose-bounds-for-feasibility",
+   "label": "느슨한 상하한 설정",
+   "parent": "infeasibility-certificate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "엄격한 상한이 만든 거짓 불가능을 피하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "nonlinear-recourse-limit",
+   "label": "비선형 모델의 recourse 한계",
+   "parent": "infeasibility-certificate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "국소 선형 근사로는 불가능 증명이 안 되는 문제.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "denied-recourse-notice",
+   "label": "recourse 없음 통지",
+   "parent": "infeasibility-certificate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증명된 불가능을 정직하게 알리고 다른 구제를 안내.",
    "added": "2026-12-01",
    "related": []
   }
