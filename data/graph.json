@@ -5940,11 +5940,17 @@
    "label": "정체 감지",
    "parent": "stop-condition",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "개선폭이 줄어 멈출 때를 알아채는 법.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "stop-condition",
+    "max-iterations",
+    "budget-guard",
+    "stop-reason-logging"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "budget-guard",
@@ -122353,6 +122359,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델이 거절했을 때의 감지와 점검.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "min-delta-patience",
+   "label": "min_delta와 patience",
+   "parent": "plateau-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의미 있는 개선 폭과 허용 정체 길이.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "repeated-tool-call-detection",
+   "label": "반복 도구 호출 검출",
+   "parent": "plateau-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 호출·인자를 해시로 찾아 정체를 알아채기.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "strategy-switch-on-plateau",
+   "label": "정체 시 전략 전환",
+   "parent": "plateau-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "접근을 바꾸거나 더 강한 모델로 승격.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "best-state-restore",
+   "label": "가장 좋은 상태로 복원",
+   "parent": "plateau-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정체 종료 시 최선의 결과를 보존.",
    "added": "2026-12-01",
    "related": []
   }
