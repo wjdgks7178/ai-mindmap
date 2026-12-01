@@ -61897,11 +61897,16 @@
    "label": "가까운 OOD와 먼 OOD",
    "parent": "auroc-ood",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분포 안과 비슷한 OOD와 전혀 다른 OOD를 구분해 평가하는 방법.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "fpr-at-95-tpr",
+    "auroc-ood",
+    "aupr-ood-prevalence"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "augment-after-split",
@@ -120109,6 +120114,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "경보 중 진짜 OOD 비율을 계산하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "openood-benchmark",
+   "label": "OpenOOD 벤치마크",
+   "parent": "near-vs-far-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OOD 탐지 방법을 통일된 조건에서 비교하는 벤치마크.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "covariate-vs-semantic-shift",
+   "label": "공변량 이동 vs 의미 이동",
+   "parent": "near-vs-far-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "겉모습 변화와 새로운 클래스 등장의 구분.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "service-ood-profile",
+   "label": "서비스 OOD 프로파일 만들기",
+   "parent": "near-vs-far-ood",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 낯선 입력이 near인지 far인지 정리하는 법.",
    "added": "2026-12-01",
    "related": []
   }
