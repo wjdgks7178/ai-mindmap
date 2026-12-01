@@ -62263,11 +62263,18 @@
    "label": "경보 정밀도 모니터링",
    "parent": "concept-drift-fraud",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조사관의 주 관심사인 경보 정밀도를 주 단위로 추적해 성능 저하 감지.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "concept-drift-fraud",
+    "sliding-window-retraining",
+    "delayed-label-feedback",
+    "aupr-ood-prevalence",
+    "drift-significance-vs-effect-size"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "flipset-adverse-action-notice",
@@ -120882,6 +120889,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 모델을 병행 실행해 비교한 뒤 교체.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "precision-at-k-ops",
+   "label": "정밀도@k 운영 지표",
+   "parent": "alert-precision-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조사관 용량 k 안의 적중률.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "investigator-capacity-planning",
+   "label": "조사관 용량 기반 임계값",
+   "parent": "alert-precision-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하루 검토 가능 건수에서 경보 수를 정하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "precision-drop-root-cause",
+   "label": "정밀도 하락 원인 분리",
+   "parent": "alert-precision-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 노화·수법 변화·업무 변화를 구분.",
    "added": "2026-12-01",
    "related": []
   }
