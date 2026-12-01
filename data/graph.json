@@ -61784,11 +61784,16 @@
    "label": "OOD 검증 데이터로 하이퍼파라미터 선택",
    "parent": "odin-ood-detection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "ODIN의 T·ε를 별도 OOD 검증 세트에서 고르고 다른 OOD로 시험하는 절차.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "odin-ood-detection",
+    "ood-threshold-selection",
+    "input-perturbation-for-ood"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "ood-threshold-selection",
@@ -119864,6 +119869,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기울기 부호 방향으로 ε만큼 이동하는 기본 기법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "ood-test-set-leakage",
+   "label": "OOD 시험 세트 누수",
+   "parent": "ood-validation-for-hyperparameters",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험용 낯선 데이터로 설정을 맞춰 점수가 부풀려지는 문제.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "ood-validation-diversity",
+   "label": "다양한 OOD 검증 세트 구성",
+   "parent": "ood-validation-for-hyperparameters",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 종류의 낯선 데이터를 섞어 검증하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "tpr95-fpr-metric",
+   "label": "TPR 95% 지점의 FPR",
+   "parent": "ood-validation-for-hyperparameters",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OOD 탐지 평가에서 쓰는 FPR@95TPR 지표.",
    "added": "2026-12-01",
    "related": []
   }
