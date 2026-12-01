@@ -62204,11 +62204,16 @@
    "label": "이동의 악성도 평가",
    "parent": "drift-detectors-ks-mmd",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검출된 이동이 모델 성능에 실제로 해로운지 정량화.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "drift-significance-vs-effect-size",
+    "drift-detectors-ks-mmd",
+    "bbse-confusion-matrix-inversion"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "delayed-label-feedback",
@@ -120691,6 +120696,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "지지가 같아도 겹침이 작으면 불안정한 이유.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "most-anomalous-samples",
+   "label": "가장 이상한 샘플 보기",
+   "parent": "shift-malignancy-assessment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 분류기가 대상 쪽이라 확신하는 샘플을 제시.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "malignancy-threshold-policy",
+   "label": "악성 판정 임계값 정책",
+   "parent": "shift-malignancy-assessment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도 하락 허용 한도를 사용자가 정하는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "shift-response-playbook",
+   "label": "이동 대응 절차",
+   "parent": "shift-malignancy-assessment",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경보 후 확인·재학습·기권·롤백의 순서.",
    "added": "2026-12-01",
    "related": []
   }
