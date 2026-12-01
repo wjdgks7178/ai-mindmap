@@ -61995,11 +61995,17 @@
    "label": "leave-one-out 결과 전체 공개",
    "parent": "few-domain-variance",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도메인별 시험 결과를 평균만이 아니라 표 전체로 보고.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "domain-as-sample-unit",
+    "worst-domain-reporting",
+    "oracle-model-selection",
+    "few-domain-variance"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "worst-domain-reporting",
@@ -120353,6 +120359,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터셋 성격에 따라 지표를 고르는 기준.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "per-domain-results-table",
+   "label": "도메인별 결과 표 서식",
+   "parent": "report-all-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균·최악과 함께 도메인별 점수를 싣는 표 구성.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "raw-results-csv-release",
+   "label": "원자료 CSV 공개",
+   "parent": "report-all-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인별 점수 파일을 공개해 재계산을 돕는 관행.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "auto-generated-tables",
+   "label": "표 자동 생성",
+   "parent": "report-all-leave-one-out",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실험 코드가 결과 표를 자동으로 만드는 재현성 습관.",
    "added": "2026-12-01",
    "related": []
   }
