@@ -5540,11 +5540,18 @@
    "label": "비용-품질 트레이드오프",
    "parent": "model-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "라우팅 임계값을 조절해 비용과 품질 균형을 잡는 법.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "model-routing",
+    "cascade-routing",
+    "router-training-data",
+    "llm-judge-validation",
+    "performance-gap-recovered"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "layout-analysis",
@@ -121789,6 +121796,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "판정 모델로 쌍별 비교 라벨을 대량 생성.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "call-performance-threshold",
+   "label": "CPT 호출-성능 임계",
+   "parent": "routing-cost-quality-tradeoff",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표 PGR에 필요한 최소 강한 모델 호출 비율.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "routing-eval-by-query-type",
+   "label": "질문 유형별 라우팅 평가",
+   "parent": "routing-cost-quality-tradeoff",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "법률·코딩 등 유형별로 PGR을 따로 보는 법.",
    "added": "2026-12-01",
    "related": []
   }
