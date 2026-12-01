@@ -5969,11 +5969,17 @@
    "label": "종료 사유 기록",
    "parent": "stop-condition",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "왜 멈췄는지 남겨 디버깅하기.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "stop-condition",
+    "max-iterations",
+    "budget-guard",
+    "plateau-detection"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "rest-resource-naming",
@@ -122303,6 +122309,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "80% 경고, 100% 중지 같은 단계 설정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "result-subtype-handling",
+   "label": "결과 subtype 처리",
+   "parent": "stop-reason-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성공·한도·오류를 구분해 분기하는 코드 패턴.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "resume-after-limit",
+   "label": "한도 후 재개",
+   "parent": "stop-reason-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "session_id로 한도에 걸린 작업을 이어 가는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "stop-reason-dashboard",
+   "label": "종료 사유 대시보드",
+   "parent": "stop-reason-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사유별 비율로 작업 난이도 변화를 감지.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "stop-reason-refusal",
+   "label": "refusal 종료 처리",
+   "parent": "stop-reason-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 거절했을 때의 감지와 점검.",
    "added": "2026-12-01",
    "related": []
   }
