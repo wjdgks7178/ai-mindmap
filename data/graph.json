@@ -62376,11 +62376,16 @@
    "label": "ROAR: 강건 recourse",
    "parent": "recourse-out-of-sample",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "적대적 학습으로 모델 이동에도 유효한 recourse를 만드는 틀.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "recourse-out-of-sample",
+    "recourse-validity-rate-monitoring",
+    "recourse-safety-margin"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "recourse-validity-rate-monitoring",
@@ -121110,6 +121115,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "전문가·당사자 조사로 상대 난이도를 정하는 절차.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "plausible-model-shift-set",
+   "label": "그럴듯한 모델 변화 집합 Δ",
+   "parent": "roar-robust-recourse",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신 때 생길 수 있는 파라미터 변화의 범위를 정하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "minimax-recourse-objective",
+   "label": "minimax recourse 목적",
+   "parent": "roar-robust-recourse",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최악의 모델 변화에서도 유효하도록 하는 목적 함수.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "robustness-cost-tradeoff",
+   "label": "강건성과 비용의 균형",
+   "parent": "roar-robust-recourse",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더 오래 유효한 안내는 비용이 늘어나는 문제.",
    "added": "2026-12-01",
    "related": []
   }
