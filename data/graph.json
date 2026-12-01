@@ -61866,11 +61866,16 @@
    "label": "FPR@TPR95",
    "parent": "auroc-ood",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분포 안 95%를 통과시키는 임계값에서 OOD가 통과하는 비율.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "auroc-ood",
+    "ood-threshold-selection",
+    "near-vs-far-ood"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "aupr-ood-prevalence",
@@ -120034,6 +120039,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기권 입력의 행선지와 업무량 설계.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "detection-error-pe",
+   "label": "검출 오류 Pe",
+   "parent": "fpr-at-95-tpr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TPR 95%에서 양·음성 오분류 평균 확률.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "operating-point-choice",
+   "label": "운영점 선택",
+   "parent": "fpr-at-95-tpr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "95% 외 다른 TPR 지점을 고르는 기준.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "positive-class-definition-ood",
+   "label": "OOD 평가의 양성 정의",
+   "parent": "fpr-at-95-tpr",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안과 밖 중 무엇을 양성으로 두는지에 따른 지표 해석.",
    "added": "2026-12-01",
    "related": []
   }
