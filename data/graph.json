@@ -5502,11 +5502,17 @@
    "label": "캐스케이드 라우팅",
    "parent": "model-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "싼 모델 먼저, 불충분하면 큰 모델로 승격.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "model-routing",
+    "llm-gateway",
+    "routing-cost-quality-tradeoff",
+    "generation-scoring-function"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "llm-gateway",
@@ -121625,6 +121631,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI 자동화의 토큰 비용·평가 유지 시간 반영.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cascade-threshold-tuning",
+   "label": "캐스케이드 임계값 조정",
+   "parent": "cascade-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "승격 기준 τ를 예산·품질로 정하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "prompt-adaptation-cost",
+   "label": "프롬프트 적응으로 비용 줄이기",
+   "parent": "cascade-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트를 줄이고 선택해 토큰 비용 절감.",
    "added": "2026-12-01",
    "related": []
   }
