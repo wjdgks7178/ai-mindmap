@@ -62476,11 +62476,18 @@
    "label": "robust 플립셋",
    "parent": "flipset",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여유(buffer)를 둔 행동으로 미공개 특징 변화에도 유지.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "flipset",
+    "flipset-adverse-action-notice",
+    "roar-robust-recourse",
+    "recourse-safety-margin",
+    "flipset-model-extraction-risk"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-01"
   },
   {
    "id": "flipset-model-extraction-risk",
@@ -121304,6 +121311,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "증명된 불가능을 정직하게 알리고 다른 구제를 안내.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "abridged-flipset",
+   "label": "약식(축약) flipset",
+   "parent": "flipset-robust-actions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부 특징만 공개하는 flipset 형식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "do-not-change-feature-list",
+   "label": "바꾸면 안 되는 특징 목록",
+   "parent": "flipset-robust-actions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미공개 특징의 변경 금지 항목을 첨부.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "buffer-for-undisclosed-features",
+   "label": "미공개 특징용 버퍼",
+   "parent": "flipset-robust-actions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최악의 변경에도 유지되는 여유를 계산.",
    "added": "2026-12-01",
    "related": []
   }
