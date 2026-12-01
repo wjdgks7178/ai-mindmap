@@ -61513,11 +61513,16 @@
    "label": "판정 LLM 검증",
    "parent": "llm-behavioral-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자유 서술 채점에 쓰는 LLM 판정자를 사람 라벨로 검증.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "prompt-regression-suite",
+    "cohens-kappa",
+    "judge-position-bias"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "benjamini-hochberg-slices",
@@ -119285,6 +119290,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "promptfoo로 PR 단계에서 품질 게이트를 거는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "judge-rubric-iteration",
+   "label": "판정 루브릭 다듬기",
+   "parent": "llm-judge-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불일치 사례를 보고 채점 기준을 고치는 반복.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "judge-calibration-set",
+   "label": "판정 보정용 라벨 세트",
+   "parent": "llm-judge-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대표·어려운 사례와 보류 세트를 구성하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "judge-self-consistency",
+   "label": "판정자 자기 일관성",
+   "parent": "llm-judge-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 판정을 반복해 결과 흔들림을 재는 검사.",
    "added": "2026-12-01",
    "related": []
   }
