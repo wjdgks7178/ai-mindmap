@@ -61541,11 +61541,16 @@
    "label": "검사한 슬라이스 수 기록",
    "parent": "multiple-comparisons-slices",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "탐색에서 검사한 슬라이스 총수를 기록해 보정의 분모로 사용.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "benjamini-hochberg-slices",
+    "confirmatory-vs-exploratory-slices",
+    "min-slice-sample-size"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "confirmatory-vs-exploratory-slices",
@@ -119518,6 +119523,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "결과를 본 뒤 가설·분석을 맞추는 오류.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cross-slice-explosion",
+   "label": "교차 슬라이스 폭증",
+   "parent": "slice-count-denominator-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원 조합으로 슬라이스 수가 기하급수로 늘어나는 문제.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "bonferroni-holm",
+   "label": "Bonferroni와 Holm 보정",
+   "parent": "slice-count-denominator-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FWER를 통제하는 전통적 다중 비교 보정.",
    "added": "2026-12-01",
    "related": []
   }
