@@ -61849,11 +61849,17 @@
    "label": "모름(기권) 옵션",
    "parent": "overconfidence-neural-nets",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류 모델에 기권 경로를 두고 낮은 확신·OOD 입력은 사람에게 넘기기.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "overconfidence-neural-nets",
+    "temperature-scaling-calibration",
+    "ood-threshold-selection",
+    "risk-coverage-curve"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "fpr-at-95-tpr",
@@ -120006,6 +120012,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "로짓을 선형 변환하는 보정 방법의 가족.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "softmax-response",
+   "label": "softmax 응답 신호",
+   "parent": "reject-option-classification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대 softmax 확률로 기권을 정하는 단순 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "human-in-the-loop-abstention",
+   "label": "기권 후 사람 검토 설계",
+   "parent": "reject-option-classification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기권 입력의 행선지와 업무량 설계.",
    "added": "2026-12-01",
    "related": []
   }
