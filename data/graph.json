@@ -62590,11 +62590,17 @@
    "label": "변경 가능성 비교 감사",
    "parent": "mutable-variant-feature",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특징을 immutable/actionable로 바꿔 두 번 감사해 기여를 잰다.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "mutable-variant-feature",
+    "recency-window-choice",
+    "recourse-in-model-selection",
+    "feature-direction-cost-spec"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-01"
   },
   {
    "id": "recency-window-choice",
@@ -121539,6 +121545,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "비용 함수·인구·임계값을 맞춘 모델 비교.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "incentive-pricing-audit",
+   "label": "인센티브 가격 감사",
+   "parent": "feature-mutability-ablation-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행동 집합별 recourse 비용을 비교해 조작 유인을 측정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "bottleneck-feature-ranking",
+   "label": "병목 특징 순위",
+   "parent": "feature-mutability-ablation-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불변↔가변 전환으로 recourse가 가장 늘어나는 특징 순위.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "forgetting-regulation-recourse",
+   "label": "망각 규정과 recourse",
+   "parent": "feature-mutability-ablation-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래된 기록 삭제 규정이 recourse에 미치는 영향.",
    "added": "2026-12-01",
    "related": []
   }
