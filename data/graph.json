@@ -61630,11 +61630,16 @@
    "label": "슬라이스 발견 평가 설정",
    "parent": "precision-at-k-slice",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "클래스·메타데이터로 정답 슬라이스를 만들어 발견 방법을 채점하는 틀.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "slice-sample-size-caution",
+    "domino-slice-discovery",
+    "slice-coherence"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "slice-recall-at-k",
@@ -119545,6 +119550,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "FWER를 통제하는 전통적 다중 비교 보정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "induced-spurious-correlation",
+   "label": "인위적 상관으로 약점 만들기",
+   "parent": "slice-discovery-setting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 속성 상관을 조절해 모델이 지름길을 배우게 하는 실험.",
    "added": "2026-12-01",
    "related": []
   }
