@@ -62247,11 +62247,16 @@
    "label": "슬라이딩 윈도 재학습",
    "parent": "concept-drift-fraud",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최근 구간 데이터로 주기적으로 재학습해 수법 변화를 따라가기.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "concept-drift-fraud",
+    "delayed-label-feedback",
+    "slice-regression-guard"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "alert-precision-monitoring",
@@ -120844,6 +120849,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "피드백 모델과 지연 라벨 모델의 점수를 합치는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "window-size-selection",
+   "label": "윈도 크기 선택",
+   "parent": "sliding-window-retraining",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "prequential 검증으로 창 길이를 고르는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "weighted-window",
+   "label": "가중 윈도",
+   "parent": "sliding-window-retraining",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 데이터에 큰 가중을 주는 재학습.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "shadow-mode-deployment",
+   "label": "섀도 모드 배포",
+   "parent": "sliding-window-retraining",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 모델을 병행 실행해 비교한 뒤 교체.",
    "added": "2026-12-01",
    "related": []
   }
