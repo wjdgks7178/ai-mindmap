@@ -61930,11 +61930,16 @@
    "label": "분할 단위 명시 보고",
    "parent": "data-leakage-patient-level",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "논문·모델 카드에 분할 단위(환자/영상)와 중복 검사를 적는 관행.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "data-leakage-patient-level",
+    "augment-after-split",
+    "model-info-sheet"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "leave-one-domain-out-cv",
@@ -120153,6 +120158,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "실제 낯선 입력이 near인지 far인지 정리하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "splits-file-publication",
+   "label": "분할 파일 공개",
+   "parent": "split-unit-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "splits.csv로 분할 내역을 제3자가 재현하게 하는 관행.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "legitimate-feature-argument",
+   "label": "특징의 합법성 논증",
+   "parent": "split-unit-reporting",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 시점에 알 수 없는 특징의 사용을 막는 논증.",
    "added": "2026-12-01",
    "related": []
   }
