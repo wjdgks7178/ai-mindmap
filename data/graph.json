@@ -61800,11 +61800,15 @@
    "label": "OOD 임계값 정하기",
    "parent": "odin-ood-detection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "점수 임계값을 서비스 비용(오검출·놓침)에 맞춰 정하는 방법.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "ood-validation-for-hyperparameters",
+    "odin-ood-detection"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "fooling-images",
@@ -119902,6 +119906,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "OOD 탐지 평가에서 쓰는 FPR@95TPR 지표.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "three-way-triage-ood",
+   "label": "자동·검토·거절 3구간 처리",
+   "parent": "ood-threshold-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값을 둘로 나눠 사람 검토 구간을 두는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cost-sensitive-threshold",
+   "label": "비용 기반 임계값",
+   "parent": "ood-threshold-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 종류별 비용으로 컷오프를 고르는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "threshold-recalibration-drift",
+   "label": "임계값 재점검",
+   "parent": "ood-threshold-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·데이터 변화에 따라 임계값을 다시 정하는 주기.",
    "added": "2026-12-01",
    "related": []
   }
