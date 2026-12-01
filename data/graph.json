@@ -62494,11 +62494,17 @@
    "label": "플립셋과 모델 탈취",
    "parent": "flipset",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "플립셋이 쌓이면 모델을 역공학할 위험.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "flipset",
+    "flipset-robust-actions",
+    "flipset-adverse-action-notice",
+    "model-extraction-attack"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-01"
   },
   {
    "id": "flipset-true-outcome-filter",
@@ -121344,6 +121350,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "최악의 변경에도 유지되는 여유를 계산.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "recourse-query-rate-limit",
+   "label": "recourse 조회 제한",
+   "parent": "flipset-model-extraction-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계정당 조회 횟수·유형을 제한하는 방어.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "transparency-vs-trade-secret",
+   "label": "설명 의무와 영업 비밀의 균형",
+   "parent": "flipset-model-extraction-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공개 수준을 법·윤리로 정하는 문제.",
    "added": "2026-12-01",
    "related": []
   }
