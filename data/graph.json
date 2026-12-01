@@ -61660,11 +61660,15 @@
    "label": "무작위 순위 기준선",
    "parent": "precision-at-k-slice",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "슬라이스 비율만큼의 우연 precision을 기준선으로 비교.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "slice-recall-at-k",
+    "slice-discovery-setting"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "slice-description-phrase-corpus",
@@ -119586,6 +119590,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "정확한 소수와 포괄적 다수 사이의 선택.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "lift-over-baseline",
+   "label": "기준선 대비 향상(lift)",
+   "parent": "random-ranking-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 점수를 우연 수준으로 나눠 해석하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "slice-prevalence-effect",
+   "label": "슬라이스 비율이 점수에 미치는 영향",
+   "parent": "random-ranking-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스 크기에 따라 달라지는 precision 해석.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "precision-at-k-limits",
+   "label": "precision-at-k의 한계",
+   "parent": "random-ranking-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서 무시와 완벽 점수 1 미만 문제.",
    "added": "2026-12-01",
    "related": []
   }
