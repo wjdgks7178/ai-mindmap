@@ -62101,11 +62101,17 @@
    "label": "공통 지지 조건",
    "parent": "covariate-shift-reweighting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시험 입력이 학습 분포에서 나올 수 있어야 가중치가 유한하다는 조건.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "weight-clipping-flattening",
+    "effective-sample-size-weights",
+    "domain-classifier-weights",
+    "covariate-shift-reweighting"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "bbse-confusion-matrix-inversion",
@@ -120652,6 +120658,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "w^λ로 가중과 무가중 사이를 잇는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "nearest-neighbor-overlap-check",
+   "label": "최근접 이웃 겹침 점검",
+   "parent": "common-support-condition",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 데이터에 가까운 이웃이 없는 시험 샘플 비율 측정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "unsupported-region-abstain",
+   "label": "지지 밖 영역은 기권",
+   "parent": "common-support-condition",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보증할 수 없는 영역을 표시하고 기권 처리.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "overlap-vs-support",
+   "label": "지지 포함과 겹침 정도",
+   "parent": "common-support-condition",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지지가 같아도 겹침이 작으면 불안정한 이유.",
    "added": "2026-12-01",
    "related": []
   }
