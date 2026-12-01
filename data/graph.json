@@ -61499,11 +61499,14 @@
    "label": "프롬프트 회귀 테스트",
    "parent": "llm-behavioral-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "프롬프트·모델 버전별 행동 테스트 결과를 저장해 회귀를 탐지.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "decoding-fixed-repeat-testing"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "llm-judge-validation",
@@ -119238,6 +119241,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "샘플링과 서버 측 요인.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "golden-case-set",
+   "label": "골든 케이스 모음",
+   "parent": "prompt-regression-suite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좋은 회귀 케이스를 고르고 관리하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "model-drift-scheduled-eval",
+   "label": "모델 드리프트 야간 평가",
+   "parent": "prompt-regression-suite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 쪽 모델 변경을 잡는 주기 실행 평가.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "baseline-result-storage",
+   "label": "기준선 결과 저장",
+   "parent": "prompt-regression-suite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 전 결과를 저장·비교하는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "promptfoo-ci-gate",
+   "label": "promptfoo CI 합격선",
+   "parent": "prompt-regression-suite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "promptfoo로 PR 단계에서 품질 게이트를 거는 법.",
    "added": "2026-12-01",
    "related": []
   }
