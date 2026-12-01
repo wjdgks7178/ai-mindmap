@@ -5951,11 +5951,18 @@
    "label": "예산 가드",
    "parent": "stop-condition",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "토큰·시간·비용 상한으로 폭주를 막기.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "stop-condition",
+    "max-iterations",
+    "llm-gateway",
+    "stop-reason-logging",
+    "plateau-detection"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "stop-reason-logging",
@@ -122263,6 +122270,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "한도에 닿았을 때 상태를 보존하는 처리.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "budget-headroom",
+   "label": "예산 여유 남기기",
+   "parent": "budget-guard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 호출이 상한을 넘길 수 있어 여유를 두는 이유.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cost-estimate-vs-bill",
+   "label": "추정 비용과 실제 청구",
+   "parent": "budget-guard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 추정치가 청구와 다른 이유.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "budget-warning-threshold",
+   "label": "예산 경고 임계값",
+   "parent": "budget-guard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "80% 경고, 100% 중지 같은 단계 설정.",
    "added": "2026-12-01",
    "related": []
   }
