@@ -5923,11 +5923,17 @@
    "label": "최대 반복 횟수",
    "parent": "stop-condition",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "루프가 도는 횟수 상한.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "stop-condition",
+    "budget-guard",
+    "plateau-detection",
+    "stop-reason-logging"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "plateau-detection",
@@ -122213,6 +122219,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "유출된 비밀번호를 다른 서비스에 대입하는 공격.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "super-step",
+   "label": "슈퍼스텝",
+   "parent": "max-iterations",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LangGraph에서 한 번의 실행 라운드.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "graph-recursion-error",
+   "label": "GraphRecursionError",
+   "parent": "max-iterations",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재귀 한도를 넘었을 때 발생하는 오류와 처리.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "limit-from-percentile",
+   "label": "로그로 상한 정하기",
+   "parent": "max-iterations",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 실행 횟수의 백분위로 상한을 정하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "partial-result-on-limit",
+   "label": "상한 도달 시 부분 결과 저장",
+   "parent": "max-iterations",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도에 닿았을 때 상태를 보존하는 처리.",
    "added": "2026-12-01",
    "related": []
   }
