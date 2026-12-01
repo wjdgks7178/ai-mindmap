@@ -5491,11 +5491,17 @@
    "label": "라우터 학습 데이터",
    "parent": "model-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "선호 데이터(Chatbot Arena)로 라우터를 학습하는 방식.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "model-routing",
+    "cascade-routing",
+    "routing-cost-quality-tradeoff",
+    "llm-judge-validation"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "cascade-routing",
@@ -121739,6 +121745,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "빈도·시간·오류·규칙성으로 업무를 평가하는 워크숍.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "chatbot-arena-preference-data",
+   "label": "Chatbot Arena 선호 데이터",
+   "parent": "router-training-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "익명 모델 대결 투표로 만든 인간 선호 데이터.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "model-tier-grouping",
+   "label": "모델 티어 묶기",
+   "parent": "router-training-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "리더보드 점수로 모델군을 나눠 라벨 희소성을 줄임.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "golden-label-augmentation",
+   "label": "정답 라벨 기반 증강",
+   "parent": "router-training-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답이 있는 문제로 승패 라벨을 자동 생성.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "judge-labeled-augmentation",
+   "label": "LLM 판정자 기반 증강",
+   "parent": "router-training-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판정 모델로 쌍별 비교 라벨을 대량 생성.",
    "added": "2026-12-01",
    "related": []
   }
