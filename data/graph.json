@@ -62140,11 +62140,16 @@
    "label": "BBSDs: softmax 출력으로 이동 검출",
    "parent": "drift-detectors-ks-mmd",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류기의 softmax 출력을 차원 축소로 써서 일변량 검정으로 이동 검출.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "label-shift-detection-test",
+    "drift-detectors-ks-mmd",
+    "bbse-confusion-matrix-inversion"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "drift-significance-vs-effect-size",
@@ -120506,6 +120511,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "구별이 어려운 클래스를 합쳐 σ_min을 키우는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "failing-loudly",
+   "label": "Failing Loudly",
+   "parent": "bbsds-softmax-shift-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 이동을 소리 내어 알리는 검출 방법 비교 연구.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "bonferroni-aggregation-ks",
+   "label": "KS 검정의 Bonferroni 결합",
+   "parent": "bbsds-softmax-shift-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원별 p값을 보수적으로 합치는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "domain-classifier-shift-analysis",
+   "label": "도메인 분류기로 이동 분석",
+   "parent": "bbsds-softmax-shift-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원천·대상을 구별하는 분류기로 이동을 정성 분석.",
    "added": "2026-12-01",
    "related": []
   }
