@@ -61752,11 +61752,17 @@
    "label": "슬라이스 회귀 방지",
    "parent": "slice-driven-data-collection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 슬라이스 보강이 다른 슬라이스를 악화시키지 않는지 점검.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "slice-definition-rules",
+    "prompt-regression-suite",
+    "synthetic-data-for-weak-slice",
+    "targeted-vs-random-data-addition"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "input-perturbation-for-ood",
@@ -119788,6 +119794,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "합성과 실제 데이터의 비율에 따른 효과 곡선.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "robustness-gym",
+   "label": "Robustness Gym",
+   "parent": "slice-regression-guard",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부분집단·변형·적대 평가를 한 곳에서 돌리는 NLP 평가 툴킷.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "slice-tolerance-budget",
+   "label": "슬라이스 허용 하락폭",
+   "parent": "slice-regression-guard",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스별 허용 악화 한도를 정하는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "improvement-regression-table",
+   "label": "개선·악화 병기 표",
+   "parent": "slice-regression-guard",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스별 변화를 한 표로 보고하는 형식.",
    "added": "2026-12-01",
    "related": []
   }
