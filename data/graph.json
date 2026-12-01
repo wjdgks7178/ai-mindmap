@@ -62048,11 +62048,18 @@
    "label": "도메인 분류기로 가중치 추정",
    "parent": "covariate-shift-reweighting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습·시험 입력을 구별하는 분류기 확률로 밀도비를 추정하는 방법.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "covariate-shift-reweighting",
+    "effective-sample-size-weights",
+    "common-support-condition",
+    "temperature-scaling-calibration",
+    "bbse-confusion-matrix-inversion"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "effective-sample-size-weights",
@@ -120573,6 +120580,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "가장 큰 가중치를 받은 샘플을 눈으로 확인.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "cross-fitting-domain-classifier",
+   "label": "도메인 분류기 교차 적합",
+   "parent": "domain-classifier-weights",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류기 과적합을 막으려 데이터를 나눠 적합하는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "prior-correction-ntr-nte",
+   "label": "표본 크기 사전 보정",
+   "parent": "domain-classifier-weights",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "P(d)의 불균형을 가중치에 반영하는 곱.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "direct-density-ratio-estimation",
+   "label": "직접 밀도비 추정",
+   "parent": "domain-classifier-weights",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KLIEP·uLSIF처럼 비를 바로 추정하는 방법.",
    "added": "2026-12-01",
    "related": []
   }
