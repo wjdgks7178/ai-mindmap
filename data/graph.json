@@ -61978,11 +61978,17 @@
    "label": "모델 선택은 학습 문제",
    "parent": "ood-validation-set",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "선택 방법에 시험이 학습과 어떻게 관련되는지에 대한 가정이 필요하다는 관점.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "leave-one-domain-out-cv",
+    "oracle-model-selection",
+    "ood-validation-set",
+    "ood-validation-for-hyperparameters"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "report-all-leave-one-out",
@@ -120256,6 +120262,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 종류 결과를 직접 비교하지 않는 보고 규칙.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "selection-assumption-mapping",
+   "label": "선택법과 분포 가정의 대응",
+   "parent": "model-selection-as-learning-problem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 모델 선택 방법이 깔고 있는 가정을 표로 정리.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "tuning-practice-confound",
+   "label": "튜닝 관행의 교란",
+   "parent": "model-selection-as-learning-problem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서로 다른 튜닝이 만든 차이를 알고리즘 차이로 오인하는 문제.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "hyperparameter-as-parameter",
+   "label": "하이퍼파라미터도 파라미터",
+   "parent": "model-selection-as-learning-problem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 파라미터를 하이퍼파라미터로 볼 수 있다는 관점.",
    "added": "2026-12-01",
    "related": []
   }
