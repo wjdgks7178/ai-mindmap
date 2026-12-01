@@ -61946,11 +61946,16 @@
    "label": "도메인 하나 빼기 교차 검증",
    "parent": "ood-validation-set",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 도메인을 하나씩 빼고 빼놓은 도메인으로 평가해 모델을 고르는 방법.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "oracle-model-selection",
+    "domain-as-sample-unit",
+    "ood-validation-set"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "oracle-model-selection",
@@ -120180,6 +120185,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "예측 시점에 알 수 없는 특징의 사용을 막는 논증.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "domainbed",
+   "label": "DomainBed",
+   "parent": "leave-one-domain-out-cv",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 일반화 알고리즘을 같은 조건에서 비교하는 실험 틀.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "meta-distribution-over-domains",
+   "label": "도메인의 메타 분포",
+   "parent": "leave-one-domain-out-cv",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습·시험 도메인이 같은 분포에서 뽑혔다는 가정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "training-domain-validation",
+   "label": "학습 도메인 검증 세트",
+   "parent": "leave-one-domain-out-cv",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 학습 도메인 일부를 검증용으로 모으는 선택법.",
    "added": "2026-12-01",
    "related": []
   }
