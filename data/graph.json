@@ -61704,11 +61704,16 @@
    "label": "이름 안 붙는 슬라이스 진단",
    "parent": "slice-naming",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "일관성 없는 슬라이스가 라벨 오류·이상치인지 점검.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "slice-naming",
+    "coherent-slice",
+    "confident-learning"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "targeted-vs-random-data-addition",
@@ -119696,6 +119701,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "정의가 바뀔 때 과거 점수와 비교를 끊는 규칙.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "test-set-label-errors",
+   "label": "테스트 세트 라벨 오류",
+   "parent": "incoherent-slice-diagnosis",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벤치마크 정답지에 섞인 오류와 순위 영향.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "annotator-disagreement-signal",
+   "label": "라벨러 불일치 신호",
+   "parent": "incoherent-slice-diagnosis",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 라벨 불일치로 모호한 문항을 찾는 법.",
    "added": "2026-12-01",
    "related": []
   }
