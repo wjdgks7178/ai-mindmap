@@ -5519,11 +5519,15 @@
    "label": "LLM 게이트웨이",
    "parent": "model-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "여러 모델 API 앞단에서 라우팅·로깅·비용 제어를 맡는 프록시.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "model-routing",
+    "cascade-routing"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "routing-cost-quality-tradeoff",
@@ -121653,6 +121657,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "프롬프트를 줄이고 선택해 토큰 비용 절감.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "virtual-api-keys",
+   "label": "가상 API 키",
+   "parent": "llm-gateway",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "팀·프로젝트별 한도를 가진 대리 키로 원 키를 숨기는 방식.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "llm-response-caching",
+   "label": "LLM 응답 캐싱",
+   "parent": "llm-gateway",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 요청을 캐시로 응답해 비용·지연 줄이기.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "provider-fallback",
+   "label": "제공자 폴백",
+   "parent": "llm-gateway",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 제공자 장애 시 다른 모델로 자동 전환.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "gateway-privacy-logging",
+   "label": "게이트웨이 로그의 개인정보 처리",
+   "parent": "llm-gateway",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 로그의 보존·마스킹 정책.",
    "added": "2026-12-01",
    "related": []
   }
