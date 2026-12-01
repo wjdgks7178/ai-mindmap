@@ -62084,11 +62084,17 @@
    "label": "가중치 클리핑과 완화",
    "parent": "covariate-shift-reweighting",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가중치 상한·거듭제곱 λ로 불안정성을 줄이는 방법.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "effective-sample-size-weights",
+    "domain-classifier-weights",
+    "common-support-condition",
+    "covariate-shift-reweighting"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "common-support-condition",
@@ -120613,6 +120619,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "KLIEP·uLSIF처럼 비를 바로 추정하는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "renyi-divergence-weights",
+   "label": "Rényi 발산과 가중치 2차 모멘트",
+   "parent": "weight-clipping-flattening",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 분산이 두 분포의 Rényi 발산으로 나타남.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "quantile-averaged-weights",
+   "label": "분위수 평균 가중치",
+   "parent": "weight-clipping-flattening",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 구간별 평균으로 대체해 편향·분산을 조절.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "weight-power-lambda",
+   "label": "가중치 거듭제곱 λ",
+   "parent": "weight-clipping-flattening",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "w^λ로 가중과 무가중 사이를 잇는 방식.",
    "added": "2026-12-01",
    "related": []
   }
