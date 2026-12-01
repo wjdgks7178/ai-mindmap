@@ -62125,11 +62125,15 @@
    "label": "혼동행렬 추정의 불확실성",
    "parent": "label-shift-estimation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검증 표본이 작으면 혼동행렬이 흔들려 BBSE 추정이 불안정해지는 문제.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "bbse-confusion-matrix-inversion",
+    "label-shift-detection-test"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "bbsds-softmax-shift-detection",
@@ -120469,6 +120473,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "라벨 이동과 공변량 이동을 구분하는 확인 순서.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "bootstrap-confidence-interval-bbse",
+   "label": "BBSE 부트스트랩 신뢰구간",
+   "parent": "confusion-matrix-estimation-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "홀드아웃 재표집으로 추정 불확실성을 재는 법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "condition-number-matrix-inversion",
+   "label": "조건수와 역행렬 증폭",
+   "parent": "confusion-matrix-estimation-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 오차가 역행렬에서 커지는 이유.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "merge-similar-classes",
+   "label": "비슷한 클래스 합치기",
+   "parent": "confusion-matrix-estimation-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구별이 어려운 클래스를 합쳐 σ_min을 키우는 방법.",
    "added": "2026-12-01",
    "related": []
   }
