@@ -5698,11 +5698,20 @@
    "label": "재시도 한도",
    "parent": "gate-check",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "게이트 실패 시 몇 번까지 다시 시도할지 정하기.",
    "added": "2026-11-03",
-   "related": []
+   "related": [
+    "gate-check",
+    "schema-validation",
+    "fail-fast",
+    "exponential-backoff-jitter",
+    "retry-amplification",
+    "idempotency-key",
+    "circuit-breaker"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "schema-validation",
