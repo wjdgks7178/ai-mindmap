@@ -62182,11 +62182,16 @@
    "label": "유의성 vs 효과 크기",
    "parent": "drift-detectors-ks-mmd",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "표본이 크면 작은 이동도 유의해지므로 효과 크기와 성능 영향을 함께 본다.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "shift-malignancy-assessment",
+    "drift-detectors-ks-mmd",
+    "multiple-univariate-test-correction"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "multiple-univariate-test-correction",
@@ -120729,6 +120734,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "경보 후 확인·재학습·기권·롤백의 순서.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "drift-alert-policy",
+   "label": "이동 경보 정책",
+   "parent": "drift-significance-vs-effect-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p값·효과 크기·성능 영향을 결합한 경보 조건.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "false-alarm-baseline",
+   "label": "무이동 기준 거짓 경보율",
+   "parent": "drift-significance-vs-effect-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이동이 없을 때 검정이 얼마나 울리는지 측정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "effect-size-measures-drift",
+   "label": "이동 효과 크기 지표",
+   "parent": "drift-significance-vs-effect-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KS 통계량·표준화 평균차·도메인 분류기 AUC.",
    "added": "2026-12-01",
    "related": []
   }
