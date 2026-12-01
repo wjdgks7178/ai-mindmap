@@ -62092,11 +62092,17 @@
    "label": "BBSE: 혼동행렬 역행렬",
    "parent": "label-shift-estimation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "w=C⁻¹μ로 시험 클래스 비율을 추정하는 식과 가역 조건.",
    "added": "2026-11-22",
-   "related": []
+   "related": [
+    "label-shift-detection-test",
+    "confusion-matrix-estimation-noise",
+    "domain-classifier-weights",
+    "label-shift-estimation"
+   ],
+   "done": "2026-12-01"
   },
   {
    "id": "label-shift-detection-test",
@@ -120392,6 +120398,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "실험 코드가 결과 표를 자동으로 만드는 재현성 습관.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "label-shift-assumption",
+   "label": "라벨 이동 가정",
+   "parent": "bbse-confusion-matrix-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p(x|y)가 같고 클래스 비율만 변한다는 가정.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "importance-weighted-erm",
+   "label": "중요도 가중 ERM",
+   "parent": "bbse-confusion-matrix-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추정한 가중치로 학습 손실을 재가중하는 방법.",
+   "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "soft-prediction-bbse",
+   "label": "소프트 예측 BBSE",
+   "parent": "bbse-confusion-matrix-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "혼동행렬이 퇴화할 때 softmax 출력을 쓰는 변형.",
    "added": "2026-12-01",
    "related": []
   }
