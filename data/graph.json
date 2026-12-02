@@ -122185,11 +122185,16 @@
    "label": "AI 수정 전 커밋 습관",
    "parent": "git-undo",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "큰 수정을 맡기기 전에 되돌릴 지점을 만들기.",
+   "summary": "AI에게 큰 수정을 맡기기 전 커밋·브랜치로 되돌릴 지점을 만드는 습관.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "git-undo",
+    "git-stash",
+    "git-reflog-recovery"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "destructive-command-guard",
@@ -123684,6 +123689,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "일부 변경만 치우는 방법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ai-work-branch",
+   "label": "AI 작업 전용 브랜치",
+   "parent": "commit-before-ai-edit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ai/<작업> 브랜치로 격리해 맡기는 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "review-ai-diff",
+   "label": "AI 변경 diff 검토",
+   "parent": "commit-before-ai-edit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "git diff로 변경을 훑고 테스트하는 절차.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "tool-checkpoint-limits",
+   "label": "도구 체크포인트의 한계",
+   "parent": "commit-before-ai-edit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Bash 변경·서브에이전트 편집 미추적 등.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "wip-commit-squash",
+   "label": "WIP 커밋과 합치기",
+   "parent": "commit-before-ai-edit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임시 커밋을 만들고 나중에 정리하는 방법.",
    "added": "2026-12-02",
    "related": []
   }
