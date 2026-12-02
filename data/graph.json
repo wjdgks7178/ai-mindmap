@@ -123005,11 +123005,16 @@
    "label": "자체 호스팅 vs API 손익분기",
    "parent": "llm-run-cost-in-tco",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "호출량에 따른 비용 비교 기준.",
+   "summary": "GPU 가동률과 호출량으로 자체 호스팅과 API가 같아지는 손익분기를 계산하는 법.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "llm-run-cost-in-tco",
+    "cost-per-successful-outcome",
+    "gpu-utilization"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "hub-and-spoke-coe",
@@ -126235,6 +126240,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 호출을 합산한 에이전트 작업 단위 측정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "breakeven-load",
+   "label": "손익분기 부하",
+   "parent": "self-host-vs-api-breakeven",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 시간 비용÷API 시간당 비용.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "onprem-hidden-costs",
+   "label": "자체 호스팅 숨은 비용",
+   "parent": "self-host-vs-api-breakeven",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전기·냉각·인력·장애 대응.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "api-price-baseline-sensitivity",
+   "label": "API 기준 가격 민감도",
+   "parent": "self-host-vs-api-breakeven",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어느 API와 비교하느냐로 결론이 바뀜.",
    "added": "2026-12-02",
    "related": []
   }
