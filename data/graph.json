@@ -121964,11 +121964,15 @@
    "label": "CPT 호출-성능 임계",
    "parent": "routing-cost-quality-tradeoff",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "목표 PGR에 필요한 최소 강한 모델 호출 비율.",
+   "summary": "목표 PGR을 얻기 위해 강한 모델을 최소 몇 % 호출해야 하는지 재는 라우터 지표.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "routing-cost-quality-tradeoff",
+    "cascade-threshold-tuning"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "routing-eval-by-query-type",
@@ -123111,6 +123115,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "GPT-4 응답이 붙은 대규모 선호 데이터.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pgr-metric",
+   "label": "PGR 성능 격차 회복률",
+   "parent": "call-performance-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약·강 모델 격차 중 되찾은 비율.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-budget-reading",
+   "label": "라우터 곡선 읽기",
+   "parent": "call-performance-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출 예산에서 PGR을 읽어 라우터를 고르기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-benchmark-variance",
+   "label": "벤치마크별 라우터 편차",
+   "parent": "call-performance-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 라우터도 과제마다 CPT가 다른 이유.",
    "added": "2026-12-02",
    "related": []
   }
