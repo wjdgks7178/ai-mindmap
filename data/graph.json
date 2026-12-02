@@ -62832,11 +62832,14 @@
    "label": "백분위의 모집단 의존",
    "parent": "percentile-shift-cost",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모집단·집단이 바뀌면 같은 행동의 비용이 변함.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "ai-safety"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "loose-bound-single-audit",
@@ -127505,6 +127508,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "시간 제한 종료를 불가능 증명으로 오해하지 않기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "group-level-recourse-fairness",
+   "label": "집단 수준 recourse 공정성",
+   "parent": "percentile-population-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단별 평균 recourse 비용을 비교하는 기준.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "individual-level-recourse-fairness",
+   "label": "개인 수준 recourse 공정성",
+   "parent": "percentile-population-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 집단이었다면 비용이 달랐는지 보는 기준.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "reference-population-documentation",
+   "label": "기준 모집단 문서화",
+   "parent": "percentile-population-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백분위를 계산한 모집단을 기록해 두기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "societal-intervention-recourse",
+   "label": "사회적 개입과 recourse 격차",
+   "parent": "percentile-population-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류기 대신 데이터 생성 과정을 바꿔 격차 줄이기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "equal-average-cost-limit",
+   "label": "평균 비용 동등의 한계",
+   "parent": "percentile-population-dependence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균이 같아도 개인별 부담 차이는 남는다.",
    "added": "2026-12-02",
    "related": []
   }
