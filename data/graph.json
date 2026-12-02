@@ -123167,11 +123167,14 @@
    "label": "LLM 자동화 위험 감점",
    "parent": "automation-candidate-scoring",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "틀렸을 때 피해와 평가 비용을 감점 항목으로 넣기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "ai-evaluation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "error-cost-curve",
@@ -127088,6 +127091,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Act·Buy In·Change·Re-design 4분면.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "expected-loss-review-rule",
+   "label": "기대손실 검토 규칙",
+   "parent": "llm-risk-penalty",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "q < 1 − r_H − c/L 로 검토 여부를 정하는 식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "review-value-ranking",
+   "label": "검토 가치 순위",
+   "parent": "llm-risk-penalty",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위험이 아니라 고칠 수 있는 정도까지 곱한 우선순위.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "fail-closed-automation",
+   "label": "실패 시 닫힘 원칙",
+   "parent": "llm-risk-penalty",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준을 못 맞추면 자율 처리를 하지 않는 설계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "field-level-calibration",
+   "label": "판단 단위 보정",
+   "parent": "llm-risk-penalty",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰·필드·문서 중 라우팅 단위에서 신뢰도 보정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "zero-error-upper-bound",
+   "label": "오류 0건의 상한",
+   "parent": "llm-risk-penalty",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측 오류가 0이어도 위험 상한은 0이 아니다.",
    "added": "2026-12-02",
    "related": []
   }
