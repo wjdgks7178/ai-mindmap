@@ -122735,11 +122735,15 @@
    "label": "API 버전 표기",
    "parent": "rest-resource-naming",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "URI·쿼리 문자열로 버전을 구분하는 방법.",
+   "summary": "URI·쿼리·헤더·미디어 타입으로 API 버전을 구분하는 방법과 캐시·HATEOAS 영향.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rest-resource-naming",
+    "hateoas-links"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "rpc-style-vs-rest",
@@ -125169,6 +125173,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "에이전트가 링크로 다음 행동을 고르게 하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "breaking-vs-compatible-change",
+   "label": "호환 변경과 깨는 변경",
+   "parent": "api-versioning-uri-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필드 추가는 호환, 제거·이름 변경은 깨는 변경.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "api-deprecation-policy",
+   "label": "API 폐기 정책",
+   "parent": "api-versioning-uri-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "폐기 일정 공지와 이전 기간 두기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "media-type-versioning",
+   "label": "미디어 타입 버전",
+   "parent": "api-versioning-uri-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Accept 헤더의 vnd 타입으로 버전 표시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "tool-schema-versioning",
+   "label": "에이전트 도구 스키마 버전",
+   "parent": "api-versioning-uri-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 입력 스키마도 버전으로 관리.",
    "added": "2026-12-02",
    "related": []
   }
