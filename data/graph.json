@@ -121841,11 +121841,17 @@
    "label": "게이트웨이 로그의 개인정보 처리",
    "parent": "llm-gateway",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "프롬프트 로그의 보존·마스킹 정책.",
+   "summary": "게이트웨이 로그에서 내용 제외·PII 마스킹·식별자 제거·보관 제한을 정하는 법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "virtual-api-keys",
+    "llm-gateway",
+    "presidio",
+    "log-retention-policy"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "automation-center-of-excellence",
@@ -122945,6 +122951,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "대체 모델의 출력 형식·품질·데이터 경로 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pii-masking-vs-blocking",
+   "label": "PII 마스킹 vs 차단",
+   "parent": "gateway-privacy-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "MASK와 BLOCK 중 무엇을 쓸지 정하는 기준.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "korean-pii-detection",
+   "label": "한국어 개인정보 탐지",
+   "parent": "gateway-privacy-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주민번호·전화번호 같은 한국형 PII 인식 시험.",
    "added": "2026-12-02",
    "related": []
   }
