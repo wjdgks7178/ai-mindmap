@@ -63302,11 +63302,12 @@
    "label": "템플릿 구조 감사",
    "parent": "paraphrase-validity-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "답 집합·극성·개념·중복을 자동으로 점검.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "circular-validation-model",
@@ -129055,6 +129056,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "결함이 발견된 벤치마크를 철회하고 재구축하는 과정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "integrity-audit-gate",
+   "label": "무결성 감사 게이트",
+   "parent": "structural-template-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "32개 검사를 CI에서 돌려 결함 있는 빌드를 막기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "fail-closed-check",
+   "label": "읽지 못하면 실패하는 검사",
+   "parent": "structural-template-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아무것도 안 잰 검사가 통과로 보이지 않게 하는 원칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "payload-position-divergence",
+   "label": "페이로드 위치 차이",
+   "parent": "structural-template-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "템플릿마다 질의 위치가 달라 한 팔이 어려워질 수 있음.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "flesch-kincaid-grade-gap",
+   "label": "읽기 난이도 차이",
+   "parent": "structural-template-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쌍 안의 플레시-킨케이드 학년 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "template-item-nesting",
+   "label": "템플릿-항목 중첩",
+   "parent": "structural-template-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "템플릿 간 비교가 식별되지 않는 설계 한계.",
    "added": "2026-12-02",
    "related": []
   }
