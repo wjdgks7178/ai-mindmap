@@ -122862,11 +122862,16 @@
    "label": "용량 증가 vs 비용 절감",
    "parent": "reallocation-factor",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시간 절약을 인력 감축 없이 처리 용량으로 기록하는 구분.",
+   "summary": "시간 절약이 실제 비용 감소(하드)인지 처리 여력(용량)인지 구분해 ROI 부풀림을 막는 기록법.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "reallocation-factor",
+    "automation-roi",
+    "realloc-sensitivity"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "time-saved-absorption",
@@ -125483,6 +125488,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "절약 시간이 절반이면 ROI는?",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "hard-soft-savings-spectrum",
+   "label": "하드·소프트 세이빙 스펙트럼",
+   "parent": "capacity-vs-cost-savings",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "A~D 4범주로 확실성을 구분.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cost-avoidance",
+   "label": "비용 회피",
+   "parent": "capacity-vs-cost-savings",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞으로 쓸 비용을 막는 효과의 인정 기준.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "finance-agreement-savings",
+   "label": "재무팀 합의",
+   "parent": "capacity-vs-cost-savings",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 절감을 하드로 볼지 미리 합의.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "soft-to-hard-conversion",
+   "label": "소프트를 하드로 전환",
+   "parent": "capacity-vs-cost-savings",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "채용 계획 변경 등으로 수치화되는 경우.",
    "added": "2026-12-02",
    "related": []
   }
