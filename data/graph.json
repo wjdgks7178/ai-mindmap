@@ -122810,11 +122810,19 @@
    "label": "오류 표본 감사",
    "parent": "automation-baseline-measurement",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "100~200건을 감사해 오류율을 추정.",
+   "summary": "무작위 표본 감사로 오류율을 Wilson 신뢰구간과 함께 추정, 0건이면 상한 3/n.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "automation-baseline-measurement",
+    "post-deployment-remeasure",
+    "time-study-method",
+    "wilson-interval",
+    "rule-of-three",
+    "stratified-audit-sampling"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "post-deployment-remeasure",
@@ -125365,6 +125373,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "model_json_schema·z.toJSONSchema로 스키마 만들기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "audit-sample-size",
+   "label": "감사 표본 크기 역산",
+   "parent": "error-audit-sampling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정밀도에서 필요한 건수 계산.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "double-review-agreement",
+   "label": "이중 검토 일치도",
+   "parent": "error-audit-sampling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 감사자의 판정 일치 확인.",
    "added": "2026-12-02",
    "related": []
   }
