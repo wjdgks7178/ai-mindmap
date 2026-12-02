@@ -42924,14 +42924,13 @@
    "domain": "ai-data",
    "status": "done",
    "priority": 3,
-   "summary": "작은 표본·극단 비율에서도 안전한 비율 신뢰구간, Wald보다 권장.",
+   "summary": "비율의 윌슨 점수 구간. 7/9는 0.453~0.937(정규 0.506~1.0), 0/20은 0~0.161로 정규의 폭 0보다 현실적(statsmodels 직접 계산).",
    "added": "2026-11-19",
    "related": [
-    "error-audit-sampling",
-    "rule-of-three",
-    "wald-interval-problem"
+    "test-set-size-rare-class",
+    "small-data-validation-strategy"
    ],
-   "done": "2026-12-02"
+   "done": "2026-11-19"
   },
   {
    "id": "oversampling-for-evaluation",
@@ -126725,28 +126724,6 @@
    "status": "planned",
    "priority": 3,
    "summary": "원하는 상한에서 필요한 건수를 역산.",
-   "added": "2026-12-02",
-   "related": []
-  },
-  {
-   "id": "plus-four-rule",
-   "label": "plus four 규칙",
-   "parent": "wilson-interval",
-   "domain": "ai-data",
-   "status": "planned",
-   "priority": 3,
-   "summary": "(k+2)/(n+4)로 Wilson 중심 근사.",
-   "added": "2026-12-02",
-   "related": []
-  },
-  {
-   "id": "compare-model-accuracy-intervals",
-   "label": "모델 정답률 구간 비교",
-   "parent": "wilson-interval",
-   "domain": "ai-data",
-   "status": "planned",
-   "priority": 3,
-   "summary": "구간이 겹치는지로 차이를 판단.",
    "added": "2026-12-02",
    "related": []
   }
