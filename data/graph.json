@@ -122403,11 +122403,16 @@
    "label": "서버 측 권한 검사",
    "parent": "rbac",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "화면이 아닌 서버에서 역할과 소유권을 확인.",
+   "summary": "화면이 아닌 서버에서 요청마다 역할·소유권을 확인하는 권한 검사.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rbac",
+    "deny-by-default",
+    "idor"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "webauthn",
@@ -124320,6 +124325,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "정책을 코드처럼 테스트하고 결정 로그 남기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ownership-check",
+   "label": "소유권 확인",
+   "parent": "server-side-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자가 자기 레코드에만 동작하게 검사.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "authn-vs-authz",
+   "label": "인증과 인가",
+   "parent": "server-side-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누구인지와 무엇을 할 수 있는지의 구분.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "rag-permission-filter",
+   "label": "RAG 권한 필터",
+   "parent": "server-side-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의한 사용자가 볼 수 있는 문서만 검색 후보로.",
    "added": "2026-12-02",
    "related": []
   }
