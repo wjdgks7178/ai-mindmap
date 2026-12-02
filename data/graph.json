@@ -122433,11 +122433,15 @@
    "label": "동기화 vs 기기 고정 패스키",
    "parent": "passkeys",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "편의와 보증 수준의 차이.",
+   "summary": "클라우드 동기화 패스키의 편의·복구와 기기 고정 패스키의 높은 보증 사이의 맞교환.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "passkeys",
+    "webauthn"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "passkey-recovery-design",
@@ -124416,6 +124420,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "서명이 사이트 출처에 묶이는 원리.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "backup-eligible-flag",
+   "label": "백업 가능 플래그",
+   "parent": "synced-vs-device-bound-passkeys",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패스키가 백업 가능·백업됨인지 알려 주는 신호.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "security-key-hardware",
+   "label": "하드웨어 보안 키",
+   "parent": "synced-vs-device-bound-passkeys",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "USB·NFC 보안 키의 기기 고정 패스키.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cross-device-authentication",
+   "label": "기기 간 인증",
+   "parent": "synced-vs-device-bound-passkeys",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "QR 코드와 블루투스로 폰이 노트북 로그인을 승인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "passkey-risk-tiering",
+   "label": "계정 위험도별 패스키 정책",
+   "parent": "synced-vs-device-bound-passkeys",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일반은 동기화, 고위험은 보안 키 요구.",
    "added": "2026-12-02",
    "related": []
   }
