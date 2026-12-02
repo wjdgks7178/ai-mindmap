@@ -63268,11 +63268,12 @@
    "label": "해석 불가 칸 규칙",
    "parent": "repeat-ceiling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상한이 낮으면 보고만 하고 해석하지 않는 원칙.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "evaluation-pilot-misconfig",
@@ -129212,6 +129213,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "온도를 거부하는 모델은 기본값으로 돌리고 표시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "report-but-not-read",
+   "label": "보고하되 해석하지 않기",
+   "parent": "unreadable-cell-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터는 공개하되 결론에는 쓰지 않는 표 규칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "rule-with-and-without-sensitivity",
+   "label": "기준 적용 전후 병기",
+   "parent": "unreadable-cell-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준을 쓴 결과와 안 쓴 결과를 모두 보고.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ceiling-column-first",
+   "label": "상한 열 먼저 읽기",
+   "parent": "unreadable-cell-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과표를 읽을 때 상한부터 확인하는 습관.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "low-ceiling-uninformative",
+   "label": "낮은 상한 위의 0은 정보 없음",
+   "parent": "unreadable-cell-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0에 가까운 추정치를 안정성으로 읽지 않기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "measurement-reliability-first",
+   "label": "측정 신뢰도 우선 원칙",
+   "parent": "unreadable-cell-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "측정 도구의 재측정 일치를 먼저 확인.",
    "added": "2026-12-02",
    "related": []
   }
