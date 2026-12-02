@@ -123364,11 +123364,16 @@
    "label": "쌍대 비교",
    "parent": "chatbot-arena-preference-data",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "두 답을 비교해 승패만 기록하는 평가 방식.",
+   "summary": "두 답 중 더 나은 쪽만 고르는 평가, 판단이 쉽고 순위 계산에 쓰이나 위치·길이 편향 보정 필요.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "chatbot-arena-preference-data",
+    "judge-self-preference-bias",
+    "checklist-style-judging"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "router-data-augmentation",
@@ -126622,6 +126627,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "호출 전 선택과 호출 후 승격의 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pairwise-pair-explosion",
+   "label": "쌍 폭증",
+   "parent": "pairwise-comparison",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보 n개면 n(n-1)/2쌍.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "win-tie-loss-record",
+   "label": "승·무·패 기록",
+   "parent": "pairwise-comparison",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순위·라벨 학습의 재료.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "blind-pairwise-test",
+   "label": "블라인드 쌍대 테스트",
+   "parent": "pairwise-comparison",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 이름을 가리고 비교.",
    "added": "2026-12-02",
    "related": []
   }
