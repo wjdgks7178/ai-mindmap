@@ -62822,11 +62822,12 @@
    "label": "총 로그 백분위 이동",
    "parent": "percentile-shift-cost",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "높은 백분위일수록 비용이 지수적으로 커지는 함수.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "percentile-population-dependence",
@@ -127619,6 +127620,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "전문가가 특징별 난이도를 지정해 비용을 보정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cdf-tail-cost-growth",
+   "label": "상위 꼬리 비용 증가",
+   "parent": "log-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누적분포 1에 가까워질수록 비용이 발산하는 성질.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "easy-change-first-flipset",
+   "label": "쉬운 변화 우선 플립셋",
+   "parent": "log-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 비용 대안부터 사람에게 보여 주는 설계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "flipset-enumeration-algorithm",
+   "label": "플립셋 열거 알고리즘",
+   "parent": "log-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 비용 해를 구하고 같은 조합을 제외해 반복.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "percentile-estimation-sample",
+   "label": "백분위 추정 표본",
+   "parent": "log-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "홀드아웃 표본으로 Q_j를 추정할 때의 주의.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "log-vs-linear-cost",
+   "label": "로그 비용 대 선형 비용",
+   "parent": "log-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백분위 차이 합과 로그 비율의 차이.",
    "added": "2026-12-02",
    "related": []
   }
