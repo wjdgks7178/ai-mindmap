@@ -122906,11 +122906,16 @@
    "label": "생산 시간과 유급 시간",
    "parent": "fully-loaded-labor-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시급을 나눌 분모를 정하는 법.",
+   "summary": "시급의 분모를 유급 시간(2,080h)이 아닌 휴가 등을 뺀 생산 시간으로 잡는 이유와 계산.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "fully-loaded-labor-cost",
+    "labor-burden-rate",
+    "hourly-rate-kr-employer-cost"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "hourly-rate-kr-employer-cost",
@@ -125620,6 +125625,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "정액 복지와 보너스 비중에 따른 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "available-hours-for-target-work",
+   "label": "대상 업무 가용 시간",
+   "parent": "productive-vs-paid-hours",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "회의·행정을 뺀 자동화 대상 시간.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "annual-hours-2080",
+   "label": "연 2,080시간의 의미",
+   "parent": "productive-vs-paid-hours",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주40시간×52주, 휴가 차감 전.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "denominator-consistency",
+   "label": "분모 일관성",
+   "parent": "productive-vs-paid-hours",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부담률과 분모를 같은 기준으로 맞추기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "kr-annual-working-hours",
+   "label": "한국 연간 근로시간",
+   "parent": "productive-vs-paid-hours",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주휴·공휴일·연차를 반영한 한국 기준.",
    "added": "2026-12-02",
    "related": []
   }
