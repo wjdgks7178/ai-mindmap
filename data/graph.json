@@ -126051,11 +126051,17 @@
    "label": "에이전트 표류",
    "parent": "agent-registry",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "지식 노후·근거 변경·질문 변화·연동 파손으로 서서히 부정확해짐.",
+   "summary": "지식 노후·근거 변경·질문 변화·연동 파손으로 에이전트가 서서히 부정확해지는 현상.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "agent-registry",
+    "llm-judge-validation",
+    "checklist-style-judging",
+    "golden-question-set"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "agent-lifecycle-7-stages",
@@ -126098,6 +126104,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "프로젝트가 아니라 책임자가 지키는 제품.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "synthetic-monitoring",
+   "label": "합성 모니터링",
+   "parent": "agent-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정해진 호출을 주기 실행해 연동 상태 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "index-refresh-on-doc-change",
+   "label": "문서 변경 시 색인 갱신",
+   "parent": "agent-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거 문서 변경 이벤트로 색인 재구축.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "regression-after-update",
+   "label": "업데이트 후 회귀",
+   "parent": "agent-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·설정 변경 뒤 품질 저하 점검.",
    "added": "2026-12-02",
    "related": []
   }
