@@ -121979,11 +121979,14 @@
    "label": "질문 유형별 라우팅 평가",
    "parent": "routing-cost-quality-tradeoff",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "법률·코딩 등 유형별로 PGR을 따로 보는 법.",
+   "summary": "라우터를 코딩·법률 같은 질문 유형별로 따로 평가해 평균에 가려진 약점을 찾는 법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "call-performance-threshold"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "structured-outputs-strict",
@@ -123148,6 +123151,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 라우터도 과제마다 CPT가 다른 이유.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "routerarena",
+   "label": "RouterArena",
+   "parent": "routing-eval-by-query-type",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라우터를 공개 비교하는 플랫폼과 리더보드.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "llmrouterbench",
+   "label": "LLMRouterBench",
+   "parent": "routing-eval-by-query-type",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "통일 조건으로 라우팅 기법을 재평가한 벤치마크.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "high-risk-pin-to-strong",
+   "label": "위험 유형 강한 모델 고정",
+   "parent": "routing-eval-by-query-type",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "법률·의료 등은 라우팅 없이 강한 모델로 보내는 규칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "model-recall-failure",
+   "label": "모델 회상 실패",
+   "parent": "routing-eval-by-query-type",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오라클이 고르는 모델을 라우터가 못 떠올리는 문제.",
    "added": "2026-12-02",
    "related": []
   }
