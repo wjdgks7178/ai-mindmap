@@ -122782,11 +122782,17 @@
    "label": "Pydantic과 Zod",
    "parent": "json-schema",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "코드로 스키마를 정의해 타입 있는 결과를 얻는 라이브러리.",
+   "summary": "코드로 스키마를 정의해 검증·타입·JSON Schema를 한 번에 얻는 파이썬·TS 라이브러리.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "json-schema",
+    "json-schema-keywords",
+    "structured-outputs-strict",
+    "semantic-validation-rules"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "time-study-method",
@@ -125315,6 +125321,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "버전별 키워드 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pydantic-coercion",
+   "label": "Pydantic 자동 변환",
+   "parent": "pydantic-zod",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문자열 30을 정수 30으로 고치는 기본 동작과 엄격 모드.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "zod-infer",
+   "label": "Zod 타입 추론",
+   "parent": "pydantic-zod",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "z.infer로 스키마에서 정적 타입 얻기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "safe-parse",
+   "label": "parse와 safeParse",
+   "parent": "pydantic-zod",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예외 방식과 결과 객체 방식의 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "model-json-schema",
+   "label": "스키마 자동 생성",
+   "parent": "pydantic-zod",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "model_json_schema·z.toJSONSchema로 스키마 만들기.",
    "added": "2026-12-02",
    "related": []
   }
