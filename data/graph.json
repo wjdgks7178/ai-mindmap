@@ -121918,11 +121918,15 @@
    "label": "모델 티어 묶기",
    "parent": "router-training-data",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "리더보드 점수로 모델군을 나눠 라벨 희소성을 줄임.",
+   "summary": "리더보드 점수로 모델을 10티어로 묶어 비교 라벨 희소성을 줄이는 RouteLLM 전처리.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "chatbot-arena-preference-data",
+    "golden-label-augmentation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "golden-label-augmentation",
@@ -123010,6 +123014,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "길이·말투·투표자 분포가 결과에 미치는 영향.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "label-sparsity",
+   "label": "라벨 희소성",
+   "parent": "model-tier-grouping",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 쌍별 비교 데이터가 거의 없는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "llm-judge-labeling",
+   "label": "LLM 판정 라벨링",
+   "parent": "model-tier-grouping",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPT급 판정자로 대량 라벨을 싸게 만들기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "dynamic-programming-clustering",
+   "label": "동적 계획법 군집화",
+   "parent": "model-tier-grouping",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 구간을 편차 최소로 나누는 기법.",
    "added": "2026-12-02",
    "related": []
   }
