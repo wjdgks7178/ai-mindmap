@@ -122356,11 +122356,15 @@
    "label": "12-factor 설정 원칙",
    "parent": "dotenv-usage",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "설정을 코드와 분리해 환경 변수로 두는 원칙.",
+   "summary": "배포마다 다른 값을 코드 밖 환경 변수로 두는 12-Factor 원칙.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "dotenv-usage",
+    "gitignore-env"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "deny-by-default",
@@ -124185,6 +124189,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "커밋된 키는 즉시 rotate.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "config-vs-code",
+   "label": "설정과 코드의 구분",
+   "parent": "twelve-factor-config",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배포마다 달라지는 값만 설정으로 보기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "open-source-litmus-test",
+   "label": "오픈소스 공개 판별 시험",
+   "parent": "twelve-factor-config",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자격 증명 유출 없이 공개 가능한지로 점검.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "named-environments-antipattern",
+   "label": "이름 붙은 환경 묶음 안티패턴",
+   "parent": "twelve-factor-config",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "dev·test·prod 묶음이 조합 폭발하는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ai-app-config-items",
+   "label": "AI 앱 설정 항목",
+   "parent": "twelve-factor-config",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "API 키·모델 이름·엔드포인트·비용 한도.",
    "added": "2026-12-02",
    "related": []
   }
