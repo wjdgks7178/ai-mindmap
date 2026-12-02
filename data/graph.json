@@ -121751,11 +121751,15 @@
    "label": "LLM 호출 비용을 TCO에 포함",
    "parent": "automation-roi",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "AI 자동화의 토큰 비용·평가 유지 시간 반영.",
+   "summary": "토큰·평가·검수·유지 인건비까지 넣은 LLM 자동화 총소유비용.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "automation-roi",
+    "llm-judge-validation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "cascade-threshold-tuning",
@@ -122590,6 +122594,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "4대 보험·퇴직급여 등 한국 기준 구성.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cost-per-successful-outcome",
+   "label": "성공당 비용",
+   "parent": "llm-run-cost-in-tco",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시도당 단가가 아니라 성공 1건당 비용으로 비교하는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "eval-sampling-budget",
+   "label": "평가 샘플링 예산",
+   "parent": "llm-run-cost-in-tco",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플링 비율·평가기 수로 평가 비용 추정하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "token-inflation-demo-vs-prod",
+   "label": "데모 대비 운영 토큰 팽창",
+   "parent": "llm-run-cost-in-tco",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증·재시도·문맥이 토큰을 늘리는 현상.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "self-host-vs-api-breakeven",
+   "label": "자체 호스팅 vs API 손익분기",
+   "parent": "llm-run-cost-in-tco",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출량에 따른 비용 비교 기준.",
    "added": "2026-12-02",
    "related": []
   }
