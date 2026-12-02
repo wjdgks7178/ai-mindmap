@@ -122538,11 +122538,16 @@
    "label": "예산 여유 남기기",
    "parent": "budget-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 호출이 상한을 넘길 수 있어 여유를 두는 이유.",
+   "summary": "예산 상한은 응답 도착 후 비교되므로 한 응답분 초과를 감안해 여유 있게 설정.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "budget-guard",
+    "virtual-api-keys",
+    "cost-estimate-vs-bill"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "cost-estimate-vs-bill",
@@ -124675,6 +124680,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "JA3 같은 지문으로 위조된 클라이언트 탐지.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "single-response-max-cost",
+   "label": "응답 하나의 최대 비용",
+   "parent": "budget-headroom",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨텍스트·출력 길이로 한 응답 상한 가늠하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "subagent-spend-cap",
+   "label": "서브에이전트 지출 상한",
+   "parent": "budget-headroom",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예산이 서브에이전트까지 합산되는 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "hard-limit-at-key-level",
+   "label": "키 수준 하드 한도",
+   "parent": "budget-headroom",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 추정에 기대지 않는 이중 장치.",
    "added": "2026-12-02",
    "related": []
   }
