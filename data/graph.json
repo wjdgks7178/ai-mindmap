@@ -123879,11 +123879,16 @@
    "label": "Denial of Wallet",
    "parent": "input-validation-before-llm",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "종량제 AI 비용을 노려 호출을 폭주시키는 공격.",
+   "summary": "종량제 AI 비용을 노려 호출을 폭주시켜 제공자 비용을 키우는 공격과 방어.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "input-validation-before-llm",
+    "budget-warning-threshold",
+    "virtual-api-keys"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "input-size-limits",
@@ -126773,6 +126778,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "경계·기본 거부 사례를 테스트에 넣기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "unbounded-consumption",
+   "label": "무제한 소비",
+   "parent": "denial-of-wallet",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OWASP LLM10의 자원 남용 범주.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "spend-spike-alert",
+   "label": "지출 급증 알림",
+   "parent": "denial-of-wallet",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간당 비용 이상 탐지.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "public-demo-risk",
+   "label": "공개 데모의 위험",
+   "parent": "denial-of-wallet",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증 없는 LLM 노출의 비용 위험.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "max-tokens-cap",
+   "label": "출력 토큰 상한",
+   "parent": "denial-of-wallet",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_tokens로 호출당 비용 상한.",
    "added": "2026-12-02",
    "related": []
   }
