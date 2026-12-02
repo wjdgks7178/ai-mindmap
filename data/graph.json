@@ -122263,11 +122263,16 @@
    "label": "에이전트 작업별 브랜치",
    "parent": "branch-merge",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "AI 작업마다 독립 브랜치를 쓰는 습관.",
+   "summary": "AI 작업마다 독립 브랜치·worktree를 써 격리하고 검토 후 병합하는 습관.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "branch-merge",
+    "commit-before-ai-edit",
+    "git-stash"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "squash-merge",
@@ -123916,6 +123921,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "origin/main처럼 원격 상태를 가리키는 브랜치.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "git-worktree",
+   "label": "git worktree",
+   "parent": "branch-per-agent-task",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 저장소에서 브랜치를 여러 폴더에 동시 체크아웃.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "worktree-one-branch-rule",
+   "label": "한 브랜치 한 worktree 규칙",
+   "parent": "branch-per-agent-task",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 브랜치 중복 체크아웃 금지와 우회.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "parallel-agent-file-partition",
+   "label": "병렬 에이전트 파일 분할",
+   "parent": "branch-per-agent-task",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌을 줄이도록 파일 단위로 작업 나누기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "branch-naming-ai",
+   "label": "AI 브랜치 이름 규칙",
+   "parent": "branch-per-agent-task",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ai/<날짜>-<작업> 형식과 정리 주기.",
    "added": "2026-12-02",
    "related": []
   }
