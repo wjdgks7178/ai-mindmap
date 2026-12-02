@@ -122750,11 +122750,16 @@
    "label": "RPC 스타일 vs REST",
    "parent": "rest-resource-naming",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "동사형 주소와 자원형 주소의 차이.",
+   "summary": "동사형 함수 주소(RPC)와 명사 자원+HTTP 메서드(REST)의 차이, 비자원 동작은 예외 허용.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rest-resource-naming",
+    "hateoas-links",
+    "chatty-api"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "json-schema-keywords",
@@ -125217,6 +125222,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "도구 입력 스키마도 버전으로 관리.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "nonresource-endpoint",
+   "label": "비자원 엔드포인트",
+   "parent": "rpc-style-vs-rest",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계산·명령처럼 자원에 안 맞는 동작의 주소.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "state-transition-subresource",
+   "label": "상태 전이 하위 동작",
+   "parent": "rpc-style-vs-rest",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "POST /orders/{id}/cancel 같은 명령형 주소.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "grpc-json-rpc",
+   "label": "gRPC와 JSON-RPC",
+   "parent": "rpc-style-vs-rest",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RPC 프레임워크의 특징과 사용처.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "intent-level-agent-tools",
+   "label": "의도 단위 에이전트 도구",
+   "parent": "rpc-style-vs-rest",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "REST 위에 동사형 도구를 얹는 설계.",
    "added": "2026-12-02",
    "related": []
   }
