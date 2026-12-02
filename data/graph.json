@@ -122104,11 +122104,16 @@
    "label": "LLM 호출 전 입력 검증",
    "parent": "fail-fast",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "비싼 호출 전에 입력을 거르는 첫 게이트.",
+   "summary": "비싼 LLM 호출 앞에서 길이·권한·쿼터·내용을 싸게 검사해 거르는 첫 관문.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "fail-fast",
+    "virtual-api-keys",
+    "schema-validation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "graceful-degradation",
@@ -123548,6 +123553,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 장애 때 캐시·템플릿·사람 연결 단계 정하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "denial-of-wallet",
+   "label": "Denial of Wallet",
+   "parent": "input-validation-before-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종량제 AI 비용을 노려 호출을 폭주시키는 공격.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "input-size-limits",
+   "label": "입력 크기 한도",
+   "parent": "input-validation-before-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이·파일 크기를 호출 전에 제한.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "untrusted-content-segregation",
+   "label": "외부 콘텐츠 분리",
+   "parent": "input-validation-before-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "웹·메일 내용을 구분해 영향력을 낮추기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "validation-order-cheap-first",
+   "label": "싼 검사부터 순서",
+   "parent": "input-validation-before-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증→크기→쿼터→내용→캐시→호출.",
    "added": "2026-12-02",
    "related": []
   }
