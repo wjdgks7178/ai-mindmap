@@ -124184,11 +124184,16 @@
    "label": "git worktree",
    "parent": "branch-per-agent-task",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 저장소에서 브랜치를 여러 폴더에 동시 체크아웃.",
+   "summary": "한 저장소에서 작업 폴더를 여러 개 두어 브랜치를 동시에 체크아웃하는 기능.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "git-undo",
+    "branch-per-agent-task",
+    "git-stash"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "worktree-one-branch-rule",
@@ -126398,6 +126403,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "점수와 별개로 먼저 해야 하는 항목.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "worktree-remove-prune",
+   "label": "worktree remove와 prune",
+   "parent": "git-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정리 명령과 직접 삭제 후 정리.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "emergency-fix-worktree",
+   "label": "긴급 수정용 임시 worktree",
+   "parent": "git-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "stash 대신 임시 폴더에서 고치기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "worktree-per-agent",
+   "label": "에이전트별 worktree",
+   "parent": "git-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동시 작업 에이전트마다 폴더를 분리.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "worktree-dependency-folders",
+   "label": "worktree의 의존성 폴더",
+   "parent": "git-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "node_modules를 트리마다 따로 준비.",
    "added": "2026-12-02",
    "related": []
   }
