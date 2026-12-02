@@ -122510,11 +122510,16 @@
    "label": "로그로 상한 정하기",
    "parent": "max-iterations",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정상 실행 횟수의 백분위로 상한을 정하는 법.",
+   "summary": "정상 실행 횟수의 백분위(p99)에 여유를 더해 최대 반복 상한을 정하는 법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "max-iterations",
+    "stop-reason-logging",
+    "partial-result-on-limit"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "partial-result-on-limit",
@@ -124975,6 +124980,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "이미 실패한 방법을 프롬프트에 알리기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "percentile-vs-mean",
+   "label": "백분위와 평균",
+   "parent": "limit-from-percentile",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "꼬리를 보려면 평균 대신 백분위.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "limit-hit-rate",
+   "label": "상한 도달 비율",
+   "parent": "limit-from-percentile",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상한에서 잘리는 실행의 비율 지표.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "per-task-type-limits",
+   "label": "업무 유형별 상한",
+   "parent": "limit-from-percentile",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유형마다 분포가 다르면 상한도 따로.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "limit-recalibration",
+   "label": "상한 재계산",
+   "parent": "limit-from-percentile",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·프롬프트 변경 때 분포를 다시 구하기.",
    "added": "2026-12-02",
    "related": []
   }
