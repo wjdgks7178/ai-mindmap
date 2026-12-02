@@ -122026,11 +122026,15 @@
    "label": "검증 오류를 프롬프트에 되먹임",
    "parent": "schema-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오류 메시지를 재시도 프롬프트에 넣어 복구율 높이기.",
+   "summary": "실패한 답과 오류 설명을 붙여 재요청해 복구율을 높이는 reask 방식.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "schema-validation",
+    "semantic-validation-rules"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "checklist-style-judging",
@@ -123261,6 +123265,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델로 규칙을 검사하는 방식과 비용.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "reask-pattern",
+   "label": "reask 패턴",
+   "parent": "validation-error-feedback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류를 대화에 덧붙여 모델이 고치게 하는 구조.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "retry-token-budget",
+   "label": "재시도 토큰 예산",
+   "parent": "validation-error-feedback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누적 토큰 한도로 재시도 비용을 묶는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "error-message-design",
+   "label": "오류 메시지 설계",
+   "parent": "validation-error-feedback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 행동할 수 있게 구체적으로 쓰기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "instructor-library",
+   "label": "Instructor 라이브러리",
+   "parent": "validation-error-feedback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Pydantic으로 구조화 출력·재시도를 다루는 오픈소스.",
    "added": "2026-12-02",
    "related": []
   }
