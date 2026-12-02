@@ -122598,11 +122598,16 @@
    "label": "한도 후 재개",
    "parent": "stop-reason-logging",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "session_id로 한도에 걸린 작업을 이어 가는 방법.",
+   "summary": "한도형 결과의 session_id로 같은 대화를 더 높은 한도로 이어 가는 방법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "stop-reason-logging",
+    "result-subtype-handling",
+    "graph-recursion-error"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "stop-reason-dashboard",
@@ -124790,6 +124795,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "한도형과 실행 오류를 다르게 알리기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "session-store-adapter",
+   "label": "SessionStore 어댑터",
+   "parent": "resume-after-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션을 외부 저장소에 미러링해 다른 호스트에서 재개.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "fork-session",
+   "label": "세션 fork",
+   "parent": "resume-after-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이력을 복사해 다른 접근을 시도하되 원본 유지.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "sessions-not-filesystem",
+   "label": "세션은 파일을 보존하지 않는다",
+   "parent": "resume-after-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대화만 복원, 파일 변경은 체크포인팅.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "resume-approval-step",
+   "label": "재개 전 승인 단계",
+   "parent": "resume-after-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원인 확인 후 사람이 허락해 재개.",
    "added": "2026-12-02",
    "related": []
   }
