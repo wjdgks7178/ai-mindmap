@@ -126302,11 +126302,16 @@
    "label": "RICE·ICE 점수",
    "parent": "value-vs-complexity-matrix",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "도달·확신도를 더한 우선순위 점수.",
+   "summary": "도달·영향·확신도를 곱해 노력으로 나누는 우선순위 점수, 확신도를 반영하는 것이 특징.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "value-vs-complexity-matrix",
+    "automation-candidate-scoring",
+    "planning-fallacy"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "independent-scoring-first",
@@ -126349,6 +126354,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "예상 대비 실제 소요를 기록해 보정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "false-precision",
+   "label": "가짜 정밀성",
+   "parent": "rice-ice-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추정 입력인데 숫자가 정밀해 보이는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "confidence-by-experiment",
+   "label": "실험으로 확신도 높이기",
+   "parent": "rice-ice-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 파일럿으로 점수 근거를 보강.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ice-scoring",
+   "label": "ICE 점수",
+   "parent": "rice-ice-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Impact·Confidence·Ease 간이 점수.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "table-stakes-feature",
+   "label": "필수 기능 우선",
+   "parent": "rice-ice-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수와 별개로 먼저 해야 하는 항목.",
    "added": "2026-12-02",
    "related": []
   }
