@@ -122705,11 +122705,14 @@
    "label": "수다스러운 API",
    "parent": "rest-resource-naming",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "작은 자원이 많아 요청이 늘어나는 설계.",
+   "summary": "작은 자원이 많아 요청이 늘어나는 API 설계, 관련 정보를 묶되 과도한 가져오기와 균형.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rest-resource-naming"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "hateoas-links",
@@ -125073,6 +125076,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "요청 전 최대 비용을 추정해 거절하는 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "n-plus-one-problem",
+   "label": "N+1 문제",
+   "parent": "chatty-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자식 레코드를 하나씩 가져와 쿼리가 폭증하는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "chunky-api",
+   "label": "덩어리 API",
+   "parent": "chatty-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 요청에 관련 정보를 묶어 왕복을 줄이는 설계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "extraneous-fetching",
+   "label": "과도한 가져오기",
+   "parent": "chatty-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요 없는 데이터까지 가져오는 반대 안티패턴.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "agent-tool-granularity",
+   "label": "에이전트 도구 단위",
+   "parent": "chatty-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의도 단위로 도구를 묶어 호출 수를 줄이기.",
    "added": "2026-12-02",
    "related": []
   }
