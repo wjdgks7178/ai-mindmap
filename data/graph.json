@@ -121796,11 +121796,15 @@
    "label": "가상 API 키",
    "parent": "llm-gateway",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "팀·프로젝트별 한도를 가진 대리 키로 원 키를 숨기는 방식.",
+   "summary": "원 키를 숨기고 팀별 예산·한도·모델·만료를 거는 게이트웨이 발급 대리 키.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "llm-run-cost-in-tco",
+    "key-rotation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "llm-response-caching",
@@ -122823,6 +122827,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "불필요한 지시문을 덜어 토큰을 줄이는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "key-budget-and-rate-limit",
+   "label": "키별 예산과 속도 제한",
+   "parent": "virtual-api-keys",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_budget·tpm·rpm으로 비용과 폭주를 막는 설정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "model-alias-routing",
+   "label": "모델 별칭 매핑",
+   "parent": "virtual-api-keys",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 수정 없이 모델을 바꾸는 aliases.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "spend-attribution",
+   "label": "지출 귀속",
+   "parent": "virtual-api-keys",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키·팀 단위로 LLM 비용을 나눠 청구하기.",
    "added": "2026-12-02",
    "related": []
   }
