@@ -122657,11 +122657,16 @@
    "label": "반복 도구 호출 검출",
    "parent": "plateau-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 호출·인자를 해시로 찾아 정체를 알아채기.",
+   "summary": "도구·인자·결과 지문을 비교해 같은 행동의 반복·핑퐁 정체를 잡는 방법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "plateau-detection",
+    "min-delta-patience",
+    "max-iterations"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "strategy-switch-on-plateau",
@@ -124926,6 +124931,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "min_delta로 흔들림을 걸러내기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ping-pong-pattern",
+   "label": "핑퐁 패턴",
+   "parent": "repeated-tool-call-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 행동이 번갈아 반복되는 정체.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "action-fingerprint",
+   "label": "행동 지문",
+   "parent": "repeated-tool-call-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구·정렬된 인자·결과를 해시로 요약.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "legit-polling-exception",
+   "label": "정상 폴링 예외",
+   "parent": "repeated-tool-call-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부러 반복하는 호출을 임계값에서 제외.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "inject-failed-attempts",
+   "label": "실패 이력 주입",
+   "parent": "repeated-tool-call-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미 실패한 방법을 프롬프트에 알리기.",
    "added": "2026-12-02",
    "related": []
   }
