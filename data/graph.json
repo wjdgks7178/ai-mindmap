@@ -122371,11 +122371,16 @@
    "label": "기본 거부 원칙",
    "parent": "rbac",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "명시적으로 허용한 것만 접근 가능하게 하는 설계.",
+   "summary": "명시적으로 허용한 것만 접근 가능하고 나머지는 거부하는 설계.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rbac",
+    "destructive-command-guard",
+    "least-privilege"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "abac",
@@ -124233,6 +124238,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "API 키·모델 이름·엔드포인트·비용 한도.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "abac-rebac",
+   "label": "ABAC와 ReBAC",
+   "parent": "deny-by-default",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속성·관계 기반 접근 제어.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "authorization-every-request",
+   "label": "모든 요청 권한 확인",
+   "parent": "deny-by-default",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미들웨어로 전역 검사하고 객체 단위로 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "agent-allowlist",
+   "label": "에이전트 허용 목록",
+   "parent": "deny-by-default",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구·경로·도메인을 허용 목록으로 시작.",
    "added": "2026-12-02",
    "related": []
   }
