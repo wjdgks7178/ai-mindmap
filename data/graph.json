@@ -122889,11 +122889,17 @@
    "label": "부담률",
    "parent": "fully-loaded-labor-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기본급 대비 추가 비용 비율, 25~40% 경험칙.",
+   "summary": "임금 대비 추가 인건비 비율, BLS 실측으로 약 43%, 25~40% 경험칙과 비교.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "fully-loaded-labor-cost",
+    "hourly-rate-kr-employer-cost",
+    "productive-vs-paid-hours",
+    "burden-multiplier"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "productive-vs-paid-hours",
@@ -125581,6 +125587,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "300만 원 급여의 회사 총비용과 시급.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ecec-bls",
+   "label": "BLS ECEC",
+   "parent": "labor-burden-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미국 고용주 보상 비용 통계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "double-counting-burden",
+   "label": "부담률 이중 계산",
+   "parent": "labor-burden-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "휴가 비용과 분모를 겹쳐 세는 오류.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "burden-by-occupation",
+   "label": "직군별 부담률",
+   "parent": "labor-burden-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정액 복지와 보너스 비중에 따른 차이.",
    "added": "2026-12-02",
    "related": []
   }
