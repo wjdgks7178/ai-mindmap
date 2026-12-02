@@ -122649,11 +122649,14 @@
    "label": "종료 사유 대시보드",
    "parent": "stop-reason-logging",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사유별 비율로 작업 난이도 변화를 감지.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "ai-evaluation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "stop-reason-refusal",
@@ -126860,6 +126863,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 큰 일이 빠른 성과를 밀어내는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "stop-reason-baseline",
+   "label": "종료 사유 기준선",
+   "parent": "stop-reason-dashboard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 비율을 먼저 재서 알림 임계값을 정하는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "truncation-rate-alert",
+   "label": "잘림 비율 알림",
+   "parent": "stop-reason-dashboard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_tokens 비율이 0이 아닐 때 울리는 알림 설계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "refusal-rate-regression",
+   "label": "거절 비율 회귀 감시",
+   "parent": "stop-reason-dashboard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 변경 뒤 refusal 급증을 잡는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "empty-end-turn-detection",
+   "label": "빈 end_turn 탐지",
+   "parent": "stop-reason-dashboard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내용 없이 end_turn으로 끝난 응답을 따로 표시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "schema-validation-after-stop",
+   "label": "종료 후 스키마 검증",
+   "parent": "stop-reason-dashboard",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 종료여도 구조화 출력은 별도로 검증.",
    "added": "2026-12-02",
    "related": []
   }
