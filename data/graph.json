@@ -122248,11 +122248,15 @@
    "label": "switch와 checkout",
    "parent": "branch-merge",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "브랜치 전환 명령의 새·옛 표기.",
+   "summary": "브랜치는 switch, 파일 복원은 restore로 나뉜 Git 2.23 이후 명령과 옛 checkout의 대응.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "branch-merge",
+    "git-undo"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "branch-per-agent-task",
@@ -123868,6 +123872,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "fast-forward·rebase로 유지하는 이력 모양.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "git-restore",
+   "label": "git restore",
+   "parent": "git-switch-vs-checkout",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업 파일과 스테이징을 되돌리는 전용 명령.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "detached-head",
+   "label": "detached HEAD",
+   "parent": "git-switch-vs-checkout",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브랜치 없이 커밋을 직접 가리키는 상태.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "switch-merge-flag",
+   "label": "switch --merge와 --discard-changes",
+   "parent": "git-switch-vs-checkout",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로컬 변경이 있을 때 전환하는 두 방법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "remote-tracking-branch",
+   "label": "원격 추적 브랜치",
+   "parent": "git-switch-vs-checkout",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "origin/main처럼 원격 상태를 가리키는 브랜치.",
    "added": "2026-12-02",
    "related": []
   }
