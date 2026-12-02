@@ -98189,11 +98189,17 @@
    "label": "RouteLLM",
    "parent": "hybrid-local-api",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "선호 데이터로 학습한 오픈소스 라우팅 프레임워크.",
+   "summary": "Arena 선호 데이터로 강·약 모델 중 하나를 고르는 라우터를 학습한 연구·프레임워크.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "chatbot-arena-preference-data",
+    "model-tier-grouping",
+    "call-performance-threshold",
+    "frugalgpt"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "router-threshold-calibration",
@@ -126583,6 +126589,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "캐스케이드 성패는 싼 채점기에 달림.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-types",
+   "label": "라우터 종류",
+   "parent": "routellm",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "SW·행렬 분해·BERT·인과 LLM 분류기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-generalization-swap",
+   "label": "강·약 모델 교체 일반화",
+   "parent": "routellm",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트 때 모델 쌍을 바꿔도 성능 유지 주장.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-vs-cascade",
+   "label": "라우터 vs 캐스케이드",
+   "parent": "routellm",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "호출 전 선택과 호출 후 승격의 차이.",
    "added": "2026-12-02",
    "related": []
   }
