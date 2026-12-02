@@ -122554,11 +122554,16 @@
    "label": "추정 비용과 실제 청구",
    "parent": "budget-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "클라이언트 추정치가 청구와 다른 이유.",
+   "summary": "SDK의 total_cost_usd는 가격표로 계산한 추정치, 청구·재무 결정에 쓰지 말 것.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "budget-guard",
+    "budget-headroom",
+    "llm-run-cost-in-tco"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "budget-warning-threshold",
@@ -124713,6 +124718,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "클라이언트 추정에 기대지 않는 이중 장치.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "model-usage-breakdown",
+   "label": "modelUsage 모델별 집계",
+   "parent": "cost-estimate-vs-bill",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서브에이전트 포함 모델별 비용 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "session-resume-double-count",
+   "label": "세션 재개 이중 집계",
+   "parent": "cost-estimate-vs-bill",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재개한 호출 결과를 합산하면 중복되는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cache-ttl-cost-tradeoff",
+   "label": "캐시 TTL과 비용 맞교환",
+   "parent": "cost-estimate-vs-bill",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "5분 기본과 1시간 TTL의 쓰기 단가 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "estimate-vs-invoice-calibration",
+   "label": "추정치와 청구서 보정",
+   "parent": "cost-estimate-vs-bill",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월말 대조로 보정 비율을 기록.",
    "added": "2026-12-02",
    "related": []
   }
