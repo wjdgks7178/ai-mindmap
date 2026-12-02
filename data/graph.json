@@ -122448,11 +122448,16 @@
    "label": "패스키 복구 경로 설계",
    "parent": "passkeys",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기기 분실 시 계정을 되찾는 방법.",
+   "summary": "기기 분실 때 계정을 안전하게 되찾는 경로, 약한 복구가 가장 약한 고리.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "passkeys",
+    "webauthn",
+    "synced-vs-device-bound-passkeys"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "credential-stuffing",
@@ -124464,6 +124469,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "일반은 동기화, 고위험은 보안 키 요구.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "exclude-credentials",
+   "label": "excludeCredentials",
+   "parent": "passkey-recovery-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 패스키를 다른 인증기에 만들게 강제하는 옵션.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "recovery-as-weakest-link",
+   "label": "복구가 가장 약한 고리",
+   "parent": "passkey-recovery-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "강한 인증을 약한 복구가 무력화하는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "last-passkey-warning",
+   "label": "마지막 패스키 삭제 경고",
+   "parent": "passkey-recovery-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "접근 상실을 막는 안내와 대체 수단.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "recovery-assurance-level",
+   "label": "복구 수단 보증 수준",
+   "parent": "passkey-recovery-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이메일만·보안 키 등 복구 수단의 강도 구분.",
    "added": "2026-12-02",
    "related": []
   }
