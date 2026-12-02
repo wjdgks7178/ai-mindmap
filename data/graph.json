@@ -121736,11 +121736,15 @@
    "label": "완전 부담 인건비",
    "parent": "automation-roi",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "급여에 복리후생·세금·간접비를 더한 시급.",
+   "summary": "급여에 세금·복리후생·장비를 더해 생산 시간으로 나눈 실제 시급.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "automation-roi",
+    "reallocation-factor"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "llm-run-cost-in-tco",
@@ -122553,6 +122557,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "안내 없으면 저우선 업무에 흩어지는 문제와 대책.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "labor-burden-rate",
+   "label": "부담률",
+   "parent": "fully-loaded-labor-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본급 대비 추가 비용 비율, 25~40% 경험칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "productive-vs-paid-hours",
+   "label": "생산 시간과 유급 시간",
+   "parent": "fully-loaded-labor-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시급을 나눌 분모를 정하는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "hourly-rate-kr-employer-cost",
+   "label": "한국 고용주 부담 비용",
+   "parent": "fully-loaded-labor-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "4대 보험·퇴직급여 등 한국 기준 구성.",
    "added": "2026-12-02",
    "related": []
   }
