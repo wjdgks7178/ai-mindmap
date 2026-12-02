@@ -122625,11 +122625,16 @@
    "label": "refusal 종료 처리",
    "parent": "stop-reason-logging",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모델이 거절했을 때의 감지와 점검.",
+   "summary": "stop_reason=refusal을 감지하고 stop_details에 따라 폴백·프롬프트 수정으로 대응.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "stop-reason-logging",
+    "result-subtype-handling",
+    "provider-fallback"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "min-delta-patience",
@@ -124839,6 +124844,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "원인 확인 후 사람이 허락해 재개.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "stop-details-categories",
+   "label": "stop_details 범주",
+   "parent": "stop-reason-refusal",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거절을 일으킨 정책 범주 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "stop-reason-table",
+   "label": "stop_reason 값 표",
+   "parent": "stop-reason-refusal",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "end_turn·max_tokens·tool_use·pause_turn 등.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pause-turn-handling",
+   "label": "pause_turn 처리",
+   "parent": "stop-reason-refusal",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 도구 루프가 멈췄을 때 이어서 보내기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "refusal-rate-monitoring",
+   "label": "거절 비율 모니터링",
+   "parent": "stop-reason-refusal",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갑자기 늘면 입력 변화·오탐을 점검.",
    "added": "2026-12-02",
    "related": []
   }
