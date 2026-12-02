@@ -36774,11 +36774,15 @@
    "label": "3의 법칙",
    "parent": "intent-promotion-criteria",
    "domain": "ai-applications",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "0건 사건의 95% 오류율 상한 3/n.",
+   "summary": "0건 관찰 시 95% 신뢰 상한을 약 3/n으로 어림하는 규칙.",
    "added": "2026-11-18",
-   "related": []
+   "related": [
+    "error-audit-sampling",
+    "wilson-interval"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "minimum-sample-size-for-bound",
@@ -126698,6 +126702,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "PR로 검토해 이력 남기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "zero-defect-claim",
+   "label": "무결함 주장의 한계",
+   "parent": "rule-of-three",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0건이어도 상한을 함께 보고.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "required-sample-for-upper-bound",
+   "label": "상한 달성 표본 수",
+   "parent": "rule-of-three",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원하는 상한에서 필요한 건수를 역산.",
    "added": "2026-12-02",
    "related": []
   }
