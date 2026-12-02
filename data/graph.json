@@ -63061,11 +63061,12 @@
    "label": "스페클 노이즈",
    "parent": "held-out-corruptions",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "밝은 픽셀일수록 노이즈가 큰 가산 노이즈. ImageNet-C 검증용.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "robustness-benchmark-contamination",
@@ -128427,6 +128428,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "표준 영어가 아닌 텍스트가 걸러지는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "multiplicative-vs-additive-noise",
+   "label": "곱셈형 대 덧셈형 노이즈",
+   "parent": "speckle-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "밝기에 따라 노이즈 크기가 달라지는 성질의 구분.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "shot-noise",
+   "label": "샷 노이즈",
+   "parent": "speckle-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빛의 이산성에서 오는 포아송 노이즈.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "impulse-noise",
+   "label": "임펄스 노이즈",
+   "parent": "speckle-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소금·후추 노이즈의 컬러판, 비트 오류에서 생김.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "validation-corruption-set",
+   "label": "검증용 손상 세트",
+   "parent": "speckle-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "본 손상 과적합을 피하려 따로 둔 손상.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "noise-augmentation-overfit",
+   "label": "노이즈 증강 과적합",
+   "parent": "speckle-noise",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 노이즈 증강이 새 노이즈엔 안 통하는 현상.",
    "added": "2026-12-02",
    "related": []
   }
