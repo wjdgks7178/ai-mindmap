@@ -121825,11 +121825,16 @@
    "label": "제공자 폴백",
    "parent": "llm-gateway",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 제공자 장애 시 다른 모델로 자동 전환.",
+   "summary": "재시도 소진 후 다른 모델·제공자로 자동 전환해 장애를 가리는 게이트웨이 기능.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "cascade-routing",
+    "llm-gateway",
+    "retry-backoff"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "gateway-privacy-logging",
@@ -122907,6 +122912,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "입력 앞부분 계산 재사용으로 비용을 줄이는 기능.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cooldown-circuit-breaker",
+   "label": "쿨다운과 서킷 브레이커",
+   "parent": "provider-fallback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패가 쌓인 배포를 잠깐 제외하는 장치.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "context-window-fallback",
+   "label": "컨텍스트 창 폴백",
+   "parent": "provider-fallback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 입력이면 더 긴 컨텍스트 모델로 넘기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "fallback-quality-check",
+   "label": "폴백 후 품질 점검",
+   "parent": "provider-fallback",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대체 모델의 출력 형식·품질·데이터 경로 확인.",
    "added": "2026-12-02",
    "related": []
   }
