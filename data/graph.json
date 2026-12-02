@@ -122938,11 +122938,15 @@
    "label": "성공당 비용",
    "parent": "llm-run-cost-in-tco",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시도당 단가가 아니라 성공 1건당 비용으로 비교하는 법.",
+   "summary": "총지출÷성공 건수로 모델을 비교하는 지표, 재작업 비용을 세느냐가 결론을 가른다.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "llm-run-cost-in-tco",
+    "error-audit-sampling"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "eval-sampling-budget",
@@ -125669,6 +125673,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "주휴·공휴일·연차를 반영한 한국 기준.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "rework-cost-measurement",
+   "label": "재작업 비용 측정",
+   "parent": "cost-per-successful-outcome",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패 건을 사람이 고치는 시간·비용 재기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "success-definition",
+   "label": "성공 기준 정의",
+   "parent": "cost-per-successful-outcome",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체크리스트·표본 감사로 합의한 성공 정의.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "token-price-pitfalls",
+   "label": "토큰 가격의 함정",
+   "parent": "cost-per-successful-outcome",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰 수 차이·입력·추론 토큰이 가격 비교를 왜곡.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "quality-weighted-success",
+   "label": "품질 가중 성공",
+   "parent": "cost-per-successful-outcome",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성공이 이분법이 아닐 때 등급 가중.",
    "added": "2026-12-02",
    "related": []
   }
