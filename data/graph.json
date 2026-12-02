@@ -122973,11 +122973,16 @@
    "label": "평가 샘플링 예산",
    "parent": "llm-run-cost-in-tco",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "샘플링 비율·평가기 수로 평가 비용 추정하기.",
+   "summary": "샘플링 비율·평가기 수·사람 검수로 운영 평가 비용을 계산해 예산을 정하는 법.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "llm-run-cost-in-tco",
+    "error-audit-sampling",
+    "cost-per-successful-outcome"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "token-inflation-demo-vs-prod",
@@ -126137,6 +126142,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델·설정 변경 뒤 품질 저하 점검.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cheap-check-everywhere",
+   "label": "싼 검사는 전체에",
+   "parent": "eval-sampling-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전수 규칙 검사와 소량 강한 평가의 분업.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "risk-slice-sampling",
+   "label": "위험 구간 집중 샘플링",
+   "parent": "eval-sampling-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고위험 유형을 더 촘촘히 평가.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "random-audit-of-cheap-path",
+   "label": "싼 경로 무작위 감사",
+   "parent": "eval-sampling-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "놓친 실패를 소량 표본으로 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "human-review-cost-share",
+   "label": "사람 검수 비용 비중",
+   "parent": "eval-sampling-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판정 비용보다 클 수 있는 사람 비용.",
    "added": "2026-12-02",
    "related": []
   }
