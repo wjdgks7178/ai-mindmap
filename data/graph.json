@@ -122339,11 +122339,17 @@
    "label": "gitignore에 .env 넣기",
    "parent": "dotenv-usage",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "비밀 파일이 저장소에 올라가지 않게 하는 첫 설정.",
+   "summary": ".env를 gitignore에 넣어 비밀 커밋을 막는 첫 설정, 이미 올린 건 키 폐기가 우선.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "dotenv-usage",
+    "destructive-command-guard",
+    "env-example-file",
+    "secret-scanning"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "twelve-factor-config",
@@ -124157,6 +124163,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "이슈 작성용 양식과 PR 템플릿의 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "git-rm-cached",
+   "label": "git rm --cached",
+   "parent": "gitignore-env",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미 추적 중인 파일의 추적만 해제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "rotate-leaked-secret",
+   "label": "노출된 비밀 폐기·교체",
+   "parent": "gitignore-env",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "커밋된 키는 즉시 rotate.",
    "added": "2026-12-02",
    "related": []
   }
