@@ -126558,11 +126558,16 @@
    "label": "정책의 코드화",
    "parent": "open-policy-agent",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정책을 버전 관리·리뷰·테스트.",
+   "summary": "정책을 코드로 써 버전 관리·리뷰·테스트·자동 집행하는 방식.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "open-policy-agent",
+    "abac",
+    "least-privilege"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "llm-approximation",
@@ -126660,6 +126665,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 이름을 가리고 비교.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "policy-regression-tests",
+   "label": "정책 회귀 테스트",
+   "parent": "policy-as-code",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용·거부 사례를 단위 테스트로 고정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "deny-reason-in-decision",
+   "label": "결정에 거부 이유 담기",
+   "parent": "policy-as-code",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불투명해지지 않게 이유를 결과에 포함.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "policy-change-review",
+   "label": "정책 변경 리뷰",
+   "parent": "policy-as-code",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PR로 검토해 이력 남기기.",
    "added": "2026-12-02",
    "related": []
   }
