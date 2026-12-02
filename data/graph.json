@@ -122115,11 +122115,17 @@
    "label": "우아한 저하",
    "parent": "fail-fast",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "장애 시 기능을 줄여 계속하는 설계.",
+   "summary": "의존 대상 장애에도 핵심 기능만이라도 줄여 계속 제공하게 설계하는 방식.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "fail-fast",
+    "provider-fallback",
+    "llm-response-caching",
+    "circuit-breaker"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "error-context-reporting",
@@ -123509,6 +123515,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "원문 대신 해시·ID로 민감한 입력 남기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "soft-vs-hard-dependency",
+   "label": "소프트·하드 의존성",
+   "parent": "graceful-degradation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "없어도 핵심이 도는 의존 대상과 아닌 대상.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "dead-letter-queue",
+   "label": "데드 레터 큐",
+   "parent": "graceful-degradation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패한 요청을 따로 쌓아 재시도하는 큐.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "degraded-mode-design-llm",
+   "label": "LLM 저하 모드 설계",
+   "parent": "graceful-degradation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 장애 때 캐시·템플릿·사람 연결 단계 정하기.",
    "added": "2026-12-02",
    "related": []
   }
