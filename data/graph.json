@@ -122989,11 +122989,16 @@
    "label": "데모 대비 운영 토큰 팽창",
    "parent": "llm-run-cost-in-tco",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "검증·재시도·문맥이 토큰을 늘리는 현상.",
+   "summary": "데모 200토큰이 운영에서 약 1,200토큰이 되는 팽창, 운영 설정으로 측정해야 예산이 맞는다.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "llm-run-cost-in-tco",
+    "prompt-adaptation-cost",
+    "eval-sampling-budget"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "self-host-vs-api-breakeven",
@@ -126186,6 +126191,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "판정 비용보다 클 수 있는 사람 비용.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "inflation-factor",
+   "label": "토큰 팽창 계수",
+   "parent": "token-inflation-demo-vs-prod",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데모 토큰에 곱해 운영 토큰을 추정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "prod-config-pilot-measurement",
+   "label": "운영 설정 파일럿 측정",
+   "parent": "token-inflation-demo-vs-prod",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 프롬프트·문맥 크기로 재기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "tool-roundtrip-tokens",
+   "label": "도구 왕복 토큰",
+   "parent": "token-inflation-demo-vs-prod",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트가 여러 번 호출하며 문맥을 반복 전송.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "per-task-token-total",
+   "label": "작업당 총 토큰",
+   "parent": "token-inflation-demo-vs-prod",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 호출을 합산한 에이전트 작업 단위 측정.",
    "added": "2026-12-02",
    "related": []
   }
