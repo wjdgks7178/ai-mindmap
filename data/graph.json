@@ -62908,11 +62908,12 @@
    "label": "recourse 유효율 모니터링",
    "parent": "recourse-model-update-invalidation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 갱신 때 기존 안내의 유효 비율 점검.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "pear-preference-elicitation",
@@ -128214,6 +128215,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "행동은 내리고 불확실성은 올리며 푸는 minimax 풀이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "invalidation-percentage",
+   "label": "무효화 비율",
+   "parent": "recourse-validity-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안내한 recourse 중 새 모델이 거절하는 비율.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "recourse-record-keeping",
+   "label": "recourse 안내 기록 보관",
+   "parent": "recourse-validity-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재채점을 위해 안내 내용을 저장하는 방법과 개인정보.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pre-deployment-validity-gate",
+   "label": "배포 전 유효율 게이트",
+   "parent": "recourse-validity-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유효율이 기준 이하면 배포를 보류하는 규칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "causal-recourse-not-immune",
+   "label": "인과 recourse도 무효화됨",
+   "parent": "recourse-validity-monitoring",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인과 기반 안내도 모델 이동에 취약하다.",
    "added": "2026-12-02",
    "related": []
   }
