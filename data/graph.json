@@ -122010,11 +122010,16 @@
    "label": "의미·업무 규칙 검증",
    "parent": "schema-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스키마로 표현 못 하는 값 사이의 관계 검사.",
+   "summary": "스키마가 못 하는 필드 간 관계·합계·출처 일치를 코드로 검사하는 단계.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "schema-validation",
+    "structured-outputs-strict",
+    "human-review-queue"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "validation-error-feedback",
@@ -123223,6 +123228,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 스키마 첫 요청이 느린 이유.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cross-field-validation",
+   "label": "교차 필드 검증",
+   "parent": "semantic-validation-rules",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 필드 값의 관계를 model_validator로 검사.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "citation-grounding-check",
+   "label": "인용 근거 확인",
+   "parent": "semantic-validation-rules",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 낸 인용문이 원문에 있는지 검증.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "llm-validator",
+   "label": "LLM 검증기",
+   "parent": "semantic-validation-rules",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델로 규칙을 검사하는 방식과 비용.",
    "added": "2026-12-02",
    "related": []
   }
