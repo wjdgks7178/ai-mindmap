@@ -122489,11 +122489,16 @@
    "label": "GraphRecursionError",
    "parent": "max-iterations",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "재귀 한도를 넘었을 때 발생하는 오류와 처리.",
+   "summary": "슈퍼스텝 한도를 넘으면 나는 LangGraph 예외, 체크포인터가 있으면 상태를 보존해 재개 가능.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "max-iterations",
+    "super-step",
+    "langgraph-checkpointer"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "limit-from-percentile",
@@ -124560,6 +124565,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "1.1.4 이상 10,007과 환경 변수 설정.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "resume-with-higher-limit",
+   "label": "한도를 올려 재개",
+   "parent": "graph-recursion-error",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "get_state 확인 후 invoke(None)로 이어 실행.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "loop-root-cause",
+   "label": "루프 원인 진단",
+   "parent": "graph-recursion-error",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종료 조건·도구 실패를 스트림으로 확인.",
    "added": "2026-12-02",
    "related": []
   }
