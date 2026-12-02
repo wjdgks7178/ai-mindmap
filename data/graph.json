@@ -62810,11 +62810,12 @@
    "label": "최대 백분위 이동",
    "parent": "percentile-shift-cost",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특징 중 가장 큰 순위 이동량을 비용으로 삼는 감사용 함수.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "log-percentile-shift",
@@ -127563,6 +127564,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균이 같아도 개인별 부담 차이는 남는다.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "single-audit-multiple-bounds",
+   "label": "한 번의 감사로 여러 범위 비교",
+   "parent": "max-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "느슨한 범위로 감사해 임계 비용 초과 인원을 센다.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cost-constraint-per-feature-ip",
+   "label": "특징별 비용 제약 정수 계획",
+   "parent": "max-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max 비용을 특징마다 제약으로 표현하는 변형.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "deployment-population-shift-audit",
+   "label": "배포 모집단 감사",
+   "parent": "max-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 모집단과 다른 곳에 배포할 때 recourse 비용 변화.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "multi-feature-burden-gap",
+   "label": "여러 특징 부담의 누락",
+   "parent": "max-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max만 보면 작은 변화 여러 개의 부담이 안 보임.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "relative-feature-difficulty-weight",
+   "label": "특징별 상대 난이도 가중",
+   "parent": "max-percentile-shift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전문가가 특징별 난이도를 지정해 비용을 보정.",
    "added": "2026-12-02",
    "related": []
   }
