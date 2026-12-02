@@ -122233,11 +122233,15 @@
    "label": "fast-forward 병합",
    "parent": "branch-merge",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "갈라진 작업이 없을 때 포인터만 앞으로 이동.",
+   "summary": "갈라진 작업이 없을 때 병합 커밋 없이 브랜치 포인터만 앞으로 옮기는 병합.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "branch-merge",
+    "merge-conflict-resolution"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "git-switch-vs-checkout",
@@ -123820,6 +123824,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표지 잔존·양쪽 의도·테스트 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "no-ff-merge",
+   "label": "--no-ff 병합",
+   "parent": "fast-forward-merge",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가능해도 병합 커밋을 남겨 작업 단위를 기록.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ff-only-merge",
+   "label": "--ff-only 병합",
+   "parent": "fast-forward-merge",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "fast-forward가 아니면 거부해 안전하게 합치기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "three-way-merge",
+   "label": "3-way 병합",
+   "parent": "fast-forward-merge",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갈라진 두 끝과 공통 조상으로 합치는 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "linear-history",
+   "label": "일직선 이력",
+   "parent": "fast-forward-merge",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "fast-forward·rebase로 유지하는 이력 모양.",
    "added": "2026-12-02",
    "related": []
   }
