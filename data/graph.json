@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-01",
+ "updated": "2026-12-02",
  "nodes": [
   {
    "id": "ai",
@@ -121722,11 +121722,14 @@
    "label": "재배치 계수",
    "parent": "automation-roi",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "절약한 시간이 실제 가치가 되는 비율 60~80%.",
+   "summary": "절약 시간 중 실제 가치로 쓰이는 비율, 곱해서 ROI 부풀림을 막는 보정값.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "automation-roi"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "fully-loaded-labor-cost",
@@ -122518,6 +122521,39 @@
    "priority": 3,
    "summary": "같은 정의로 분기마다 효과를 다시 측정.",
    "added": "2026-12-01",
+   "related": []
+  },
+  {
+   "id": "realloc-sensitivity",
+   "label": "재배치 계수 민감도 분석",
+   "parent": "reallocation-factor",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계수를 0.5·0.7·0.9로 바꿔 ROI 범위를 보여 주는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "capacity-vs-cost-savings",
+   "label": "용량 증가 vs 비용 절감",
+   "parent": "reallocation-factor",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 절약을 인력 감축 없이 처리 용량으로 기록하는 구분.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "time-saved-absorption",
+   "label": "절약 시간의 흡수 현상",
+   "parent": "reallocation-factor",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안내 없으면 저우선 업무에 흩어지는 문제와 대책.",
+   "added": "2026-12-02",
    "related": []
   }
  ]
