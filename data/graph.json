@@ -122126,11 +122126,16 @@
    "label": "오류에 위치·이유 담기",
    "parent": "fail-fast",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "어느 단계에서 왜 실패했는지 남기는 방식.",
+   "summary": "오류 메시지에 단계·값·버전·이유를 담아 재현 없이 원인을 짚게 하는 방식.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "fail-fast",
+    "gateway-privacy-logging",
+    "validation-error-feedback"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "git-reflog-recovery",
@@ -123471,6 +123476,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "프롬프트·호출·파싱·도구 경계의 점검 지점.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "error-message-levels",
+   "label": "오류 메시지 정보량 3단계",
+   "parent": "error-context-reporting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건 반복·약한 맥락·적절한 맥락의 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "structured-error-log",
+   "label": "구조화된 오류 로그",
+   "parent": "error-context-reporting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 ID·단계·버전을 필드로 남기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "prompt-hash-reference",
+   "label": "프롬프트 해시 참조",
+   "parent": "error-context-reporting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원문 대신 해시·ID로 민감한 입력 남기기.",
    "added": "2026-12-02",
    "related": []
   }
