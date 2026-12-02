@@ -122516,11 +122516,17 @@
    "label": "상한 도달 시 부분 결과 저장",
    "parent": "max-iterations",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한도에 닿았을 때 상태를 보존하는 처리.",
+   "summary": "상한에 닿아도 지금까지의 상태를 보존해 보고·재개할 수 있게 하는 처리.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "max-iterations",
+    "graph-recursion-error",
+    "budget-guard",
+    "checkpointer-backends"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "budget-headroom",
@@ -124587,6 +124593,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "종료 조건·도구 실패를 스트림으로 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "stream-last-state",
+   "label": "스트리밍으로 마지막 상태 추적",
+   "parent": "partial-result-on-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "stream_mode=values로 예외 시에도 값을 남기기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "partial-result-report",
+   "label": "부분 결과 보고 형식",
+   "parent": "partial-result-on-limit",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완료·남은 작업·사유·선택지를 알리기.",
    "added": "2026-12-02",
    "related": []
   }
