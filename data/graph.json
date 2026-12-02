@@ -123017,11 +123017,15 @@
    "label": "CoE 구조 전환 신호",
    "parent": "automation-center-of-excellence",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "대기열 병목·품질 흔들림으로 모델을 바꾸는 기준.",
+   "summary": "적체·병목은 분산, 품질 편차는 중앙 방향으로 CoE 구조를 바꿀 신호.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "automation-center-of-excellence",
+    "hub-and-spoke-coe"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "agent-registry",
@@ -125913,6 +125917,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "막기만 하면 재시도 무한 반복 위험.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "coe-metrics",
+   "label": "CoE 전환 지표",
+   "parent": "coe-shift-signals",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대기 일수·재작업률·표준 위반 비율.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "governance-automation-prerequisite",
+   "label": "거버넌스 자동화 전제",
+   "parent": "coe-shift-signals",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 집행이 있어야 분산이 안전.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "advisory-coe",
+   "label": "자문형 CoE",
+   "parent": "coe-shift-signals",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검토 대신 가드레일을 세우는 역할.",
    "added": "2026-12-02",
    "related": []
   }
