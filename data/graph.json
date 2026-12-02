@@ -121903,11 +121903,15 @@
    "label": "Chatbot Arena 선호 데이터",
    "parent": "router-training-data",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "익명 모델 대결 투표로 만든 인간 선호 데이터.",
+   "summary": "익명 두 모델 답에 대한 사용자 투표로 쌓은 선호 데이터, 라우터 학습의 원천.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "cascade-threshold-tuning",
+    "routellm"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "model-tier-grouping",
@@ -122973,6 +122977,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "주민번호·전화번호 같은 한국형 PII 인식 시험.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pairwise-comparison",
+   "label": "쌍대 비교",
+   "parent": "chatbot-arena-preference-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 답을 비교해 승패만 기록하는 평가 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "router-data-augmentation",
+   "label": "라우터 데이터 보강",
+   "parent": "chatbot-arena-preference-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM 판정·정답 라벨로 분포 차이를 메우는 법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "arena-style-bias",
+   "label": "Arena 투표 편향",
+   "parent": "chatbot-arena-preference-data",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이·말투·투표자 분포가 결과에 미치는 영향.",
    "added": "2026-12-02",
    "related": []
   }
