@@ -122911,11 +122911,16 @@
    "label": "한국 고용주 부담 비용",
    "parent": "fully-loaded-labor-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "4대 보험·퇴직급여 등 한국 기준 구성.",
+   "summary": "4대보험 사업주 분과 퇴직급여 적립을 더한 한국 기준 완전 부담 인건비 구성.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "fully-loaded-labor-cost",
+    "labor-burden-rate",
+    "productive-vs-paid-hours"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "cost-per-successful-outcome",
@@ -125532,6 +125537,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "채용 계획 변경 등으로 수치화되는 경우.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "kr-social-insurance-rates",
+   "label": "한국 4대보험 요율",
+   "parent": "hourly-rate-kr-employer-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "국민연금·건강·장기요양·고용·산재 요율과 사업주 몫.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "retirement-benefit-cost",
+   "label": "퇴직급여 비용",
+   "parent": "hourly-rate-kr-employer-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월급의 약 1/12 적립 비용.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "official-rate-verification",
+   "label": "공식 요율 확인",
+   "parent": "hourly-rate-kr-employer-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민간 글 대신 공단 고시로 대조하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "kr-hourly-rate-example",
+   "label": "한국 시급 계산 예",
+   "parent": "hourly-rate-kr-employer-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "300만 원 급여의 회사 총비용과 시급.",
    "added": "2026-12-02",
    "related": []
   }
