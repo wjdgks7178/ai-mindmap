@@ -63256,11 +63256,12 @@
    "label": "temperature 0 평가 설정",
    "parent": "repeat-ceiling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결정적 디코딩으로 평가 노이즈를 줄이는 관행과 한계.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "unreadable-cell-rule",
@@ -129167,6 +129168,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "의미 이동 위험을 줄이되 제거했다고 말하지 않기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "matched-token-budget",
+   "label": "동일 토큰 한도",
+   "parent": "decoding-temperature-zero-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판정자 클래스와 추론 설정이 섞이지 않게 한도 통일.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "reasoning-trace-suppression-log",
+   "label": "추론 출력 억제 기록",
+   "parent": "decoding-temperature-zero-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "억제 요청과 실제 준수를 호출마다 기록.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "server-nondeterminism",
+   "label": "서버 비결정성",
+   "parent": "decoding-temperature-zero-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온도 0에서도 남는 서버·부동소수점 비결정성.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "parameter-rejection-default",
+   "label": "매개변수 거부 시 기본값 사용",
+   "parent": "decoding-temperature-zero-eval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온도를 거부하는 모델은 기본값으로 돌리고 표시.",
    "added": "2026-12-02",
    "related": []
   }
