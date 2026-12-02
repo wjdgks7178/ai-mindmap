@@ -121993,11 +121993,17 @@
    "label": "Structured Outputs strict 모드",
    "parent": "schema-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "생성 단계에서 스키마 준수를 강제하는 기능.",
+   "summary": "생성 단계에서 JSON 스키마 준수를 강제해 형식 오류를 없애는 API 기능.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "schema-validation",
+    "json-schema",
+    "constrained-decoding",
+    "schema-subset-limits"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "semantic-validation-rules",
@@ -123195,6 +123201,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "오라클이 고르는 모델을 라우터가 못 떠올리는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "refusal-handling",
+   "label": "거절 응답 처리",
+   "parent": "structured-outputs-strict",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "strict 출력에서도 refusal을 먼저 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "grammar-compile-latency",
+   "label": "문법 컴파일 지연과 캐시",
+   "parent": "structured-outputs-strict",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 스키마 첫 요청이 느린 이유.",
    "added": "2026-12-02",
    "related": []
   }
