@@ -63278,11 +63278,12 @@
    "label": "디코딩 설정 오류 사례",
    "parent": "repeat-ceiling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "잘못된 파라미터가 천장을 낮춰 효과를 가린 사례.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "polarity-inversion-pitfall",
@@ -128943,6 +128944,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "증거 부족과 작은 효과를 구분해 쓰기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "noise-masquerading-as-stability",
+   "label": "잡음이 안정성으로 보이는 현상",
+   "parent": "evaluation-pilot-misconfig",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 상한이 보정값을 0 쪽으로 눌러 생기는 착시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pilot-discard-policy",
+   "label": "파일럿 폐기 원칙",
+   "parent": "evaluation-pilot-misconfig",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정 오류 파일럿을 버리고 규칙으로 남기는 관행.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "evaluation-config-logging",
+   "label": "평가 설정 기록",
+   "parent": "evaluation-pilot-misconfig",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온도·시드·배치 크기를 기록해 재현성 확보.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pre-run-repeat-check",
+   "label": "본 실험 전 반복 점검",
+   "parent": "evaluation-pilot-misconfig",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 입력을 두 번 돌려 자기 일치도 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ceiling-near-one-noop",
+   "label": "상한이 1에 가까울 때의 무효 보정",
+   "parent": "evaluation-pilot-misconfig",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상한 0.99 이상이면 빼기가 거의 무효.",
    "added": "2026-12-02",
    "related": []
   }
