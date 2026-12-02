@@ -122834,11 +122834,16 @@
    "label": "배포 후 재측정",
    "parent": "automation-baseline-measurement",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 정의로 분기마다 효과를 다시 측정.",
+   "summary": "기준선과 같은 정의로 1·3·6·12개월에 재측정해 예상 대비 실제 ROI를 보고하는 일.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "automation-baseline-measurement",
+    "automation-roi",
+    "error-audit-sampling"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "realloc-sensitivity",
@@ -125766,6 +125771,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI 초안 검토가 절약분을 되가져가는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "roi-learning-curve",
+   "label": "ROI 학습 곡선",
+   "parent": "post-deployment-remeasure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도입 초기 30~60일은 ROI가 낮거나 마이너스.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "ongoing-maintenance-budget",
+   "label": "지속 유지 비용",
+   "parent": "post-deployment-remeasure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기 개발비의 연 15~25% 경험칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "projected-vs-actual-roi",
+   "label": "예상 vs 실제 ROI 보고",
+   "parent": "post-deployment-remeasure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계획 대비 실적을 함께 제시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "attribution-conservatism",
+   "label": "귀속 보수성",
+   "parent": "post-deployment-remeasure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매출 20~40%, 비용 회피 50~70% 경험칙.",
    "added": "2026-12-02",
    "related": []
   }
