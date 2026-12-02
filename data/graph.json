@@ -122719,11 +122719,16 @@
    "label": "HATEOAS 링크",
    "parent": "rest-resource-naming",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "응답에 관련 자원 링크를 넣는 방식.",
+   "summary": "응답에 관련 자원·가능한 동작 링크를 담아 클라이언트가 링크를 따라 탐색하게 하는 REST 원칙.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "rest-resource-naming",
+    "api-versioning-uri-query",
+    "rpc-style-vs-rest"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "api-versioning-uri-query",
@@ -125120,6 +125125,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "의도 단위로 도구를 묶어 호출 수를 줄이기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "richardson-maturity-model",
+   "label": "리처드슨 성숙도 모델",
+   "parent": "hateoas-links",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "API의 REST다움을 Level 0~3으로 가르는 모델.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "links-by-resource-state",
+   "label": "상태에 따라 바뀌는 링크",
+   "parent": "hateoas-links",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자원 상태에 맞춰 가능한 동작 링크만 제공.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pagination-links",
+   "label": "페이지네이션 링크",
+   "parent": "hateoas-links",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "next·prev 링크를 응답에 담는 부분 적용.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "agent-friendly-api-links",
+   "label": "에이전트 친화 API 링크",
+   "parent": "hateoas-links",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트가 링크로 다음 행동을 고르게 하기.",
    "added": "2026-12-02",
    "related": []
   }
