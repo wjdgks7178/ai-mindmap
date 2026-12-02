@@ -13969,11 +13969,16 @@
    "label": "최소 권한 원칙",
    "parent": "mcp-roots-vs-sandbox",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "꼭 필요한 권한만 주는 보안 원칙.",
+   "summary": "역할에 필요한 최소 권한만 주고 권한 비대화를 정기 점검해 회수하는 원칙.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "rbac",
+    "deny-by-default",
+    "destructive-command-guard"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "mcp-sensitive-info-rule",
@@ -126447,6 +126452,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "node_modules를 트리마다 따로 준비.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "privilege-creep",
+   "label": "권한 비대화",
+   "parent": "least-privilege",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이동·변경 뒤 권한이 쌓이기만 하는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "quarterly-permission-review",
+   "label": "분기별 권한 검토",
+   "parent": "least-privilege",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안 쓴 권한을 로그로 찾아 회수.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "agent-least-privilege",
+   "label": "에이전트 최소 권한",
+   "parent": "least-privilege",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구·파일·네트워크·키를 필요한 만큼만.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "approval-for-risky-actions",
+   "label": "위험 행동 사람 승인",
+   "parent": "least-privilege",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 권한이 필요한 동작은 승인 경유.",
    "added": "2026-12-02",
    "related": []
   }
