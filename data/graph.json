@@ -121781,11 +121781,15 @@
    "label": "프롬프트 적응으로 비용 줄이기",
    "parent": "cascade-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "프롬프트를 줄이고 선택해 토큰 비용 절감.",
+   "summary": "few-shot 예시 선택·질의 묶기로 호출당 토큰 비용을 줄이는 FrugalGPT 전략.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "llm-judge-validation",
+    "frugalgpt"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "virtual-api-keys",
@@ -122786,6 +122790,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "라우팅 알고리즘을 비교하는 벤치마크.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "few-shot-selection",
+   "label": "few-shot 예시 선택",
+   "parent": "prompt-adaptation-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유사도 상위 k개 예시만 넣는 방법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "query-concatenation",
+   "label": "질의 연결(배치 프롬프트)",
+   "parent": "prompt-adaptation-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 입력을 한 요청에 묶어 지시문을 공유.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "system-prompt-diet",
+   "label": "시스템 프롬프트 다이어트",
+   "parent": "prompt-adaptation-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불필요한 지시문을 덜어 토큰을 줄이는 법.",
    "added": "2026-12-02",
    "related": []
   }
