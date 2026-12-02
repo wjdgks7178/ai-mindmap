@@ -122089,11 +122089,15 @@
    "label": "시스템 이음매의 단언",
    "parent": "fail-fast",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모듈 사이 잘못된 사용을 드러내는 단언.",
+   "summary": "모듈 경계에서 가정을 단언으로 검사해 원인 가까이에서 즉시 실패시키는 기법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "fail-fast",
+    "semantic-validation-rules"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "input-validation-before-llm",
@@ -123434,6 +123438,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "전문가 평가로 편향을 분리하는 통계적 방법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "global-exception-handler",
+   "label": "전역 예외 처리기",
+   "parent": "assertion-at-seams",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단언 실패를 모아 앱이 죽지 않게 알리는 장치.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "assertion-vs-test",
+   "label": "단언 vs 테스트",
+   "parent": "assertion-at-seams",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계 가정은 단언, 내부 동작은 테스트.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pipeline-seam-points",
+   "label": "LLM 파이프라인 이음매",
+   "parent": "assertion-at-seams",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트·호출·파싱·도구 경계의 점검 지점.",
    "added": "2026-12-02",
    "related": []
   }
