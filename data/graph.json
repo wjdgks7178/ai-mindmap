@@ -121766,11 +121766,15 @@
    "label": "캐스케이드 임계값 조정",
    "parent": "cascade-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "승격 기준 τ를 예산·품질로 정하는 법.",
+   "summary": "싼 모델 답을 채점해 τ 미만이면 강한 모델로 승격하는 기준선 정하기.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "llm-gateway",
+    "confidence-calibration"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "prompt-adaptation-cost",
@@ -122749,6 +122753,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "틀렸을 때 피해와 평가 비용을 감점 항목으로 넣기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "error-cost-curve",
+   "label": "오류-비용 곡선",
+   "parent": "cascade-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "τ를 바꿔 가며 그리는 품질·비용 곡선.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "verifier-signal-for-cascade",
+   "label": "캐스케이드 검증 신호",
+   "parent": "cascade-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테스트 실행·일치도·불확실성 같은 채점 신호.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "routerbench",
+   "label": "RouterBench",
+   "parent": "cascade-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라우팅 알고리즘을 비교하는 벤치마크.",
    "added": "2026-12-02",
    "related": []
   }
