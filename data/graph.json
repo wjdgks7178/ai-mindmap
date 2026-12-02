@@ -122581,11 +122581,17 @@
    "label": "결과 subtype 처리",
    "parent": "stop-reason-logging",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "성공·한도·오류를 구분해 분기하는 코드 패턴.",
+   "summary": "success·error_max_*·error_during_execution을 구분해 분기하는 결과 처리 패턴.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "stop-reason-logging",
+    "partial-result-on-limit",
+    "resume-after-limit",
+    "stop-reason-refusal"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "resume-after-limit",
@@ -124762,6 +124768,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "월말 대조로 보정 비율을 기록.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "single-shot-query-exception",
+   "label": "단발 query의 예외 동작",
+   "parent": "result-subtype-handling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 결과 뒤 예외를 던지므로 try로 감싸기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "subtype-aware-alerting",
+   "label": "subtype별 알림 정책",
+   "parent": "result-subtype-handling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도형과 실행 오류를 다르게 알리기.",
    "added": "2026-12-02",
    "related": []
   }
