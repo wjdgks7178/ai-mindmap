@@ -121811,11 +121811,14 @@
    "label": "LLM 응답 캐싱",
    "parent": "llm-gateway",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 요청을 캐시로 응답해 비용·지연 줄이기.",
+   "summary": "같은·비슷한 요청에 저장된 응답을 돌려 비용·지연을 줄이는 정확 일치·의미 기반 캐시.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "prompt-adaptation-cost"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "provider-fallback",
@@ -122860,6 +122863,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "키·팀 단위로 LLM 비용을 나눠 청구하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "semantic-cache",
+   "label": "의미 기반 캐시",
+   "parent": "llm-response-caching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임베딩 유사도로 비슷한 질문에 같은 답을 주는 캐시.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cache-key-design",
+   "label": "캐시 키 설계",
+   "parent": "llm-response-caching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자·테넌트·모델을 키에 넣어 답이 섞이지 않게 하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "cache-invalidation-llm",
+   "label": "LLM 캐시 무효화",
+   "parent": "llm-response-caching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TTL·수동 삭제로 낡은 답을 막는 방법.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "provider-prompt-caching",
+   "label": "제공자 프롬프트 캐싱",
+   "parent": "llm-response-caching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력 앞부분 계산 재사용으로 비용을 줄이는 기능.",
    "added": "2026-12-02",
    "related": []
   }
