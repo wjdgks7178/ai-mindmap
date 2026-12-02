@@ -122641,11 +122641,16 @@
    "label": "min_delta와 patience",
    "parent": "plateau-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "의미 있는 개선 폭과 허용 정체 길이.",
+   "summary": "의미 있는 최소 개선 폭과 허용 정체 연속 횟수로 멈출 시점을 정하는 눈금.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "plateau-detection",
+    "max-iterations",
+    "early-stopping"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "repeated-tool-call-detection",
@@ -124888,6 +124893,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "갑자기 늘면 입력 변화·오탐을 점검.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "progress-score-design",
+   "label": "진척 점수 설계",
+   "parent": "min-delta-patience",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 개선을 반영하는 지표 고르기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "warmup-no-stop-period",
+   "label": "워밍업 기간",
+   "parent": "min-delta-patience",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기에는 정지하지 않는 start_from_epoch 개념.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "noise-vs-improvement",
+   "label": "노이즈와 개선 구분",
+   "parent": "min-delta-patience",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "min_delta로 흔들림을 걸러내기.",
    "added": "2026-12-02",
    "related": []
   }
