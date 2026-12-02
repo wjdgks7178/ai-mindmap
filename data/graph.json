@@ -122041,11 +122041,16 @@
    "label": "체크리스트형 판정",
    "parent": "llm-gate",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "예/아니오 질문 몇 개로 판정하는 안정적 방식.",
+   "summary": "요구 사항을 예/아니오 질문으로 쪼개 판정해 점수 흔들림을 줄이는 방식.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "llm-judge-validation",
+    "llm-gate",
+    "tick-checklist"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "evaluator-optimizer-loop",
@@ -123309,6 +123314,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "Pydantic으로 구조화 출력·재시도를 다루는 오픈소스.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "gated-checklist-scoring",
+   "label": "게이트형 체크리스트 점수",
+   "parent": "checklist-style-judging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필수 항목 실패 시 불합격 처리하는 방식.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "good-checklist-item",
+   "label": "좋은 체크 항목 쓰기",
+   "parent": "checklist-style-judging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 사실만 묻고 증거를 가리킬 수 있는 문항.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pairwise-vs-direct-scoring",
+   "label": "쌍대 비교 vs 직접 점수",
+   "parent": "checklist-style-judging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 판정 방식의 안정성 차이.",
    "added": "2026-12-02",
    "related": []
   }
