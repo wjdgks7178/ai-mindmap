@@ -122153,11 +122153,16 @@
    "label": "reflog로 복구하기",
    "parent": "git-undo",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "사라진 것처럼 보이는 커밋을 되찾는 방법.",
+   "summary": "reset --hard로 사라진 커밋을 로컬 reflog 발자국으로 되찾는 법.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "git-undo",
+    "commit-before-ai-edit",
+    "git-stash"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "git-stash",
@@ -123597,6 +123602,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "인증→크기→쿼터→내용→캐시→호출.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "reflog-expiry",
+   "label": "reflog 보존 기간",
+   "parent": "git-reflog-recovery",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도달 가능 90일·불가 30일 기본값과 gc 정리.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "rescue-branch",
+   "label": "구조 브랜치 만들기",
+   "parent": "git-reflog-recovery",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복구 전에 해시로 브랜치를 만들어 안전하게 보존.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "git-fsck-lost-found",
+   "label": "git fsck로 잃은 객체 찾기",
+   "parent": "git-reflog-recovery",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "reflog에도 없을 때 쓰는 마지막 수단.",
    "added": "2026-12-02",
    "related": []
   }
