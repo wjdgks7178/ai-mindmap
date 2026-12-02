@@ -122694,11 +122694,16 @@
    "label": "가장 좋은 상태로 복원",
    "parent": "plateau-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정체 종료 시 최선의 결과를 보존.",
+   "summary": "정체로 멈출 때 마지막이 아닌 지금까지 가장 좋았던 시점의 결과를 보관·반환하는 처리.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "plateau-detection",
+    "min-delta-patience",
+    "partial-result-on-limit"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "chatty-api",
@@ -125815,6 +125820,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "매출 20~40%, 비용 회피 50~70% 경험칙.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "restore-best-weights",
+   "label": "restore_best_weights",
+   "parent": "best-state-restore",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최고 에폭의 가중치를 복원하는 Keras 옵션.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "best-so-far-checkpoint",
+   "label": "최고본 체크포인트",
+   "parent": "best-state-restore",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 갱신 때마다 결과물을 저장.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "metric-gaming-guard",
+   "label": "지표 속임 방지",
+   "parent": "best-state-restore",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테스트 삭제로 점수를 올리는 변경 막기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "best-iteration-report",
+   "label": "최고 회차 보고",
+   "parent": "best-state-restore",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N회차가 최고였고 이후 정체였음을 알리기.",
    "added": "2026-12-02",
    "related": []
   }
