@@ -122475,11 +122475,14 @@
    "label": "슈퍼스텝",
    "parent": "max-iterations",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "LangGraph에서 한 번의 실행 라운드.",
+   "summary": "LangGraph 실행의 한 라운드, 병렬 노드는 공유하고 재귀 한도가 세는 단위.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "max-iterations"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "graph-recursion-error",
@@ -124513,6 +124516,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "이메일만·보안 키 등 복구 수단의 강도 구분.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "pregel-message-passing",
+   "label": "Pregel 메시지 전달 모델",
+   "parent": "super-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노드가 메시지를 받아 활성화되는 LangGraph 실행 모델.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "parallel-nodes-super-step",
+   "label": "병렬 노드와 슈퍼스텝",
+   "parent": "super-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "A 다음 B·C 동시 실행이 한 슈퍼스텝인 이유.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "remaining-steps",
+   "label": "RemainingSteps",
+   "parent": "super-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "남은 슈퍼스텝을 상태에서 읽는 레시피.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "recursion-limit-default",
+   "label": "재귀 한도 기본값",
+   "parent": "super-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1.1.4 이상 10,007과 환경 변수 설정.",
    "added": "2026-12-02",
    "related": []
   }
