@@ -122575,11 +122575,16 @@
    "label": "예산 경고 임계값",
    "parent": "budget-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "80% 경고, 100% 중지 같은 단계 설정.",
+   "summary": "80% 경고·95% 차단·100% 중지 식 단계별 예산 임계값, 알림 지연을 감안해 설정.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "budget-guard",
+    "budget-headroom",
+    "virtual-api-keys"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "result-subtype-handling",
@@ -125024,6 +125029,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델·프롬프트 변경 때 분포를 다시 구하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "forecasted-alert",
+   "label": "예측 알림",
+   "parent": "budget-warning-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추세로 한도 초과를 미리 알리는 기능.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "budget-action",
+   "label": "예산 조치 자동화",
+   "parent": "budget-warning-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값 도달 시 정책 적용·키 정지.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "billing-data-lag",
+   "label": "비용 데이터 지연",
+   "parent": "budget-warning-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신 간격 때문에 알림이 늦는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "budget-reservation",
+   "label": "예산 예약",
+   "parent": "budget-warning-threshold",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 전 최대 비용을 추정해 거절하는 방식.",
    "added": "2026-12-02",
    "related": []
   }
