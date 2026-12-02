@@ -122683,11 +122683,16 @@
    "label": "정체 시 전략 전환",
    "parent": "plateau-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "접근을 바꾸거나 더 강한 모델로 승격.",
+   "summary": "스티어링·에스컬레이션·블록·스톱의 단계로 정체를 풀되 접근 변경 없는 모델 교체는 한계.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "plateau-detection",
+    "repeated-tool-call-detection",
+    "best-state-restore"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "best-state-restore",
@@ -125864,6 +125869,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "N회차가 최고였고 이후 정체였음을 알리기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "doom-loop-ladder",
+   "label": "doom loop 대응 사다리",
+   "parent": "strategy-switch-on-plateau",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "observe·steer·escalate·block·stop 단계.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "escalation-cap",
+   "label": "에스컬레이션 횟수 제한",
+   "parent": "strategy-switch-on-plateau",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "maxEscalations로 비용을 묶기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "replanner-step",
+   "label": "재계획 단계",
+   "parent": "strategy-switch-on-plateau",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실행 뒤 계속·새 계획·완료를 고르는 구조.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "block-needs-hard-stop",
+   "label": "블록은 스톱과 함께",
+   "parent": "strategy-switch-on-plateau",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "막기만 하면 재시도 무한 반복 위험.",
    "added": "2026-12-02",
    "related": []
   }
