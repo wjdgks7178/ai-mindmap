@@ -122057,11 +122057,17 @@
    "label": "평가자-최적화자 루프",
    "parent": "llm-gate",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "생성과 평가를 번갈아 개선하는 워크플로.",
+   "summary": "초안→기준 평가 피드백→재작성을 반복하는 생성·평가 분리 워크플로.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "checklist-style-judging",
+    "validation-error-feedback",
+    "llm-gate",
+    "self-refine"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "judge-self-preference-bias",
@@ -123347,6 +123353,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 판정 방식의 안정성 차이.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "loop-stop-criteria",
+   "label": "루프 종료 조건",
+   "parent": "evaluator-optimizer-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "통과 기준과 최대 반복 횟수 정하기.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "evaluator-blind-spot",
+   "label": "평가자 맹점 공유",
+   "parent": "evaluator-optimizer-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 모델이 평가하면 같은 오류를 놓치는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "objective-signal-over-llm-eval",
+   "label": "객관 신호 우선",
+   "parent": "evaluator-optimizer-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테스트·스키마 검증이 있으면 LLM 평가보다 먼저.",
    "added": "2026-12-02",
    "related": []
   }
