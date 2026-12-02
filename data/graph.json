@@ -121949,11 +121949,15 @@
    "label": "LLM 판정자 기반 증강",
    "parent": "router-training-data",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "판정 모델로 쌍별 비교 라벨을 대량 생성.",
+   "summary": "강한 LLM 판정으로 쌍대 비교 라벨을 대량·저비용 생성, 편향 보정 필요.",
    "added": "2026-12-01",
-   "related": []
+   "related": [
+    "llm-judge-validation",
+    "golden-label-augmentation"
+   ],
+   "done": "2026-12-02"
   },
   {
    "id": "call-performance-threshold",
@@ -123074,6 +123078,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습과 다른 유형 질문에서 성능이 무너지는 문제.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "position-bias-swap",
+   "label": "위치 편향과 순서 교환",
+   "parent": "judge-labeled-augmentation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "답 순서를 바꿔 두 번 판정해 일치만 채택.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "judge-self-preference",
+   "label": "판정자 자기 선호",
+   "parent": "judge-labeled-augmentation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자기 계열 모델의 답을 더 좋게 보는 편향.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "nectar-dataset",
+   "label": "Nectar 데이터셋",
+   "parent": "judge-labeled-augmentation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPT-4 응답이 붙은 대규모 선호 데이터.",
    "added": "2026-12-02",
    "related": []
   }
