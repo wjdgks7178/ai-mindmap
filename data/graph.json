@@ -63075,11 +63075,12 @@
    "label": "견고성 벤치마크 오염",
    "parent": "held-out-corruptions",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테스트 변형에 직접 맞추면 견고성이 과대평가되는 문제.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-02"
   },
   {
    "id": "corruption-training-disclosure",
@@ -129268,6 +129269,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "측정 도구의 재측정 일치를 먼저 확인.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "corruption-generalization-failure",
+   "label": "손상 간 일반화 실패",
+   "parent": "robustness-benchmark-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 종류 흐림으로 학습해도 다른 흐림에 안 통하는 현상.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "noisy-finetune-underfitting",
+   "label": "노이즈 미세 조정 과소적합",
+   "parent": "robustness-benchmark-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노이즈 이미지 미세 조정이 성능을 낮출 수 있음.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "unseen-corruption-final-test",
+   "label": "미공개 변형 최종 시험",
+   "parent": "robustness-benchmark-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공개되지 않은 변형으로 마지막 점검.",
+   "added": "2026-12-02",
+   "related": []
+  },
+  {
+   "id": "model-card-robustness-disclosure",
+   "label": "모델 카드 견고성 공개",
+   "parent": "robustness-benchmark-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습에 쓴 손상·변형을 모델 카드에 명시.",
    "added": "2026-12-02",
    "related": []
   }
