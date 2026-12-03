@@ -63598,11 +63598,15 @@
    "label": "이중 쓰기 패턴",
    "parent": "blue-green-reindex",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전환 기간 동안 두 색인에 동시에 쓰는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "blue-green-reindex",
+    "index-alias-swap"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "named-vectors-migration",
@@ -130691,6 +130695,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "전환 후 얼마나 남겨 두고 삭제할지.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "write-race-condition",
+   "label": "쓰기 순서 경쟁",
+   "parent": "dual-write-pattern",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 클라이언트의 쓰기가 저장소마다 다른 순서로 도착하는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "version-guarded-upsert",
+   "label": "버전 가드 upsert",
+   "parent": "dual-write-pattern",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래된 복사본이 새 값을 덮지 못하게 하는 쓰기.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "backfill-vs-live-write-race",
+   "label": "백필과 실시간 쓰기 경쟁",
+   "parent": "dual-write-pattern",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재색인 복사가 최신 갱신을 덮어쓰는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "change-data-capture",
+   "label": "변경 데이터 캡처(CDC)",
+   "parent": "dual-write-pattern",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB 커밋 로그를 스트림으로 흘려 파생 저장소를 만든다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "transactional-outbox",
+   "label": "트랜잭셔널 아웃박스",
+   "parent": "dual-write-pattern",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB 트랜잭션 안에 이벤트를 같이 저장해 유실을 막는다.",
    "related": [],
    "added": "2026-12-03"
   }
