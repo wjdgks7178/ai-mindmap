@@ -64089,11 +64089,15 @@
    "label": "Read-your-writes",
    "parent": "rag-consistency-models",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "내가 쓴 것은 내 읽기에 바로 보이는 보장.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "rag-consistency-models",
+    "bounded-staleness"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "pacelc-theorem",
@@ -132257,6 +132261,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "지역 장애 때 잃을 수 있는 최근 업데이트의 기간.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "session-token-barrier",
+   "label": "세션 토큰 장벽",
+   "parent": "read-your-writes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 버전 이상의 데이터만 돌려주게 하는 토큰.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "write-follows-reads",
+   "label": "write-follows-reads",
+   "parent": "read-your-writes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "읽은 뒤의 쓰기는 읽은 데이터 이후 순서를 가진다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "monotonic-reads",
+   "label": "단조 읽기",
+   "parent": "read-your-writes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번 본 값보다 옛 값을 다시 읽지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "own-upload-visibility",
+   "label": "내 업로드 즉시 검색",
+   "parent": "read-your-writes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "올린 문서를 올린 사용자가 바로 검색할 수 있게.",
    "related": [],
    "added": "2026-12-03"
   }
