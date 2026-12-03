@@ -63921,11 +63921,15 @@
    "label": "검색 시점 원본 확인",
    "parent": "sidecar-chunk-mapping",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델에 넘기기 전 청크의 문서 ID를 원본에 대조.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "sidecar-chunk-mapping",
+    "ghost-embedding-audit"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "last-verified-at-filter",
@@ -131718,6 +131722,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본 N건 중 유령 M건을 시간순으로 기록.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "freshness-table",
+   "label": "신선도 표",
+   "parent": "retrieval-time-source-verification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 ID별 존재·상태를 메모리에 두어 조회 비용을 줄인다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fail-open-vs-fail-closed-verification",
+   "label": "실패 열기 vs 닫기",
+   "parent": "retrieval-time-source-verification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본이 응답하지 않을 때 청크를 통과시킬지 제외할지.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "verify-hash-and-permission",
+   "label": "해시·권한까지 확인",
+   "parent": "retrieval-time-source-verification",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "존재뿐 아니라 내용 변경·접근 권한도 점검.",
    "related": [],
    "added": "2026-12-03"
   }
