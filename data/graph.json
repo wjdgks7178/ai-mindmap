@@ -63391,11 +63391,16 @@
    "label": "가치 기반 오라벨 탐지",
    "parent": "duplicate-data-valuation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가치가 낮은 데이터부터 점검해 오류를 찾는 활용.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "data-oob",
+    "confident-learning",
+    "data-shapley"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "banzhaf-data-valuation",
@@ -130078,6 +130083,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "제공자 보상·가격·검증 규칙을 어떻게 짜는가.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "label-review-budget-curve",
+   "label": "검수 예산 곡선",
+   "parent": "data-valuation-label-noise-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 %를 점검하면 오라벨 몇 %를 찾는지의 곡선.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "hard-example-false-positive",
+   "label": "어려운 정상 샘플 오탐",
+   "parent": "data-valuation-label-noise-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 점수가 오라벨이 아니라 어려운 정상 샘플일 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "auto-delete-vs-human-review",
+   "label": "자동 삭제 vs 사람 검수",
+   "parent": "data-valuation-label-noise-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 하위 샘플을 바로 지우면 생기는 위험.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "injected-label-noise-evaluation",
+   "label": "인위 오라벨 주입 평가",
+   "parent": "data-valuation-label-noise-detection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답을 아는 오류를 섞어 탐지 방법을 비교.",
    "related": [],
    "added": "2026-12-03"
   }
