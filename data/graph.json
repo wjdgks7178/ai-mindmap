@@ -64348,11 +64348,15 @@
    "label": "마스킹 후 검증",
    "parent": "data-docs-access-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "민감 값을 해시·마스킹한 뒤 규칙을 적용.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "data-docs-access-control",
+    "validation-results-pii"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "results-retention-policy",
@@ -133003,6 +133007,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "품질 점검에 필요한 만큼만 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "hash-loses-format",
+   "label": "해시는 형식을 지운다",
+   "parent": "mask-before-validate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "해시 후에는 패턴 규칙을 검증할 수 없다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "flag-before-mask",
+   "label": "마스킹 전 플래그 계산",
+   "parent": "mask-before-validate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식 일치 여부를 먼저 계산해 플래그만 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unsalted-hash-risk",
+   "label": "솔트 없는 해시 위험",
+   "parent": "mask-before-validate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값 범위가 작으면 대입으로 복원될 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "tokenized-key-join-check",
+   "label": "토큰 키 조인 검증",
+   "parent": "mask-before-validate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "해시·토큰으로 유일성·참조 무결성만 검증.",
    "related": [],
    "added": "2026-12-03"
   }
