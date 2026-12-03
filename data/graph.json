@@ -64074,11 +64074,15 @@
    "label": "제한적 낡음",
    "parent": "rag-consistency-models",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "지연을 K 버전 또는 T 시간 이내로 제한하는 일관성.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "rag-consistency-models",
+    "probabilistically-bounded-staleness"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "read-your-writes",
@@ -132209,6 +132213,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "꼬리가 길수록 높은 일관 확률에 필요한 시간이 늘어난다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cosmos-consistency-levels",
+   "label": "Cosmos DB 다섯 일관성 수준",
+   "parent": "bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "강한·제한적 낡음·세션·일관된 접두사·최종.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "write-throttling-on-staleness",
+   "label": "낡음 초과 시 쓰기 조절",
+   "parent": "bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연이 상한을 넘으면 쓰기를 늦춰 보장한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "staleness-sla-for-rag",
+   "label": "RAG 낡음 상한 SLA",
+   "parent": "bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "K 버전·T분 이내 반영을 목표로 둔다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rpo-and-consistency",
+   "label": "RPO와 일관성 수준",
+   "parent": "bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지역 장애 때 잃을 수 있는 최근 업데이트의 기간.",
    "related": [],
    "added": "2026-12-03"
   }
