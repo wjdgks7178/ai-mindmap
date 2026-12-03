@@ -5898,22 +5898,24 @@
    "label": "작업 경계",
    "parent": "delegation-prompt",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "워커 간 역할 중복을 막는 범위 지정.",
    "added": "2026-11-03",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "output-format-spec",
    "label": "출력 형식 명세",
    "parent": "delegation-prompt",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "워커가 돌려줄 결과의 구조를 지정하기.",
    "added": "2026-11-03",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "duplicate-work",
@@ -135577,6 +135579,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "중복·모순을 합치는 리드의 정리 단계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "explicit-exclusions",
+   "label": "명시적 제외 범위",
+   "parent": "task-boundary",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 에이전트가 맡은 부분을 지시문에 적어 겹침 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "findings-memo-not-detour",
+   "label": "발견 메모만 남기기",
+   "parent": "task-boundary",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계 밖 단서는 이탈하지 않고 보고만.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "stop-criteria-in-delegation",
+   "label": "위임 지시의 종료 조건",
+   "parent": "task-boundary",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거 개수·호출 상한으로 멈추는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "claim-source-date-format",
+   "label": "주장·출처·날짜 형식",
+   "parent": "output-format-spec",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 주장에 URL과 날짜를 붙이게 하는 양식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "not-found-field",
+   "label": "미확인 항목 필드",
+   "parent": "output-format-spec",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확인 못 한 것을 명시적으로 돌려주는 칸.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "file-handoff-for-large-results",
+   "label": "큰 결과의 파일 인계",
+   "parent": "output-format-spec",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨텍스트에 싣지 않고 파일 경로만 반환.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
