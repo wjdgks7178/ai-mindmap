@@ -64111,11 +64111,15 @@
    "label": "확률적 제한 낡음(PBS)",
    "parent": "rag-consistency-models",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최종 일관성이 얼마나 빨리 수렴하는지 확률로 재는 지표.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "rag-consistency-models",
+    "pacelc-theorem"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "hash-encoder-choice",
@@ -132161,6 +132165,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "읽기·쓰기 정족수 합으로 일관성과 지연을 조절.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "t-visibility",
+   "label": "t-visibility",
+   "parent": "probabilistically-bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기 t초 뒤 최신을 읽을 확률.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "k-staleness",
+   "label": "k-staleness",
+   "parent": "probabilistically-bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 k개 버전 안의 값을 읽을 확률.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "partial-quorum",
+   "label": "부분 쿼럼",
+   "parent": "probabilistically-bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "R+W가 N 이하여서 읽기·쓰기 집합이 겹치지 않을 수 있는 구성.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "write-latency-tail",
+   "label": "쓰기 지연의 긴 꼬리",
+   "parent": "probabilistically-bounded-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "꼬리가 길수록 높은 일관 확률에 필요한 시간이 늘어난다.",
    "related": [],
    "added": "2026-12-03"
   }
