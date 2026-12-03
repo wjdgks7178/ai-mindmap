@@ -7389,11 +7389,12 @@
    "label": "CSRF와 XSS",
    "parent": "jwt-session",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "토큰 탈취와 요청 위조의 차이.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "session-fixation",
@@ -7622,11 +7623,12 @@
    "label": "CSRF",
    "parent": "xss",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "로그인 상태를 악용한 요청 위조와 SameSite.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "output-encoding",
@@ -138254,6 +138256,102 @@
    "status": "planned",
    "priority": 3,
    "summary": "스택 트레이스·SQL을 응답에 싣지 않기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "synchronizer-token",
+   "label": "동기화 토큰 패턴",
+   "parent": "csrf",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버가 발급한 예측 불가 토큰을 요청마다 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "double-submit-cookie",
+   "label": "이중 제출 쿠키",
+   "parent": "csrf",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태 없는 앱용 CSRF 방어와 서명 버전.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fetch-metadata-headers",
+   "label": "Fetch Metadata 헤더",
+   "parent": "csrf",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Sec-Fetch-Site로 교차 사이트 요청을 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "origin-referer-check",
+   "label": "Origin·Referer 검증",
+   "parent": "csrf",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 출처를 전체 출처로 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "client-side-csrf",
+   "label": "클라이언트 측 CSRF",
+   "parent": "csrf",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내 자바스크립트가 위조 요청을 보내게 되는 공격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cors-vs-csrf",
+   "label": "CORS와 CSRF",
+   "parent": "csrf-xss",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답을 읽는 권한 제어와 요청 위조는 다른 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "token-storage-tradeoff",
+   "label": "토큰 저장 위치 트레이드오프",
+   "parent": "csrf-xss",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "localStorage는 XSS, 쿠키는 CSRF 노출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "xss-defeats-csrf-defenses",
+   "label": "XSS가 CSRF 방어를 무력화",
+   "parent": "csrf-xss",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 출처 스크립트가 토큰을 읽는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
