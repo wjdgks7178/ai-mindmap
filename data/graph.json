@@ -64543,11 +64543,15 @@
    "label": "AI 생성 코드의 버전 드리프트",
    "parent": "tutorial-version-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 학습 시점 이후 바뀐 API 때문에 틀리는 코드.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "tutorial-version-check",
+    "first-line-import-test"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "first-line-import-test",
@@ -133675,6 +133679,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "교육용 노트북의 첫 셀에 버전·호출 시험을 둔다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "deprecated-api-usage-rate",
+   "label": "폐기 API 사용률",
+   "parent": "ai-generated-code-version-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM 코드 완성에서 폐기된 API가 쓰이는 비율.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "version-conditioned-generation",
+   "label": "버전 조건 코드 생성",
+   "parent": "ai-generated-code-version-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 라이브러리 버전에 맞게 코드를 생성하는 과제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "deprecation-warning-as-error",
+   "label": "DeprecationWarning을 오류로",
+   "parent": "ai-generated-code-version-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "폐기 API를 실행 시 바로 드러낸다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "tell-model-the-version",
+   "label": "모델에게 버전 알리기",
+   "parent": "ai-generated-code-version-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트에 정확한 버전과 제거된 API를 적는다.",
    "related": [],
    "added": "2026-12-03"
   }
