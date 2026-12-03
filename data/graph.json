@@ -64138,11 +64138,15 @@
    "label": "해시 인코더 선택",
    "parent": "record-manager",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "SHA-1 한계와 sha256·blake2b 선택, 변경 시 재구축.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "record-manager",
+    "chunk-content-hash"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "force-update-reindex",
@@ -132353,6 +132357,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "origin·scale·offset·decay와 gauss·exp·linear.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "sha1-collision-risk",
+   "label": "SHA-1 충돌 위험",
+   "parent": "hash-encoder-choice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의도를 가진 공격자가 같은 키를 만들 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "key-encoder-migration",
+   "label": "키 인코더 마이그레이션",
+   "parent": "hash-encoder-choice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인코더를 바꾸면 색인도 새로 만든다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "hash-namespace-salt",
+   "label": "해시 네임스페이스·솔트",
+   "parent": "hash-encoder-choice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 ID를 섞어 다른 문서의 같은 문장이 충돌하지 않게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "user-upload-dedup-attack",
+   "label": "업로드 중복 제거 공격 가능성",
+   "parent": "hash-encoder-choice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 입력을 해시로 dedup할 때의 위험.",
    "related": [],
    "added": "2026-12-03"
   }
