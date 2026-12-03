@@ -6133,11 +6133,12 @@
    "label": "구조화 출력 검증",
    "parent": "deterministic-feedback",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "JSON 스키마로 LLM 출력을 기계 검증.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "reward-hacking-tests",
@@ -135651,6 +135652,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "컨텍스트에 싣지 않고 파일 경로만 반환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "strict-tool-use-flag",
+   "label": "strict tool use",
+   "parent": "structured-output-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 이름과 입력을 스키마로 엄격히 검증하는 옵션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "pydantic-zod-validation",
+   "label": "Pydantic·Zod 검증",
+   "parent": "structured-output-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "타입·범위를 코드에서 검증하는 라이브러리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "schema-unsupported-constraints",
+   "label": "스키마 미지원 제약",
+   "parent": "structured-output-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "minimum·maxLength 등 API가 강제하지 않는 제약과 로컬 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "stop-reason-before-parse",
+   "label": "파싱 전 stop_reason 확인",
+   "parent": "structured-output-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘림·거부 응답을 JSON으로 파싱하지 않기.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
