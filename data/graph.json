@@ -6100,11 +6100,12 @@
    "label": "변경 범위(diff) 점검",
    "parent": "code-review-ai",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "요청 밖 파일을 건드렸는지 확인하는 습관.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "cross-model-review",
@@ -6198,11 +6199,12 @@
    "label": "재현 테스트 먼저",
    "parent": "test-first-with-ai",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "버그를 실패 테스트로 고정하고 고치기.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "stop-hook-gate",
@@ -135850,6 +135852,90 @@
    "status": "planned",
    "priority": 3,
    "summary": "의심될 때 같은 명령을 한 번 다시 돌려 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "red-green-confirmation",
+   "label": "빨강→초록 확인",
+   "parent": "repro-test-first",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수정 전 실패와 수정 후 통과를 모두 확인하는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "minimal-repro-script",
+   "label": "최소 재현 스크립트",
+   "parent": "repro-test-first",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재현이 어려운 버그를 작은 스크립트로 먼저 고정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "specific-bug-prompt",
+   "label": "구체적 버그 프롬프트",
+   "parent": "repro-test-first",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일·증상·고쳐진 상태를 명시한 요청문.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "review-against-spec",
+   "label": "스펙 대조 리뷰",
+   "parent": "diff-scope-check",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SPEC.md 요구사항·엣지 케이스 기준으로 diff 검토.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "skip-style-instruction",
+   "label": "skip style 지시",
+   "parent": "diff-scope-check",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확성만 보고받아 과잉 수정을 막는 문구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "git-diff-stat-overview",
+   "label": "git diff --stat 개요",
+   "parent": "diff-scope-check",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 파일·줄 수로 범위를 먼저 파악.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "one-pr-one-purpose",
+   "label": "한 PR 한 목적",
+   "parent": "diff-scope-check",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 변경을 목적별로 쪼개 리뷰 가능하게.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
