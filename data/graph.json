@@ -63970,11 +63970,15 @@
    "label": "인용 전 재검증",
    "parent": "inconsistency-window",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "존재·해시·권한을 확인한 뒤 출력.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "inconsistency-window",
+    "retrieval-time-source-verification"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "stale-permission-leak",
@@ -132497,6 +132501,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "스냅샷 격리의 저장·색인 비용과 삭제권 충돌.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "claim-citation-pair-verification",
+   "label": "주장-인용 쌍 검증",
+   "parent": "revalidate-before-cite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "범위 확인과 함의 확인 두 단계로 인용을 검사.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "doc-hash-in-citation",
+   "label": "인용에 doc_hash 저장",
+   "parent": "revalidate-before-cite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본 바이트의 SHA-256으로 변경을 감지.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cache-key-source-snapshot-hash",
+   "label": "캐시 키에 원본 스냅샷 해시",
+   "parent": "revalidate-before-cite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본이 바뀌면 캐시가 빗나가게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unverified-citation-badge",
+   "label": "미검증 인용 배지",
+   "parent": "revalidate-before-cite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패한 인용을 숨기지 않고 표시.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "time-of-check-time-of-use-gap",
+   "label": "확인-사용 시점의 틈",
+   "parent": "revalidate-before-cite",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 후 열람까지 다시 바뀔 수 있다.",
    "related": [],
    "added": "2026-12-03"
   }
