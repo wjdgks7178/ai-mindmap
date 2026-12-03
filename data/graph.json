@@ -6325,11 +6325,12 @@
    "label": "복구 리허설",
    "parent": "db-backup",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "백업이 실제로 복원되는지 정기 확인.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "rpo-rto",
@@ -135466,6 +135467,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "함께 성공해야 할 쓰기를 별도 호출로 나눠 생기는 불일치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "replication-is-not-backup",
+   "label": "복제는 백업이 아니다",
+   "parent": "restore-drill",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못된 삭제도 복제되므로 별도 백업이 필요한 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "soft-delete",
+   "label": "소프트 삭제",
+   "parent": "restore-drill",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "휴지통으로 사용자 실수를 1차 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "restore-verification-queries",
+   "label": "복원 검증 쿼리",
+   "parent": "restore-drill",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행 수·최신 시각으로 복원 결과를 확인.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
