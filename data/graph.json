@@ -63554,11 +63554,15 @@
    "label": "Merchant of Record 정산",
    "parent": "usage-based-ai-licensing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "중개자가 청구·분배를 대행하는 구조.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "usage-based-ai-licensing",
+    "cloudflare-pay-per-crawl"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "flat-per-request-pricing",
@@ -130548,6 +130552,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "서명자가 호스팅하는 공개 키 목록.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "payment-processor-vs-mor",
+   "label": "결제 처리업체 vs MoR",
+   "parent": "merchant-of-record-crawl",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "법적 판매자가 누구냐에 따라 세금·분쟁 책임이 갈린다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "consolidated-remittance",
+   "label": "합산 정산",
+   "parent": "merchant-of-record-crawl",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 크롤러의 과금을 모아 게시자에게 한 번에 지급.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mor-lock-in-risk",
+   "label": "MoR 종속 위험",
+   "parent": "merchant-of-record-crawl",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중개자를 바꾸기 어려운 구조와 수수료 불투명.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "blocking-overrides-charging",
+   "label": "차단이 과금보다 우선",
+   "parent": "merchant-of-record-crawl",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "WAF·봇 관리 규칙이 pay per crawl 규칙을 덮는 순서.",
    "related": [],
    "added": "2026-12-03"
   }
