@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-02",
+ "updated": "2026-12-03",
  "nodes": [
   {
    "id": "ai",
@@ -63146,11 +63146,15 @@
    "label": "오타 비율 스윕",
    "parent": "text-typo-perturbation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오타 확률을 0~30%로 바꿔 가며 견고성 곡선을 그린다.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "robustness-curve",
+    "perturbation-severity-levels"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "ordinal-judge-instability",
@@ -129752,6 +129756,72 @@
    "summary": "전문가 수준 한국어 4지선다 35,030문항 벤치마크.",
    "added": "2026-12-02",
    "related": []
+  },
+  {
+   "id": "tokenizer-typo-robustness",
+   "label": "토크나이저와 오타 견고성",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "글자·BPE·단어 단위 중 오타에 강한 것은 무엇인가.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "nested-corruption-levels",
+   "label": "겹치는 오염 단계",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 비율의 오타를 높은 비율에 포함시켜 단계 차이를 오타 양으로만 만든다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "seed-variance-in-sweeps",
+   "label": "스윕의 시드 편차",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무작위 오타는 시드마다 달라 여러 번 돌려 편차를 본다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "realistic-typo-rate",
+   "label": "실제 오타 비율 추정",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "30% 스트레스 수준과 실제 사용자 오타 비율의 차이.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "noise-augmented-training",
+   "label": "오타 증강 학습",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 데이터에 오타를 섞어 견고성을 올리는 방법.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rank-reversal-under-noise",
+   "label": "오염 시 순위 역전",
+   "parent": "typo-rate-sweep",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깨끗한 점수 1위가 오타가 늘면 뒤집히는 현상.",
+   "related": [],
+   "added": "2026-12-03"
   }
  ]
 }
