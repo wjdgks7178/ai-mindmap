@@ -63996,11 +63996,15 @@
    "label": "RAG 스냅샷 격리",
    "parent": "inconsistency-window",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "청크에 버전을 두고 모델이 본 리비전을 인용.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "inconsistency-window",
+    "rag-consistency-models"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "mutate-during-request-test",
@@ -132449,6 +132453,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 배치로 중복 작업을 줄인다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mvcc-multiversion-concurrency",
+   "label": "MVCC 다중 버전 동시성 제어",
+   "parent": "snapshot-isolation-rag",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스냅샷을 보게 해 읽기와 쓰기가 서로 막지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "chunk-validity-interval",
+   "label": "청크 유효 구간",
+   "parent": "snapshot-isolation-rag",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "valid_from·valid_to로 버전별 가시성을 표시.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "answer-reproducibility-by-revision",
+   "label": "리비전 기반 답변 재현",
+   "parent": "snapshot-isolation-rag",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 리비전으로 다시 검색해 답을 재현.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "old-version-retention-cost",
+   "label": "옛 버전 보존 비용",
+   "parent": "snapshot-isolation-rag",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스냅샷 격리의 저장·색인 비용과 삭제권 충돌.",
    "related": [],
    "added": "2026-12-03"
   }
