@@ -63494,11 +63494,15 @@
    "label": "RSL 집행의 한계",
    "parent": "collective-licensing-rsl",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "선언만으로는 크롤러를 막지 못해 준수에 의존.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "collective-licensing-rsl",
+    "robots-not-access-control"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "rsl-license-server-olp",
@@ -130367,6 +130371,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "EPUB·XMP·ID3·PNG 안에 라이선스 조각 삽입.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "crawler-authorization-protocol-cap",
+   "label": "크롤러 인증 프로토콜(CAP)",
+   "parent": "rsl-enforcement-gap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "401·402·403 응답으로 크롤러 접근을 통제하는 규약.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cdn-level-ai-crawler-blocking",
+   "label": "CDN 수준 AI 크롤러 차단",
+   "parent": "rsl-enforcement-gap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Cloudflare 등이 기본 차단·허용을 제공하는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "robots-noncompliance-rate",
+   "label": "robots.txt 비준수 비율",
+   "parent": "rsl-enforcement-gap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AI 크롤러가 규칙을 무시하는 비율의 측정과 한계.",
    "related": [],
    "added": "2026-12-03"
   }
