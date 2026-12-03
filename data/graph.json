@@ -7657,11 +7657,12 @@
    "label": "ORM 원시 쿼리 주의",
    "parent": "parameterized-query",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "raw 쿼리에서 되살아나는 인젝션.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "allowlist-identifiers",
@@ -137703,6 +137704,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "deny가 모든 모드에서 우선하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fstring-sql-smell",
+   "label": "f-string SQL 냄새",
+   "parent": "orm-raw-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SQL을 문자열 포맷팅으로 조립한 코드를 리뷰에서 찾는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "dynamic-identifier-allowlist",
+   "label": "동적 식별자 허용 목록",
+   "parent": "orm-raw-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테이블·컬럼 이름은 바인딩이 안 되어 허용 목록으로 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "stored-procedure-dynamic-sql",
+   "label": "저장 프로시저의 동적 SQL",
+   "parent": "orm-raw-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프로시저 안 조립 SQL도 바인드 변수가 필요.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "server-side-parameterization",
+   "label": "서버 측 매개변수화",
+   "parent": "orm-raw-query",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 라이브러리가 문자열 연결하는 위험.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
