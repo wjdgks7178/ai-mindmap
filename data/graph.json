@@ -63350,11 +63350,14 @@
    "label": "답 척도 폭의 영향",
    "parent": "paraphrase-validity-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "5점 척도는 민감도를 키우고 이진은 불안정을 가릴 수 있다.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "paraphrase-validity-check"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "shapley-symmetry-axiom",
@@ -129972,6 +129975,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "어떤 안내가 왜 나왔는지 사후 재현하는 기록.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "option-order-bias",
+   "label": "선택지 순서 편향",
+   "parent": "answer-scale-width-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막(또는 첫) 선택지를 선호하는 LLM 편향.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "central-tendency-in-llm-rating",
+   "label": "LLM 평정의 중앙 쏠림",
+   "parent": "answer-scale-width-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "척도가 커질수록 중간 범주를 더 고르는 경향.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "scale-robustness-check",
+   "label": "대체 척도 견고성 점검",
+   "parent": "answer-scale-width-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM 점수 사용 전 다른 척도로 재측정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "agreement-within-one-step",
+   "label": "한 칸 이내 일치율",
+   "parent": "answer-scale-width-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확 일치와 함께 보고하는 보조 지표.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rubric-vs-zero-shot-scoring",
+   "label": "루브릭 vs 영샷 채점",
+   "parent": "answer-scale-width-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준표를 줘도 척도 민감도는 줄지 않을 수 있다.",
    "related": [],
    "added": "2026-12-03"
   }
