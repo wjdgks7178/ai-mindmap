@@ -63653,11 +63653,15 @@
    "label": "Drift-Adapter",
    "parent": "embedding-model-churn",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "새 질의 임베딩을 옛 공간으로 사상하는 학습 변환.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "embedding-model-churn",
+    "golden-query-regression"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "retrieval-eval-suite-small",
@@ -130856,6 +130860,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 방식이 가져온 정답을 점수가 못 세는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "orthogonal-procrustes-alignment",
+   "label": "직교 프로크루스테스 정렬",
+   "parent": "drift-adapter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 임베딩 공간을 직교 회전으로 맞추는 가장 단순한 변환.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "adapter-vs-old-model-baseline",
+   "label": "어댑터 vs 옛 모델 기준선",
+   "parent": "drift-adapter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어댑터를 새 모델뿐 아니라 옛 모델과도 비교하라는 주장.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "reencoding-deferral-cost",
+   "label": "재인코딩 비용 이연",
+   "parent": "drift-adapter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛 인덱스 재사용은 비용을 미룰 뿐이라는 논지.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "window-reranking",
+   "label": "창 재랭킹",
+   "parent": "drift-adapter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛 인덱스로 후보를 뽑아 새 모델로 다시 순위를 매긴다.",
    "related": [],
    "added": "2026-12-03"
   }
