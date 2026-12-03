@@ -64044,11 +64044,15 @@
    "label": "신선도 회귀 슬라이스",
    "parent": "freshness-metadata",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "CI에 신선도 평가 조각을 넣는 방법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "freshness-metadata",
+    "retrieval-eval-suite-small"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "time-decay-scoring-formula",
@@ -132017,6 +132021,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "색인 시각과 원본 수정 시각을 모두 본다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "time-sensitivity-tagging",
+   "label": "시간 민감도 태그",
+   "parent": "freshness-regression-slice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의에 가격·정책·버전 등 시간 민감 여부를 붙인다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "slice-min-support",
+   "label": "슬라이스 최소 개수",
+   "parent": "freshness-regression-slice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 슬라이스는 판단하지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "average-masks-slice-regression",
+   "label": "평균이 가리는 슬라이스 회귀",
+   "parent": "freshness-regression-slice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체는 오르는데 한 슬라이스는 크게 떨어지는 경우.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "multiple-slice-false-alarm",
+   "label": "다중 슬라이스 거짓 경보",
+   "parent": "freshness-regression-slice",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스가 많을수록 우연한 하락도 늘어난다.",
    "related": [],
    "added": "2026-12-03"
   }
