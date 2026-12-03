@@ -64420,11 +64420,15 @@
    "label": "환경별 임계값 주입",
    "parent": "gx-suite-parameters",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "개발·운영에서 같은 규칙에 다른 기준을 쓰는 방법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-suite-parameters",
+    "mostly-parameter"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "gx-checkpoints-collection",
@@ -133339,6 +133343,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 샘플을 pandas와 SQL로 돌려 건수를 비교.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "threshold-file-per-env",
+   "label": "환경별 임계값 파일",
+   "parent": "environment-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "thresholds.dev.yaml·thresholds.prod.yaml처럼 값만 분리.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "non-relaxable-rules",
+   "label": "환경별로 풀지 않는 규칙",
+   "parent": "environment-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필수·유일·형식은 모든 환경에서 같다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "prod-threshold-change-review",
+   "label": "운영 임계값 변경 리뷰",
+   "parent": "environment-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 값 변경은 PR 리뷰 필수.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "dev-too-lenient-risk",
+   "label": "개발 기준이 너무 느슨한 위험",
+   "parent": "environment-specific-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 직전에야 위반이 드러난다.",
    "related": [],
    "added": "2026-12-03"
   }
