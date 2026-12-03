@@ -64176,11 +64176,15 @@
    "label": "검증 지표 저장소",
    "parent": "missing-percent-monitoring",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검증 결과 필드를 시계열로 쌓아 추세를 보는 구조.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "missing-percent-monitoring",
+    "data-quality-alert-thresholds"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "missing-vs-unexpected-fields",
@@ -132711,6 +132715,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 지표를 합치지 않고 따로 쌓는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "metrics-table-null-allowed",
+   "label": "지표 열의 NULL 허용",
+   "parent": "validation-metrics-store",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기대 종류마다 없는 필드가 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "suite-version-in-metrics",
+   "label": "검증 규칙 버전 저장",
+   "parent": "validation-metrics-store",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙이 바뀌면 시계열이 끊기는 것을 구분.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "raw-result-json-archive",
+   "label": "결과 원문 JSON 보관",
+   "parent": "validation-metrics-store",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "나중에 필드를 추가해 재집계.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mask-unexpected-value-lists",
+   "label": "예외 값 목록 마스킹",
+   "parent": "validation-metrics-store",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개인정보가 든 예외 값을 저장하지 않는다.",
    "related": [],
    "added": "2026-12-03"
   }
