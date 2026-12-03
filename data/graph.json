@@ -63786,11 +63786,15 @@
    "label": "Epoch Key Rotation",
    "parent": "tombstone-deletion",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "벡터를 암호화하고 삭제 때 키를 폐기하는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "tombstone-deletion",
+    "vec2text-inversion"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "vector-db-compaction",
@@ -131297,6 +131301,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "이름·번호를 벡터화 전에 가린다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "soft-delete-ghost-vectors",
+   "label": "소프트 삭제 유령 벡터",
+   "parent": "epoch-key-rotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 표시만 된 벡터가 디스크에 남아 복원 가능.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "per-subject-encryption-keys",
+   "label": "대상자별 암호화 키",
+   "parent": "epoch-key-rotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 단위마다 키를 따로 두어 한 명만 지울 수 있게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "deletion-ledger-proof",
+   "label": "삭제 증명 장부",
+   "parent": "epoch-key-rotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서명된 삭제 기록을 감사용으로 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "forced-compaction-window",
+   "label": "강제 컴팩션 기간",
+   "parent": "epoch-key-rotation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표시된 벡터를 정해진 기간 안에 물리 제거.",
    "related": [],
    "added": "2026-12-03"
   }
