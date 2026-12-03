@@ -63672,11 +63672,15 @@
    "label": "소형 검색 평가 세트",
    "parent": "embedding-model-churn",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "약 200개 질의-문서 쌍으로 정기 recall@K 점검.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "embedding-model-churn",
+    "golden-query-regression"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "matryoshka-truncation",
@@ -130988,6 +130992,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "model_id·dim·정규화·날짜·스냅샷 등 저장 항목.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "bootstrap-confidence-interval-retrieval",
+   "label": "검색 지표 부트스트랩 구간",
+   "parent": "retrieval-eval-suite-small",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의를 재표집해 recall의 신뢰구간을 구한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "paired-bootstrap-comparison",
+   "label": "짝 부트스트랩 비교",
+   "parent": "retrieval-eval-suite-small",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 재표집으로 두 시스템의 차이를 검정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "semantic-stratified-eval-set",
+   "label": "의미 층화 평가 세트",
+   "parent": "retrieval-eval-suite-small",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코퍼스 클러스터별로 질의를 채워 커버리지를 확보.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "eval-set-versioning",
+   "label": "평가 세트 버전 관리",
+   "parent": "retrieval-eval-suite-small",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코퍼스가 바뀌면 정답 문서도 갱신해야 한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "recall-ci-gate",
+   "label": "recall CI 게이트",
+   "parent": "retrieval-eval-suite-small",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "recall@5 하락 임계로 병합을 막는 규칙.",
    "related": [],
    "added": "2026-12-03"
   }
