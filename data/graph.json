@@ -6058,11 +6058,12 @@
    "label": "프리뷰와 프로덕션 환경",
    "parent": "deployment-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "검수용 임시 배포와 실서비스 배포의 분리.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "env-variables-secrets",
@@ -6083,11 +6084,12 @@
    "label": "롤백",
    "parent": "deployment-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "문제 배포를 이전 정상 버전으로 되돌리기.",
    "added": "2026-11-04",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "diff-scope-check",
@@ -134977,6 +134979,102 @@
    "status": "planned",
    "priority": 3,
    "summary": "파일을 나눠 정리하지만 컨텍스트 비용은 그대로인 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "preview-env-variables",
+   "label": "프리뷰 환경 변수",
+   "parent": "preview-vs-production",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프리뷰와 프로덕션이 서로 다른 변수·키를 쓰도록 분리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "promote-deployment",
+   "label": "배포 승격(promote)",
+   "parent": "preview-vs-production",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증된 배포를 운영 도메인에 연결하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "custom-staging-environment",
+   "label": "커스텀 스테이징 환경",
+   "parent": "preview-vs-production",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "staging·QA 같은 장기 사전 운영 환경.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "preview-deployment-protection",
+   "label": "프리뷰 접근 보호",
+   "parent": "preview-vs-production",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그인 보호·noindex·AI 에이전트 접근 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "db-migration-rollback-compat",
+   "label": "DB 마이그레이션과 롤백 호환",
+   "parent": "rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드를 되돌려도 DB는 안 돌아오는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "auto-assign-domains-off",
+   "label": "운영 도메인 자동 연결 해제",
+   "parent": "rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "롤백 후 새 푸시가 반영되지 않는 상태.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "git-revert-vs-rollback",
+   "label": "git revert와 롤백 차이",
+   "parent": "rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드 이력 되돌리기 vs 배포 복원.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "incident-recovery-order",
+   "label": "장애 복구 순서",
+   "parent": "rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "롤백→원인 분석→수정→검증→승격.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
