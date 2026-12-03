@@ -63816,11 +63816,15 @@
    "label": "삭제권과 벡터 색인",
    "parent": "tombstone-deletion",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "GDPR 제17조를 벡터 색인에 적용할 때의 쟁점.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "tombstone-deletion",
+    "epoch-key-rotation"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "wal-logical-decoding",
@@ -131537,6 +131541,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "보존 기간 안의 데이터는 컴팩션되지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "erasure-deadline-one-month",
+   "label": "삭제 요청 1개월 기한",
+   "parent": "right-to-erasure-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "접수일 기준 1개월, 복잡하면 2개월 연장.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "backup-beyond-use",
+   "label": "백업 사용 불가 처리",
+   "parent": "right-to-erasure-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백업은 일정대로 덮어쓰되 그동안 사용하지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "data-lineage-for-erasure",
+   "label": "삭제를 위한 데이터 계보",
+   "parent": "right-to-erasure-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대상자와 연결된 모든 사본을 추적.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "erasure-exceptions-article-17-3",
+   "label": "17조 3항 예외",
+   "parent": "right-to-erasure-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표현의 자유·법적 의무·법적 청구 등.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "erasure-proof-ledger",
+   "label": "삭제 증명 장부",
+   "parent": "right-to-erasure-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 사본을 언제 지웠는지 기록.",
    "related": [],
    "added": "2026-12-03"
   }
