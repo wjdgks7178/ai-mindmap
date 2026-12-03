@@ -64303,11 +64303,15 @@
    "label": "GX 검증 결과 JSON",
    "parent": "gx-uncommitted-folder",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실행 결과가 저장되는 구조와 메타 필드.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-uncommitted-folder",
+    "validation-metrics-store"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "gx-data-docs-hosting",
@@ -132870,6 +132874,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "코드 변경 검사와 운영 데이터 주기 검사의 구분.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "result-format-levels",
+   "label": "result_format 수준",
+   "parent": "gx-validation-result-json",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BASIC·COMPLETE 등으로 결과 필드 양을 정한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "result-meta-reproducibility",
+   "label": "결과 meta 재현성 정보",
+   "parent": "gx-validation-result-json",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버전·스위트·run_id·시각을 함께 저장.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "partial-unexpected-list-privacy",
+   "label": "예외 목록의 개인정보",
+   "parent": "gx-validation-result-json",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "partial_unexpected_list에는 실제 값이 들어 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "raw-json-reaggregation",
+   "label": "원문 JSON 재집계",
+   "parent": "gx-validation-result-json",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원문을 보관해 나중에 다른 기준으로 집계.",
    "related": [],
    "added": "2026-12-03"
   }
