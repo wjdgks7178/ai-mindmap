@@ -63731,11 +63731,15 @@
    "label": "멱등 upsert",
    "parent": "chunk-content-hash",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 ID로 덮어써 중복 전달에도 결과가 같게.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "chunk-content-hash",
+    "version-guarded-upsert"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "stable-chunking-algorithm",
@@ -131154,6 +131158,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "원문은 보존하고 비교용 사본만 정규화.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "stable-chunk-id-strategy",
+   "label": "안정적 청크 ID 전략",
+   "parent": "idempotent-upsert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서ID+순번이나 내용 해시로 ID를 정해 덮어쓰기가 되게 한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "upsert-overwrite-drops-vectors",
+   "label": "덮어쓰기와 빠진 벡터",
+   "parent": "idempotent-upsert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교체 시 지정하지 않은 벡터가 null이 되는 함정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "stale-chunk-cleanup",
+   "label": "남은 옛 청크 정리",
+   "parent": "idempotent-upsert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서가 줄어든 뒤 upsert만으로 지워지지 않는 청크.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "exactly-once-vs-at-least-once",
+   "label": "정확히 한 번 vs 최소 한 번 전달",
+   "parent": "idempotent-upsert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메시지 큐 전달 보장과 멱등 쓰기의 관계.",
    "related": [],
    "added": "2026-12-03"
   }
