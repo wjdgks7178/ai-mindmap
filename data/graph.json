@@ -64487,11 +64487,15 @@
    "label": "GX 최신 배치 기본값",
    "parent": "gx-batch-definition",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파라미터를 생략하면 가장 최근 배치를 읽음.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-batch-definition",
+    "gx-monthly-yearly-batch"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "gx-yearly-no-merge",
@@ -133483,6 +133487,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "기간 전체는 배치를 여러 번 가져와야 한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "latest-vs-today-trap",
+   "label": "최신 ≠ 오늘 함정",
+   "parent": "gx-latest-batch-default",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 최근 파일이 오늘 파일이 아닐 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "log-batch-date",
+   "label": "검증한 배치 날짜 기록",
+   "parent": "gx-latest-batch-default",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과에 어떤 날짜의 배치였는지 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "explicit-date-in-prod",
+   "label": "운영에서는 날짜 명시",
+   "parent": "gx-latest-batch-default",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기대 날짜를 계산하고 파일이 없으면 실패.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "empty-folder-behavior",
+   "label": "빈 폴더 동작",
+   "parent": "gx-latest-batch-default",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 없을 때의 동작은 확인이 필요하다.",
    "related": [],
    "added": "2026-12-03"
   }
