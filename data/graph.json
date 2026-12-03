@@ -64096,11 +64096,15 @@
    "label": "PACELC 정리",
    "parent": "rag-consistency-models",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분할 시 일관성·가용성, 평상시 지연·일관성의 트레이드오프.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "rag-consistency-models",
+    "inconsistency-window"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "probabilistically-bounded-staleness",
@@ -132113,6 +132117,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 저장소 불일치를 정기적으로 점검.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cap-theorem-limits",
+   "label": "CAP의 한계",
+   "parent": "pacelc-theorem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CAP는 분할 시 제약만 말하고 평상시 지연은 다루지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ps-ec-classification",
+   "label": "PC/EC·PA/EL 분류",
+   "parent": "pacelc-theorem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분할 시와 평상시 선택을 두 글자씩으로 라벨링.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "consistency-latency-tradeoff",
+   "label": "일관성-지연 절충",
+   "parent": "pacelc-theorem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복제 시스템에서 항상 존재하는 절충.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "quorum-r-plus-w",
+   "label": "쿼럼 R+W",
+   "parent": "pacelc-theorem",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "읽기·쓰기 정족수 합으로 일관성과 지연을 조절.",
    "related": [],
    "added": "2026-12-03"
   }
