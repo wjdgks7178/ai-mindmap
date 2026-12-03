@@ -64363,11 +64363,15 @@
    "label": "검증 결과 보존 기간",
    "parent": "data-docs-access-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결과 파일을 언제까지 두고 언제 지울지 정하는 정책.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "data-docs-access-control",
+    "validation-metrics-store"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "expectation-parameters-naming",
@@ -133051,6 +133055,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "해시·토큰으로 유일성·참조 무결성만 검증.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "storage-limitation-principle",
+   "label": "저장 제한 원칙",
+   "parent": "results-retention-policy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요한 기간보다 오래 보관하지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "metrics-vs-detail-retention",
+   "label": "지표·상세 분리 보존",
+   "parent": "results-retention-policy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개인정보 없는 지표는 길게, 값 샘플은 짧게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "lifecycle-rule-deletion",
+   "label": "수명주기 규칙 삭제",
+   "parent": "results-retention-policy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장소 규칙으로 N일 후 자동 삭제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "deletion-evidence-log",
+   "label": "삭제 입증 기록",
+   "parent": "results-retention-policy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제를 했다는 사실을 로그로 남긴다.",
    "related": [],
    "added": "2026-12-03"
   }
