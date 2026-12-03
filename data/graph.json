@@ -64333,11 +64333,15 @@
    "label": "검증 결과의 개인정보",
    "parent": "data-docs-access-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "위반 값 샘플이 결과 파일에 남는 문제.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "data-docs-access-control",
+    "gx-validation-result-json"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "mask-before-validate",
@@ -132955,6 +132959,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "예외 값 목록이 문서에 노출될 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "result-format-boolean-only",
+   "label": "BOOLEAN_ONLY 결과 수준",
+   "parent": "validation-results-pii",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성공 여부만 남기고 값은 남기지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unexpected-list-leak",
+   "label": "위반 값 목록 유출",
+   "parent": "validation-results-pii",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "unexpected_list가 실제 값을 담는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "counts-over-values-alerting",
+   "label": "값 대신 개수·비율 경보",
+   "parent": "validation-results-pii",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "알림에는 개수·비율만 싣는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "data-minimization-in-validation",
+   "label": "검증의 데이터 최소화",
+   "parent": "validation-results-pii",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "품질 점검에 필요한 만큼만 남긴다.",
    "related": [],
    "added": "2026-12-03"
   }
