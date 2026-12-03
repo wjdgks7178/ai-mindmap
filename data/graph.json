@@ -13819,11 +13819,12 @@
    "label": "PostgresSaver",
    "parent": "checkpoint-pruning-job",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "운영용 체크포인트 저장소.",
    "added": "2026-11-12",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "retention-audit-log",
@@ -133930,6 +133931,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "수정값을 특정 노드의 출력인 것처럼 적용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "async-postgres-saver",
+   "label": "AsyncPostgresSaver",
+   "parent": "postgres-saver",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비동기 서버에서 쓰는 Postgres 체크포인터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "checkpointer-setup-migration",
+   "label": "체크포인터 setup과 마이그레이션",
+   "parent": "postgres-saver",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "setup() 최초 1회와 스키마 버전 관리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "thread-id-design",
+   "label": "thread_id 설계",
+   "parent": "postgres-saver",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자·세션 단위로 thread_id를 짓는 규칙과 길이 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "langgraph-store-vs-checkpointer",
+   "label": "Store와 체크포인터 구분",
+   "parent": "postgres-saver",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스레드 내 상태 vs 스레드 간 장기 기억.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
