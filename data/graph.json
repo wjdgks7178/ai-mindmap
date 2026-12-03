@@ -63627,11 +63627,15 @@
    "label": "골든 쿼리 회귀 점검",
    "parent": "blue-green-reindex",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전환 전 고정 질의 세트로 검색 품질 악화를 확인.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "blue-green-reindex",
+    "rag-evaluation"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "embedding-vector-model-tagging",
@@ -130797,6 +130801,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 번에 바꾸지 않고 사용 그룹별로 검색 벡터를 전환.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rank-eval-api",
+   "label": "Elasticsearch rank_eval API",
+   "parent": "golden-query-regression",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가된 문서로 질의 집합의 순위 품질을 재는 API.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "negative-query-cases",
+   "label": "음성 질의 사례",
+   "parent": "golden-query-regression",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아무 결과도 나오면 안 되는 질의를 세트에 넣는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "judgment-pooling",
+   "label": "판단 풀링",
+   "parent": "golden-query-regression",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 검색기의 결과를 모아 평가해 옛 검색기 편향을 줄인다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "per-query-diff-gate",
+   "label": "질의별 차이 게이트",
+   "parent": "golden-query-regression",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수가 임계 이상 떨어진 질의 수로 배포를 막는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unrated-docs-coverage",
+   "label": "평가 안 된 문서 비율",
+   "parent": "golden-query-regression",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 방식이 가져온 정답을 점수가 못 세는 문제.",
    "related": [],
    "added": "2026-12-03"
   }
