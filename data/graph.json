@@ -64014,11 +64014,15 @@
    "label": "콘텐츠 유형별 TTL",
    "parent": "freshness-metadata",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가격·API·정책 등 변하는 속도에 맞춘 유효 기간.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "freshness-metadata",
+    "last-verified-at-filter"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "retrieved-chunk-age-percentiles",
@@ -131921,6 +131925,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "실시간·예약·이벤트·강제 재색인의 절충.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ttl-cliff-effect",
+   "label": "TTL 절벽 현상",
+   "parent": "ttl-by-content-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전역 임계가 장수 콘텐츠를 한꺼번에 제외하는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "heuristic-freshness",
+   "label": "휴리스틱 신선도",
+   "parent": "ttl-by-content-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명시 TTL이 없을 때 마지막 수정 이후 경과 시간의 일부로 추정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "conditional-revalidation-304",
+   "label": "조건부 재검증(304)",
+   "parent": "ttl-by-content-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 없음을 확인해 낡은 사본을 다시 신선하게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ttl-owner-and-review-cycle",
+   "label": "TTL 소유자와 검토 주기",
+   "parent": "ttl-by-content-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누가 TTL을 정하고 얼마마다 재검토하나.",
    "related": [],
    "added": "2026-12-03"
   }
