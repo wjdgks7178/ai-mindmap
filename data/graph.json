@@ -100730,11 +100730,12 @@
    "label": "Contextual Embeddings",
    "parent": "contextual-bm25",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "청크에 맥락을 붙여 임베딩.",
    "added": "2026-11-28",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "context-generation-prompt",
@@ -137519,6 +137520,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "저장·인덱스 차원을 늘리는 압축 타입.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "chunk-context-generation",
+   "label": "청크 맥락 생성",
+   "parent": "contextual-embeddings",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 문서를 보고 청크별 설명 문장을 만드는 단계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "reranking-top-150",
+   "label": "재순위화(150→20)",
+   "parent": "contextual-embeddings",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보 150개를 재순위화해 상위 20개만 모델에 전달.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "prompt-caching-for-chunks",
+   "label": "청크 생성의 프롬프트 캐싱",
+   "parent": "contextual-embeddings",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서를 캐시해 청크 맥락 생성 비용을 낮춤.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "small-kb-no-rag",
+   "label": "작은 지식 베이스는 RAG 없이",
+   "parent": "contextual-embeddings",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "20만 토큰 미만은 프롬프트에 통째로 넣기.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
