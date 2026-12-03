@@ -64240,11 +64240,15 @@
    "label": "SQL 백엔드의 NULL 처리",
    "parent": "required-column-rules",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "pandas와 SQL에서 검증 결과가 다를 수 있는지 점검.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "required-column-rules",
+    "missing-vs-unexpected-fields"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "expectation-suite-design",
@@ -133291,6 +133295,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "실제 원본 대신 메모리 저장소로 타이밍을 재현.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "sql-three-valued-logic",
+   "label": "SQL 삼값 논리",
+   "parent": "sql-null-handling-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "참·거짓·알 수 없음(NULL).",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "not-in-null-trap",
+   "label": "NOT IN의 NULL 함정",
+   "parent": "sql-null-handling-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목록에 NULL이 있으면 결과가 비게 된다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "is-distinct-from",
+   "label": "IS DISTINCT FROM",
+   "parent": "sql-null-handling-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NULL을 일반 값처럼 비교하는 서술.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cross-backend-validation-check",
+   "label": "백엔드 간 검증 비교",
+   "parent": "sql-null-handling-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 샘플을 pandas와 SQL로 돌려 건수를 비교.",
    "related": [],
    "added": "2026-12-03"
   }
