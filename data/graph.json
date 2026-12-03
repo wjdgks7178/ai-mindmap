@@ -7321,11 +7321,12 @@
    "label": "Push protection",
    "parent": "secret-leak-response",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "시크릿이 포함된 푸시를 차단하는 기능.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "secrets-manager",
@@ -7343,11 +7344,12 @@
    "label": "깃 이력 재작성",
    "parent": "secret-leak-response",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "force push와 그 위험.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "refresh-token",
@@ -136451,6 +136453,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "정제 뒤에 마크업을 수정하지 않는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "push-protection-bypass",
+   "label": "푸시 보호 우회와 감사",
+   "parent": "push-protection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사유 선택·알림·감사 로그와 위임 우회.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "pre-commit-secret-scanner",
+   "label": "커밋 전 시크릿 스캐너",
+   "parent": "push-protection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "gitleaks·git-secrets로 로컬에서 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ai-detected-secrets",
+   "label": "AI 탐지 비밀",
+   "parent": "push-protection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정형이 아닌 비밀번호를 맥락으로 탐지하는 프리뷰 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rotate-before-rewrite",
+   "label": "폐기 먼저, 재작성은 나중",
+   "parent": "git-history-rewrite",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이력 정리보다 키 폐기가 우선인 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fork-and-clone-residue",
+   "label": "포크·클론에 남는 데이터",
+   "parent": "git-history-rewrite",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내 저장소 재작성으로 지울 수 없는 복사본.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "force-push-mirror",
+   "label": "force push --mirror",
+   "parent": "git-history-rewrite",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재작성 이력을 원격에 덮어쓰는 명령과 제한.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
