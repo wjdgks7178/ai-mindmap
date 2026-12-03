@@ -4873,13 +4873,14 @@
    "label": "도구 평가·개선 루프",
    "parent": "agent-computer-interface",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "실행 기록을 보고 도구를 고치는 평가 사이클.",
    "added": "2026-11-02",
    "related": [
     "eval-transcripts"
-   ]
+   ],
+   "done": "2026-12-03"
   },
   {
    "id": "langgraph-router-loop",
@@ -134264,6 +134265,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 API 호출을 하나의 업무 도구로 묶기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "tool-eval-metrics",
+   "label": "도구 평가 지표",
+   "parent": "tool-eval-loop",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도·시간·호출 수·토큰·오류 기록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "transcript-analysis",
+   "label": "실행 기록 분석",
+   "parent": "tool-eval-loop",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트가 말하지 않은 것까지 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "held-out-tool-test",
+   "label": "홀드아웃 테스트셋",
+   "parent": "tool-eval-loop",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 과제 과적합을 막는 별도 검증.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
