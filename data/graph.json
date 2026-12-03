@@ -64247,11 +64247,15 @@
    "label": "Expectation 스위트 설계",
    "parent": "required-column-rules",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "규칙을 컬럼 단위로 묶고 필수·값 규칙을 짝짓는 법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "required-column-rules",
+    "mostly-parameter"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "gx-config-variables",
@@ -133147,6 +133151,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "규칙을 복제하지 않고 값만 바꾼다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "required-before-value-rules",
+   "label": "필수 규칙을 값 규칙 앞에",
+   "parent": "expectation-suite-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측이 먼저 잡히면 형식 위반과 구분된다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "discard-failed-expectations",
+   "label": "실패한 기대 버림 기본값",
+   "parent": "expectation-suite-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장 때 discard_failed_expectations=False를 지정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "key-column-rule-pair",
+   "label": "키 열 규칙 한 쌍",
+   "parent": "expectation-suite-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "not_be_null과 be_unique를 함께.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "suite-per-dataset",
+   "label": "데이터셋 단위 스위트",
+   "parent": "expectation-suite-design",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일 하나에 컬럼 순서로 규칙을 둔다.",
    "related": [],
    "added": "2026-12-03"
   }
