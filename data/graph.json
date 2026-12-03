@@ -63936,11 +63936,15 @@
    "label": "last_verified_at 필터",
    "parent": "sidecar-chunk-mapping",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오래 검증 안 된 청크를 검색에서 제외.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "sidecar-chunk-mapping",
+    "retrieval-time-source-verification"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "cache-and-keyword-index-deletion",
@@ -131755,6 +131759,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "존재뿐 아니라 내용 변경·접근 권한도 점검.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "per-doc-type-staleness-threshold",
+   "label": "문서 유형별 만료 임계",
+   "parent": "last-verified-at-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장수 콘텐츠와 빨리 변하는 문서의 임계를 따로 둔다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "graceful-degradation-on-stale-index",
+   "label": "낡은 색인의 점진적 성능 저하",
+   "parent": "last-verified-at-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이프라인 고장 시 낡은 청크만 서서히 빠지게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "recency-bias-in-freshness-weighting",
+   "label": "신선도 가중의 최신 편향",
+   "parent": "last-verified-at-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 편집 문서가 항상 위로 오르는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "background-reverification",
+   "label": "백그라운드 재검증",
+   "parent": "last-verified-at-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자주 검색되는 청크를 먼저 다시 확인.",
    "related": [],
    "added": "2026-12-03"
   }
