@@ -63977,11 +63977,15 @@
    "label": "오래된 권한 유출",
    "parent": "inconsistency-window",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "철회된 접근 권한이 색인 메타데이터에 남는 문제.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "inconsistency-window",
+    "retrieval-time-source-verification"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "snapshot-isolation-rag",
@@ -131862,6 +131866,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 작업자의 무효화가 다른 작업자에 닿지 않는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "permission-clock-vs-content-clock",
+   "label": "권한 시계 vs 내용 시계",
+   "parent": "stale-permission-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "권한은 동기적이어야 하고 내용은 지연을 견딘다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "retrieval-authorization-separation",
+   "label": "검색과 권한 판정 분리",
+   "parent": "stale-permission-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관련성 검색과 실시간 권한 검사를 나눈다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fail-closed-retrieval",
+   "label": "fail-closed 검색",
+   "parent": "stale-permission-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확인 못 하면 청크를 가져오지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "rejected-chunk-audit-log",
+   "label": "거부된 청크 감사 기록",
+   "parent": "stale-permission-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거부 이유까지 로그로 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "acl-sync-strategies",
+   "label": "ACL 동기화 선택지",
+   "parent": "stale-permission-leak",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실시간·예약·이벤트·강제 재색인의 절충.",
    "related": [],
    "added": "2026-12-03"
   }
