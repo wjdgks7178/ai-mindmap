@@ -63716,11 +63716,15 @@
    "label": "해시 전 텍스트 정규화",
    "parent": "chunk-content-hash",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공백·줄바꿈 차이로 해시가 달라지지 않게 정리.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "chunk-content-hash",
+    "tokenization"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "idempotent-upsert",
@@ -131106,6 +131110,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 문서만 추가하면 분포가 어긋날 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unicode-nfc-korean",
+   "label": "한국어 NFC 통일",
+   "parent": "text-normalization-before-hash",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자모 분리형과 합쳐진 형을 같은 문자열로 만든다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "nfkc-semantic-risk",
+   "label": "NFKC의 의미 변화 위험",
+   "parent": "text-normalization-before-hash",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호환 변환이 서식·의미 구분을 지울 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "newline-whitespace-canonicalization",
+   "label": "줄바꿈·공백 정규형",
+   "parent": "text-normalization-before-hash",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CRLF와 연속 공백을 통일해 불필요한 해시 변화를 막는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "normalize-only-for-hash",
+   "label": "해시용 사본에만 정규화",
+   "parent": "text-normalization-before-hash",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원문은 보존하고 비교용 사본만 정규화.",
    "related": [],
    "added": "2026-12-03"
   }
