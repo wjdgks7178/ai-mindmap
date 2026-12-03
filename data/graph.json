@@ -63509,11 +63509,15 @@
    "label": "RSL 라이선스 서버(OLP)",
    "parent": "collective-licensing-rsl",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인증·과금을 처리하는 선택 확장.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "rsl-enforcement-gap",
+    "http-402-payment-required"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "http-402-payment-required",
@@ -130404,6 +130408,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI 크롤러가 규칙을 무시하는 비율의 측정과 한계.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "oauth-client-credentials-grant",
+   "label": "OAuth client_credentials 흐름",
+   "parent": "rsl-license-server-olp",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 없이 기계가 자기 자격으로 토큰을 받는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "token-introspection-rfc7662",
+   "label": "토큰 인트로스펙션(RFC 7662)",
+   "parent": "rsl-license-server-olp",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "발급된 토큰이 지금 유효한지 묻는 표준 호출.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "encrypted-media-standard-ems",
+   "label": "암호화 미디어 표준(EMS)",
+   "parent": "rsl-license-server-olp",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "암호화된 파일과 라이선스 토큰으로 키를 주는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "olp-implementation-gaps",
+   "label": "OLP 구현 불일치",
+   "parent": "rsl-license-server-olp",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서와 구현체 사이의 차이와 호환성 점검.",
    "related": [],
    "added": "2026-12-03"
   }
