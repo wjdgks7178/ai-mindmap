@@ -63906,11 +63906,15 @@
    "label": "유령 임베딩 감사",
    "parent": "sidecar-chunk-mapping",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "삭제 문서 표본이 검색 상위에 나오는지 점검.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "sidecar-chunk-mapping",
+    "right-to-erasure-vectors"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "retrieval-time-source-verification",
@@ -131692,6 +131696,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "자주 기록하면 중복은 줄지만 처리량이 떨어진다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ghost-path-isolation",
+   "label": "유령 경로 분리 진단",
+   "parent": "ghost-embedding-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벡터·키워드·캐시 경로별로 같은 질의를 돌려 원인을 가른다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "audit-trend-reporting",
+   "label": "감사 추세 보고",
+   "parent": "ghost-embedding-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 N건 중 유령 M건을 시간순으로 기록.",
    "related": [],
    "added": "2026-12-03"
   }
