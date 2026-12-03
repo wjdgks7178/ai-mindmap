@@ -64029,11 +64029,15 @@
    "label": "검색 청크 나이 백분위",
    "parent": "freshness-metadata",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "25·50·75 백분위 나이로 낡음 추세를 감시.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "freshness-metadata",
+    "ttl-by-content-type"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "freshness-regression-slice",
@@ -131969,6 +131973,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "누가 TTL을 정하고 얼마마다 재검토하나.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "age-histogram-buckets",
+   "label": "나이 히스토그램 버킷",
+   "parent": "retrieved-chunk-age-percentiles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1·7·30·90·180·365일처럼 버킷 경계를 정한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "quantile-estimation-error",
+   "label": "분위수 추정 오차",
+   "parent": "retrieved-chunk-age-percentiles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버킷 폭이 추정 오차의 한계가 된다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "never-average-percentiles",
+   "label": "백분위를 평균 내지 않기",
+   "parent": "retrieved-chunk-age-percentiles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인스턴스별 백분위의 평균은 의미 없다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "indexed-vs-source-age",
+   "label": "색인 나이 vs 원본 나이",
+   "parent": "retrieved-chunk-age-percentiles",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인 시각과 원본 수정 시각을 모두 본다.",
    "related": [],
    "added": "2026-12-03"
   }
