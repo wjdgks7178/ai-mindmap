@@ -63112,11 +63112,14 @@
    "label": "합성 변형 레시피",
    "parent": "text-typo-perturbation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 변형을 이어 한 번의 평가로 커버하는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "typo-rate-sweep"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "korean-typo-perturbation",
@@ -129820,6 +129823,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "깨끗한 점수 1위가 오타가 늘면 뒤집히는 현상.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "perturbation-order-effect",
+   "label": "변형 적용 순서의 영향",
+   "parent": "composite-perturbation-recipe",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 변형도 순서가 다르면 최종 문장이 달라진다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "edit-distance-reporting",
+   "label": "편집 거리로 변형 정도 보고",
+   "parent": "composite-perturbation-recipe",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성 후 원문과의 거리를 재서 강도를 정직하게 보고.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "single-vs-composite-ablation",
+   "label": "단일·합성 변형 분해 분석",
+   "parent": "composite-perturbation-recipe",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성 실패 시 단일 변형으로 쪼개 원인을 찾는 절차.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "keyboard-adjacency-typo",
+   "label": "키보드 인접 키 오타",
+   "parent": "composite-perturbation-recipe",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "QWERTY 이웃 글자 치환으로 현실적 오타를 만든다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ocr-noise-augmentation",
+   "label": "OCR 오류 증강",
+   "parent": "composite-perturbation-recipe",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스캔 문서 인식 오류를 흉내 낸 글자 변형.",
    "related": [],
    "added": "2026-12-03"
   }
