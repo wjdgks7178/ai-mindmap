@@ -64015,11 +64015,15 @@
    "label": "요청 중 변경 테스트",
    "parent": "inconsistency-window",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "답변 생성 중 원본을 바꿔 보는 평가.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "inconsistency-window",
+    "snapshot-isolation-rag"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "ttl-by-content-type",
@@ -133243,6 +133247,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "옛 파라미터 코드를 새 방식으로 옮기는 체크리스트.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "fault-injection-between-steps",
+   "label": "단계 사이 결함 주입",
+   "parent": "mutate-during-request-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 단계 사이에 원본 변경을 끼워 넣는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "revision-mix-rate",
+   "label": "리비전 혼합 비율",
+   "parent": "mutate-during-request-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 답변에서 판이 섞인 요청의 비율.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "intermittent-concurrency-bug",
+   "label": "간헐적 동시성 오류",
+   "parent": "mutate-during-request-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가끔만 터져 로그로는 안 보이는 문제.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mock-source-for-testing",
+   "label": "모의 원본 저장소",
+   "parent": "mutate-during-request-test",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 원본 대신 메모리 저장소로 타이밍을 재현.",
    "related": [],
    "added": "2026-12-03"
   }
