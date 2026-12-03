@@ -63887,11 +63887,15 @@
    "label": "스냅샷 모드",
    "parent": "change-data-capture-sync",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "초기 전체 적재와 변경 스트리밍의 연결 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "change-data-capture-sync",
+    "wal-logical-decoding"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "ghost-embedding-audit",
@@ -131596,6 +131600,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "어떤 사본을 언제 지웠는지 기록.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "debezium-snapshot-initial",
+   "label": "snapshot.mode=initial",
+   "parent": "initial-snapshot-modes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본값. 오프셋이 없을 때만 스냅샷.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "snapshot-mode-no-data",
+   "label": "snapshot.mode=no_data",
+   "parent": "initial-snapshot-modes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스냅샷 없이 슬롯 생성 시점부터 스트리밍.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "snapshot-streaming-handoff",
+   "label": "스냅샷-스트리밍 인계",
+   "parent": "initial-snapshot-modes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스냅샷 시작 위치를 기록해 변경을 놓치지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "snapshot-cost-for-embedding",
+   "label": "임베딩 비용과 재스냅샷",
+   "parent": "initial-snapshot-modes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 스냅샷을 반복하면 임베딩 비용이 커진다.",
    "related": [],
    "added": "2026-12-03"
   }
