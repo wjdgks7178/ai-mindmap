@@ -64389,11 +64389,15 @@
    "label": "$PARAMETER 표기",
    "parent": "gx-suite-parameters",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "규칙 값 자리에 변수를 넣는 딕셔너리 문법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-suite-parameters",
+    "gx-config-variables"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "environment-specific-thresholds",
@@ -133099,6 +133103,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "삭제를 했다는 사실을 로그로 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "evaluation-parameter-error",
+   "label": "파라미터 누락 오류",
+   "parent": "dollar-parameter-syntax",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정하지 않은 이름은 EvaluationParameterError.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "parameter-expression",
+   "label": "파라미터 안의 식",
+   "parent": "dollar-parameter-syntax",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "\"base * 3\" 같은 산술 식이 평가된다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "parameter-stored-as-placeholder",
+   "label": "규칙에는 표기가 저장",
+   "parent": "dollar-parameter-syntax",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기대 설정에는 값이 아니라 $PARAMETER 표기가 남는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "per-environment-thresholds",
+   "label": "환경별 임계값 주입",
+   "parent": "dollar-parameter-syntax",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙을 복제하지 않고 값만 바꾼다.",
    "related": [],
    "added": "2026-12-03"
   }
