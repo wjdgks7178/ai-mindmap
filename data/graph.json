@@ -63772,11 +63772,14 @@
    "label": "Vec2Text 역변환",
    "parent": "tombstone-deletion",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "임베딩에서 원문 텍스트를 복원하려는 공격 기법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "tombstone-deletion"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "epoch-key-rotation",
@@ -131250,6 +131253,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "앞부분 편집이 뒤 청크 경계를 전부 밀어 내는 현상.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "embedding-inversion-defenses",
+   "label": "임베딩 역변환 방어",
+   "parent": "vec2text-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마스킹·접근 통제·잡음 추가의 절충.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "embedding-as-personal-data",
+   "label": "임베딩의 개인정보 지위",
+   "parent": "vec2text-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벡터도 원문 복원 위험이 있어 개인정보로 다룬다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "iterative-correction-generation",
+   "label": "반복 교정 생성",
+   "parent": "vec2text-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가설→재임베딩→보정을 반복하는 생성 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "pii-masking-before-embedding",
+   "label": "임베딩 전 개인정보 마스킹",
+   "parent": "vec2text-inversion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름·번호를 벡터화 전에 가린다.",
    "related": [],
    "added": "2026-12-03"
   }
