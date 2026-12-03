@@ -63746,11 +63746,15 @@
    "label": "안정적 청킹 알고리즘",
    "parent": "chunk-content-hash",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서→청크 ID 매핑이 바뀌지 않게 유지.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "chunk-content-hash",
+    "idempotent-upsert"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "external-metadata-store-vectors",
@@ -131202,6 +131206,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "메시지 큐 전달 보장과 멱등 쓰기의 관계.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "structural-heading-chunking",
+   "label": "제목 기반 구조 청킹",
+   "parent": "stable-chunking-algorithm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마크다운 제목 단위로 자르고 긴 섹션은 문단으로.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "chunk-recomputation-cost",
+   "label": "청크 재계산 비용",
+   "parent": "stable-chunking-algorithm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개정 뒤 다시 임베딩해야 하는 비율을 보고하는 지표.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "metadata-hash-separate",
+   "label": "메타데이터 해시 분리",
+   "parent": "stable-chunking-algorithm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "권한·상태 변경을 재임베딩 없이 갱신.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "boundary-drift",
+   "label": "경계 이동",
+   "parent": "stable-chunking-algorithm",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞부분 편집이 뒤 청크 경계를 전부 밀어 내는 현상.",
    "related": [],
    "added": "2026-12-03"
   }
