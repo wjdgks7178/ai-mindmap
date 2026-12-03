@@ -11263,11 +11263,12 @@
    "label": "에이전트 종료 조건",
    "parent": "react-pattern",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "무한 반복을 막는 최대 단계·성공 기준.",
    "added": "2026-11-09",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "sycophancy-evals",
@@ -11416,11 +11417,12 @@
    "label": "사람 승인 게이트",
    "parent": "guardrails",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "위험한 행동 앞에 사람 확인을 두는 설계.",
    "added": "2026-11-09",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "llm-voting",
@@ -136733,6 +136735,90 @@
    "status": "planned",
    "priority": 3,
    "summary": "채팅에 .env를 붙이면 로그로 남는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "idempotent-before-interrupt",
+   "label": "interrupt 앞 코드의 멱등성",
+   "parent": "human-approval-gate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재개 때 노드가 처음부터 다시 실행되는 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "approval-risk-tiering",
+   "label": "위험도별 승인 기준",
+   "parent": "human-approval-gate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 동작에 게이트를 둘지 정하는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "tool-level-interrupt",
+   "label": "도구 안 interrupt",
+   "parent": "human-approval-gate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 호출 때마다 승인을 요구하는 패턴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "repeated-action-detection",
+   "label": "반복 행동 감지",
+   "parent": "loop-termination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 도구·인자 반복을 무한 루프 신호로 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "terminal-reason-logging",
+   "label": "종료 사유 기록",
+   "parent": "loop-termination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "completed·max_turns 등 종료 원인을 로그로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "premature-completion",
+   "label": "조기 완료 문제",
+   "parent": "loop-termination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "끝난 것처럼 보일 때 멈추는 경향과 검사 기반 대응.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "give-up-and-report",
+   "label": "포기하고 보고하기",
+   "parent": "loop-termination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "막힐 때 사람에게 원인·시도를 넘기는 종료.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
