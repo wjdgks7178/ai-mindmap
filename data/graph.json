@@ -64198,11 +64198,15 @@
    "label": "데이터 품질 경보 임계값",
    "parent": "missing-percent-monitoring",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "평소 대비 급증을 감지하는 기준 설정.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "missing-percent-monitoring",
+    "mostly-parameter"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "mostly-parameter",
@@ -132604,6 +132608,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "not null 같은 필수 규칙에는 허용치를 두지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "three-sigma-control-limits",
+   "label": "3시그마 관리 한계",
+   "parent": "data-quality-alert-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균±3σ를 벗어나면 이상으로 본다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "multiwindow-alerting",
+   "label": "다중 창 경보",
+   "parent": "data-quality-alert-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 창과 짧은 창을 모두 넘을 때만 경보.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "alert-precision-recall",
+   "label": "경보 정밀도와 재현율",
+   "parent": "data-quality-alert-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거짓 경보와 놓침의 균형.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "min-sample-for-alerts",
+   "label": "경보 최소 표본",
+   "parent": "data-quality-alert-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소규모 배치의 비율 급등을 걸러낸다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "threshold-change-log",
+   "label": "임계값 변경 이력",
+   "parent": "data-quality-alert-thresholds",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언제 왜 바꿨는지 남긴다.",
    "related": [],
    "added": "2026-12-03"
   }
