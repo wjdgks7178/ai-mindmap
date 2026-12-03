@@ -64273,11 +64273,15 @@
    "label": "CI에서 GX 실행",
    "parent": "gx-file-data-context",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "저장소의 gx/ 설정으로 파이프라인에서 검증.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-file-data-context",
+    "gx-config-variables"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "secrets-out-of-version-control",
@@ -132822,6 +132826,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "변수를 못 찾으면 MissingConfigVariableError.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "checkpoint-success-to-exit-code",
+   "label": "체크포인트 success를 종료 코드로",
+   "parent": "gx-ci-run",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "success가 False이면 비정상 종료해 CI를 실패시킨다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ci-secrets-injection",
+   "label": "CI 비밀 주입",
+   "parent": "gx-ci-run",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "암호화된 CI 변수로 접속 문자열 전달.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "validation-artifacts-in-ci",
+   "label": "CI 검증 아티팩트",
+   "parent": "gx-ci-run",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Data Docs·결과 JSON을 산출물로 보관.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ci-vs-scheduler-validation",
+   "label": "CI 검증 vs 스케줄러 검증",
+   "parent": "gx-ci-run",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드 변경 검사와 운영 데이터 주기 검사의 구분.",
    "related": [],
    "added": "2026-12-03"
   }
