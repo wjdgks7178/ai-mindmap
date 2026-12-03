@@ -63613,11 +63613,14 @@
    "label": "named vectors 마이그레이션",
    "parent": "blue-green-reindex",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 컬렉션에 새 벡터 이름을 추가해 점진 전환.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "blue-green-reindex"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "golden-query-regression",
@@ -130750,6 +130753,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "DB 트랜잭션 안에 이벤트를 같이 저장해 유실을 막는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "vector-name-add-remove",
+   "label": "벡터 이름 추가·제거",
+   "parent": "named-vectors-migration",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기존 컬렉션에 이름 있는 벡터를 더하고 빼는 API.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "dual-vector-storage-cost",
+   "label": "벡터 두 벌 저장 비용",
+   "parent": "named-vectors-migration",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전환 기간 동안 늘어나는 저장·메모리 비용.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "immutable-vector-index-config",
+   "label": "변경 불가 벡터 인덱스 설정",
+   "parent": "named-vectors-migration",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벡터라이저·인덱스 유형은 바꾸려면 새 컬렉션이 필요.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "staged-team-rollout",
+   "label": "팀별 순차 전환",
+   "parent": "named-vectors-migration",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 바꾸지 않고 사용 그룹별로 검색 벡터를 전환.",
    "related": [],
    "added": "2026-12-03"
   }
