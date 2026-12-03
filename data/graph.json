@@ -64153,11 +64153,15 @@
    "label": "force_update 재색인",
    "parent": "record-manager",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미 있는 문서도 임베딩 재생성을 위해 다시 색인.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "record-manager",
+    "embedding-model-churn"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "validation-metrics-store",
@@ -132401,6 +132405,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "외부 입력을 해시로 dedup할 때의 위험.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "record-manager-cleanup-modes",
+   "label": "레코드 관리자 정리 모드",
+   "parent": "force-update-reindex",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "incremental·full·scoped_full·None의 차이.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "reembed-same-content",
+   "label": "내용이 같아도 재임베딩",
+   "parent": "force-update-reindex",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 바뀌면 해시가 같아도 다시 임베딩.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "reindex-failure-mixing",
+   "label": "재색인 실패 시 벡터 섞임",
+   "parent": "force-update-reindex",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중간 실패하면 옛·새 벡터가 섞일 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "batch-size-redundant-work",
+   "label": "배치 크기와 중복 작업",
+   "parent": "force-update-reindex",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 배치로 중복 작업을 줄인다.",
    "related": [],
    "added": "2026-12-03"
   }
