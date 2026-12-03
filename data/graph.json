@@ -63539,11 +63539,15 @@
    "label": "HTTP Message Signatures",
    "parent": "usage-based-ai-licensing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청에 서명해 크롤러 신원을 검증하는 RFC 9421.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "web-bot-auth",
+    "http-402-payment-required"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "merchant-of-record-crawl",
@@ -130500,6 +130504,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "정의 없이 예약된 코드가 나중에 쓰이는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "signature-base",
+   "label": "서명 베이스",
+   "parent": "http-message-signatures",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서명자·검증자가 각자 만드는 정형 문자열.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "covered-components",
+   "label": "덮는 구성요소",
+   "parent": "http-message-signatures",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서명이 보호할 헤더와 @ 파생 요소 선택.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "jwk-thumbprint-keyid",
+   "label": "JWK 지문 keyid",
+   "parent": "http-message-signatures",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RFC 7638 지문을 키 식별자로 쓰는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "bot-key-directory",
+   "label": "봇 공개 키 디렉터리",
+   "parent": "http-message-signatures",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서명자가 호스팅하는 공개 키 목록.",
    "related": [],
    "added": "2026-12-03"
   }
