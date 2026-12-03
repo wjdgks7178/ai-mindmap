@@ -63569,11 +63569,15 @@
    "label": "요청당 단일 가격",
    "parent": "usage-based-ai-licensing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서별 가치 차이를 못 담는 가격 정책의 한계.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "usage-based-ai-licensing",
+    "cloudflare-pay-per-crawl"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "index-alias-swap",
@@ -130596,6 +130600,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "WAF·봇 관리 규칙이 pay per crawl 규칙을 덮는 순서.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "path-based-crawl-pricing",
+   "label": "경로·콘텐츠 유형별 크롤 가격",
+   "parent": "flat-per-request-pricing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기사·아카이브·공지에 서로 다른 가격을 매기는 방식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "purpose-based-pricing",
+   "label": "용도별 가격",
+   "parent": "flat-per-request-pricing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습·검색·에이전트 용도마다 가격을 다르게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "crawler-fee-waiver",
+   "label": "크롤러별 과금 면제",
+   "parent": "flat-per-request-pricing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "협상 파트너를 과금에서 우회시키는 설정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "crawl-price-elasticity",
+   "label": "크롤 가격 탄력성",
+   "parent": "flat-per-request-pricing",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가격을 올리면 크롤 수요가 얼마나 줄어드나.",
    "related": [],
    "added": "2026-12-03"
   }
