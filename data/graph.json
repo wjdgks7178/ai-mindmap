@@ -64258,11 +64258,15 @@
    "label": "GX config_variables",
    "parent": "gx-file-data-context",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비밀값을 설정 파일 밖으로 빼서 치환하는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "gx-file-data-context",
+    "secrets-out-of-version-control"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "gx-ci-run",
@@ -132774,6 +132778,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "저장소에는 틀만 두고 값은 비운다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "gx-secret-manager-prefix",
+   "label": "비밀 서비스 접두어(secret|)",
+   "parent": "gx-config-variables",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "접두어가 맞지 않으면 치환하지 않는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "gx-substitution-escape",
+   "label": "$ 이스케이프",
+   "parent": "gx-config-variables",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "\\$로 문자 그대로의 $를 쓴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "gx-substitution-order",
+   "label": "치환 순서",
+   "parent": "gx-config-variables",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "환경 변수·설정 파일·비밀 서비스의 적용 순서.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "gx-missing-variable-error",
+   "label": "치환 실패 오류",
+   "parent": "gx-config-variables",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수를 못 찾으면 MissingConfigVariableError.",
    "related": [],
    "added": "2026-12-03"
   }
