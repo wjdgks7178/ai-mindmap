@@ -63761,11 +63761,15 @@
    "label": "벡터 메타 저장소",
    "parent": "chunk-content-hash",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "point ID·해시·모델을 외부 DB에 기록.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "chunk-content-hash",
+    "sidecar-chunk-mapping"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "vec2text-inversion",
@@ -132065,6 +132069,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "슬라이스가 많을수록 우연한 하락도 늘어난다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "pgvector-filtering-after-index",
+   "label": "pgvector 필터는 인덱스 뒤에 적용",
+   "parent": "external-metadata-store-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선택적 WHERE가 요청 개수보다 적게 반환할 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "iterative-index-scan",
+   "label": "반복 인덱스 스캔",
+   "parent": "external-metadata-store-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요한 개수가 찰 때까지 인덱스를 더 훑는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "payload-update-without-vectors",
+   "label": "벡터 재업로드 없는 페이로드 갱신",
+   "parent": "external-metadata-store-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "set payload로 메타데이터만 바꾼다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "ledger-reconciliation",
+   "label": "대장·벡터 DB 대조",
+   "parent": "external-metadata-store-vectors",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 저장소 불일치를 정기적으로 점검.",
    "related": [],
    "added": "2026-12-03"
   }
