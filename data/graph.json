@@ -63951,11 +63951,15 @@
    "label": "캐시·키워드 색인 삭제",
    "parent": "sidecar-chunk-mapping",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "벡터 ID만 지우면 다른 검색 경로에 남는 문제.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "sidecar-chunk-mapping",
+    "tombstone-deletion"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "revalidate-before-cite",
@@ -131803,6 +131807,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "자주 검색되는 청크를 먼저 다시 확인.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "chunk-to-cache-reverse-index",
+   "label": "청크→캐시 역 색인",
+   "parent": "cache-and-keyword-index-deletion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제된 청크를 인용한 캐시 항목을 찾는 보조 색인.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cache-ttl-backstop",
+   "label": "캐시 TTL 안전망",
+   "parent": "cache-and-keyword-index-deletion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무효화 이벤트가 유실돼도 24~72시간 안에 만료.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "semantic-cache-paraphrase-match",
+   "label": "의미 캐시의 바꿔 말한 질의 일치",
+   "parent": "cache-and-keyword-index-deletion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "바꿔 말한 질의도 옛 답을 맞추어 무효화가 어렵다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "search-refresh-visibility",
+   "label": "검색 새로 고침 가시성",
+   "parent": "cache-and-keyword-index-deletion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 요청 후에도 refresh 전에는 결과에 보일 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "multi-process-cache-invalidation",
+   "label": "다중 프로세스 캐시 무효화",
+   "parent": "cache-and-keyword-index-deletion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 작업자의 무효화가 다른 작업자에 닿지 않는 문제.",
    "related": [],
    "added": "2026-12-03"
   }
