@@ -63524,11 +63524,15 @@
    "label": "HTTP 402 Payment Required",
    "parent": "usage-based-ai-licensing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오래 방치된 상태 코드를 크롤 과금에 쓰는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "usage-based-ai-licensing",
+    "rsl-enforcement-gap"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "http-message-signatures",
@@ -130452,6 +130456,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "문서와 구현체 사이의 차이와 호환성 점검.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cloudflare-pay-per-crawl",
+   "label": "Cloudflare pay per crawl",
+   "parent": "http-402-payment-required",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크롤링마다 가격을 협의·과금하는 402 기반 서비스.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "crawler-price-headers",
+   "label": "crawler-price 헤더들",
+   "parent": "http-402-payment-required",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "price·exact-price·max-price·charged의 의미와 흐름.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "x402-protocol",
+   "label": "x402 결제 프로토콜",
+   "parent": "http-402-payment-required",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "402를 기계 간 결제에 쓰는 개방 규약.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "status-code-reservation",
+   "label": "예약된 HTTP 상태 코드",
+   "parent": "http-402-payment-required",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정의 없이 예약된 코드가 나중에 쓰이는 방식.",
    "related": [],
    "added": "2026-12-03"
   }
