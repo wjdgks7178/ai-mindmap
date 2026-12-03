@@ -63642,11 +63642,15 @@
    "label": "벡터에 모델 버전 기록",
    "parent": "embedding-model-churn",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "model_id를 함께 저장해 혼합 색인을 식별.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "embedding-model-churn",
+    "named-vectors-migration"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "drift-adapter",
@@ -130940,6 +130944,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습되지 않은 모델을 자르면 품질이 급락할 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "candidate-production-index-separation",
+   "label": "후보·운영 인덱스 분리",
+   "parent": "embedding-vector-model-tagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 모델 후보를 별도 인덱스에 두고 병렬 검증.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mixed-model-index-detection",
+   "label": "혼합 모델 인덱스 점검",
+   "parent": "embedding-vector-model-tagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "model_id별 개수로 섞임을 찾는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "keep-source-text-for-reembedding",
+   "label": "원문 보관 원칙",
+   "parent": "embedding-vector-model-tagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "나중에 다시 임베딩할 수 있도록 원문을 저장.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "embedding-metadata-schema",
+   "label": "임베딩 메타데이터 스키마",
+   "parent": "embedding-vector-model-tagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "model_id·dim·정규화·날짜·스냅샷 등 저장 항목.",
    "related": [],
    "added": "2026-12-03"
   }
