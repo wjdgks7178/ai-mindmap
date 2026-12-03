@@ -7364,11 +7364,12 @@
    "label": "쿠키 속성(HttpOnly·SameSite)",
    "parent": "jwt-session",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Secure·HttpOnly·SameSite가 막는 공격.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "csrf-xss",
@@ -7581,11 +7582,12 @@
    "label": "CSP(콘텐츠 보안 정책)",
    "parent": "xss",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "스크립트 출처를 제한하는 응답 헤더.",
    "added": "2026-11-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-03"
   },
   {
    "id": "dompurify",
@@ -136255,6 +136257,90 @@
    "status": "planned",
    "priority": 3,
    "summary": "사용자 식별은 바뀌지 않는 sub로 해야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "csp-nonce",
+   "label": "CSP nonce",
+   "parent": "csp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답마다 난수를 만들어 허용 스크립트에만 붙이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "strict-dynamic",
+   "label": "strict-dynamic",
+   "parent": "csp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "nonce 스크립트가 불러온 스크립트를 허용하는 키워드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "frame-ancestors",
+   "label": "frame-ancestors",
+   "parent": "csp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누가 내 페이지를 임베드할 수 있는지 제한(클릭재킹 방어).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unsafe-inline-eval",
+   "label": "unsafe-inline·unsafe-eval",
+   "parent": "csp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "피해야 할 CSP 키워드와 리팩터링 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "samesite-cookie",
+   "label": "SameSite 쿠키",
+   "parent": "cookie-attributes",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교차 사이트 요청에 쿠키를 붙일지 정하는 속성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "host-cookie-prefix",
+   "label": "__Host- 접두사",
+   "parent": "cookie-attributes",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Secure·Path=/·Domain 없음을 브라우저가 강제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "localstorage-token-risk",
+   "label": "localStorage 토큰 위험",
+   "parent": "cookie-attributes",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "XSS로 JWT를 훔칠 수 있어 HttpOnly 쿠키가 대안.",
    "aka": [],
    "related": [],
    "added": "2026-12-03"
