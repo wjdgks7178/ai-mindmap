@@ -55,7 +55,7 @@ flowchart LR
 |---|---|
 | RSL XML | 조건을 적는 문서 형식 |
 | [RSL 발견 방법](#rsl-discovery-methods) | 이 문서를 크롤러가 찾는 경로 |
-| [robots.txt](#robots-txt) | 접근 허용/차단만 말함. RSL은 가격·용도까지 |
+| [robots.txt](#robots-txt-basics) | 접근 허용/차단만 말함. RSL은 가격·용도까지 |
 | [집단 라이선스 RSL](#collective-licensing-rsl) | 표준과 집단 협상 구조 전체 |
 
 ## 더 읽을거리
