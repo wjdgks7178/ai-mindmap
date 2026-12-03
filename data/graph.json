@@ -64063,11 +64063,15 @@
    "label": "시간 감쇠 점수 공식",
    "parent": "freshness-metadata",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "유사도와 반감기 가중 최신성을 섞는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "freshness-metadata",
+    "ttl-by-content-type"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "bounded-staleness",
@@ -132305,6 +132309,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "올린 문서를 올린 사용자가 바로 검색할 수 있게.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "exponential-half-life-decay",
+   "label": "반감기 지수 감쇠",
+   "parent": "time-decay-scoring-formula",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "나이가 반감기만큼 늘 때마다 점수가 절반.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "multiplicative-vs-additive-decay",
+   "label": "곱셈 vs 가중 합 감쇠",
+   "parent": "time-decay-scoring-formula",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "곱셈은 급락, 가중 합은 완만.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "decay-offset-evergreen",
+   "label": "감쇠 offset와 장수 콘텐츠",
+   "parent": "time-decay-scoring-formula",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변하지 않는 문서는 감쇠 제외.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "es-function-score-decay",
+   "label": "Elasticsearch 감쇠 함수",
+   "parent": "time-decay-scoring-formula",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "origin·scale·offset·decay와 gauss·exp·linear.",
    "related": [],
    "added": "2026-12-03"
   }
