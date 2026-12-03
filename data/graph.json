@@ -63838,11 +63838,15 @@
    "label": "REPLICA IDENTITY FULL",
    "parent": "change-data-capture-sync",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "삭제 이벤트에 이전 행 전체를 담게 하는 설정.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "change-data-capture-sync",
+    "wal-logical-decoding"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "kafka-log-compaction-tombstone",
@@ -131393,6 +131397,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "충돌 후 중복 이벤트를 LSN으로 걸러낸다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "replica-identity-default-primary-key",
+   "label": "REPLICA IDENTITY DEFAULT",
+   "parent": "replica-identity-full",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본키 열만 이전 값으로 담는 기본 설정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "publish-update-delete-requirement",
+   "label": "수정·삭제 게시 조건",
+   "parent": "replica-identity-full",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "replica identity가 없으면 UPDATE·DELETE가 오류.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "subscriber-index-for-full",
+   "label": "FULL의 구독자 인덱스 요건",
+   "parent": "replica-identity-full",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "btree·hash 비부분 인덱스가 없으면 비효율.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cdc-delete-by-id-design",
+   "label": "기본키만으로 삭제하는 설계",
+   "parent": "replica-identity-full",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 이벤트에 행 전체 없이도 벡터를 지우는 ID 설계.",
    "related": [],
    "added": "2026-12-03"
   }
