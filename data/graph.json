@@ -63679,11 +63679,14 @@
    "label": "Matryoshka 절단",
    "parent": "embedding-model-churn",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "임베딩 차원을 줄여 저장을 절감하는 방법.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "embedding-model-churn"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "embedding-corpus-drift",
@@ -130904,6 +130907,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "옛 인덱스로 후보를 뽑아 새 모델로 다시 순위를 매긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "embedding-renormalization",
+   "label": "절단 후 재정규화",
+   "parent": "matryoshka-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자른 벡터는 길이가 바뀌므로 다시 정규화한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "dimension-recall-tradeoff",
+   "label": "차원 대 recall 절충",
+   "parent": "matryoshka-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 차원까지 줄여도 품질이 유지되는지 측정.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "non-matryoshka-truncation-risk",
+   "label": "비-Matryoshka 모델 절단 위험",
+   "parent": "matryoshka-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습되지 않은 모델을 자르면 품질이 급락할 수 있다.",
    "related": [],
    "added": "2026-12-03"
   }
