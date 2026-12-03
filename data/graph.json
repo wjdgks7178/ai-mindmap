@@ -63853,11 +63853,15 @@
    "label": "Kafka 로그 컴팩션과 tombstone",
    "parent": "change-data-capture-sync",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "null 값 메시지로 키의 이전 기록을 지우는 방식.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "change-data-capture-sync",
+    "tombstone-deletion"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "cdc-at-least-once-idempotency",
@@ -131441,6 +131445,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "삭제 이벤트에 행 전체 없이도 벡터를 지우는 ID 설계.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "delete-retention-ms",
+   "label": "delete.retention.ms 설정",
+   "parent": "kafka-log-compaction-tombstone",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "묘비를 컴팩션 후 얼마나 남길지 정한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "lagging-consumer-missed-tombstone",
+   "label": "뒤처진 소비자의 묘비 누락",
+   "parent": "kafka-log-compaction-tombstone",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래 멈춘 소비자가 삭제를 놓쳐 남은 키.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "compaction-dirty-ratio",
+   "label": "컴팩션 더러운 비율",
+   "parent": "kafka-log-compaction-tombstone",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 50% 임계로 정리 시점을 정한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "periodic-reconciliation",
+   "label": "주기적 전체 대조",
+   "parent": "kafka-log-compaction-tombstone",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 누락을 잡는 안전장치.",
    "related": [],
    "added": "2026-12-03"
   }
