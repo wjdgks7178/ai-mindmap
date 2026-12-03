@@ -63823,11 +63823,15 @@
    "label": "WAL 논리 디코딩",
    "parent": "change-data-capture-sync",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "DB 로그를 행 단위 변경 이벤트로 읽는 PostgreSQL 기능.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "change-data-capture-sync",
+    "dual-write-pattern"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "replica-identity-full",
@@ -131345,6 +131349,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표시된 벡터를 정해진 기간 안에 물리 제거.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "replication-slot-wal-retention",
+   "label": "복제 슬롯의 WAL 보존",
+   "parent": "wal-logical-decoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소비자가 멈추면 슬롯이 WAL을 붙잡아 디스크가 찬다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "output-plugin-pgoutput",
+   "label": "출력 플러그인 pgoutput",
+   "parent": "wal-logical-decoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "논리 복제가 쓰는 표준 출력 형식.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "exported-snapshot-initial-load",
+   "label": "내보낸 스냅샷 초기 적재",
+   "parent": "wal-logical-decoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬롯 생성 시점 상태를 복사한 뒤 변경을 이어 받는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "cdc-at-least-once-delivery",
+   "label": "CDC 최소 한 번 전달",
+   "parent": "wal-logical-decoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌 후 중복 이벤트를 LSN으로 걸러낸다.",
    "related": [],
    "added": "2026-12-03"
   }
