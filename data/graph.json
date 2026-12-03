@@ -64209,11 +64209,15 @@
    "label": "mostly 파라미터",
    "parent": "required-column-rules",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "통과 비율 허용치. 느슨하면 위반도 성공이 된다.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "required-column-rules",
+    "missing-percent-monitoring"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-03"
   },
   {
    "id": "sql-null-handling-validation",
@@ -132556,6 +132560,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증 후 열람까지 다시 바뀔 수 있다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mostly-too-loose-risk",
+   "label": "느슨한 mostly 위험",
+   "parent": "mostly-parameter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용치가 위반을 성공으로 바꿔 놓는다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "unexpected-percent-despite-success",
+   "label": "성공해도 남는 unexpected_percent",
+   "parent": "mostly-parameter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "통과해도 위반 비율을 감시한다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "mostly-threshold-rationale",
+   "label": "허용치 근거 문서화",
+   "parent": "mostly-parameter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "왜 0.95인지 이유를 남긴다.",
+   "related": [],
+   "added": "2026-12-03"
+  },
+  {
+   "id": "strict-mostly-for-required",
+   "label": "필수 규칙은 1.0",
+   "parent": "mostly-parameter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "not null 같은 필수 규칙에는 허용치를 두지 않는다.",
    "related": [],
    "added": "2026-12-03"
   }
