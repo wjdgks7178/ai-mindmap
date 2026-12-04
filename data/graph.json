@@ -134655,12 +134655,15 @@
    "label": "마무리 모드",
    "parent": "budget-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한도 근처에서 진행 상황을 정리·저장하고 멈추는 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "persist-before-teardown"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "model-usage-accounting",
@@ -139854,6 +139857,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "열린 요청에서 한도를 기본값으로 두는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "task-budgets-api",
+   "label": "Task budgets API",
+   "parent": "graceful-wrap-up",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델에게 토큰 카운트다운을 주는 베타 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "advisory-vs-hard-cap",
+   "label": "권고 예산과 강제 상한",
+   "parent": "graceful-wrap-up",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "soft hint와 max_tokens의 역할 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "wrap-up-threshold",
+   "label": "마무리 전환 기준",
+   "parent": "graceful-wrap-up",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "남은 한도 몇 %에서 새 작업을 멈출지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "budget-too-small-refusal",
+   "label": "너무 작은 예산의 부작용",
+   "parent": "graceful-wrap-up",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "불충분한 예산이 거절·축소를 부르는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "unfinished-task-report",
+   "label": "미완료 목록 보고",
+   "parent": "graceful-wrap-up",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "끊기기 전 남은 일을 정리해 넘기기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
