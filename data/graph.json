@@ -134640,12 +134640,15 @@
    "label": "max_turns 한도",
    "parent": "budget-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "에이전트 턴 수로 루프를 끊는 옵션.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "agent-loop"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "graceful-wrap-up",
@@ -139791,6 +139794,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "설명적인 커밋으로 되돌릴 수 있는 지점 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "error-max-turns-result",
+   "label": "error_max_turns 결과",
+   "parent": "max-turns-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한도 초과 시 ResultMessage 서브타입과 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "turn-counting-rule",
+   "label": "턴 세는 규칙",
+   "parent": "max-turns-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 턴과 최종 텍스트 턴을 더하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "session-resume-after-limit",
+   "label": "한도 후 세션 재개",
+   "parent": "max-turns-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "session_id로 더 큰 한도에서 이어 하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "max-budget-usd-headroom",
+   "label": "max_budget_usd와 여유",
+   "parent": "max-turns-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비용 추정이 한도를 넘을 수 있는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "runaway-loop-prevention",
+   "label": "루프 폭주 방지",
+   "parent": "max-turns-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "열린 요청에서 한도를 기본값으로 두는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
