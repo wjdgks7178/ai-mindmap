@@ -137491,12 +137491,13 @@
    "label": "도구 출력 선별",
    "parent": "input-output-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "도구가 돌려준 내용을 분류기로 검사한 뒤 전달.",
+   "summary": "도구가 돌려준 내용을 경량 분류기로 주입 시도 검사 후 안전할 때만 tool_result로 전달하는 방어.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "agent-red-teaming",
@@ -147730,6 +147731,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "주입이 성공해도 피해가 작도록 권한 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "injection-suspected-flag",
+   "label": "injection_suspected 판정",
+   "parent": "tool-output-screening",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "주입 시도 존재 여부를 boolean으로 받기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stripped-summary-fallback",
+   "label": "지시 제거 요약 대체",
+   "parent": "tool-output-screening",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "의심되면 원본 대신 요약·오류를 반환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "existence-not-success",
+   "label": "성공 여부가 아닌 존재 여부",
+   "parent": "tool-output-screening",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "주입 문장이 있는지만 판정하게 하는 프롬프트 요령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "screen-high-risk-tools-first",
+   "label": "위험 도구부터 선별",
+   "parent": "tool-output-screening",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "웹·이메일·파일 도구에 우선 적용.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
