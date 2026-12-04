@@ -135472,12 +135472,16 @@
    "label": "포크 PR과 시크릿",
    "parent": "secrets-in-ci",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "외부 기여자 코드에 시크릿이 전달되지 않는 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "environment-secrets",
+    "prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "log-redaction-add-mask",
@@ -142963,6 +142967,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "gpg 암호화 파일과 암호 시크릿.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pwn-request",
+   "label": "pwn request 취약점",
+   "parent": "fork-pr-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "pull_request_target에서 외부 코드를 실행하는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "two-workflow-pattern",
+   "label": "두 워크플로 분리 패턴",
+   "parent": "fork-pr-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "pull_request로 빌드하고 workflow_run으로 결과만 사용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "label-gating-limits",
+   "label": "라벨 승인의 한계",
+   "parent": "fork-pr-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승인 후 새 커밋 푸시로 우회되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "checkout-persist-credentials",
+   "label": "checkout의 자격 증명 유지",
+   "parent": "fork-pr-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본 설정이 토큰을 남기는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "untrusted-pr-as-data",
+   "label": "PR 내용은 데이터로만",
+   "parent": "fork-pr-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "diff·grep처럼 실행하지 않고 읽기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
