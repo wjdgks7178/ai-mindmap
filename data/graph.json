@@ -135396,12 +135396,16 @@
    "label": "필수 상태 검사",
    "parent": "branch-protection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "CI가 통과해야만 머지를 허용하는 조건.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "merge-queue",
+    "github-rulesets"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "merge-queue",
@@ -142707,6 +142711,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "AI 토큰이 보호를 우회하지 못하게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "strict-vs-loose-status-checks",
+   "label": "엄격·느슨 상태 검사",
+   "parent": "required-status-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "브랜치 최신 여부 요구에 따른 트레이드오프.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "check-source-pinning",
+   "label": "검사 출처 고정",
+   "parent": "required-status-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "특정 GitHub 앱만 상태를 보고하게 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "unique-job-names",
+   "label": "잡 이름 유일성",
+   "parent": "required-status-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중복 이름이 만드는 병합 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "required-checks-for-agents",
+   "label": "에이전트 PR의 필수 검사 구성",
+   "parent": "required-status-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트·린트·테스트 변경 검사 조합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "check-quality-floor",
+   "label": "검사는 품질의 하한선",
+   "parent": "required-status-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "약한 테스트는 필수여도 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
