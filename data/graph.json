@@ -137465,12 +137465,13 @@
    "label": "무해성 선별",
    "parent": "input-output-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가벼운 모델로 입력을 미리 분류하는 관문.",
+   "summary": "경량 모델로 사용자 입력이 해로운지 주 대화 전에 먼저 분류하는 관문. refusal 응답은 해로움으로 취급.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "json-encode-untrusted",
@@ -147632,6 +147633,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "소규모 정답 집합으로 k별 성능 측정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "structured-output-classifier",
+   "label": "구조화 출력 분류기",
+   "parent": "harmlessness-screen",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON 스키마로 판정을 boolean 한 칸에 묶기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "refusal-as-harmful",
+   "label": "refusal은 해로움 판정",
+   "parent": "harmlessness-screen",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "선별 요청이 거절되면 유해로 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "repeat-offender-throttling",
+   "label": "반복 위반 사용자 대응",
+   "parent": "harmlessness-screen",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 우회를 반복하면 제한·차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "screen-latency-cost",
+   "label": "선별의 지연·비용",
+   "parent": "harmlessness-screen",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관문 하나가 호출·시간을 추가.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
