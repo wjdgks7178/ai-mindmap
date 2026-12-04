@@ -134521,12 +134521,15 @@
    "label": "seccomp 시스템 호출 필터",
    "parent": "gvisor-firecracker",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "허용할 시스템 호출만 남기는 리눅스 기능.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "container-escape"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "domain-allowlist-proxy",
@@ -139312,6 +139315,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "격리만으로 안전하다고 보지 않는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bpf-basics",
+   "label": "BPF 기초",
+   "parent": "syscall-filtering-seccomp",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "seccomp 필터가 쓰는 Berkeley Packet Filter 프로그램.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-new-privs",
+   "label": "NO_NEW_PRIVS",
+   "parent": "syscall-filtering-seccomp",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "권한 상승을 막는 프로세스 플래그.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "seccomp-user-notif",
+   "label": "seccomp USER_NOTIF",
+   "parent": "syscall-filtering-seccomp",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필터가 감독 프로세스에 판단을 위임하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "docker-default-seccomp",
+   "label": "Docker 기본 seccomp 프로필",
+   "parent": "syscall-filtering-seccomp",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Docker가 기본으로 차단하는 호출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "linux-namespaces-cgroups",
+   "label": "네임스페이스와 cgroup",
+   "parent": "syscall-filtering-seccomp",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컨테이너 격리의 다른 두 축.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
