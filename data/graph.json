@@ -136165,12 +136165,16 @@
    "label": "스키마 미지원 제약",
    "parent": "structured-output-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "minimum·maxLength 등 API가 강제하지 않는 제약과 로컬 검증.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "strict-tool-use-flag",
+    "pydantic-zod-validation"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "stop-reason-before-parse",
@@ -145808,6 +145812,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "외부에서 온 텍스트를 지시로 따르지 않기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "supported-schema-subset",
+   "label": "지원되는 스키마 부분집합",
+   "parent": "schema-unsupported-constraints",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "타입·enum·required·날짜 형식 등.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "numeric-string-constraints-unsupported",
+   "label": "숫자·문자열 제약 미지원",
+   "parent": "schema-unsupported-constraints",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "minimum·maxLength는 생성 단계에서 강제되지 않음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sdk-schema-transform",
+   "label": "SDK의 스키마 변환",
+   "parent": "schema-unsupported-constraints",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제약을 설명문으로 옮기고 사후 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "range-via-enum",
+   "label": "범위를 enum으로 표현",
+   "parent": "schema-unsupported-constraints",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 정수 범위를 enum으로 강제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "unsupported-feature-400",
+   "label": "미지원 기능은 400 오류",
+   "parent": "schema-unsupported-constraints",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지원 밖 스키마 기능의 오류 처리.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
