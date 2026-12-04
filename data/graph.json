@@ -134807,12 +134807,16 @@
    "label": "훅 차단 메시지 설계",
    "parent": "hook-exit-codes",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델이 대안을 찾게 이유와 대체 방법을 적기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "tool-error-messages",
+    "exit-code-2-block"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "special-casing",
@@ -140450,6 +140454,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 방어층을 겹쳐 쓰는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "message-with-alternative",
+   "label": "대안을 담은 차단 메시지",
+   "parent": "hook-error-message-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "막힌 이유와 안전한 대체 방법을 함께 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-retry-instruction",
+   "label": "재시도 금지 문구",
+   "parent": "hook-error-message-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 호출 반복을 막는 문장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "message-no-secrets",
+   "label": "차단 메시지에 비밀 넣지 않기",
+   "parent": "hook-error-message-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내부 경로·토큰·트레이스 노출 금지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-bypass-hints",
+   "label": "우회 힌트 금지",
+   "parent": "hook-error-message-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정책을 회피하는 방법을 알려 주지 않는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "test-block-message-behavior",
+   "label": "차단 문구의 행동 시험",
+   "parent": "hook-error-message-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문구를 받은 에이전트가 올바르게 바꾸는지 평가.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
