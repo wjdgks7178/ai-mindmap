@@ -135556,12 +135556,16 @@
    "label": "락파일 diff 리뷰",
    "parent": "lockfile",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "AI가 추가한 의존성 변경을 코드 리뷰에서 확인.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "npm-ci",
+    "required-status-checks"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "python-lock-uv",
@@ -143347,6 +143351,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "에이전트가 락파일을 통째로 재작성하지 않게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lockfile-injection",
+   "label": "lockfile injection",
+   "parent": "lockfile-diff-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "resolved URL만 바꿔 같은 이름의 다른 내용을 받게 하는 공격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lockfile-lint-cli",
+   "label": "lockfile-lint CLI",
+   "parent": "lockfile-diff-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 호스트·HTTPS 정책으로 락파일 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "codeowners-lockfile",
+   "label": "락파일 CODEOWNERS 지정",
+   "parent": "lockfile-diff-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "락파일 변경에 관리자 승인을 요구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "large-lockfile-diff-policy",
+   "label": "큰 락파일 diff 정책",
+   "parent": "lockfile-diff-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "수동 검토 대신 도구로 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-dependency-pr-summary",
+   "label": "에이전트 의존성 PR 요약",
+   "parent": "lockfile-diff-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 패키지·호스트·버전 점프를 요약해 제시.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
