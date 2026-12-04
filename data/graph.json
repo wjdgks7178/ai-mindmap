@@ -134491,12 +134491,15 @@
    "label": "KVM",
    "parent": "gvisor-firecracker",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "리눅스 커널 기반 하드웨어 가상화 기능.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "runsc-runtime"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "container-escape",
@@ -139186,6 +139189,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "격리 강도와 시작 속도의 트레이드오프.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hardware-virtualization-vtx",
+   "label": "하드웨어 가상화(VT-x·AMD-V)",
+   "parent": "kvm",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CPU가 제공하는 가상화 지원 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "qemu-vmm",
+   "label": "QEMU",
+   "parent": "kvm",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "KVM과 함께 쓰는 범용 VMM.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "nested-virtualization",
+   "label": "중첩 가상화",
+   "parent": "kvm",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "클라우드 VM 안에서 KVM을 쓰는 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "vmm-vs-hypervisor",
+   "label": "VMM과 하이퍼바이저",
+   "parent": "kvm",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용자 공간 VMM과 커널 하이퍼바이저의 역할 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "kvm-ioctl-api",
+   "label": "KVM ioctl API",
+   "parent": "kvm",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시스템·VM·vCPU 세 단계 ioctl 구조.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
