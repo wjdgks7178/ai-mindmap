@@ -134670,12 +134670,15 @@
    "label": "모델별 사용량 집계",
    "parent": "budget-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서브에이전트까지 포함한 비용 계산.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "per-user-quota"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "per-user-quota",
@@ -139917,6 +139920,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "끊기기 전 남은 일을 정리해 넘기기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cost-is-estimate",
+   "label": "비용은 추정치",
+   "parent": "model-usage-accounting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "SDK 계산 비용과 실제 청구가 다를 수 있는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "usage-dedupe-by-message-id",
+   "label": "메시지 ID로 중복 제거",
+   "parent": "model-usage-accounting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬 도구 호출의 usage 이중 계산 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cache-token-accounting",
+   "label": "캐시 토큰 집계",
+   "parent": "model-usage-accounting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "캐시 쓰기와 읽기 토큰을 분리해 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "subagent-cost-inclusion",
+   "label": "서브에이전트 비용 포함 여부",
+   "parent": "model-usage-accounting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "usage와 total_cost_usd의 범위 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "crash-total-recovery",
+   "label": "세션 충돌 후 합계 복구",
+   "parent": "model-usage-accounting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "직전 결과와 메시지 usage로 집계 복원.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
