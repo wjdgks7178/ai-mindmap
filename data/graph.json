@@ -135540,12 +135540,16 @@
    "label": "lockfileVersion",
    "parent": "lockfile",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "npm 버전별 락파일 형식 차이.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "lockfile-diff-review",
+    "npm-ci"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "lockfile-diff-review",
@@ -143283,6 +143287,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "약한 해시와 강한 해시의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lockfile-format-churn",
+   "label": "락파일 형식 변경 소음",
+   "parent": "lockfile-version",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "npm 버전 차이로 생기는 불필요한 diff.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pin-node-npm-version",
+   "label": "Node·npm 버전 고정",
+   "parent": "lockfile-version",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": ".nvmrc·engines로 팀 환경 맞추기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lockfile-read-compat",
+   "label": "락파일 읽기 호환",
+   "parent": "lockfile-version",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지원하지 않는 버전도 최대한 읽는 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "npm-version-lockfile-map",
+   "label": "npm 버전별 락파일 형식",
+   "parent": "lockfile-version",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "v5~v9+의 lockfileVersion 대응표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-env-npm-match",
+   "label": "에이전트 환경의 npm 버전 맞추기",
+   "parent": "lockfile-version",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트가 락파일을 통째로 재작성하지 않게.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
