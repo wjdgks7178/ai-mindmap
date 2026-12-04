@@ -134730,12 +134730,15 @@
    "label": "permissionDecision",
    "parent": "pretooluse-hook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "allow·deny·ask로 호출 허용 여부를 훅이 결정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "pretooluse-hook"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hook-onfailure-block",
@@ -140157,6 +140160,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "확정적 허용·거부는 권한 규칙, 보조는 훅.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "decision-values-defer",
+   "label": "defer 판정",
+   "parent": "permission-decision",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "allow·deny·ask 외의 defer 값의 의미 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "decision-reason-feedback",
+   "label": "이유 문구로 Claude 유도",
+   "parent": "permission-decision",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거부 이유가 다음 시도를 바꾸는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-decision-exit-0",
+   "label": "결정 없음 종료 0",
+   "parent": "permission-decision",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON 없이 끝나면 일반 권한 흐름이 적용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "continue-false-misconception",
+   "label": "continue false 오해",
+   "parent": "permission-decision",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PreToolUse에서는 continue false로 막히지 않음.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
