@@ -135708,12 +135708,16 @@
    "label": "신뢰 경계 검증",
    "parent": "allowlist-vs-denylist",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "내부 API·큐·파트너 데이터도 검증하는 원칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "server-side-validation",
+    "prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "explain-query-plan",
@@ -143847,6 +143851,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "화면 검증만 있는 코드를 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "internal-source-not-trusted",
+   "label": "내부 출처도 신뢰하지 않기",
+   "parent": "trust-boundary-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내부 API·큐·저장 레코드를 검증하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "boundary-inventory",
+   "label": "경계 목록 만들기",
+   "parent": "trust-boundary-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무엇을 신뢰하지 않는지 경계마다 적기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "model-output-as-untrusted",
+   "label": "모델 출력도 신뢰 못 할 입력",
+   "parent": "trust-boundary-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델이 만든 인자·텍스트를 검증하는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "validation-plus-encoding",
+   "label": "검증과 출력 인코딩의 짝",
+   "parent": "trust-boundary-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력 검증이 인코딩을 대체하지 못하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stored-data-recheck",
+   "label": "저장된 데이터 재검증",
+   "parent": "trust-boundary-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과거 저장 값이 새 맥락에서 쓰일 때.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
