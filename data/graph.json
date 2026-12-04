@@ -136619,12 +136619,13 @@
    "label": "잘못된 반성의 위험",
    "parent": "reflexion",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "틀린 원인 진단이 오류를 반복 강화하는 문제.",
+   "summary": "평가나 반성이 틀리면 오류가 기억에 남아 고착되는 위험. 거짓 양성·음성과 빈약한 반성 사례.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "compute-optimal-training",
@@ -146834,6 +146835,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "문맥 밖에서도 쓰려면 파일·메모리에 저장해야 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "false-positive-tests",
+   "label": "거짓 양성 테스트",
+   "parent": "reflection-error-reinforcement",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트는 통과했지만 구현이 틀린 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "false-negative-tests",
+   "label": "거짓 음성 테스트",
+   "parent": "reflection-error-reinforcement",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "틀린 테스트 때문에 맞는 코드가 실패하는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "reflection-review-gate",
+   "label": "반성문 점검 단계",
+   "parent": "reflection-error-reinforcement",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기억에 넣기 전 사람·다른 모델이 반성문을 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "repeat-reflection-stop",
+   "label": "같은 반성 반복 시 중단",
+   "parent": "reflection-error-reinforcement",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반성이 되풀이되면 방향을 바꾸는 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
