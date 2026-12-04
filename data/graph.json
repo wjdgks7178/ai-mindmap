@@ -137257,12 +137257,13 @@
    "label": "위험도별 승인 기준",
    "parent": "human-approval-gate",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "어떤 동작에 게이트를 둘지 정하는 기준.",
+   "summary": "도구의 위험도에 따라 승인 수준(자동·승인/거부·승인/수정/거부)을 나누는 기준. 승인 피로도 함께 고려.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "tool-level-interrupt",
@@ -146969,6 +146970,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 호출 중 어느 것에 대한 승인인지 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "allowed-decisions",
+   "label": "허용 결정 조합",
+   "parent": "approval-risk-tiering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "approve·edit·reject·respond 중 무엇을 허용할지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "reversibility-check",
+   "label": "되돌릴 수 있는가",
+   "parent": "approval-risk-tiering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "삭제·결제·외부 발송 같은 되돌리기 어려운 동작 식별.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "subagent-interrupt-override",
+   "label": "서브에이전트별 승인 덮어쓰기",
+   "parent": "approval-risk-tiering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하위 에이전트가 자기 승인 설정을 갖는 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
