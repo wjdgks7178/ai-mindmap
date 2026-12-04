@@ -134560,12 +134560,15 @@
    "label": "bubblewrap·seatbelt",
    "parent": "network-egress-policy",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Linux·macOS의 OS 수준 샌드박스 기능.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "syscall-filtering-seccomp"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "dns-exfiltration",
@@ -139375,6 +139378,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "컨테이너 격리의 다른 두 축.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fs-isolation-allowlist",
+   "label": "파일시스템 허용 디렉터리",
+   "parent": "bubblewrap-seatbelt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트가 쓸 수 있는 폴더만 열기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sandbox-runtime-oss",
+   "label": "샌드박스 런타임 오픈소스",
+   "parent": "bubblewrap-seatbelt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Anthropic이 공개한 sandbox runtime 프리뷰.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "permission-prompt-reduction",
+   "label": "권한 확인 창 줄이기",
+   "parent": "bubblewrap-seatbelt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "샌드박스로 승인 피로를 낮추는 효과.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "git-credential-proxy",
+   "label": "깃 자격 증명 프록시",
+   "parent": "bubblewrap-seatbelt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰을 샌드박스 밖에 두고 프록시가 붙여 주는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sandbox-vs-container-vs-vm",
+   "label": "샌드박스·컨테이너·VM 비교",
+   "parent": "bubblewrap-seatbelt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "격리 수단의 강도·비용 비교.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
