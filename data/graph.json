@@ -136061,12 +136061,16 @@
    "label": "위임 지시의 종료 조건",
    "parent": "task-boundary",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "근거 개수·호출 상한으로 멈추는 기준.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "complexity-triage",
+    "max-turns-limit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "claim-source-date-format",
@@ -145244,6 +145248,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "제외 범위를 표에 옮기는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "evidence-count-stop",
+   "label": "근거 개수로 종료",
+   "parent": "stop-criteria-in-delegation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "독립 출처 N개 확보 시 종료.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "call-cap-stop",
+   "label": "호출 상한으로 종료",
+   "parent": "stop-criteria-in-delegation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색·열람 횟수 상한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-new-info-stop",
+   "label": "새 정보 없음 판정",
+   "parent": "stop-criteria-in-delegation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연속으로 새 정보가 없으면 못 찾음 보고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "quality-vs-count-trap",
+   "label": "개수만 채우는 함정",
+   "parent": "stop-criteria-in-delegation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질 낮은 출처로 종료하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "soft-and-hard-stop-layers",
+   "label": "부드러운 종료와 강제 종료",
+   "parent": "stop-criteria-in-delegation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지시문 조건과 코드 상한의 겹침.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
