@@ -136245,12 +136245,16 @@
    "label": "CLAUDE.md의 검사 명령",
    "parent": "linter-typechecker-signal",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테스트·린트·타입체크 명령을 한 줄로 적어 두기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "linter-typechecker-signal",
+    "required-status-checks"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "check-strictness-ladder",
@@ -145872,6 +145876,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "지원 밖 스키마 기능의 오류 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "check-command-list",
+   "label": "검사 명령 목록 작성",
+   "parent": "claude-md-check-commands",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설치·테스트·린트·타입체크·빌드 한 줄씩.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "when-to-run-annotation",
+   "label": "언제 돌리는지 덧붙이기",
+   "parent": "claude-md-check-commands",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "커밋 전·파일 수정 후 같은 시점 명시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fast-test-subset",
+   "label": "빠른 테스트 부분집합",
+   "parent": "claude-md-check-commands",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "느린 전체 테스트 대신 변경분만 돌리는 명령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stale-command-risk",
+   "label": "낡은 명령의 위험",
+   "parent": "claude-md-check-commands",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "없는 명령 참조가 에이전트를 혼란시키는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ci-enforcement-complement",
+   "label": "CI 강제와 병행",
+   "parent": "claude-md-check-commands",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CLAUDE.md는 맥락, CI는 강제.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
