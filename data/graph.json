@@ -137594,12 +137594,13 @@
    "label": "제한된 셀프 어텐션",
    "parent": "quadratic-attention-cost",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이웃 r개만 보아 비용을 줄이는 변형.",
+   "summary": "각 위치가 이웃 r개만 보아 비용을 O(r·n·d)로 줄이되 경로 길이는 O(n/r)로 늘어나는 어텐션 변형.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "long-context-cost-structure",
@@ -148037,6 +148038,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "시퀀스 길이가 표현 차원보다 작을 때 어텐션이 유리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sliding-window-attention",
+   "label": "슬라이딩 윈도 어텐션",
+   "parent": "restricted-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고정 크기 창 안의 위치만 보는 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "local-global-attention",
+   "label": "지역·전역 혼합 어텐션",
+   "parent": "restricted-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부 토큰만 전체를 보게 하는 구성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "neighborhood-size-r",
+   "label": "이웃 크기 r",
+   "parent": "restricted-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비용과 도달 범위를 정하는 값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stacking-layers-for-reach",
+   "label": "층을 쌓아 도달 범위 넓히기",
+   "parent": "restricted-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이웃 전달을 여러 번 이어 먼 위치와 연결.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
