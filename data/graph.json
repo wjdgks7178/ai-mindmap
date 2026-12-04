@@ -135812,12 +135812,16 @@
    "label": "ACID",
    "parent": "db-transaction",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원자성·일관성·격리·지속성의 약어와 의미.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "isolation-levels",
+    "ai-split-writes-bug"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "savepoint",
@@ -144411,6 +144415,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "정합성과 재시도 비용의 균형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "atomicity",
+   "label": "원자성",
+   "parent": "acid",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트랜잭션이 전부 되거나 전혀 안 되는 성질.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "consistency-constraints",
+   "label": "일관성과 제약",
+   "parent": "acid",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본 키·외래 키·CHECK가 유지되는 성질.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "durability-commit-log",
+   "label": "지속성과 커밋 기록",
+   "parent": "acid",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "커밋 전에 영구 저장소에 기록하는 보장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "acid-vs-distributed",
+   "label": "ACID와 분산 작업",
+   "parent": "acid",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 서비스에 걸친 작업의 한계와 패턴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "acid-demo-rollback",
+   "label": "원자성 재현 실험",
+   "parent": "acid",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CHECK 위반으로 롤백되는 송금 예.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
