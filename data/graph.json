@@ -135748,12 +135748,16 @@
    "label": "B-tree 인덱스",
    "parent": "db-index",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기본 인덱스 구조와 쓰임.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "explain-query-plan",
+    "index-write-overhead"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "index-write-overhead",
@@ -144091,6 +144095,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "ANALYZE로 갱신되는 행 수 추정의 근거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "btree-supported-operators",
+   "label": "B-tree 지원 연산자",
+   "parent": "btree-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같음·범위·BETWEEN·IN·IS NULL.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "prefix-like-index",
+   "label": "접두어 LIKE와 인덱스",
+   "parent": "btree-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞이 고정된 패턴만 B-tree를 쓰는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "btree-sorted-order",
+   "label": "정렬된 순서로 반환",
+   "parent": "btree-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ORDER BY에 인덱스가 도움이 되는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "other-index-types-hash-gin-brin",
+   "label": "다른 인덱스 유형",
+   "parent": "btree-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Hash·GiST·GIN·BRIN의 용도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "index-per-dbms-differences",
+   "label": "DB마다 다른 인덱스 규칙",
+   "parent": "btree-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "EXPLAIN으로 확인해야 하는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
