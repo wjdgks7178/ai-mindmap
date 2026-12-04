@@ -135440,12 +135440,16 @@
    "label": "OIDC 클라우드 인증",
    "parent": "secrets-in-ci",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "장기 키 대신 임시 토큰으로 클라우드에 접근.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "environment-secrets",
+    "scoped-credentials"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "environment-secrets",
@@ -142835,6 +142839,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "앞선 PR 실패가 뒤 PR에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "oidc-token-claims",
+   "label": "OIDC 토큰 클레임",
+   "parent": "oidc-cloud-auth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "sub·repository·environment·ref의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cloud-trust-conditions",
+   "label": "클라우드 신뢰 조건",
+   "parent": "oidc-cloud-auth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "클레임에 조건을 걸어 접근을 좁히기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "oidc-short-lived-token",
+   "label": "OIDC 단기 토큰",
+   "parent": "oidc-cloud-auth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 job 동안만 유효한 접근 토큰.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-stored-cloud-credentials",
+   "label": "클라우드 자격 증명을 저장하지 않기",
+   "parent": "oidc-cloud-auth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시크릿 복제를 없애는 이점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "oidc-id-token-permission",
+   "label": "id-token 권한",
+   "parent": "oidc-cloud-auth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "워크플로가 OIDC 토큰을 요청하는 권한 설정.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
