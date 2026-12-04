@@ -134595,12 +134595,15 @@
    "label": "환경 스냅샷",
    "parent": "ephemeral-environments",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "미리 만든 이미지로 일회용 환경을 빨리 시작.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "microvm-snapshot"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "scoped-credentials",
@@ -139626,6 +139629,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "에이전트 도구마다 외부로 나가는 길을 목록화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "snapshot-clone-uniqueness",
+   "label": "복제 스냅샷의 고유성 문제",
+   "parent": "environment-snapshot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 상태를 여러 번 재개할 때 난수·토큰 중복.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "snapshot-disk-backup",
+   "label": "스냅샷과 디스크 별도 백업",
+   "parent": "environment-snapshot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "메모리 스냅샷에 디스크는 포함되지 않음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "diff-snapshot",
+   "label": "Diff 스냅샷",
+   "parent": "environment-snapshot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변경된 메모리 페이지만 저장하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "snapshot-security-trust",
+   "label": "스냅샷 파일 신뢰와 암호화",
+   "parent": "environment-snapshot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스냅샷을 옮기고 저장할 때의 인증·암호화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "warm-pool",
+   "label": "예열 풀",
+   "parent": "environment-snapshot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "미리 띄운 환경을 대기시켜 시작 지연 줄이기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
