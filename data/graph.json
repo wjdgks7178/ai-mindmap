@@ -135344,12 +135344,16 @@
    "label": "git revert와 롤백 차이",
    "parent": "rollback",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "코드 이력 되돌리기 vs 배포 복원.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "auto-assign-domains-off",
+    "incident-recovery-order"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "incident-recovery-order",
@@ -142451,6 +142455,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "프로덕션에 연결됐던 배포만 대상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "revert-commit-keeps-history",
+   "label": "revert는 이력을 보존",
+   "parent": "git-revert-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "되돌림 커밋을 새로 추가하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-then-fix-forward",
+   "label": "롤백 후 앞으로 고치기",
+   "parent": "git-revert-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복구 뒤 수정 커밋으로 정상화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-without-code-fix-risk",
+   "label": "코드 수정 없는 롤백의 재발 위험",
+   "parent": "git-revert-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다음 배포에서 같은 버그가 다시 나는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "git-reset-shared-branch-danger",
+   "label": "공유 브랜치의 reset 위험",
+   "parent": "git-revert-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이력을 되감는 명령의 협업 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-push-human-rollback-ready",
+   "label": "에이전트 푸시와 사람 롤백 준비",
+   "parent": "git-revert-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자동 푸시가 있을 때 롤백 경로를 열어 두기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
