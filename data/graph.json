@@ -137732,12 +137732,13 @@
    "label": "모멘텀",
    "parent": "optimizer-adam",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이전 방향을 기억해 학습을 가속.",
+   "summary": "이전 이동 방향을 버퍼에 누적해 학습을 가속하는 기법. 일관된 방향엔 속도가 붙고 진동은 줄어들지만 지나치기도 한다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "bias-correction-adam",
@@ -148283,6 +148284,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "기울기에 λθ를 더하는 L2 페널티.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "nesterov-momentum",
+   "label": "Nesterov 모멘텀",
+   "parent": "momentum",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞질러 본 위치의 기울기를 반영하는 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dampening",
+   "label": "dampening",
+   "parent": "momentum",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 기울기 반영 비율을 줄이는 계수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "momentum-overshoot",
+   "label": "모멘텀의 지나침",
+   "parent": "momentum",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관성으로 최솟값을 넘어가는 진동.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pytorch-vs-sutskever-momentum",
+   "label": "PyTorch와 Sutskever 모멘텀 차이",
+   "parent": "momentum",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습률이 속도에 포함되는지의 구현 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
