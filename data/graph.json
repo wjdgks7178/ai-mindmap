@@ -137295,12 +137295,13 @@
    "label": "종료 사유 기록",
    "parent": "loop-termination",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "completed·max_turns 등 종료 원인을 로그로.",
+   "summary": "ResultMessage의 subtype과 stop_reason으로 실행이 왜 끝났는지 구분해 로그에 남기는 습관.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "premature-completion",
@@ -147006,6 +147007,30 @@
    "status": "planned",
    "priority": 4,
    "summary": "하위 에이전트가 자기 승인 설정을 갖는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "result-subtype-check",
+   "label": "result 필드 전 subtype 검사",
+   "parent": "terminal-reason-logging",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "success가 아니면 result가 없다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "resume-after-max-turns",
+   "label": "한도 도달 뒤 세션 재개",
+   "parent": "terminal-reason-logging",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "session_id로 더 큰 한도로 이어 가기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
