@@ -137659,12 +137659,13 @@
    "label": "CFG 과포화",
    "parent": "classifier-free-guidance",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스케일이 클 때 색 과포화·다양성 감소.",
+   "summary": "안내 세기가 클 때 색 과포화·부자연스러움이 생기는 현상. Imagen은 학습-추론 불일치로 진단하고 동적 임계 처리로 완화.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "averaging-micro-macro",
@@ -148528,6 +148529,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "단계 수 × 호출 수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "train-test-mismatch-guidance",
+   "label": "안내 가중치의 학습-추론 불일치",
+   "parent": "cfg-oversaturation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "x-예측이 학습 범위 [-1,1]을 벗어남.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "static-thresholding",
+   "label": "정적 임계 처리",
+   "parent": "cfg-oversaturation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "x-예측을 [-1,1]로 원소별 클리핑.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dynamic-thresholding",
+   "label": "동적 임계 처리",
+   "parent": "cfg-oversaturation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "백분위수 s로 자르고 s로 나눔.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "guidance-divergence",
+   "label": "큰 안내에서의 발산",
+   "parent": "cfg-oversaturation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자기 출력에 반복 적용되며 샘플링이 어긋남.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
