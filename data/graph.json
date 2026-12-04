@@ -137269,12 +137269,13 @@
    "label": "도구 안 interrupt",
    "parent": "human-approval-gate",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "도구 호출 때마다 승인을 요구하는 패턴.",
+   "summary": "승인 로직을 도구 함수 안에 넣어 호출할 때마다 멈추게 하는 LangGraph 패턴. 재개 값으로 입력을 덮어쓸 수 있다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "repeated-action-detection",
@@ -146932,6 +146933,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "함수·객체는 넘길 수 없음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "resume-overrides-tool-input",
+   "label": "재개 값으로 도구 입력 수정",
+   "parent": "tool-level-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승인하면서 제목·금액을 고쳐 돌려주는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "shared-approval-wrapper",
+   "label": "공유 승인 래퍼",
+   "parent": "tool-level-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위험 도구 여러 개에 같은 승인 로직을 씌우기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "interrupt-call-id",
+   "label": "승인 요청 식별자",
+   "parent": "tool-level-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 호출 중 어느 것에 대한 승인인지 구분.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
