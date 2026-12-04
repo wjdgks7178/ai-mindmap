@@ -134792,12 +134792,15 @@
    "label": "침묵은 승인이 아니다",
    "parent": "hook-exit-codes",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "훅이 결정을 안 내리면 평소 권한 흐름이 계속된다.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "exit-code-2-block"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hook-error-message-design",
@@ -140387,6 +140390,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "규칙 복잡도에 따라 exit 2와 JSON을 고르기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-decision-normal-flow",
+   "label": "결정 없음 후 일반 권한 흐름",
+   "parent": "silence-is-not-approval",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "규칙·모드·사용자 확인으로 이어지는 순서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "explicit-deny-over-silence",
+   "label": "침묵 대신 명시적 거부",
+   "parent": "silence-is-not-approval",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "막아야 할 것은 deny나 exit 2로 분명히.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-best-effort",
+   "label": "훅은 best-effort 도구",
+   "parent": "silence-is-not-approval",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확정적 제어는 권한 규칙으로 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fail-open-default-risk",
+   "label": "실패 시 진행되는 기본값의 위험",
+   "parent": "silence-is-not-approval",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검사 훅이 죽어도 통과하는 상황.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-and-permission-layering",
+   "label": "훅과 권한 시스템의 층",
+   "parent": "silence-is-not-approval",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 방어층을 겹쳐 쓰는 구조.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
