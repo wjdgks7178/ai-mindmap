@@ -135732,12 +135732,16 @@
    "label": "EXPLAIN 쿼리 계획",
    "parent": "db-index",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인덱스가 실제로 쓰이는지 확인하는 명령.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "btree-index",
+    "index-write-overhead"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "btree-index",
@@ -144027,6 +144031,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "f-string 연결 쿼리를 찾는 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "seq-scan-vs-index-scan",
+   "label": "Seq Scan과 Index Scan",
+   "parent": "explain-query-plan",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전체 읽기와 인덱스 조회의 선택 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bitmap-heap-scan",
+   "label": "Bitmap Heap Scan",
+   "parent": "explain-query-plan",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중간 선택도에서 쓰이는 스캔 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "explain-cost-reading",
+   "label": "비용 숫자 읽기",
+   "parent": "explain-query-plan",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "cost 시작·총, rows, width의 뜻.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "explain-analyze-side-effects",
+   "label": "EXPLAIN ANALYZE의 부작용",
+   "parent": "explain-query-plan",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쓰기 쿼리는 트랜잭션+롤백으로 감싸기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "planner-statistics",
+   "label": "플래너 통계",
+   "parent": "explain-query-plan",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ANALYZE로 갱신되는 행 수 추정의 근거.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
