@@ -137707,12 +137707,13 @@
    "label": "SGD",
    "parent": "optimizer-adam",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기울기로 미니배치마다 가중치를 고치는 기본 방법.",
+   "summary": "미니배치 기울기의 반대 방향으로 lr만큼 가중치를 고치는 가장 기본적인 옵티마이저. θ ← θ − lr·g.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "adamw",
@@ -148246,6 +148247,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "비교할 때 처리 방식을 통일.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "minibatch-gradient",
+   "label": "미니배치 기울기",
+   "parent": "sgd-optimizer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전체 대신 일부 데이터로 근사한 기울기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lr-too-large-or-small",
+   "label": "학습률이 너무 크거나 작을 때",
+   "parent": "sgd-optimizer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "발산 또는 느린 수렴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sgd-weight-decay-l2",
+   "label": "SGD의 weight_decay(L2)",
+   "parent": "sgd-optimizer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기울기에 λθ를 더하는 L2 페널티.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
