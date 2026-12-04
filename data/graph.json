@@ -137529,12 +137529,13 @@
    "label": "스케일드 닷-프로덕트 어텐션",
    "parent": "multi-head-attention",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "softmax(QKᵀ/√d_k)V 수식과 √d_k로 나누는 이유.",
+   "summary": "softmax(QKᵀ/√d_k)V 어텐션 수식과 √d_k로 나누는 이유(내적 분산이 d_k가 되어 softmax가 포화되는 것을 막음).",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "masked-self-attention",
@@ -147828,6 +147829,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "출력에서 성공한 주입의 징후를 정기 분석.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "softmax-saturation",
+   "label": "softmax 포화",
+   "parent": "scaled-dot-product-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력이 크면 기울기가 거의 0이 되는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "additive-vs-dot-product-attention",
+   "label": "가법 vs 닷-프로덕트 어텐션",
+   "parent": "scaled-dot-product-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수 계산 방식과 속도 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "attention-matrix-form",
+   "label": "행렬로 한 번에 계산",
+   "parent": "scaled-dot-product-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Q,K,V를 행렬로 묶어 병렬 계산.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
