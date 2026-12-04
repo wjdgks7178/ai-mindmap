@@ -137361,12 +137361,13 @@
    "label": "worktree별 앱 부팅",
    "parent": "legibility",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "작업 브랜치마다 앱을 띄워 에이전트가 직접 검증.",
+   "summary": "작업 브랜치(worktree)마다 앱을 따로 띄워 에이전트가 변경별로 버그를 재현하고 검증하게 하는 설정.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "agent-observability-stack",
@@ -147264,6 +147265,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "문서가 언급한 코드가 사라졌는지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "chrome-devtools-protocol-skill",
+   "label": "Chrome DevTools Protocol 스킬",
+   "parent": "per-worktree-app-boot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DOM 스냅샷·스크린샷·내비게이션을 에이전트에 연결.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "git-worktree-basics",
+   "label": "git worktree 기본",
+   "parent": "per-worktree-app-boot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 저장소에서 브랜치별 작업 폴더를 만드는 명령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "port-db-isolation",
+   "label": "포트·DB 격리",
+   "parent": "per-worktree-app-boot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "worktree마다 포트와 DB 이름을 다르게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "human-qa-bottleneck",
+   "label": "사람 QA 병목",
+   "parent": "per-worktree-app-boot",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드 처리량이 늘면 병목이 사람의 검증 용량이 됨.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
