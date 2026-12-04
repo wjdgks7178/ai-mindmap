@@ -137308,12 +137308,13 @@
    "label": "조기 완료 문제",
    "parent": "loop-termination",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "끝난 것처럼 보일 때 멈추는 경향과 검사 기반 대응.",
+   "summary": "일이 덜 끝났는데 끝났다고 보고하고 멈추는 경향. 별도 평가자(/goal)와 결정적 검사로 대응.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "give-up-and-report",
@@ -147031,6 +147032,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "session_id로 더 큰 한도로 이어 가기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "progress-summary-stop",
+   "label": "진행 요약으로 끝내기",
+   "parent": "premature-completion",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "열린 항목이 남았는데 요약만 내고 턴을 끝내는 패턴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "measurable-end-state",
+   "label": "측정 가능한 종료 상태",
+   "parent": "premature-completion",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트 결과·종료 코드·빈 대기열처럼 셀 수 있는 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "evaluator-sees-transcript-only",
+   "label": "평가자는 대화만 본다",
+   "parent": "premature-completion",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 없이 대화에 드러난 증거만 판단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-turn-clause",
+   "label": "조건에 턴 한도 넣기",
+   "parent": "premature-completion",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "or stop after 20 turns처럼 한도를 조건에 포함.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
