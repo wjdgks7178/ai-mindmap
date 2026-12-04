@@ -134964,12 +134964,16 @@
    "label": "낡은 문서 걸러내기",
    "parent": "distractor-effect",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "개정 전 문서가 방해물이 되지 않게 최신본만 남기기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "abstention-vs-hallucination",
+    "context-selection-before-prompt"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "context-selection-before-prompt",
@@ -141219,6 +141223,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 문서를 비교해 충돌을 찾는 과제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "version-metadata-schema",
+   "label": "버전 메타데이터 스키마",
+   "parent": "stale-document-filtering",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "효과 일자·대체 플래그·대체 포인터 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "default-current-filter",
+   "label": "기본은 현재 유효본 필터",
+   "parent": "stale-document-filtering",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색 기본값을 최신본으로 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "historical-query-widening",
+   "label": "과거 질의 때 필터 확장",
+   "parent": "stale-document-filtering",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "날짜가 있는 질문은 대체본을 포함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "freshness-decay-vs-hard-filter",
+   "label": "감쇠 점수와 하드 필터",
+   "parent": "stale-document-filtering",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "감점만 하는 방식의 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "index-sync-lag-audit",
+   "label": "색인 동기화 지연과 감사",
+   "parent": "stale-document-filtering",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "뒤처진 색인과 월간 감사.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
