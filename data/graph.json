@@ -135508,12 +135508,16 @@
    "label": "npm ci",
    "parent": "lockfile",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "락파일대로 엄격하게 깨끗이 설치하는 CI용 명령.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "integrity-hash",
+    "lockfile-diff-review"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "integrity-hash",
@@ -143155,6 +143159,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "출처 검증과 코드 안전의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ci-frozen-install",
+   "label": "CI의 동결 설치",
+   "parent": "npm-ci",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "락파일을 수정하지 않고 그대로 설치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lockfile-mismatch-error",
+   "label": "락파일 불일치 오류",
+   "parent": "npm-ci",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "package.json과 락파일이 어긋날 때의 실패.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "npm-ci-vs-install",
+   "label": "npm ci와 npm install",
+   "parent": "npm-ci",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "엄격 설치와 갱신 가능한 설치의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ignore-scripts-flag",
+   "label": "--ignore-scripts",
+   "parent": "npm-ci",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설치 중 라이프사이클 스크립트 생략의 장단점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "install-strategy-option",
+   "label": "install-strategy 옵션",
+   "parent": "npm-ci",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "hoisted·nested·shallow·linked 배치 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
