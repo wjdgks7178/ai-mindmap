@@ -137763,12 +137763,13 @@
    "label": "학습률 웜업·스케줄",
    "parent": "optimizer-adam",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "학습 초기에 학습률을 서서히 올리고 줄이는 방식.",
+   "summary": "학습 초기에 학습률을 서서히 올리고(웜업) 이후 줄이는 스케줄. 트랜스포머는 4000스텝 선형 증가 후 역제곱근 감소.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hyperparameter-vs-parameter",
@@ -148626,6 +148627,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "보정이 없으면 초기 보폭이 폭주.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "transformer-lr-formula",
+   "label": "트랜스포머 학습률 공식",
+   "parent": "lr-warmup-schedule",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "d_model^-0.5 · min(step^-0.5, step·warmup^-1.5).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "linear-scaling-rule",
+   "label": "선형 스케일링 규칙",
+   "parent": "lr-warmup-schedule",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "미니배치 크기에 학습률을 비례시키는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cosine-decay",
+   "label": "코사인 감소",
+   "parent": "lr-warmup-schedule",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습률을 코사인 곡선으로 줄이는 스케줄.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "warmup-fraction",
+   "label": "웜업 비율",
+   "parent": "lr-warmup-schedule",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전체 스텝 중 웜업에 쓰는 비율.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
