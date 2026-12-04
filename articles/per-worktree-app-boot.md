@@ -51,4 +51,3 @@ cd ../feat-login && PORT=3101 DB_NAME=app_feat_login make dev-up
 
 ## 더 읽을거리
 - [Harness engineering (OpenAI)](https://openai.com/index/harness-engineering/) — worktree별 부팅과 DevTools(원문 확인).
-- [git worktree 문서](https://git-scm.com/docs/git-worktree) — 명령 자체(이 노드에서 열어 확인하지 않음, 참고용).

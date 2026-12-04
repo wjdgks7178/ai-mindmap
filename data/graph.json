@@ -137374,12 +137374,13 @@
    "label": "에이전트용 관측성 스택",
    "parent": "legibility",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "로그·메트릭을 에이전트가 질의하게 하는 구성.",
+   "summary": "로그·메트릭·트레이스를 작업마다 임시로 띄워 에이전트가 LogQL·PromQL로 직접 질의하게 하는 구성.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "tacit-knowledge-to-repo",
@@ -147313,6 +147314,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "코드 처리량이 늘면 병목이 사람의 검증 용량이 됨.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "logql-promql-for-agents",
+   "label": "LogQL·PromQL 질의",
+   "parent": "agent-observability-stack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트가 로그·메트릭을 질의하는 언어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ephemeral-observability",
+   "label": "작업별 임시 관측성",
+   "parent": "agent-observability-stack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작업 종료 시 함께 폐기되는 스택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "performance-requirement-prompts",
+   "label": "성능 요구를 프롬프트로",
+   "parent": "agent-observability-stack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "800ms 이내 같은 수치 요구를 검증하게 하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "log-sensitive-data",
+   "label": "로그의 민감 데이터",
+   "parent": "agent-observability-stack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트가 읽는 로그에서 비밀 제거.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
