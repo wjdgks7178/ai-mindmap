@@ -137750,12 +137750,13 @@
    "label": "Adam 편향 보정",
    "parent": "optimizer-adam",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모멘트가 0쪽으로 치우친 초기 편향을 보정.",
+   "summary": "Adam의 0 초기화로 생기는 초기 모멘트 편향을 1/(1−βᵗ)로 교정. 없으면 초기 보폭이 커져 불안정.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "lr-warmup-schedule",
@@ -148577,6 +148578,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "자기 출력에 반복 적용되며 샘플링이 어긋남.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "first-second-moment",
+   "label": "1차·2차 모멘트",
+   "parent": "bias-correction-adam",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기울기의 평균과 제곱 평균의 이동평균.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "adam-default-hparams",
+   "label": "Adam 기본 하이퍼파라미터",
+   "parent": "bias-correction-adam",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "α 0.001, β₁ 0.9, β₂ 0.999, ε 1e-8.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rmsprop-relation",
+   "label": "RMSProp과의 관계",
+   "parent": "bias-correction-adam",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보정을 뺀 모멘텀 RMSProp 형태.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "beta2-near-one-instability",
+   "label": "β₂가 1에 가까울 때의 불안정",
+   "parent": "bias-correction-adam",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보정이 없으면 초기 보폭이 폭주.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
