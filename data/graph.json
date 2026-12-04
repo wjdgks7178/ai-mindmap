@@ -137542,12 +137542,13 @@
    "label": "마스크드 셀프 어텐션",
    "parent": "multi-head-attention",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "디코더에서 미래 위치를 가려 자기회귀를 유지.",
+   "summary": "디코더에서 미래 위치를 −∞로 가려 자기회귀 성질을 유지하는 어텐션.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "attention-head-specialization",
@@ -147865,6 +147866,30 @@
    "status": "planned",
    "priority": 4,
    "summary": "Q,K,V를 행렬로 묶어 병렬 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "autoregressive-property",
+   "label": "자기회귀 성질",
+   "parent": "masked-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞의 출력에만 의존해 다음을 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "encoder-vs-decoder-attention",
+   "label": "인코더·디코더 셀프 어텐션 차이",
+   "parent": "masked-self-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "마스크 유무와 볼 수 있는 범위.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
