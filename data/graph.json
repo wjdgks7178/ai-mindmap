@@ -135220,12 +135220,16 @@
    "label": "스킬 온디맨드 로드",
    "parent": "skills-vs-claude-md",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "설명만 상주하고 본문은 호출 때 로드되는 구조.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "path-scoped-rules",
+    "claude-md-size-limit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "claude-md-import",
@@ -142039,6 +142043,30 @@
    "status": "planned",
    "priority": 4,
    "summary": "형제 worktree 파일에 규칙이 적용되는 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "skill-locations-precedence",
+   "label": "스킬 위치와 우선순위",
+   "parent": "skill-on-demand-loading",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기업·개인·프로젝트·플러그인 순서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "skill-reattach-after-compact",
+   "label": "압축 후 스킬 재첨부",
+   "parent": "skill-on-demand-loading",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스킬당 5,000토큰·합계 25,000 예산.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
