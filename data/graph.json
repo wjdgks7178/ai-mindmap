@@ -136221,12 +136221,16 @@
    "label": "/goal 조건",
    "parent": "linter-typechecker-signal",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "별도 모델이 매 턴 완료 조건을 확인하는 기능.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "linter-typechecker-signal",
+    "max-turns-limit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "verify-command",
@@ -145936,6 +145940,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "CLAUDE.md는 맥락, CI는 강제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-evaluator-no-tools",
+   "label": "평가자는 도구를 쓰지 않음",
+   "parent": "goal-command",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화에 드러난 내용만으로 판정하는 제약.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-three-verdicts",
+   "label": "목표의 세 판정",
+   "parent": "goal-command",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Not yet met·Met·Impossible.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-write-effective-condition",
+   "label": "좋은 조건 쓰기",
+   "parent": "goal-command",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "측정 가능한 종료 상태·증명 방법·제약.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-error-clearing",
+   "label": "목표가 해제되는 오류",
+   "parent": "goal-command",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용자가 고쳐야 하는 오류와 자동 재시도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-vs-loop-vs-stop-hook",
+   "label": "goal·loop·Stop 훅 비교",
+   "parent": "goal-command",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무엇이 다음 턴을 시작하는가의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
