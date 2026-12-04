@@ -137567,12 +137567,13 @@
    "label": "d_model과 헤드 차원",
    "parent": "multi-head-attention",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "d_k = d_model / h로 계산량을 유지하는 설계.",
+   "summary": "헤드 수를 늘려도 총 계산량이 비슷하도록 d_k = d_model/h로 헤드 차원을 줄이는 설계(원 논문 512, 8, 64).",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "attention-complexity-table",
@@ -147890,6 +147891,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "마스크 유무와 볼 수 있는 범위.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "projection-matrices-wq-wk-wv",
+   "label": "투영 행렬 W^Q·W^K·W^V",
+   "parent": "d-model-heads-dimension",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력을 헤드별 질의·키·값으로 투영하는 학습 가중치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "concat-and-output-projection",
+   "label": "헤드 이어 붙이기와 W^O",
+   "parent": "d-model-heads-dimension",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "헤드 출력을 합쳐 d_model로 되돌리는 투영.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "head-count-tradeoff",
+   "label": "헤드 수 선택",
+   "parent": "d-model-heads-dimension",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "헤드가 많으면 헤드당 차원이 작아지는 절충.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "representation-subspaces",
+   "label": "표현 부분공간",
+   "parent": "d-model-heads-dimension",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "헤드마다 다른 부분공간에서 주목.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
