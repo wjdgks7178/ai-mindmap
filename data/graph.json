@@ -136269,12 +136269,15 @@
    "label": "검사 강도 사다리",
    "parent": "linter-typechecker-signal",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "부탁→/goal→Stop 훅→독립 리뷰의 단계.",
+   "summary": "부탁→/goal→Stop 훅→독립 리뷰로 검사를 점점 세게 강제하는 단계. 위로 갈수록 확실하지만 비용이 든다.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "stop-hook-block-cap"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "stop-hook-block-cap",
@@ -146127,6 +146130,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "decision:block과 reason으로 종료 코드 2 대신 차단하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "goal-command",
+   "label": "/goal 명령",
+   "parent": "check-strictness-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조건을 걸면 별도 모델이 매 턴 뒤 충족 여부를 확인해 계속 일하게 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "code-review-fresh-subagent",
+   "label": "/code-review 새 서브에이전트",
+   "parent": "check-strictness-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화를 못 본 서브에이전트가 diff를 리뷰.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "review-skip-style",
+   "label": "리뷰 프롬프트의 skip style",
+   "parent": "check-strictness-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "찾으라 하면 뭔가 찾으므로 스타일 지적을 빼는 요령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "deterministic-vs-nondeterministic-check",
+   "label": "결정적 검사와 비결정적 검사",
+   "parent": "check-strictness-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Claude가 판단하는지, 하네스가 강제하는지의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "keep-enforced-set-small",
+   "label": "강제 규칙 작게 유지하기",
+   "parent": "check-strictness-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "훅이 많아지면 대부분 선호일 가능성이 높다.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
