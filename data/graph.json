@@ -136369,12 +136369,13 @@
    "label": "빨강→초록 확인",
    "parent": "repro-test-first",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "수정 전 실패와 수정 후 통과를 모두 확인하는 절차.",
+   "summary": "수정 전 실패(빨강)와 수정 후 통과(초록)를 모두 확인하는 절차. 빨강이 옳은 이유로 났는지도 본다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "minimal-repro-script",
@@ -146440,6 +146441,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "보고된 처리 건수를 로그와 맞춰 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "right-reason-red",
+   "label": "옳은 이유로 실패하기",
+   "parent": "red-green-confirmation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "임포트·설정 오류가 아닌 기대 단언 실패여야 빨강으로 인정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-skips-red",
+   "label": "빨강 건너뛰기",
+   "parent": "red-green-confirmation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트가 실패 확인을 생략하거나 흉내 내는 실패 유형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tdd-token-cost",
+   "label": "TDD의 토큰 비용",
+   "parent": "red-green-confirmation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 실험에서 비TDD 대비 약 3~8.5배 소모.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "red-green-one-line-prompt",
+   "label": "Use red/green TDD 한 줄 프롬프트",
+   "parent": "red-green-confirmation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "짧은 지시로 절차를 호출하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
