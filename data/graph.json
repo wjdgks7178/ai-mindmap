@@ -136281,12 +136281,15 @@
    "label": "Stop 훅 차단 상한",
    "parent": "stop-hook-gate",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "연속 8회 차단 뒤 종료를 허용하는 안전장치.",
+   "summary": "Stop 훅이 연속 8번 차단하면 Claude Code가 다음 차단을 무시하고 턴을 끝내는 안전장치. 도구 호출 시 초기화, CLAUDE_CODE_STOP_HOOK_BLOCK_CAP으로 조정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "check-strictness-ladder"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "stderr-as-reason",
@@ -146064,6 +146067,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "로그·응답·스크린샷을 근거로 보고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-hook-active-flag",
+   "label": "stop_hook_active 필드",
+   "parent": "stop-hook-block-cap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "훅 때문에 계속 일하는 중이면 true인 입력 값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-continue-false-override",
+   "label": "continue:false 우선 규칙",
+   "parent": "stop-hook-block-cap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON continue:false가 종료 코드 2보다 우선해 턴을 끝냄.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-last-assistant-message",
+   "label": "last_assistant_message 입력",
+   "parent": "stop-hook-block-cap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Stop 훅이 최종 응답 텍스트를 바로 받는 필드. 기록 파일보다 권장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-hook-background-tasks",
+   "label": "Stop 훅의 background_tasks",
+   "parent": "stop-hook-block-cap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "진행 중인 백그라운드 작업·예약을 보고 \"끝\"과 \"대기\"를 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-hook-json-block",
+   "label": "Stop 훅 JSON 차단",
+   "parent": "stop-hook-block-cap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "decision:block과 reason으로 종료 코드 2 대신 차단하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
