@@ -135764,12 +135764,16 @@
    "label": "인덱스의 쓰기 비용",
    "parent": "db-index",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인덱스가 많을수록 INSERT·UPDATE가 느려지는 트레이드오프.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "btree-index",
+    "explain-query-plan"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "create-index-concurrently",
@@ -144155,6 +144159,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "EXPLAIN으로 확인해야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "drop-unused-index",
+   "label": "미사용 인덱스 제거",
+   "parent": "index-write-overhead",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DROP INDEX로 쓰기 비용을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hot-update-blocked",
+   "label": "HOT 업데이트와 인덱스",
+   "parent": "index-write-overhead",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인덱스가 HOT 업데이트를 막는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "index-selectivity-choice",
+   "label": "선택도에 따른 인덱스 선택",
+   "parent": "index-write-overhead",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "값이 다양한 컬럼에 인덱스가 효과적인 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bulk-load-then-index",
+   "label": "대량 적재 후 인덱스 생성",
+   "parent": "index-write-overhead",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "적재 속도를 높이는 일반 관행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "index-pr-evidence",
+   "label": "인덱스 추가 PR의 근거",
+   "parent": "index-write-overhead",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대상 쿼리와 EXPLAIN 결과 첨부.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
