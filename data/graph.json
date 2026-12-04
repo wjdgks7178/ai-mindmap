@@ -134976,12 +134976,16 @@
    "label": "프롬프트 전 컨텍스트 선별",
    "parent": "focused-vs-full-prompt",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검색·요약으로 관련 조각만 골라 투입하는 단계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "retrieval-quality-check",
+    "whole-document-tasks"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "retrieval-quality-check",
@@ -141087,6 +141091,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "보류가 정확도 점수를 낮출 수 있는 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "reranking-step",
+   "label": "재순위 단계",
+   "parent": "context-selection-before-prompt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "후보를 다시 정렬해 상위만 투입하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bm25-plus-embedding",
+   "label": "BM25와 임베딩 결합",
+   "parent": "context-selection-before-prompt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어휘 검색과 의미 검색을 함께 쓰는 하이브리드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "skip-rag-under-200k",
+   "label": "20만 토큰 미만이면 통째 투입",
+   "parent": "context-selection-before-prompt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 지식 베이스에서 RAG를 생략하는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "chunk-count-tradeoff",
+   "label": "투입 조각 수 트레이드오프",
+   "parent": "context-selection-before-prompt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조각 수에 따른 정확도·지연·비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
