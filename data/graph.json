@@ -135860,12 +135860,16 @@
    "label": "자동 커밋",
    "parent": "db-transaction",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문장마다 암묵적으로 트랜잭션이 되는 동작.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "acid",
+    "ai-split-writes-bug"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "ai-split-writes-bug",
@@ -144539,6 +144543,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "관리 복잡도와 긴 트랜잭션의 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "implicit-begin-commit",
+   "label": "문장마다 암묵적 BEGIN·COMMIT",
+   "parent": "autocommit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "명시적 BEGIN이 없을 때의 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "python-sqlite3-autocommit-attr",
+   "label": "sqlite3 autocommit 속성",
+   "parent": "autocommit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "False·True·LEGACY의 의미와 권장값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-noop-in-autocommit",
+   "label": "자동 커밋에서 rollback이 무효",
+   "parent": "autocommit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이미 커밋된 문장은 되돌릴 수 없음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "driver-default-mode-check",
+   "label": "드라이버 기본 모드 확인",
+   "parent": "autocommit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ORM·드라이버의 기본 트랜잭션 모드 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "single-statement-ok",
+   "label": "단일 문장은 자동 커밋으로 충분",
+   "parent": "autocommit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "독립 문장에서의 단순함.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
