@@ -135836,12 +135836,16 @@
    "label": "격리 수준",
    "parent": "db-transaction",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "동시 트랜잭션이 서로를 얼마나 보는지의 단계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "acid",
+    "ai-split-writes-bug"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "autocommit",
@@ -144347,6 +144351,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "자식→부모 조인이 느려지는 흔한 원인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "read-anomalies-four",
+   "label": "네 가지 읽기 이상 현상",
+   "parent": "isolation-levels",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "dirty·nonrepeatable·phantom·serialization anomaly.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pg-read-committed-default",
+   "label": "PostgreSQL 기본 Read Committed",
+   "parent": "isolation-levels",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문장마다 최신 커밋 스냅샷을 보는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "repeatable-read-snapshot",
+   "label": "Repeatable Read 스냅샷",
+   "parent": "isolation-levels",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트랜잭션 시작 시점의 일관된 읽기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "serialization-failure-retry",
+   "label": "직렬화 실패와 재시도",
+   "parent": "isolation-levels",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "SQLSTATE 40001을 재시도로 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "choose-isolation-level",
+   "label": "격리 수준 고르는 기준",
+   "parent": "isolation-levels",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정합성과 재시도 비용의 균형.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
