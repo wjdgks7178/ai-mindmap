@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-03",
+ "updated": "2026-12-04",
  "nodes": [
   {
    "id": "ai",
@@ -134305,12 +134305,15 @@
    "label": "도구 이름 공간",
    "parent": "tool-description-design",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서비스·자원별 접두어로 도구를 구분하는 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "tool-use"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "response-format-enum",
@@ -138355,6 +138358,66 @@
    "aka": [],
    "related": [],
    "added": "2026-12-03"
+  },
+  {
+   "id": "mcp-tool-name-collision",
+   "label": "MCP 도구 이름 충돌",
+   "parent": "tool-namespacing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 MCP 서버의 같은 이름 도구가 겹칠 때 생기는 문제와 해결.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "mcp-prefix-convention",
+   "label": "mcp__서버__도구 접두 규칙",
+   "parent": "tool-namespacing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Claude Code가 MCP 도구에 서버명을 자동 접두하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "prefix-vs-suffix-naming",
+   "label": "접두어 vs 접미어 이름 시험",
+   "parent": "tool-namespacing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이름 순서에 따른 도구 선택 정확도를 평가로 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tool-naming-conventions",
+   "label": "도구 이름 짓기 규칙",
+   "parent": "tool-namespacing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "구분자·동사 위치·일관성 등 이름 컨벤션 체크리스트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tool-count-vs-accuracy",
+   "label": "도구 수와 선택 정확도",
+   "parent": "tool-namespacing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구가 많아질수록 오선택이 늘어나는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
   }
  ]
 }
