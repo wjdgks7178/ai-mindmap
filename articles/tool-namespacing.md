@@ -11,6 +11,7 @@
 - **두 단위**: 서비스별(`asana_search`, `jira_search`), 자원별(`asana_projects_search`, `asana_users_search`).
 - **접두어 vs 접미어**: 글은 이 선택이 도구 사용 평가에 "무시 못 할 영향"을 주며 모델마다 다르다고 한다. 구체 수치는 없다 → 정답을 외우지 말고 **내 평가로 시험**한다.
 - **MCP 쪽 사실**: 명세상 `name`은 서버 안에서 유일한 식별자이고 `title`은 사람용 이름이다. 서버 간 충돌 방지는 클라이언트 몫이다. 예컨대 Claude Code는 `mcp__<서버>__<도구>` 형태로 서버 이름을 자동 접두한다(이 세션의 도구 이름도 같은 방식).
+- **Claude API 문서**: 도구 `name`은 정규식 `^[a-zA-Z0-9_-]{1,128}$`를 따라야 한다. 문서도 여러 서비스·자원에 걸친 도구는 서비스 접두어(`github_list_prs`, `slack_send_message`)를 권하며, 도구 검색(tool search) 사용 시 특히 중요하다고 한다(2026-12-04 확인).
 - **부수 효과**: 이름이 업무의 자연스러운 구분과 맞으면 도구 수·설명 길이가 줄어 컨텍스트가 절약되고 오호출 위험도 준다(글의 주장).
 - **실무 규칙**: 일관된 구분자(`_`), 같은 자원은 같은 접두어, 동사는 맨 뒤(`..._search`)로 통일하면 정렬·시험이 쉽다.
 
@@ -44,5 +45,6 @@ flowchart TD
 | [Tool Use](#tool-use) | 도구 호출 기본 메커니즘 |
 
 ## 더 읽을거리
+- [Claude API: Define tools](https://platform.claude.com/docs/en/agents-and-tools/tool-use/define-tools) — name 규칙, 네임스페이스 권장(열어서 확인).
 - [Writing tools for agents (Anthropic)](https://www.anthropic.com/engineering/writing-tools-for-agents) — "Namespacing your tools" 절(열어서 확인).
 - [MCP Tools 명세](https://modelcontextprotocol.io/specification/2025-06-18/server/tools) — name·title·오류 처리 규정(열어서 확인).
