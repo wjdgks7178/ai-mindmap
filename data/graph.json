@@ -134410,12 +134410,13 @@
    "label": "절대경로 강제",
    "parent": "poka-yoke-tools",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상대경로 실수를 도구 규칙으로 없앤 SWE-bench 사례.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "enum-parameters",
@@ -138774,13 +138775,61 @@
    "added": "2026-12-04"
   },
   {
-   "id": "holdout-test-set",
-   "label": "보류 테스트셋",
-   "parent": "transcript-analysis",
+   "id": "cwd-state-dependence",
+   "label": "작업 디렉터리 상태 의존",
+   "parent": "absolute-path-rule",
    "domain": "architecture",
    "status": "planned",
    "priority": 4,
-   "summary": "도구 수정의 과적합을 확인하는 별도 세트.",
+   "summary": "현재 디렉터리에 따라 뜻이 바뀌는 입력의 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "path-allowlist-sandbox",
+   "label": "경로 허용 목록·샌드박스",
+   "parent": "absolute-path-rule",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "절대경로를 받되 접근 범위를 제한하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "absolute-path-error-hint",
+   "label": "상대경로 입력 시 안내 오류",
+   "parent": "absolute-path-rule",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상대경로가 오면 고칠 방법을 알려 주는 오류.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "swe-bench-tool-tuning",
+   "label": "SWE-bench 도구 튜닝 경험",
+   "parent": "absolute-path-rule",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트보다 도구 최적화에 시간을 쓴 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "input-ambiguity-removal",
+   "label": "입력 모호성 제거",
+   "parent": "absolute-path-rule",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상태에 의존하는 인자를 명시적 값으로 바꾸기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
