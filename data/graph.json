@@ -135204,12 +135204,16 @@
    "label": "경로 한정 규칙",
    "parent": "skills-vs-claude-md",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "paths 프런트매터로 맞는 파일에서만 로드되는 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "skill-on-demand-loading",
+    "claude-md-size-limit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "skill-on-demand-loading",
@@ -141975,6 +141979,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "문서가 말하는 일관성의 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "paths-frontmatter-glob",
+   "label": "paths 글롭 패턴",
+   "parent": "path-scoped-rules",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확장자·디렉터리 조합으로 규칙 범위 정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rule-load-trigger",
+   "label": "규칙이 로드되는 시점",
+   "parent": "path-scoped-rules",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Read·Write·Edit와 읽기성 Bash 명령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "brace-expansion-budget",
+   "label": "중괄호 확장 예산",
+   "parent": "path-scoped-rules",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "패턴 1,000개·4MiB 한도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rules-dir-layout",
+   "label": ".claude/rules 디렉터리 구성",
+   "parent": "path-scoped-rules",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "주제별 규칙 파일로 나누기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "worktree-rule-loading",
+   "label": "worktree에서의 규칙 로드",
+   "parent": "path-scoped-rules",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "형제 worktree 파일에 규칙이 적용되는 조건.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
