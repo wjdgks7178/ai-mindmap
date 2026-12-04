@@ -137802,12 +137802,13 @@
    "label": "에폭",
    "parent": "learning-rate",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "전체 학습 데이터를 한 바퀴 도는 단위.",
+   "summary": "학습 데이터 전체를 한 바퀴 도는 단위. 에폭당 스텝 수는 ⌈데이터 수 ÷ 배치 크기⌉.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "convergence",
@@ -148859,6 +148860,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "학습 데이터로는 정할 수 없는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "steps-per-epoch",
+   "label": "에폭당 스텝 수",
+   "parent": "epoch",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "데이터 수와 배치 크기로 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "training-loop-three-steps",
+   "label": "학습 루프 세 단계",
+   "parent": "epoch",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "zero_grad, backward, step.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "epoch-count-choice",
+   "label": "에폭 수 정하기",
+   "parent": "epoch",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검증 손실과 수렴으로 결정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "one-epoch-llm-training",
+   "label": "대규모 모델의 에폭",
+   "parent": "epoch",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "데이터를 거의 한 번만 보는 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
