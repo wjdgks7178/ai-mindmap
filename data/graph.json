@@ -135364,12 +135364,16 @@
    "label": "장애 복구 순서",
    "parent": "rollback",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "롤백→원인 분석→수정→검증→승격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "git-revert-vs-rollback",
+    "required-status-checks"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "github-rulesets",
@@ -142579,6 +142583,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "DROP·RENAME 포함 마이그레이션은 확인 요구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "stop-the-bleeding",
+   "label": "출혈 먼저 멈추기",
+   "parent": "incident-recovery-order",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "원인 분석보다 완화·복구가 먼저인 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "incident-command-roles",
+   "label": "인시던트 지휘 역할",
+   "parent": "incident-recovery-order",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Command·Ops·Communication·Planning.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "preserve-evidence",
+   "label": "증거 보존",
+   "parent": "incident-recovery-order",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복구 중에도 로그·실패 배포를 지우지 않기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "blameless-postmortem",
+   "label": "비난 없는 포스트모템",
+   "parent": "incident-recovery-order",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사후 분석으로 재발 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "freeze-agent-pushes-during-incident",
+   "label": "장애 중 에이전트 푸시 중단",
+   "parent": "incident-recovery-order",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자동 변경을 멈춰 변경 주체를 하나로.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
