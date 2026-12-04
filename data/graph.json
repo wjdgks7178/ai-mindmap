@@ -134992,12 +134992,16 @@
    "label": "검색 품질 점검",
    "parent": "focused-vs-full-prompt",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "집중 프롬프트에서 정답이 빠지지 않았는지 평가.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "context-selection-before-prompt",
+    "held-out-tool-test"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "whole-document-tasks",
@@ -141139,6 +141143,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "조각 수에 따른 정확도·지연·비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rag-eval-set-building",
+   "label": "RAG 평가 세트 만들기",
+   "parent": "retrieval-quality-check",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질문·정답·정답 조각 위치 쌍 모으기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ideal-focused-baseline",
+   "label": "이상적 집중 기준선",
+   "parent": "retrieval-quality-check",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정답 조각만 넣었을 때의 상한 성능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "failure-log-to-eval",
+   "label": "운영 실패를 평가 세트로",
+   "parent": "retrieval-quality-check",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패 질문을 계속 평가에 추가하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
