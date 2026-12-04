@@ -134838,12 +134838,16 @@
    "label": "테스트 파일 보호",
    "parent": "reward-hacking-tests",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테스트를 읽기 전용·훅으로 지켜 수정 편법을 막는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "special-casing",
+    "held-out-tool-test"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hidden-tests",
@@ -140577,6 +140581,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "공개 테스트만 맞추는 코드의 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "edit-deny-rule-tests",
+   "label": "Edit 거부 규칙으로 테스트 보호",
+   "parent": "test-file-protection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "permissions.deny에 Edit(tests/**) 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "permission-path-anchors",
+   "label": "권한 규칙 경로 앵커",
+   "parent": "test-file-protection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "/path, //path, ~/path의 기준 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "bash-rule-not-boundary",
+   "label": "Bash 규칙은 경계가 아님",
+   "parent": "test-file-protection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다른 형태의 호출을 못 잡는 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "read-only-mount",
+   "label": "읽기 전용 마운트",
+   "parent": "test-file-protection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파일 시스템 수준으로 테스트를 잠그기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "test-ci-diff-check",
+   "label": "CI 테스트 변경 검사",
+   "parent": "test-file-protection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트 PR에서 테스트 파일 변경을 막기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
