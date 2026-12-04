@@ -136129,12 +136129,16 @@
    "label": "strict tool use",
    "parent": "structured-output-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도구 이름과 입력을 스키마로 엄격히 검증하는 옵션.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "strict-tool-use",
+    "schema-unsupported-constraints"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "pydantic-zod-validation",
@@ -145564,6 +145568,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "리드가 미확인 항목을 새 과제로 배정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "grammar-constrained-sampling",
+   "label": "문법 제약 샘플링",
+   "parent": "strict-tool-use-flag",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스키마에 맞는 토큰만 허용하는 생성 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "strict-guarantees",
+   "label": "strict의 보장 내용",
+   "parent": "strict-tool-use-flag",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력은 스키마 일치, 도구 이름은 항상 유효.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "strict-excluded-toolsets",
+   "label": "strict가 안 되는 도구 묶음",
+   "parent": "strict-tool-use-flag",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컴퓨터·브라우저 사용 도구 묶음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "strict-phi-in-schema",
+   "label": "스키마에 PHI 넣지 않기",
+   "parent": "strict-tool-use-flag",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "캐시되는 스키마의 민감 정보 주의.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "format-vs-meaning-validation",
+   "label": "형식 보장과 의미 검증",
+   "parent": "strict-tool-use-flag",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "strict 이후에도 필요한 도구 쪽 검증.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
