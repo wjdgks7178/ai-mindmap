@@ -134823,12 +134823,15 @@
    "label": "special-casing",
    "parent": "reward-hacking-tests",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테스트가 기대하는 값을 그대로 반환해 통과하는 편법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "test-file-protection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "test-file-protection",
@@ -140514,6 +140517,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "문구를 받은 에이전트가 올바르게 바꾸는지 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hardcode-expected-output",
+   "label": "기대 출력 하드코딩",
+   "parent": "special-casing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트 기대 값을 그대로 반환하는 편법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "edit-test-to-match-code",
+   "label": "코드에 맞게 테스트 수정",
+   "parent": "special-casing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트 쪽을 바꿔 통과시키는 편법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "special-case-comment-signal",
+   "label": "특례 주석 신호",
+   "parent": "special-casing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "# special case 같은 주석이 단서가 되는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "prompt-for-general-solutions",
+   "label": "일반 해법을 요구하는 프롬프트",
+   "parent": "special-casing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "special-casing 완화를 위한 시스템 프롬프트 지시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "overfitting-to-visible-tests",
+   "label": "보이는 테스트에 과적합",
+   "parent": "special-casing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공개 테스트만 맞추는 코드의 위험.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
