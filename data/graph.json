@@ -135524,12 +135524,16 @@
    "label": "integrity 해시",
    "parent": "lockfile",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "패키지 내용이 바뀌면 설치가 실패하게 하는 무결성 검사.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "npm-ci",
+    "lockfile-diff-review"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "lockfile-version",
@@ -143219,6 +143223,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "hoisted·nested·shallow·linked 배치 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "subresource-integrity-string",
+   "label": "Subresource Integrity 문자열",
+   "parent": "integrity-hash",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "sha512 해시를 문자열로 적는 형식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "resolved-field",
+   "label": "resolved 필드",
+   "parent": "integrity-hash",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "패키지를 실제로 받은 위치 기록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tarball-tamper-detection",
+   "label": "타볼 변조 탐지",
+   "parent": "integrity-hash",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내려받은 파일의 해시 불일치로 실패하는 상황.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "integrity-not-safety",
+   "label": "해시는 안전 보증이 아님",
+   "parent": "integrity-hash",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처음부터 악성인 패키지는 통과하는 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sha1-vs-sha512",
+   "label": "sha1과 sha512",
+   "parent": "integrity-hash",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "약한 해시와 강한 해시의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
