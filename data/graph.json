@@ -134745,12 +134745,15 @@
    "label": "onFailure block 옵션",
    "parent": "pretooluse-hook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "훅 실패·시간 초과 때도 호출을 막는 설정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "permission-decision"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "posttooluse-hook",
@@ -140208,6 +140211,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "PreToolUse에서는 continue false로 막히지 않음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fail-open-vs-fail-closed",
+   "label": "fail-open과 fail-closed",
+   "parent": "hook-onfailure-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패 시 통과 대 차단 설계 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-timeout-behavior",
+   "label": "훅 시간 초과 동작",
+   "parent": "hook-onfailure-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간 초과 시 기본은 진행, block이면 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-failure-causes",
+   "label": "훅 실패의 종류",
+   "parent": "hook-onfailure-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시작 불가·비정상 종료 코드·HTTP 오류·잘못된 출력.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-onfailure-exceptions",
+   "label": "onFailure가 안 먹는 훅",
+   "parent": "hook-onfailure-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Stop·SubagentStop·async 훅 등 예외.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "security-hook-hardening",
+   "label": "보안 훅 견고하게 만들기",
+   "parent": "hook-onfailure-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "block 설정과 훅 코드 시험.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
