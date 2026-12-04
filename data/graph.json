@@ -137555,12 +137555,13 @@
    "label": "어텐션 헤드의 역할 분화",
    "parent": "multi-head-attention",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "헤드마다 다른 구문·의미 관계를 학습하는 현상.",
+   "summary": "헤드마다 대용어 해소·문장 구조 등 다른 역할을 학습하는 현상. 논문의 시각화 예시에서 관찰.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "d-model-heads-dimension",
@@ -147939,6 +147940,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "헤드마다 다른 부분공간에서 주목.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "anaphora-resolution-head",
+   "label": "대용어 해소 헤드",
+   "parent": "attention-head-specialization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "'its' 같은 대명사가 가리키는 명사를 찾는 헤드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "attention-visualization",
+   "label": "어텐션 시각화",
+   "parent": "attention-head-specialization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "헤드별 어텐션 지도를 그려 해석.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "head-pruning",
+   "label": "헤드 가지치기",
+   "parent": "attention-head-specialization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부 헤드를 제거해도 성능이 유지되는지 보는 실험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "interpretability-caveat",
+   "label": "해석 가능성의 한계",
+   "parent": "attention-head-specialization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "몇 예시의 시각화를 일반화하지 않기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
