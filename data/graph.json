@@ -135316,12 +135316,16 @@
    "label": "DB 마이그레이션과 롤백 호환",
    "parent": "rollback",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "코드를 되돌려도 DB는 안 돌아오는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "git-revert-vs-rollback",
+    "incident-recovery-order"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "auto-assign-domains-off",
@@ -142515,6 +142519,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "자동 푸시가 있을 때 롤백 경로를 열어 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "expand-contract-pattern",
+   "label": "expand-contract 패턴",
+   "parent": "db-migration-rollback-compat",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확장·이전·수축 3단계 스키마 변경.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "destructive-migration-delay",
+   "label": "파괴적 변경은 한 릴리스 늦게",
+   "parent": "db-migration-rollback-compat",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DROP·RENAME을 수축 단계로 미루기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dual-write-backfill",
+   "label": "이중 쓰기와 백필",
+   "parent": "db-migration-rollback-compat",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 컬럼에 쓰고 기존 행을 채우는 단계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-compatibility-rule",
+   "label": "롤백 호환 규칙",
+   "parent": "db-migration-rollback-compat",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "직전 코드가 현재 스키마에서 동작해야 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-migration-guardrail",
+   "label": "에이전트의 마이그레이션 가드레일",
+   "parent": "db-migration-rollback-compat",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DROP·RENAME 포함 마이그레이션은 확인 요구.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
