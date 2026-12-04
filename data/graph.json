@@ -134549,12 +134549,16 @@
    "label": "데이터 유출",
    "parent": "network-egress-policy",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "에이전트가 읽은 비밀을 외부로 내보내는 공격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "lethal-trifecta",
+    "prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "bubblewrap-seatbelt",
@@ -139562,6 +139566,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "에이전트의 이름 조회를 한 곳으로 모으기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exfil-via-write-tools",
+   "label": "쓰기 도구를 통한 유출",
+   "parent": "data-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PR·메일 작성 도구로 비밀을 내보내는 경로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "guardrail-95-percent-problem",
+   "label": "95% 차단은 낙제",
+   "parent": "data-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확률적 방어의 한계에 대한 보안 관점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "break-one-leg",
+   "label": "삼중주 한 다리 끊기",
+   "parent": "data-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "접근·입력·통신 중 하나를 제거하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "secrets-outside-sandbox",
+   "label": "비밀은 샌드박스 밖에",
+   "parent": "data-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자격 증명을 프록시에서 주입하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exfil-egress-review",
+   "label": "유출 경로 점검표",
+   "parent": "data-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트 도구마다 외부로 나가는 길을 목록화.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
