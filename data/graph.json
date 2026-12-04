@@ -137244,12 +137244,13 @@
    "label": "interrupt 앞 코드의 멱등성",
    "parent": "human-approval-gate",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "재개 때 노드가 처음부터 다시 실행되는 점.",
+   "summary": "interrupt 재개 시 노드가 처음부터 재실행되므로 그 앞의 부작용은 멱등이어야 한다는 LangGraph 규칙.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "approval-risk-tiering",
@@ -146883,6 +146884,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "반성이 되풀이되면 방향을 바꾸는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "side-effect-after-interrupt",
+   "label": "부작용은 interrupt 뒤에",
+   "parent": "idempotent-before-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승인 뒤 노드로 부작용을 옮기는 패턴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "interrupt-no-bare-except",
+   "label": "interrupt를 try/except로 감싸지 말 것",
+   "parent": "idempotent-before-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "넓은 예외 처리가 interrupt를 삼키는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "interrupt-index-matching",
+   "label": "interrupt 순서 인덱스 매칭",
+   "parent": "idempotent-before-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 노드의 여러 interrupt는 순서로 짝지어짐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "interrupt-json-payload",
+   "label": "interrupt 값은 JSON 직렬화",
+   "parent": "idempotent-before-interrupt",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "함수·객체는 넘길 수 없음.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
