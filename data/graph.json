@@ -135412,12 +135412,16 @@
    "label": "머지 큐",
    "parent": "branch-protection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "바쁜 브랜치에서 최신 기준으로 테스트하며 순서대로 머지.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "required-status-checks",
+    "github-rulesets"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "signed-commits",
@@ -142771,6 +142775,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "약한 테스트는 필수여도 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "merge-queue-flow",
+   "label": "머지 큐의 흐름",
+   "parent": "merge-queue",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큐 추가 → 최신+선행 PR 기준 검사 → 병합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "queue-vs-strict-checks",
+   "label": "큐와 엄격 상태 검사",
+   "parent": "merge-queue",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작성자가 브랜치를 갱신하는 부담의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "queue-ci-providers",
+   "label": "큐의 CI 제공자",
+   "parent": "merge-queue",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GitHub Actions와 외부 CI 지원.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "queue-for-multi-agent-prs",
+   "label": "여러 에이전트 PR과 큐",
+   "parent": "merge-queue",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동시 PR의 호환성을 병합 직전에 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "queue-failure-requeue",
+   "label": "큐 실패와 재시도",
+   "parent": "merge-queue",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞선 PR 실패가 뒤 PR에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
