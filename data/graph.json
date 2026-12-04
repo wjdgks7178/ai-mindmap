@@ -135780,12 +135780,16 @@
    "label": "CREATE INDEX CONCURRENTLY",
    "parent": "db-index",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "쓰기를 막지 않고 큰 테이블에 인덱스를 만드는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "index-write-overhead",
+    "db-migration-rollback-compat"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "foreign-key-index",
@@ -144219,6 +144223,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "대상 쿼리와 EXPLAIN 결과 첨부.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "invalid-index-cleanup",
+   "label": "INVALID 인덱스 정리",
+   "parent": "create-index-concurrently",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패로 남은 인덱스를 삭제하고 재시도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "concurrently-two-scans",
+   "label": "CONCURRENTLY의 두 번 스캔",
+   "parent": "create-index-concurrently",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 차례 스캔과 기존 트랜잭션 대기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "concurrently-not-in-transaction",
+   "label": "트랜잭션 안에서는 불가",
+   "parent": "create-index-concurrently",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "마이그레이션 도구 설정 주의.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "partitioned-table-concurrently",
+   "label": "파티션 테이블의 방법",
+   "parent": "create-index-concurrently",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파티션별로 만든 뒤 파티션 인덱스 생성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "agent-migration-concurrently-rule",
+   "label": "에이전트 마이그레이션 규칙",
+   "parent": "create-index-concurrently",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 테이블 인덱스는 CONCURRENTLY로.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
