@@ -136145,12 +136145,16 @@
    "label": "Pydantic·Zod 검증",
    "parent": "structured-output-validation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "타입·범위를 코드에서 검증하는 라이브러리.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "strict-tool-use-flag",
+    "server-side-validation"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "schema-unsupported-constraints",
@@ -145680,6 +145684,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "오류를 숨기지 않는 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lax-vs-strict-mode",
+   "label": "lax 모드와 strict 모드",
+   "parent": "pydantic-zod-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자열 숫자를 변환하느냐 거부하느냐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "validation-error-details",
+   "label": "검증 오류의 필드·사유",
+   "parent": "pydantic-zod-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "loc·type으로 무엇이 왜 틀렸는지 알기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "schema-reuse-json-schema",
+   "label": "스키마 재사용",
+   "parent": "pydantic-zod-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델에서 JSON Schema를 생성해 도구 정의에 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "validate-then-retry-with-error",
+   "label": "검증 실패를 모델에 돌려 재시도",
+   "parent": "pydantic-zod-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오류 내용을 피드백해 수정시키기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "zod-typescript-schema",
+   "label": "Zod 타입스크립트 스키마",
+   "parent": "pydantic-zod-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "TS에서 스키마 선언과 타입 추론(확인 필요).",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
