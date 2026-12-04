@@ -135684,12 +135684,16 @@
    "label": "ReDoS",
    "parent": "allowlist-vs-denylist",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정규식 백트래킹으로 서비스를 마비시키는 공격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "server-side-validation",
+    "allowlist-vs-denylist"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "parameterized-queries",
@@ -143911,6 +143915,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "과거 저장 값이 새 맥락에서 쓰일 때.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "catastrophic-backtracking",
+   "label": "재앙적 백트래킹",
+   "parent": "redos",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경로 수가 지수적으로 폭발하는 정규식 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "evil-regex-patterns",
+   "label": "Evil Regex 패턴",
+   "parent": "redos",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중첩 반복·겹치는 선택 같은 위험한 형태.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "regex-input-length-limit",
+   "label": "정규식 앞 입력 길이 제한",
+   "parent": "redos",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ReDoS를 줄이는 가장 단순한 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "non-backtracking-engine",
+   "label": "비백트래킹 엔진",
+   "parent": "redos",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간 보장이 되는 정규식 엔진.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "regex-timeout-as-failure",
+   "label": "일치 시간 제한",
+   "parent": "redos",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간 초과를 실패로 처리하는 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
