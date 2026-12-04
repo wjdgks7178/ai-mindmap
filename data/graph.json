@@ -137620,12 +137620,13 @@
    "label": "guidance_scale",
    "parent": "classifier-free-guidance",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "프롬프트 방향을 얼마나 증폭할지 정하는 값.",
+   "summary": "조건(프롬프트) 방향을 얼마나 증폭할지 정하는 값. 키우면 충실도↑·다양성↓. 논문 식 (1+w)ε_c − wε_u.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "unconditional-embedding",
@@ -148381,6 +148382,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "PyTorch 기본값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "guidance-w-convention",
+   "label": "w와 guidance_scale 표기 차이",
+   "parent": "guidance-scale",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "논문의 w와 라이브러리의 g=1+w의 정의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fid-is-tradeoff-guidance",
+   "label": "FID·IS 맞교환",
+   "parent": "guidance-scale",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 안내는 FID, 강한 안내는 IS에 유리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tuning-guidance-scale",
+   "label": "guidance 값 조정법",
+   "parent": "guidance-scale",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트 충실도와 자연스러움 사이에서 조절.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "guidance-vs-diversity",
+   "label": "안내와 다양성",
+   "parent": "guidance-scale",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "강할수록 샘플 다양성이 줄어듦.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
