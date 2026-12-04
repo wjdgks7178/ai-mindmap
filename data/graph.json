@@ -137451,12 +137451,13 @@
    "label": "상관된 오류 문제",
    "parent": "llm-voting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 모델의 체계적 편향은 다수결로 안 사라짐.",
+   "summary": "같은 모델·계열의 체계적 편향은 다수결로 안 사라진다. 350개 이상 LLM 연구와 심판 패널 실험으로 본 오류 상관.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "harmlessness-screen",
@@ -147558,6 +147559,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "나눈 각 부분을 다시 투표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "effective-vote-count",
+   "label": "실효 표 수",
+   "parent": "correlated-errors-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상관 때문에 명목 표 수보다 훨씬 적게 작동.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "independent-verification-source",
+   "label": "독립 정보원 검증",
+   "parent": "correlated-errors-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트·정적 분석처럼 모델과 다른 오류를 가진 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "judge-panel-limits",
+   "label": "심판 패널의 한계",
+   "parent": "correlated-errors-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "심판을 늘려도 최고 단일 심판보다 낫지 않을 수 있음.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
