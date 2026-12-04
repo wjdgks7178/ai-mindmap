@@ -137788,12 +137788,13 @@
    "label": "배치 크기",
    "parent": "learning-rate",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가중치 갱신 전에 처리하는 예제 수와 그 영향.",
+   "summary": "가중치를 한 번 갱신하기 전에 처리하는 예제 수. 검증 성능용 튜닝 대상이 아니라 처리량을 정하는 값으로 다루는 것이 권장된다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "epoch",
@@ -148675,6 +148676,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "전체 스텝 중 웜업에 쓰는 비율.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "critical-batch-size",
+   "label": "임계 배치 크기",
+   "parent": "batch-size",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "그 이상에서 스케일링 이득이 줄어드는 지점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "throughput-scaling-check",
+   "label": "처리량 스케일링 점검",
+   "parent": "batch-size",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치 2배에 처리량이 2배인지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "retune-after-batch-change",
+   "label": "배치 변경 후 재조정",
+   "parent": "batch-size",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "옵티마이저·정규화 설정을 다시 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "gradient-noise-batch",
+   "label": "배치와 기울기 잡음",
+   "parent": "batch-size",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 배치는 잡음이 큼.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
