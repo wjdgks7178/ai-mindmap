@@ -135092,12 +135092,16 @@
    "label": "캐시 수명 초과 미스",
    "parent": "clear-between-tasks",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "휴식 후 첫 메시지가 전체 컨텍스트를 다시 처리.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "expected-cache-rebuild",
+    "long-session-usage-drivers"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "one-session-one-goal",
@@ -141527,6 +141531,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "맥락 복원과 토큰 재부담.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cache-ttl-5m-vs-1h",
+   "label": "캐시 TTL 5분과 1시간",
+   "parent": "cache-lifetime-miss",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본 TTL과 1시간 옵션의 비용 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "enable-prompt-caching-1h",
+   "label": "ENABLE_PROMPT_CACHING_1H",
+   "parent": "cache-lifetime-miss",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "1시간 TTL을 요청하는 환경 변수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "prompt-cache-ttl-setting",
+   "label": "promptCacheTtl 설정",
+   "parent": "cache-lifetime-miss",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "본 대화와 서브에이전트 TTL을 따로 고르기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "save-before-break",
+   "label": "쉬기 전에 저장하고 비우기",
+   "parent": "cache-lifetime-miss",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "휴식 전 정리해 재시작 비용을 줄이는 습관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cache-write-price-tradeoff",
+   "label": "캐시 쓰기 단가 트레이드오프",
+   "parent": "cache-lifetime-miss",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "긴 TTL은 쓰기 비용이 더 비쌈.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
