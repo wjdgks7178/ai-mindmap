@@ -136356,12 +136356,13 @@
    "label": "재실행 스팟 체크",
    "parent": "evidence-reporting",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "의심될 때 같은 명령을 한 번 다시 돌려 확인.",
+   "summary": "의심스럽거나 고위험일 때 보고된 명령을 직접 한 번 다시 돌려 비교하는 표본 확인.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "red-green-confirmation",
@@ -146403,6 +146404,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "확인 못 한 영역을 보고서에 남기는 칸.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "test-count-drop-signal",
+   "label": "테스트 수 감소 신호",
+   "parent": "spot-recheck",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "통과 수가 갑자기 줄면 삭제·스킵을 의심.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "clean-state-rerun",
+   "label": "깨끗한 상태에서 재실행",
+   "parent": "spot-recheck",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "커밋 기준 새 환경에서 검사를 다시 돌리기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "log-line-reconciliation",
+   "label": "로그 줄 수 대조",
+   "parent": "spot-recheck",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보고된 처리 건수를 로그와 맞춰 보기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
