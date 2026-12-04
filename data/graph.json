@@ -134685,12 +134685,15 @@
    "label": "사용자별 쿼터",
    "parent": "budget-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "호출당·일일·사용자당 층층이 한도.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "model-usage-accounting"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hook-matcher",
@@ -139980,6 +139983,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "직전 결과와 메시지 usage로 집계 복원.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "workspace-rate-limit",
+   "label": "워크스페이스 속도 한도",
+   "parent": "per-user-quota",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조직 한도 안에서 워크스페이스마다 낮은 한도 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "token-bucket-algorithm",
+   "label": "토큰 버킷 알고리즘",
+   "parent": "per-user-quota",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고정 리셋 없이 계속 채워지는 속도 제한 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "retry-after-handling",
+   "label": "retry-after 처리",
+   "parent": "per-user-quota",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "429 응답에서 대기 시간을 지키는 재시도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "spend-cap-vs-rate-limit",
+   "label": "지출 상한과 속도 한도의 차이",
+   "parent": "per-user-quota",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "월 비용 한도와 분당 처리량 한도의 구분.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
