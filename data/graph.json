@@ -135892,12 +135892,16 @@
    "label": "복제는 백업이 아니다",
    "parent": "restore-drill",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "잘못된 삭제도 복제되므로 별도 백업이 필요한 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "restore-drill",
+    "db-migration-rollback-compat"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "soft-delete",
@@ -144667,6 +144671,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "외부 호출이 섞인 작업의 일관성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "delayed-replica",
+   "label": "지연 복제본",
+   "parent": "replication-is-not-backup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "WAL을 일정 시간 뒤에 적용하는 standby.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "recovery-min-apply-delay",
+   "label": "recovery_min_apply_delay",
+   "parent": "replication-is-not-backup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지연 복제를 설정하는 PostgreSQL 파라미터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "pitr-base-backup-wal",
+   "label": "PITR: 베이스 백업과 WAL",
+   "parent": "replication-is-not-backup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "임의 시점으로 복구하는 방식과 요구 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "gitlab-label-deletion-recovery",
+   "label": "GitLab 레이블 삭제 복구 사례",
+   "parent": "replication-is-not-backup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지연 복제본으로 90분 안에 복구한 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "availability-vs-recoverability",
+   "label": "가용성과 복구 가능성",
+   "parent": "replication-is-not-backup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복제와 백업이 각각 해결하는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
