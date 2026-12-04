@@ -135572,12 +135572,16 @@
    "label": "uv 락파일",
    "parent": "lockfile",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파이썬에서 uv.lock으로 의존성을 고정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "npm-ci",
+    "lockfile-diff-review"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "cyclonedx",
@@ -143411,6 +143415,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "새 패키지·호스트·버전 점프를 요약해 제시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "uv-locked-vs-frozen",
+   "label": "--locked와 --frozen",
+   "parent": "python-lock-uv",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오류로 막는 것과 확인 없이 쓰는 것의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "uv-lock-check-ci",
+   "label": "uv lock --check",
+   "parent": "python-lock-uv",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CI에서 락파일 최신 여부 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "uv-run-auto-lock",
+   "label": "uv run의 자동 락·동기화",
+   "parent": "python-lock-uv",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실행 전에 락파일을 갱신하는 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "uv-sync-exact",
+   "label": "uv sync의 정확한 동기화",
+   "parent": "python-lock-uv",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "선택되지 않은 패키지를 제거하는 기본 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "uv-upgrade-explicit",
+   "label": "명시적 업그레이드",
+   "parent": "python-lock-uv",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 릴리스는 uv lock --upgrade로만 반영.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
