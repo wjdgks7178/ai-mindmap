@@ -137681,12 +137681,13 @@
    "label": "0으로 나눔 처리",
    "parent": "precision-recall",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "예측 양성이 없을 때 지표 정의와 zero_division.",
+   "summary": "예측 양성이나 실제 양성이 없으면 정밀도·재현율이 정의되지 않는 문제와 zero_division(warn·0·1·nan) 처리.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "threshold-tradeoff",
@@ -148197,6 +148198,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "어떤 평균인지 명시하지 않으면 비교 불가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "undefined-metric-warning",
+   "label": "UndefinedMetricWarning",
+   "parent": "zero-division-metrics",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정의 불가 지표에 대해 scikit-learn이 내는 경고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "nan-excluded-from-average",
+   "label": "nan은 평균에서 제외",
+   "parent": "zero-division-metrics",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정의 불가 클래스를 평균 계산에서 빼는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-prediction-model",
+   "label": "예측이 없는 모델의 정밀도",
+   "parent": "zero-division-metrics",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "양성 예측이 0개일 때 점수 해석.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "consistent-zero-division-setting",
+   "label": "같은 zero_division 설정 유지",
+   "parent": "zero-division-metrics",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비교할 때 처리 방식을 통일.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
