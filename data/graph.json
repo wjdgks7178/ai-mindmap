@@ -137633,12 +137633,13 @@
    "label": "무조건 임베딩",
    "parent": "classifier-free-guidance",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "빈 프롬프트의 임베딩으로 만드는 기준 예측.",
+   "summary": "조건 없는 상태의 입력(널 토큰·빈 프롬프트)으로 같은 네트워크에서 기준 예측을 얻는 장치.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "cfg-double-forward-pass",
@@ -148430,6 +148431,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "강할수록 샘플 다양성이 줄어듦.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "null-token",
+   "label": "널 토큰 ∅",
+   "parent": "unconditional-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조건 자리에 넣는 빈 식별자.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "p-uncond",
+   "label": "p_uncond 하이퍼파라미터",
+   "parent": "unconditional-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 중 조건을 비우는 확률(논문 0.1·0.2·0.5).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "joint-training-single-network",
+   "label": "조건·무조건 공동 학습",
+   "parent": "unconditional-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하나의 신경망으로 두 예측을 얻음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "negative-prompt-baseline",
+   "label": "네거티브 프롬프트",
+   "parent": "unconditional-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준 자리에 피할 내용을 넣는 변형.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
