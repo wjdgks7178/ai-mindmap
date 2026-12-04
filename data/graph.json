@@ -134506,12 +134506,15 @@
    "label": "컨테이너 탈출",
    "parent": "gvisor-firecracker",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공유 커널 취약점으로 격리를 벗어나는 공격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "syscall-filtering-seccomp",
@@ -139249,6 +139252,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "시스템·VM·vCPU 세 단계 ioctl 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "leaky-vessels",
+   "label": "Leaky Vessels 취약점군",
+   "parent": "container-escape",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "2024년 runc·Buildkit 네 CVE 묶음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "runc-fd-leak",
+   "label": "runc 파일 디스크립터 누수",
+   "parent": "container-escape",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CVE-2024-21626의 원인과 패치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "container-capabilities-drop",
+   "label": "컨테이너 capability 제한",
+   "parent": "container-escape",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "불필요한 리눅스 capability를 빼 표면 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "image-provenance",
+   "label": "이미지 출처 검증",
+   "parent": "container-escape",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신뢰 레지스트리·이미지 서명·스캔.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sandbox-not-architecture",
+   "label": "샌드박스는 아키텍처의 대체물이 아님",
+   "parent": "container-escape",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "격리만으로 안전하다고 보지 않는 원칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
