@@ -135268,12 +135268,16 @@
    "label": "배포 승격(promote)",
    "parent": "preview-vs-production",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검증된 배포를 운영 도메인에 연결하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "custom-staging-environment",
+    "dry-run-default"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "custom-staging-environment",
@@ -142259,6 +142263,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "AI 에이전트가 보호된 프리뷰를 테스트하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "promote-to-production-rebuild",
+   "label": "Promote to Production 재빌드",
+   "parent": "promote-deployment",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프로덕션 변수로 다시 빌드한 뒤 승격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "staged-production-deployment",
+   "label": "스테이징된 프로덕션 배포",
+   "parent": "promote-deployment",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자동 할당을 끄고 검증 후 수동 승격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "auto-assign-production-domains",
+   "label": "프로덕션 도메인 자동 할당",
+   "parent": "promote-deployment",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "켜고 끄는 설정과 효과.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "promotion-uses-production-vars",
+   "label": "승격 검증 시 프로덕션 변수 주의",
+   "parent": "promote-deployment",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검증 단계가 실제 서비스에 접근할 수 있는 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-vs-promote",
+   "label": "롤백과 승격의 구분",
+   "parent": "promote-deployment",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "되돌리기와 올리기의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
