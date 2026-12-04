@@ -135140,12 +135140,16 @@
    "label": "prompt-audit 점검",
    "parent": "instruction-drift",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "/doctor prompt-audit로 낡고 충돌하는 지침을 찾기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "instruction-conflict-resolution",
+    "claude-md-size-limit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "claude-md-size-limit",
@@ -141719,6 +141723,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "팀이 표준 세션보다 많이 쓰는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "audit-scope-paths",
+   "label": "점검 범위와 경로 지정",
+   "parent": "prompt-audit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본 범위와 한 파일만 점검하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "outdated-for-older-models",
+   "label": "옛 모델용 지시",
+   "parent": "prompt-audit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 모델에 불필요해진 지시 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "missing-reference-detection",
+   "label": "없는 파일·명령 참조 탐지",
+   "parent": "prompt-audit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "존재하지 않는 경로·명령 언급 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "audit-report-no-auto-change",
+   "label": "보고서만 내고 자동 수정 안 함",
+   "parent": "prompt-audit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용자가 요청해야 적용되는 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "audit-cadence",
+   "label": "점검 주기",
+   "parent": "prompt-audit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 교체·큰 개편·분기마다 실행.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
