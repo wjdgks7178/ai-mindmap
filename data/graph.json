@@ -136314,12 +136314,13 @@
    "label": "빠른 게이트 설계",
    "parent": "stop-hook-gate",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "종료 게이트는 빠른 검사만 두는 원칙.",
+   "summary": "Stop 훅 게이트에는 몇 초짜리 빠른 검사만 두고 느린 검사는 async·CI로 보내는 원칙. 타임아웃되면 게이트가 풀릴 수 있다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "not-run-disclosure",
@@ -146229,6 +146230,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "exit 2에서 JSON 검증 실패 시 stderr가 이유가 됨.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-timeout-defaults",
+   "label": "훅 타임아웃 기본값",
+   "parent": "fast-gate-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "command 600초, prompt 30초, agent 60초.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-async-rewake",
+   "label": "asyncRewake 훅",
+   "parent": "fast-gate-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "백그라운드로 돌다 exit 2면 Claude를 깨우는 옵션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "incremental-typecheck",
+   "label": "증분 타입체크",
+   "parent": "fast-gate-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변경분만 검사해 게이트 시간을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-timeout-silent-pass",
+   "label": "타임아웃과 조용한 통과",
+   "parent": "fast-gate-design",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간 초과 훅은 결정이 없는 것으로 처리됨.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
