@@ -134776,12 +134776,16 @@
    "label": "종료 코드 2 차단",
    "parent": "hook-exit-codes",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "stderr 이유를 모델에게 전달하며 호출을 막는 신호.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "permission-decision",
+    "hook-onfailure-block"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "silence-is-not-approval",
@@ -140335,6 +140339,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "도구 호출 결과를 사후 기록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exit-2-overrides-json",
+   "label": "종료 코드 2가 JSON을 이김",
+   "parent": "exit-code-2-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "stdout이 allow여도 exit 2는 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exit-1-nonblocking",
+   "label": "종료 코드 1은 비차단",
+   "parent": "exit-code-2-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일반 오류는 호출을 막지 않는 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exit-2-in-posttooluse",
+   "label": "PostToolUse에서의 종료 코드 2",
+   "parent": "exit-code-2-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이미 실행된 뒤라 막지 못하고 피드백만.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "simple-vs-json-block",
+   "label": "단순 차단과 JSON 차단 선택",
+   "parent": "exit-code-2-block",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "규칙 복잡도에 따라 exit 2와 JSON을 고르기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
