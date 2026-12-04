@@ -135428,12 +135428,16 @@
    "label": "서명된 커밋",
    "parent": "branch-protection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작성자를 검증할 수 있는 커밋 서명.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "github-rulesets",
+    "required-status-checks"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "oidc-cloud-auth",
@@ -143091,6 +143095,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "에이전트 응답에 비밀이 섞이지 않게 하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ssh-commit-signing",
+   "label": "SSH로 커밋 서명",
+   "parent": "signed-commits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가장 설정이 쉬운 서명 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "vigilant-mode",
+   "label": "vigilant 모드",
+   "parent": "signed-commits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서명 없는 커밋을 Unverified로 표시하는 옵션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "web-commit-auto-signed",
+   "label": "웹 커밋 자동 서명",
+   "parent": "signed-commits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GitHub 웹에서 만든 커밋의 서명.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rebase-merge-unsigned",
+   "label": "Rebase and merge와 서명",
+   "parent": "signed-commits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 커밋이 서명되지 않는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "signature-not-safety",
+   "label": "서명은 안전 보증이 아님",
+   "parent": "signed-commits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "출처 검증과 코드 안전의 구분.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
