@@ -135668,12 +135668,16 @@
    "label": "서버 측 검증",
    "parent": "allowlist-vs-denylist",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "브라우저 검사는 우회 가능하므로 서버에서 다시 검증.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "trust-boundary-validation",
+    "allowlist-vs-denylist"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "redos",
@@ -143795,6 +143799,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "학습 데이터 완전 목록의 어려움.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "reject-dont-repair",
+   "label": "고치지 말고 거절",
+   "parent": "server-side-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자를 지워 계속 진행하지 않는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "parser-limits-before-parsing",
+   "label": "파싱 전 한도 강제",
+   "parent": "server-side-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요청 크기·중첩 깊이 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "client-validation-convenience-only",
+   "label": "클라이언트 검사는 편의일 뿐",
+   "parent": "server-side-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "브라우저 검사를 우회하는 직접 호출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "ai-generated-form-server-check",
+   "label": "AI가 만든 폼의 서버 검증 누락",
+   "parent": "server-side-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "화면 검증만 있는 코드를 점검.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
