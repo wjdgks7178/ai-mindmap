@@ -134700,12 +134700,15 @@
    "label": "훅 matcher",
    "parent": "pretooluse-hook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "tool_name 정규식으로 훅이 걸릴 도구를 고르는 필터.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "tool-namespacing"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "hook-if-field",
@@ -140031,6 +140034,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "월 비용 한도와 분당 처리량 한도의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-matcher-regex-pitfall",
+   "label": "정규식 부분 일치 함정",
+   "parent": "hook-matcher",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앵커 없는 정규식이 의도보다 넓게 맞는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "mcp-tool-matcher",
+   "label": "MCP 도구 matcher 쓰기",
+   "parent": "hook-matcher",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "mcp__서버__.* 패턴으로 서버 단위 훅 걸기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "matcher-list-syntax",
+   "label": "이름 목록 matcher",
+   "parent": "hook-matcher",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파이프나 쉼표로 여러 도구를 한 번에 지정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-event-tool-events",
+   "label": "도구 관련 훅 이벤트들",
+   "parent": "hook-matcher",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PreToolUse·PostToolUse·PermissionRequest 등의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "plugin-mcp-tool-names",
+   "label": "플러그인 MCP 도구 이름",
+   "parent": "hook-matcher",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "mcp__plugin_플러그인_서버__도구 형식.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
