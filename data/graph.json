@@ -134463,12 +134463,13 @@
    "label": "runsc 런타임",
    "parent": "gvisor-firecracker",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "gVisor를 Docker·Kubernetes에 연결하는 OCI 런타임.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "microvm",
@@ -139062,6 +139063,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "도구 설명이 모델에게 자명한지 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "oci-runtime",
+   "label": "OCI 런타임",
+   "parent": "runsc-runtime",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컨테이너를 실제로 실행하는 표준화된 런타임 개념.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "runtimeclass-k8s",
+   "label": "Kubernetes RuntimeClass",
+   "parent": "runsc-runtime",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파드가 런타임 핸들러를 고르는 리소스.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "containerd-shim",
+   "label": "containerd shim",
+   "parent": "runsc-runtime",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "containerd와 런타임 사이의 중개 프로세스.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "runsc-debug-flags",
+   "label": "runsc 디버그 옵션",
+   "parent": "runsc-runtime",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "--debug·--strace·--log-packets 사용법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "gvisor-sentry-gofer",
+   "label": "Sentry와 Gofer",
+   "parent": "runsc-runtime",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "gVisor의 커널 구현부와 파일 중개부.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
