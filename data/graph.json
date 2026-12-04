@@ -137439,12 +137439,13 @@
    "label": "투표 임계값 조정",
    "parent": "llm-voting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오탐과 미탐의 균형을 맞추는 합의 기준.",
+   "summary": "몇 표 이상이면 플래그할지 정해 오탐과 미탐의 균형을 맞추는 기준. 임계값을 내리면 재현율이 오르고 정밀도는 보통 떨어진다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "correlated-errors-voting",
@@ -147595,6 +147596,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "심판을 늘려도 최고 단일 심판보다 낫지 않을 수 있음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "k-of-n-voting",
+   "label": "N표 중 k표 규칙",
+   "parent": "vote-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하나라도·과반·전원 같은 합의 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "error-cost-comparison",
+   "label": "오탐·미탐 비용 비교",
+   "parent": "vote-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어느 오류가 더 비싼지로 기준 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "gold-sample-calibration",
+   "label": "정답 표본으로 보정",
+   "parent": "vote-threshold-tuning",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "소규모 정답 집합으로 k별 성능 측정.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
