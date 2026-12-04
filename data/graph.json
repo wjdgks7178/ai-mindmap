@@ -137478,12 +137478,13 @@
    "label": "신뢰할 수 없는 콘텐츠 JSON 인코딩",
    "parent": "input-output-guard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "따옴표·태그 탈출을 막는 구조적 구분.",
+   "summary": "외부 문자열을 JSON 객체 값으로 감싸 따옴표·태그 탈출을 막고 데이터와 지시를 구분하는 방법.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "tool-output-screening",
@@ -147681,6 +147682,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "관문 하나가 호출·시간을 추가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "content-source-label",
+   "label": "내용의 출처 표시",
+   "parent": "json-encode-untrusted",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이메일·OCR 등 내용의 성격을 명시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "untrusted-content-policy",
+   "label": "신뢰 불가 콘텐츠 정책",
+   "parent": "json-encode-untrusted",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 결과는 데이터이며 지시가 아니라는 시스템 프롬프트 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-instructions-in-tool-result",
+   "label": "tool_result에 지시를 넣지 말 것",
+   "parent": "json-encode-untrusted",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내 지시는 이어지는 user 턴에.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "least-privilege-agent",
+   "label": "에이전트 최소 권한",
+   "parent": "json-encode-untrusted",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "주입이 성공해도 피해가 작도록 권한 제한.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
