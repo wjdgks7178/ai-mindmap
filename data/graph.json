@@ -135044,12 +135044,16 @@
    "label": "압축 후 캐시 재구성",
    "parent": "compact-focus",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "압축·도구 결과 정리 뒤 프롬프트 캐시가 다시 만들어지는 비용.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "cache-lifetime-miss",
+    "compact-instructions-claude-md"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "lossy-summary-risk",
@@ -141347,6 +141351,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "압축기가 의도로 매칭하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "prompt-cache-stats-line",
+   "label": "프롬프트 캐시 통계 줄",
+   "parent": "expected-cache-rebuild",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "/usage의 Prompt cache (main) 줄 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cache-miss-likely-cause",
+   "label": "미스의 likely cause",
+   "parent": "expected-cache-rebuild",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 정의 변경 등 미스 원인 표시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "warm-vs-cold-cache",
+   "label": "따뜻한 캐시와 차가운 캐시",
+   "parent": "expected-cache-rebuild",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "캐시 수명 안/밖 상태 표시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "compaction-is-large-request",
+   "label": "압축도 큰 요청",
+   "parent": "expected-cache-rebuild",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 컨텍스트를 요약할 때의 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "clear-costs-nothing",
+   "label": "/clear는 비용이 없다",
+   "parent": "expected-cache-rebuild",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 시작이 압축보다 싼 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
