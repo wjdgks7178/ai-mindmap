@@ -134625,12 +134625,15 @@
    "label": "폐기 전 영속화",
    "parent": "ephemeral-environments",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "환경이 사라지기 전 결과를 Git·스토리지로 내보내기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "environment-snapshot"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "max-turns-limit",
@@ -139752,6 +139755,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "좁은 토큰으로도 남는 쓰기 권한 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "claude-progress-file",
+   "label": "진행 기록 파일",
+   "parent": "persist-before-teardown",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 세션이 한 일을 남기는 progress 파일.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "init-sh-script",
+   "label": "init.sh 실행 스크립트",
+   "parent": "persist-before-teardown",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개발 서버 시작 방법을 고정해 토큰 낭비를 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "commit-as-checkpoint",
+   "label": "커밋을 체크포인트로",
+   "parent": "persist-before-teardown",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설명적인 커밋으로 되돌릴 수 있는 지점 만들기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
