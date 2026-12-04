@@ -134536,12 +134536,13 @@
    "label": "도메인 허용 목록 프록시",
    "parent": "network-egress-policy",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샌드박스 밖 프록시로 나가는 연결을 거르는 구조.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "data-exfiltration",
@@ -139438,6 +139439,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "격리 수단의 강도·비용 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "deny-by-default-egress",
+   "label": "기본 차단 외부 통신",
+   "parent": "domain-allowlist-proxy",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "나갈 수 있는 곳을 0에서 시작하는 정책.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "per-agent-allowlist",
+   "label": "에이전트별 허용 목록",
+   "parent": "domain-allowlist-proxy",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "역할마다 다른 이름 붙은 허용 목록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "method-path-scoping",
+   "label": "메서드·경로 단위 제한",
+   "parent": "domain-allowlist-proxy",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 도메인 안에서도 GET만 등으로 좁히기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "allowed-service-abuse",
+   "label": "허용된 서비스 악용",
+   "parent": "domain-allowlist-proxy",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 도메인 자체로 데이터를 빼내는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "audit-mode-rollout",
+   "label": "감사 모드로 시작하기",
+   "parent": "domain-allowlist-proxy",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "차단 전에 기록만 해 기준선 만들기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
