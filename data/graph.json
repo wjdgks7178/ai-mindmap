@@ -136299,12 +136299,15 @@
    "label": "stderr를 이유로 전달",
    "parent": "stop-hook-gate",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "훅 오류 출력이 Claude에게 보이는 규칙.",
+   "summary": "훅이 exit 2로 끝나면 stderr가 차단 이유로 Claude에게 전달된다. exit 0의 stderr는 Claude가 못 본다.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "hook-exit-codes"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "fast-gate-design",
@@ -146178,6 +146181,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "훅이 많아지면 대부분 선호일 가능성이 높다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-stderr-writing-tips",
+   "label": "차단 메시지 쓰는 요령",
+   "parent": "stderr-as-reason",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파일·줄·해결 방법을 짧게 stderr로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-exit-zero-stderr-hidden",
+   "label": "exit 0의 stderr는 안 보인다",
+   "parent": "stderr-as-reason",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경고를 Claude에게 보이려면 exit 2가 필요.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-stderr-destination-by-event",
+   "label": "이벤트별 stderr 목적지",
+   "parent": "stderr-as-reason",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Claude에게 가는지 사용자에게만 가는지 이벤트마다 다름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "hook-invalid-json-still-blocks",
+   "label": "잘못된 JSON도 차단은 유지",
+   "parent": "stderr-as-reason",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "exit 2에서 JSON 검증 실패 시 stderr가 이유가 됨.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
