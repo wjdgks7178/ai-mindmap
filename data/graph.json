@@ -137426,12 +137426,13 @@
    "label": "분할 vs 투표",
    "parent": "llm-voting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "병렬화 워크플로의 두 변형 비교.",
+   "summary": "병렬화 워크플로의 두 변형. 분할은 독립 하위 작업을 병렬 처리, 투표는 같은 작업을 반복해 확신을 높임.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "vote-threshold-tuning",
@@ -147509,6 +147510,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "다양한 경로를 얻는 디코딩 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "guardrail-separate-call",
+   "label": "가드레일을 별도 호출로",
+   "parent": "sectioning-vs-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질의 처리와 부적절 내용 선별을 다른 인스턴스가 담당.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "per-aspect-eval",
+   "label": "측면별 자동 평가",
+   "parent": "sectioning-vs-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "호출마다 성능의 다른 측면을 채점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "parallel-llm-cost",
+   "label": "병렬 호출 비용",
+   "parent": "sectioning-vs-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 방식 모두 호출 수만큼 비용 증가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sectioning-and-voting-combined",
+   "label": "분할과 투표 결합",
+   "parent": "sectioning-vs-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "나눈 각 부분을 다시 투표.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
