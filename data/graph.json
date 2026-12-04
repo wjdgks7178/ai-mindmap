@@ -137413,12 +137413,13 @@
    "label": "Self-consistency 디코딩",
    "parent": "llm-voting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "추론 경로를 여러 개 샘플링해 다수결로 최종 답 선택.",
+   "summary": "추론 경로를 여러 개 샘플링해 가장 많이 나온 최종 답을 고르는 디코딩. GSM8K +17.9% 등 보고.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "sectioning-vs-voting",
@@ -147460,6 +147461,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "컷오프 이후 API를 references에 요약해 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sample-and-marginalize",
+   "label": "샘플링 후 주변화",
+   "parent": "self-consistency-decoding",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 풀이를 뽑아 답으로 합치는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "majority-vote-vs-weighted",
+   "label": "다수결 vs 가중합",
+   "parent": "self-consistency-decoding",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단순 다수결이 정규화 가중합과 비슷했다는 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sample-count-saturation",
+   "label": "샘플 수 포화",
+   "parent": "self-consistency-decoding",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경로 수를 늘려도 성능이 빠르게 포화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "temperature-top-k-sampling",
+   "label": "온도·top-k 샘플링",
+   "parent": "self-consistency-decoding",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다양한 경로를 얻는 디코딩 설정.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
