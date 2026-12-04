@@ -135828,12 +135828,16 @@
    "label": "세이브포인트",
    "parent": "db-transaction",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "트랜잭션 일부만 되돌리는 지점.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "acid",
+    "autocommit"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "isolation-levels",
@@ -144475,6 +144479,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "CHECK 위반으로 롤백되는 송금 예.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "rollback-to-savepoint",
+   "label": "ROLLBACK TO 동작",
+   "parent": "savepoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "세이브포인트 이후 변경만 취소하는 명령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "aborted-transaction-state",
+   "label": "중단된 트랜잭션 상태",
+   "parent": "savepoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오류 뒤 COMMIT·ROLLBACK 외 명령이 거부되는 상태.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "savepoint-reuse",
+   "label": "세이브포인트 재사용",
+   "parent": "savepoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "롤백 후에도 정의가 남아 반복 사용 가능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "batch-partial-failure-pattern",
+   "label": "배치의 부분 실패 패턴",
+   "parent": "savepoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 행 오류가 전체를 날리지 않게 구간 나누기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "savepoint-overuse-caution",
+   "label": "세이브포인트 남발 주의",
+   "parent": "savepoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관리 복잡도와 긴 트랜잭션의 비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
