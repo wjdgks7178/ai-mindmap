@@ -137720,12 +137720,13 @@
    "label": "AdamW",
    "parent": "optimizer-adam",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가중치 감쇠를 분리 적용한 Adam 변형.",
+   "summary": "Adam에서 가중치 감쇠를 기울기 갱신과 분리해 적용한 옵티마이저. 최적 감쇠 계수가 학습률에 덜 의존한다.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "momentum",
@@ -148332,6 +148333,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "학습률이 속도에 포함되는지의 구현 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "l2-vs-weight-decay",
+   "label": "L2 정규화와 가중치 감쇠의 차이",
+   "parent": "adamw",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "SGD에서는 동등하나 Adam에서는 다름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "decoupled-weight-decay",
+   "label": "분리된 가중치 감쇠",
+   "parent": "adamw",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "θ ← θ − γλθ를 기울기와 따로 적용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "no-decay-params",
+   "label": "감쇠 제외 파라미터",
+   "parent": "adamw",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "편향·정규화 층에는 감쇠를 안 거는 관행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "adamw-default-weight-decay",
+   "label": "AdamW 기본 weight_decay 0.01",
+   "parent": "adamw",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PyTorch 기본값.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
