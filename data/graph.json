@@ -135060,12 +135060,16 @@
    "label": "요약의 손실 위험",
    "parent": "compact-focus",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정확한 값은 파일에 따로 남겨야 하는 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "compact-instructions-claude-md",
+    "persist-before-teardown"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "session-rename-resume",
@@ -141411,6 +141415,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "새 시작이 압축보다 싼 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "early-instruction-loss",
+   "label": "초반 지시의 소실",
+   "parent": "lossy-summary-risk",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화 앞부분의 구체적 지시가 압축에서 빠지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "exact-values-to-file",
+   "label": "정확한 값은 파일에",
+   "parent": "lossy-summary-risk",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "수치·한도를 파일에 남기는 습관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "post-compact-check",
+   "label": "압축 직후 점검",
+   "parent": "lossy-summary-risk",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "핵심 제약을 다시 말하게 해 보존 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "compact-boundary-message",
+   "label": "compact_boundary 메시지",
+   "parent": "lossy-summary-risk",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "압축 발생을 알리는 시스템 메시지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "clear-vs-compact-choice",
+   "label": "clear와 compact 선택",
+   "parent": "lossy-summary-risk",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연속성이 필요한지에 따른 선택.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
