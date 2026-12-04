@@ -135172,12 +135172,16 @@
    "label": "지침 충돌 해소",
    "parent": "instruction-drift",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모순된 지침이 임의로 선택되는 문제와 정리 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "prompt-audit",
+    "verifiable-instructions"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "verifiable-instructions",
@@ -141847,6 +141851,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "임포트해도 로드되는 양은 같음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "arbitrary-choice-on-conflict",
+   "label": "충돌 시 임의 선택",
+   "parent": "instruction-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모순된 지시에서 Claude의 선택이 불안정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "single-source-of-truth-instruction",
+   "label": "지침의 단일 출처",
+   "parent": "instruction-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 주제는 한 파일에만 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "conditional-exception-wording",
+   "label": "조건을 붙인 예외 표현",
+   "parent": "instruction-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "X일 때만 Y로 충돌을 피하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "user-vs-project-rules-order",
+   "label": "사용자 규칙과 프로젝트 규칙의 순서",
+   "parent": "instruction-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로드 순서와 비덮어쓰기 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "enforce-with-hooks-not-md",
+   "label": "강제는 훅으로",
+   "parent": "instruction-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반드시 지킬 것은 CLAUDE.md 대신 훅·권한.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
