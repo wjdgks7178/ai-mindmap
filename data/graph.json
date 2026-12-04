@@ -135796,12 +135796,16 @@
    "label": "외래 키 인덱스",
    "parent": "db-index",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조인이 느려지는 흔한 원인과 점검.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "btree-index",
+    "index-write-overhead"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "acid",
@@ -144283,6 +144287,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "큰 테이블 인덱스는 CONCURRENTLY로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fk-parent-vs-child-index",
+   "label": "부모와 자식의 인덱스 차이",
+   "parent": "foreign-key-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "참조되는 쪽은 보장, 참조하는 쪽은 직접 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cascade-delete-scan",
+   "label": "부모 삭제 시 자식 스캔",
+   "parent": "foreign-key-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "FK 검사가 자식 전체 스캔이 되는 상황.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fk-index-checklist",
+   "label": "FK 인덱스 리뷰 체크리스트",
+   "parent": "foreign-key-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스키마 리뷰에서 FK 컬럼 인덱스 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "fk-index-when-skip",
+   "label": "FK 인덱스를 생략해도 되는 경우",
+   "parent": "foreign-key-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 자식·쓰기 폭주 상황.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "join-performance-fk",
+   "label": "조인 성능과 FK 인덱스",
+   "parent": "foreign-key-index",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자식→부모 조인이 느려지는 흔한 원인.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
