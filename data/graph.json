@@ -134932,12 +134932,16 @@
    "label": "LongMemEval",
    "parent": "distractor-effect",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "긴 대화 기억 QA 벤치마크, 전체 vs 집중 프롬프트 비교.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "distractor-effect",
+    "focused-vs-full-prompt"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "abstention-vs-hallucination",
@@ -140959,6 +140963,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "중요한 정보를 앞뒤에서 강조하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "longmemeval-categories",
+   "label": "LongMemEval 범주",
+   "parent": "longmemeval",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지식 갱신·시간 추론·다중 세션 질문 유형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "abstention-behavior",
+   "label": "답 보류 행동",
+   "parent": "longmemeval",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모호할 때 답하지 않는 모델 성향과 점수 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "llm-judge-alignment",
+   "label": "LLM 판정의 사람 일치도",
+   "parent": "longmemeval",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GPT-4.1 판정이 99% 넘게 일치했다는 보고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "memory-retrieve-then-inject",
+   "label": "검색 후 투입 메모리",
+   "parent": "longmemeval",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전부 투입 대신 관련 기억만 넣는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "idealized-focused-prompt-caveat",
+   "label": "이상적 집중 프롬프트의 한계",
+   "parent": "longmemeval",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실제 검색 정확도가 낮을 때의 이득 감소.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
