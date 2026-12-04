@@ -134576,12 +134576,15 @@
    "label": "DNS 유출",
    "parent": "network-egress-policy",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "허용 목록 밖에서 DNS 질의로 데이터를 빼내는 우회.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "environment-snapshot",
@@ -139499,6 +139502,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "차단 전에 기록만 해 기준선 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cve-2025-55284",
+   "label": "CVE-2025-55284 사례",
+   "parent": "dns-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Claude Code 자동 승인 명령을 통한 DNS 유출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "auto-approve-allowlist-risk",
+   "label": "자동 승인 목록의 위험",
+   "parent": "dns-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 명령 하나하나가 우회 경로가 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dns-over-https-block",
+   "label": "DoH·DoT 차단",
+   "parent": "dns-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "853 포트와 DoH 서버 통제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dns-tunneling",
+   "label": "DNS 터널링",
+   "parent": "dns-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DNS로 임의 데이터를 오가게 하는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "controlled-resolver",
+   "label": "통제 리졸버",
+   "parent": "dns-exfiltration",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트의 이름 조회를 한 곳으로 모으기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
