@@ -135876,12 +135876,16 @@
    "label": "AI 코드의 쪼개진 쓰기 버그",
    "parent": "db-transaction",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "함께 성공해야 할 쓰기를 별도 호출로 나눠 생기는 불일치.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "acid",
+    "isolation-levels"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "replication-is-not-backup",
@@ -144603,6 +144607,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "독립 문장에서의 단순함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "lost-update",
+   "label": "lost update",
+   "parent": "ai-split-writes-bug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동시 읽고-덮어쓰기로 갱신이 사라지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "atomic-relative-update",
+   "label": "원자적 상대 갱신",
+   "parent": "ai-split-writes-bug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "bal = bal - n WHERE bal >= n 한 문장 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "failure-injection-test",
+   "label": "중간 실패 주입 테스트",
+   "parent": "ai-split-writes-bug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쓰기 사이 장애를 일부러 일으켜 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "concurrent-request-test",
+   "label": "동시 요청 테스트",
+   "parent": "ai-split-writes-bug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 작업을 동시에 실행해 결과 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "idempotency-key-compensation",
+   "label": "멱등 키와 보상 처리",
+   "parent": "ai-split-writes-bug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "외부 호출이 섞인 작업의 일관성.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
