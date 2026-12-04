@@ -135488,12 +135488,16 @@
    "label": "로그 가림과 add-mask",
    "parent": "secrets-in-ci",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시크릿이 아닌 민감값도 로그에서 가리기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "environment-secrets",
+    "data-exfiltration"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "npm-ci",
@@ -143027,6 +143031,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "diff·grep처럼 실행하지 않고 읽기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "masking-not-boundary",
+   "label": "마스킹은 보안 경계가 아님",
+   "parent": "log-redaction-add-mask",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "값 변형 시 가려지지 않을 수 있는 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dynamic-secret-masking",
+   "label": "동적 생성 값의 마스킹",
+   "parent": "log-redaction-add-mask",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실행 중 만든 임시 값을 목록에 올리기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "decrypted-content-in-logs",
+   "label": "복호화 내용의 로그 노출",
+   "parent": "log-redaction-add-mask",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "gpg로 복호화한 값이 로그에 찍히는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "dont-print-secrets-first",
+   "label": "먼저 출력하지 않기",
+   "parent": "log-redaction-add-mask",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "마스킹보다 앞서는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "tool-output-secret-filter",
+   "label": "도구 출력에서 비밀 거르기",
+   "parent": "log-redaction-add-mask",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트 응답에 비밀이 섞이지 않게 하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
