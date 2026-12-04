@@ -136580,12 +136580,13 @@
    "label": "에피소드 기억 버퍼",
    "parent": "reflexion",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "반성문을 저장해 다음 시도에 쓰는 메모리.",
+   "summary": "시도마다 쓴 반성문을 최대 1~3개 쌓아 다음 시도 프롬프트에 넣는 Reflexion의 작은 기억 저장소.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "verbal-reinforcement",
@@ -146760,6 +146761,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "성공·실패 한 비트를 구체적 문장으로 증폭.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "sliding-window-memory",
+   "label": "슬라이딩 윈도 기억",
+   "parent": "episodic-memory-buffer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최근 N개만 남기는 용량 제한 기억.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "reflection-memory-vector-db",
+   "label": "벡터·SQL 기억으로 확장",
+   "parent": "episodic-memory-buffer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "논문이 제안한 더 발전된 기억 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "alfworld-learning-curve",
+   "label": "AlfWorld 학습 곡선",
+   "parent": "episodic-memory-buffer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "첫 두 시도 사이 급상승 후 완만한 향상.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
