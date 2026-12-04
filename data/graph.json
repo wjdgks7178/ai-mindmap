@@ -135940,12 +135940,16 @@
    "label": "과잉 투입 실패",
    "parent": "effort-scaling-rule",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "단순 질문에 서브에이전트를 50개 띄우는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "complexity-triage",
+    "budget-limits"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-04"
   },
   {
    "id": "orchestrator-worker-pattern",
@@ -144988,6 +144992,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "글의 수치를 그대로 쓰지 않는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "overinvestment-causes",
+   "label": "과잉 투입의 원인",
+   "parent": "overinvestment-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질문 크기 감각 부족과 보이지 않는 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "underinvestment-failure",
+   "label": "과소 투입 실패",
+   "parent": "overinvestment-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복잡한 과제를 얕게 끝내는 반대편 실패.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "subagent-count-cap",
+   "label": "서브에이전트 수 상한",
+   "parent": "overinvestment-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드로 동시·총 서브에이전트 수를 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "usage-outlier-monitoring",
+   "label": "사용량 이상치 감시",
+   "parent": "overinvestment-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질문 유형별 분포의 꼬리를 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-04"
+  },
+  {
+   "id": "cost-vs-value-gate",
+   "label": "비용 대비 가치 관문",
+   "parent": "overinvestment-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가치 높은 과제에만 큰 팀을 쓰는 원칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-04"
