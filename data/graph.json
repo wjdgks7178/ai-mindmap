@@ -154470,11 +154470,14 @@
    "label": "ReLU",
    "parent": "activation-function",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "max(0,x)로 음수를 자르는 함수",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "softmax"
+   ],
+   "done": "2026-12-05"
   },
   {
    "id": "gelu",
@@ -154642,6 +154645,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "대안 설명",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "dying-relu",
+   "label": "죽은 ReLU",
+   "parent": "relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기가 안 흘러 멈춘 뉴런",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "leaky-relu",
+   "label": "Leaky ReLU",
+   "parent": "relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "음수에 작은 기울기를 주는 변형",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "swish-silu",
+   "label": "SiLU/Swish",
+   "parent": "relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "x·sigmoid(x)",
    "added": "2026-12-05",
    "related": []
   }
