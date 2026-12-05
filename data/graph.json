@@ -138060,12 +138060,15 @@
    "label": "근사 검색의 재현율 트레이드오프",
    "parent": "pgvector",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "속도를 얻는 대가로 일부 정답을 놓칠 수 있음.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "approximate-nearest-neighbor"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "halfvec-quantization",
@@ -149571,6 +149574,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "인덱스가 쓰이려면 거리 종류가 일치해야 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "hnsw-ef-search",
+   "label": "hnsw.ef_search",
+   "parent": "ann-recall-tradeoff",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HNSW 질의 시 후보 목록 크기. 재현율 손잡이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "filtered-vector-search",
+   "label": "필터가 있는 벡터 검색",
+   "parent": "ann-recall-tradeoff",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메타데이터 조건과 ANN을 같이 쓸 때의 함정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ann-benchmarks",
+   "label": "ANN-Benchmarks",
+   "parent": "ann-recall-tradeoff",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재현율-QPS 곡선으로 ANN 알고리즘을 비교하는 벤치마크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "measuring-recall",
+   "label": "검색 재현율 측정법",
+   "parent": "ann-recall-tradeoff",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확 검색을 정답으로 삼아 근사 결과를 비교.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
