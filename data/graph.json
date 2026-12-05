@@ -155789,11 +155789,16 @@
    "label": "FP16 혼합 정밀도",
    "parent": "ai-hardware-gpu-history",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "낮은 정밀도로 속도 얻기",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "quantization",
+    "tensor-core",
+    "tpu"
+   ],
+   "done": "2026-12-05"
   },
   {
    "id": "diffusion-models-overview",
@@ -156358,6 +156363,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "연결 대상이 되는 지식 베이스",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "fp32-master-weights",
+   "label": "FP32 마스터 가중치",
+   "parent": "fp16-mixed-precision",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누적용 정밀 복사본",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "amp",
+   "label": "자동 혼합 정밀도 AMP",
+   "parent": "fp16-mixed-precision",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프레임워크의 켜기 옵션",
    "added": "2026-12-05",
    "related": []
   }
