@@ -138211,12 +138211,16 @@
    "label": "낮은 권한 지시 무시 학습",
    "parent": "instruction-hierarchy",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터 생성으로 모델이 낮은 권한 지시를 무시하게 훈련.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "over-refusal",
+    "synthetic-data"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "untrusted-content-policy-prompt",
@@ -149902,6 +149906,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "허용된 도메인이 데이터를 저장·전달해 우회로가 되는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "context-synthesis",
+   "label": "Context Synthesis",
+   "parent": "selective-ignore-training",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복합 요청을 쪼개 계층 여러 층에 배치해 정렬 지시 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "context-ignorance",
+   "label": "Context Ignorance",
+   "parent": "selective-ignore-training",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 층 지시를 보지 않은 것처럼 응답하도록 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "aligned-vs-misaligned-instructions",
+   "label": "정렬 vs 비정렬 지시",
+   "parent": "selective-ignore-training",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상위 지시와 어긋나는지에 따라 따를지 정하는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "system-prompt-extraction",
+   "label": "시스템 프롬프트 추출 공격",
+   "parent": "selective-ignore-training",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시스템 메시지 내용을 캐내려는 공격과 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "hierarchy-over-refusal",
+   "label": "계층 훈련의 과잉 거절",
+   "parent": "selective-ignore-training",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 권한 입력을 너무 많이 무시하는 부작용.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
