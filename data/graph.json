@@ -64796,11 +64796,12 @@
    "label": "정상 분포 기반 임계값",
    "parent": "drift-threshold-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정상 기간을 쪼개 우연 거리의 95~99백분위를 임계값으로.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "sample-size-false-alarms",
@@ -150842,6 +150843,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 분포에서 반복 추출해 거리 분포 얻기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "permutation-resampling",
+   "label": "순열 재표집",
+   "parent": "null-distribution-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 데이터를 섞어 두 묶음으로 나누는 반복 추출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "percentile-threshold",
+   "label": "백분위 기반 임계값",
+   "parent": "null-distribution-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "95·99백분위를 경보선으로 삼는 이유와 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "weekday-aware-baseline",
+   "label": "요일 효과를 반영한 기준선",
+   "parent": "null-distribution-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 요일끼리 비교해 계절성 제거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "detection-power",
+   "label": "탐지력 (detection power)",
+   "parent": "null-distribution-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 크기의 변화를 얼마나 자주 잡아내는지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "clean-baseline-requirement",
+   "label": "깨끗한 기준 기간의 조건",
+   "parent": "null-distribution-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준 기간에 이상이 섞이면 임계값이 느슨해짐.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
