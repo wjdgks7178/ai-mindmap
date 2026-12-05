@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-04",
+ "updated": "2026-12-05",
  "nodes": [
   {
    "id": "ai",
@@ -137841,12 +137841,15 @@
    "label": "계산 그래프",
    "parent": "automatic-differentiation",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "연산을 DAG로 기록해 역전파에 쓰는 구조.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "backpropagation"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "requires-grad",
@@ -148911,6 +148914,66 @@
    "aka": [],
    "related": [],
    "added": "2026-12-04"
+  },
+  {
+   "id": "grad-fn",
+   "label": "grad_fn",
+   "parent": "computational-graph",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텐서가 어떤 연산으로 만들어졌는지 가리키는 그래프 진입점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "leaf-tensor",
+   "label": "잎 텐서 (leaf tensor)",
+   "parent": "computational-graph",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자가 직접 만든, grad_fn 없는 텐서. .grad가 쌓이는 곳.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "saved-tensors",
+   "label": "저장 텐서 (saved tensors)",
+   "parent": "computational-graph",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역전파용으로 순전파 때 저장하는 중간값. 학습 메모리 사용의 원인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "dynamic-vs-static-graph",
+   "label": "동적 그래프 vs 정적 그래프",
+   "parent": "computational-graph",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매 반복 새로 그리는 PyTorch 방식과 미리 정의하는 방식의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "retain-graph",
+   "label": "retain_graph",
+   "parent": "computational-graph",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "backward 후 그래프를 해제하는 기본 동작과 두 번 backward하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
   }
  ]
 }
