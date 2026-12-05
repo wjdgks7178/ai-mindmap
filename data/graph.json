@@ -137921,12 +137921,15 @@
    "label": "클립 대리 목적 함수",
    "parent": "ppo",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확률비를 1±ε로 자르는 PPO의 핵심 식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "rlhf"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "advantage-function",
@@ -149216,6 +149219,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "반올림 오차를 줄이는 수치 미분 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "probability-ratio",
+   "label": "확률비 (probability ratio)",
+   "parent": "clipped-surrogate-objective",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 정책과 옛 정책이 같은 행동에 주는 확률의 비.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ppo-early-stopping-kl",
+   "label": "PPO 조기 종료 (target_kl)",
+   "parent": "clipped-surrogate-objective",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 KL이 임계값을 넘으면 업데이트를 멈추는 안전장치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gae",
+   "label": "GAE (일반화 어드밴티지 추정)",
+   "parent": "clipped-surrogate-objective",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어드밴티지 추정의 편향·분산을 λ로 조절.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "grpo",
+   "label": "GRPO",
+   "parent": "clipped-surrogate-objective",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가치망 없이 그룹 상대 보상으로 PPO를 단순화한 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
