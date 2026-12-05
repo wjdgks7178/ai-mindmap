@@ -65233,11 +65233,12 @@
    "label": "의존성 상한 고정",
    "parent": "archived-tool-risk",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "pandas<3처럼 상한을 고정해 깨짐을 피하기.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "gx-context-modes",
@@ -152396,6 +152397,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "정규화 규칙이 바뀌면 점수 비교가 깨지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "dedicated-venv-per-tool",
+   "label": "도구별 전용 가상환경",
+   "parent": "pin-upper-bound-dependency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상한 고정을 프로젝트 전체가 아닌 도구 단위로 격리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "deprecation-warning-heed",
+   "label": "폐기 경고를 신호로 읽기",
+   "parent": "pin-upper-bound-dependency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FutureWarning이 다음 메이저에서 깨질 곳을 알려 줌.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "pin-comment-with-reason",
+   "label": "고정 사유 주석 남기기",
+   "parent": "pin-upper-bound-dependency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "왜 고정했는지와 해제 조건을 요구 파일에 기록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "pandas-3-breaking-changes",
+   "label": "pandas 3의 호환성 변화",
+   "parent": "pin-upper-bound-dependency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래된 도구가 깨지는 대표 변경점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "replace-vs-pin-decision",
+   "label": "고정할지 교체할지 판단",
+   "parent": "pin-upper-bound-dependency",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임시 방편과 장기 비용을 견주는 기준.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
