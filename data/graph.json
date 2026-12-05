@@ -138271,12 +138271,13 @@
    "label": "보호 경로",
    "parent": "tool-permission-confirm",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "설정·git 디렉터리 쓰기를 모드별로 다르게 처리.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "permission-rule-precedence",
@@ -150217,6 +150218,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "조직이 위험 모드를 잠그는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "git-hooks-persistence",
+   "label": "git 훅을 통한 지속적 침투",
+   "parent": "protected-paths",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훅 파일 수정이 이후 자동 실행으로 이어지는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "shell-startup-file-risk",
+   "label": "셸 시작 파일 위험",
+   "parent": "protected-paths",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "`.bashrc` 등을 바꿔 매 세션 코드를 실행하게 하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "symlink-write-checks",
+   "label": "심볼릭 링크 쓰기 검사",
+   "parent": "protected-paths",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경로를 우회해 보호 구역에 쓰는 시도를 막는 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "mcp-json-trust",
+   "label": "프로젝트 .mcp.json 신뢰",
+   "parent": "protected-paths",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장소가 도구 서버를 자동 등록하는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "plan-mode-permissions",
+   "label": "plan 모드의 권한 처리",
+   "parent": "protected-paths",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계획 단계에서 쓰기를 어떻게 다루는지.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
