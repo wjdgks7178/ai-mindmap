@@ -65362,11 +65362,12 @@
    "label": "헬스체크의 모델 게이트",
    "parent": "model-version-startup-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "불일치면 트래픽을 받지 않게 하는 배포 장치.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "same-dimension-silent-failure",
@@ -152996,18 +152997,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "same-dim-different-model-risk",
-   "label": "같은 차원·다른 모델의 위험",
-   "parent": "index-metadata-record",
-   "domain": "ai-data",
-   "status": "planned",
-   "priority": 3,
-   "summary": "오류 없이 검색이 돌아 품질만 조용히 떨어지는 경우.",
-   "aka": [],
-   "related": [],
-   "added": "2026-12-05"
-  },
-  {
    "id": "chunking-version-record",
    "label": "청킹 규칙 버전 기록",
    "parent": "index-metadata-record",
@@ -153231,6 +153220,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "위험 단계에서 즉시 호출하는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "readiness-vs-liveness-probe",
+   "label": "readiness와 liveness 프로브",
+   "parent": "healthcheck-model-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "준비 상태와 생존 상태를 구분하는 헬스체크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "health-response-diagnostics",
+   "label": "헬스체크 응답의 진단 정보",
+   "parent": "healthcheck-model-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불일치 항목을 응답에 담아 원인을 바로 알리기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "rollback-vs-reindex-decision",
+   "label": "롤백할지 재색인할지",
+   "parent": "healthcheck-model-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불일치 감지 후 선택 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "lightweight-health-check",
+   "label": "가벼운 헬스체크 설계",
+   "parent": "healthcheck-model-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 호출 없이 메모리 값끼리 비교.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
