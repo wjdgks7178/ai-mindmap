@@ -138152,12 +138152,15 @@
    "label": "CSP 허용 목록 관리",
    "parent": "data-exfiltration-markdown",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "만료 도메인·오픈 리다이렉트가 우회로가 되는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "echoleak"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "link-unfurling",
@@ -149723,6 +149726,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "렌더링 중 자동 요청되는 이미지 URL로 데이터를 빼내는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "strict-csp-nonce",
+   "label": "엄격 CSP (nonce·해시)",
+   "parent": "csp-allowlist-hygiene",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호스트 대신 nonce·해시로 스크립트를 허용하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "subresource-integrity",
+   "label": "SRI (하위 리소스 무결성)",
+   "parent": "csp-allowlist-hygiene",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 스크립트가 변조되지 않았는지 해시로 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "open-redirect",
+   "label": "오픈 리다이렉트",
+   "parent": "csp-allowlist-hygiene",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임의 URL로 보내 주는 엔드포인트가 우회로가 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "expired-domain-takeover",
+   "label": "만료 도메인 탈취",
+   "parent": "csp-allowlist-hygiene",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용 목록의 만료 도메인을 공격자가 등록해 악용.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
