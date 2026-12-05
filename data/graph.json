@@ -64705,11 +64705,12 @@
    "label": "skew와 스키마 이상의 구분",
    "parent": "tfdv-skew-comparator",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분포 차이와 타입·도메인 위반은 다른 검사.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "previous-statistics-argument",
@@ -150622,6 +150623,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "잦은 오경보가 알림을 무시하게 만드는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "tfdv-infer-schema",
+   "label": "tfdv.infer_schema",
+   "parent": "skew-vs-schema-anomaly",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "통계에서 초기 스키마를 추론. 보수적 휴리스틱과 검토 필요.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "tfdv-update-domain",
+   "label": "스키마 도메인 갱신",
+   "parent": "skew-vs-schema-anomaly",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예상된 새 값을 스키마에 추가하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "tfdv-presence-min-fraction",
+   "label": "presence.min_fraction",
+   "parent": "skew-vs-schema-anomaly",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특성이 최소 몇 %의 예제에 있어야 하는지 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "tfdv-per-example-validation",
+   "label": "예제 단위 검증",
+   "parent": "skew-vs-schema-anomaly",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "validate_examples_in_tfrecord로 이상 예제 통계 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "schema-as-contract",
+   "label": "스키마는 데이터 계약",
+   "parent": "skew-vs-schema-anomaly",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생산자와 소비자 사이의 기대를 문서화하는 역할.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
