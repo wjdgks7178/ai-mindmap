@@ -138167,12 +138167,16 @@
    "label": "링크 언퍼링",
    "parent": "data-exfiltration-markdown",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "채팅 앱이 URL 미리보기를 가져오며 생기는 유출 경로.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "prompt-injection",
+    "echoleak"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "block-external-markdown-images",
@@ -149774,6 +149778,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "허용 목록의 만료 도메인을 공격자가 등록해 악용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "slack-ai-exfiltration",
+   "label": "Slack AI 데이터 유출 사례",
+   "parent": "link-unfurling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비공개 채널 데이터를 링크로 빼낸 2024년 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ascii-smuggling",
+   "label": "ASCII Smuggling",
+   "parent": "link-unfurling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보이지 않는 유니코드 문자로 지시나 데이터를 숨기는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "slack-mcp-server-advisory",
+   "label": "Slack MCP 서버 권고",
+   "parent": "link-unfurling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언퍼링 미차단으로 유출 가능했던 참조 MCP 서버.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "disable-unfurl-by-default",
+   "label": "언퍼링 기본 끄기 원칙",
+   "parent": "link-unfurling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AI가 게시하는 모든 메시지에서 미리보기를 끄는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "least-privilege-agent-tokens",
+   "label": "에이전트 토큰 최소 권한",
+   "parent": "link-unfurling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "봇 토큰이 읽을 수 있는 채널을 최소로 제한.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
