@@ -64917,11 +64917,12 @@
    "label": "가중치 절단",
    "parent": "extreme-weight-instability",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "큰 가중치를 상한으로 잘라 분산을 줄이는 대신 편향을 감수.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "bias-variance-weight-tradeoff",
@@ -153046,6 +153047,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델·청킹·전처리가 바뀔 때 재색인을 결정하는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "truncation-benefit-depends-on-structure",
+   "label": "절단의 이득은 데이터 구조에 달림",
+   "parent": "weight-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과와 가중치 변수의 관련 정도에 따라 효과가 반대가 됨.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "percentile-cap-start",
+   "label": "백분위 상한으로 시작하기",
+   "parent": "weight-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "99·99.9백분위에서 시작해 민감도를 보는 요령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "trimming-vs-truncation-terms",
+   "label": "절단·트리밍 용어 정리",
+   "parent": "weight-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘라서 상한을 두는 것과 극단 관측을 제외하는 것의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "truncation-sensitivity-report",
+   "label": "절단 민감도 보고",
+   "parent": "weight-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 상한에서의 추정치를 표로 보고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "when-to-redesign-instead",
+   "label": "절단 대신 설계를 바꿀 때",
+   "parent": "weight-truncation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치가 구조적으로 폭주할 때의 대안.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
