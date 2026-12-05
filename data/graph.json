@@ -138245,12 +138245,13 @@
    "label": "auto 모드 분류기",
    "parent": "tool-permission-confirm",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "별도 모델이 위험한 호출을 가려내는 승인 방식.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "bypass-permissions-risk",
@@ -150044,6 +150045,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "주입을 입력 단계에서 구조적으로 제한하는 패턴 모음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "two-stage-classifier",
+   "label": "2단계 분류기",
+   "parent": "auto-mode-classifier",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빠른 필터와 추론 재평가를 직렬로 쓰는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "transcript-classifier-blindness",
+   "label": "분류기가 보지 않는 정보",
+   "parent": "auto-mode-classifier",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트 설명글과 도구 결과를 일부러 가리는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "overeager-agent",
+   "label": "과잉 의욕 에이전트",
+   "parent": "auto-mode-classifier",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허락 범위를 넘어 행동하는 문제와 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "auto-mode-fallback",
+   "label": "auto 모드의 이관 규칙",
+   "parent": "auto-mode-classifier",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연속 3회·총 20회 거부 시 사람에게 넘기기.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
