@@ -64853,11 +64853,12 @@
    "label": "구간 수 민감성",
    "parent": "binning-numeric-features",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "L∞는 구간이 늘수록 작아지고 JS는 커지는 경향.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "domain-meaningful-bins",
@@ -150903,6 +150904,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "기준 기간에 이상이 섞이면 임계값이 느슨해짐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "per-bin-sample-size",
+   "label": "칸당 표본 수",
+   "parent": "bin-count-sensitivity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간당 표본이 적으면 우연 요철이 커지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "equal-width-vs-quantile-bins",
+   "label": "균등 폭 vs 분위수 구간",
+   "parent": "bin-count-sensitivity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "폭이 같은 구간과 표본 수가 같은 구간의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "histogram-smoothing",
+   "label": "히스토그램 평활화",
+   "parent": "bin-count-sensitivity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "희소 칸 노이즈를 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "kolmogorov-smirnov-distance",
+   "label": "KS 거리",
+   "parent": "bin-count-sensitivity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 없이 누적분포 차이로 수치형 분포를 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "distance-scale-interpretation",
+   "label": "거리 값의 스케일 해석",
+   "parent": "bin-count-sensitivity",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값 자체가 아니라 기준 변동과 비교해 읽기.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
