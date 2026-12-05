@@ -65351,11 +65351,12 @@
    "label": "제공자의 조용한 모델 교체",
    "parent": "model-version-startup-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 이름 뒤에서 모델이 바뀌는 경우의 탐지 한계.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "healthcheck-model-gate",
@@ -153317,6 +153318,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 교체 때 새 색인을 만들고 전환하는 순서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "golden-query-vectors",
+   "label": "고정 질의 벡터 저장",
+   "parent": "silent-provider-model-swap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인 시점의 기준 벡터를 저장해 이후 변화를 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "model-version-pinning-provider",
+   "label": "제공자 모델 버전 고정",
+   "parent": "silent-provider-model-swap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "날짜·버전이 붙은 모델 이름을 쓰는 방법과 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "provider-change-notice-tracking",
+   "label": "제공자 변경 공지 추적",
+   "parent": "silent-provider-model-swap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "릴리스 노트·폐기 일정을 정기 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "similarity-drift-threshold",
+   "label": "유사도 변화 임계값",
+   "parent": "silent-provider-model-swap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 유사도가 얼마나 떨어지면 경보할지 정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "llm-output-drift-eval",
+   "label": "LLM 답변 변화 평가",
+   "parent": "silent-provider-model-swap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성형 모델의 미묘한 변화를 평가 세트로 감시.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
