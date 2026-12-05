@@ -65283,11 +65283,12 @@
    "label": "삭제 건수·비율 경보",
    "parent": "empty-list-deletion-guard",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 번에 지우는 양이 평소보다 크면 멈추고 알림.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "loader-success-vs-empty",
@@ -152811,6 +152812,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "본문 구조를 확인해 부분 실패를 잡기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "deletion-plan-file",
+   "label": "삭제 계획 파일",
+   "parent": "deletion-count-ratio-alert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대상 목록과 건수를 먼저 파일로 남기는 습관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "cumulative-deletion-alert",
+   "label": "누적 삭제 경보",
+   "parent": "deletion-count-ratio-alert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일 단위가 아닌 주·월 누적 삭제 감시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "small-index-false-positive",
+   "label": "작은 색인의 비율 경보 오탐",
+   "parent": "deletion-count-ratio-alert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인이 작을 때 비율 규칙만 쓰면 생기는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "multi-rule-guard",
+   "label": "다중 규칙 가드",
+   "parent": "deletion-count-ratio-alert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "절대·비율·이력 기반 규칙을 함께 쓰는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "no-bypass-flag-policy",
+   "label": "우회 플래그를 만들지 않는 원칙",
+   "parent": "deletion-count-ratio-alert",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안전장치를 끄는 경로를 두지 않는 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
