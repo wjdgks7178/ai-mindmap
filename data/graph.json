@@ -65387,11 +65387,12 @@
    "label": "유효 시작·종료일 메타데이터",
    "parent": "as-of-date-filter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서 버전의 유효 기간을 필드로 기록.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "date-extraction-from-query",
@@ -153378,6 +153379,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "생성형 모델의 미묘한 변화를 평가 세트로 감시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "inclusive-vs-exclusive-valid-to",
+   "label": "valid_to 포함·배타 규칙",
+   "parent": "valid-from-valid-to-metadata",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종료일을 포함할지 정해 팀 전체가 일관되게 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "version-gap-overlap-check",
+   "label": "버전 공백·겹침 검증",
+   "parent": "valid-from-valid-to-metadata",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적재 전 유효 기간의 간격과 겹침을 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "policy-id-grouping",
+   "label": "정책 ID로 버전 묶기",
+   "parent": "valid-from-valid-to-metadata",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 규정의 여러 버전을 한 그룹으로 관리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "validity-vs-ingest-time",
+   "label": "유효 기간 vs 색인 시각",
+   "parent": "valid-from-valid-to-metadata",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현실 세계 기간과 시스템 입력 시각의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "time-zone-date-pitfall",
+   "label": "날짜·시간대 함정",
+   "parent": "valid-from-valid-to-metadata",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계일에서 시간대 차이로 버전이 어긋나는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
