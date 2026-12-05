@@ -138282,12 +138282,15 @@
    "label": "권한 규칙 우선순위",
    "parent": "tool-permission-confirm",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "deny가 모든 모드에서 우선하는 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "pretooluse-hook"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "fstring-sql-smell",
@@ -150093,6 +150096,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "연속 3회·총 20회 거부 시 사람에게 넘기기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "bash-rule-matching-limits",
+   "label": "Bash 규칙 매칭의 한계",
+   "parent": "permission-rule-precedence",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명령 텍스트 기준이라 다른 형태 호출은 못 막을 수 있음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "deny-whole-tool",
+   "label": "도구 전체 deny",
+   "parent": "permission-rule-precedence",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 이름만 deny하면 컨텍스트에서 사라짐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gitignore-negation-rules",
+   "label": "부정(!) 규칙으로 예외 만들기",
+   "parent": "permission-rule-precedence",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "deny 패턴에서 특정 경로만 제외하는 문법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "managed-settings-permissions",
+   "label": "관리형 설정과 모드 잠금",
+   "parent": "permission-rule-precedence",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조직이 deny와 bypass 금지를 강제하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "hook-vs-permission-rule-order",
+   "label": "훅과 권한 규칙의 평가 순서",
+   "parent": "permission-rule-precedence",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차단 훅은 규칙보다 먼저, allow 훅은 deny를 못 이김.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
