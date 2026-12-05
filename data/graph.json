@@ -138199,12 +138199,15 @@
    "label": "권한 있는 지시 vs 신뢰할 수 없는 지시",
    "parent": "instruction-hierarchy",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "출처별 우선순위를 나누는 기준.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "indirect-prompt-injection"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "selective-ignore-training",
@@ -149966,6 +149969,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "낮은 권한 입력을 너무 많이 무시하는 부작용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "authority-delegation",
+   "label": "권한 위임",
+   "parent": "privileged-vs-untrusted-instructions",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상위 출처가 따옴표 없이 지시해야 낮은 출처에 권한이 생김.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "instructions-in-tool-output",
+   "label": "도구 출력 속 지시",
+   "parent": "privileged-vs-untrusted-instructions",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "웹·API 결과 안의 명령문을 정보로만 처리하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "confirm-before-risky-action",
+   "label": "위험 행동 전 사용자 확인",
+   "parent": "privileged-vs-untrusted-instructions",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의심스러운 지시를 만나면 실행 대신 되묻기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "spam-classifier-injection",
+   "label": "분류기 대상 주입",
+   "parent": "privileged-vs-untrusted-instructions",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 대상 텍스트가 분류기에게 말을 거는 공격.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
