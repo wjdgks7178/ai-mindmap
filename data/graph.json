@@ -131424,11 +131424,12 @@
    "label": "PSI(집단 안정성 지수)",
    "parent": "embedding-corpus-drift",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분포 변화를 0.1·0.25 임계로 나누어 본다.",
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "concept-drift-relevance",
@@ -151295,6 +151296,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "기준 데이터를 언제 바꾸고 임계값을 어떻게 다시 구할지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "psi-critical-values",
+   "label": "PSI 임계값의 표본·구간 의존성",
+   "parent": "psi-population-stability-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본이 클수록 작아지고 구간이 많을수록 커지는 임계값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "psi-zero-bin-problem",
+   "label": "PSI의 빈 구간 문제",
+   "parent": "psi-population-stability-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한쪽에 없는 구간이 있으면 계산이 깨지는 문제와 보정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "psi-per-bin-contribution",
+   "label": "PSI 구간별 기여도",
+   "parent": "psi-population-stability-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어느 구간이 점수를 올렸는지 분해해 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "lewis-traffic-light-origin",
+   "label": "Lewis 신호등 기준의 기원",
+   "parent": "psi-population-stability-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.1·0.25 기준의 출처와 근거의 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
