@@ -138136,12 +138136,16 @@
    "label": "EchoLeak 사례",
    "parent": "data-exfiltration-markdown",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Microsoft 365 Copilot의 참조형 마크다운 우회 취약점.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "indirect-prompt-injection",
+    "csp"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "csp-allowlist-hygiene",
@@ -149659,6 +149663,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "0이 아닌 원소만 저장하는 표현과 용도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "xpia-classifier",
+   "label": "XPIA 분류기",
+   "parent": "echoleak",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교차 프롬프트 주입 공격을 탐지하는 Microsoft의 분류기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "reference-style-markdown",
+   "label": "참조형 마크다운 링크·이미지",
+   "parent": "echoleak",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인라인 필터를 우회할 수 있는 마크다운 문법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "zero-click-ai-attack",
+   "label": "제로클릭 AI 공격",
+   "parent": "echoleak",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자 조작 없이 AI가 처리하는 순간 발동하는 공격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "llm-scope-violation",
+   "label": "LLM 범위 위반 (scope violation)",
+   "parent": "echoleak",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신뢰 낮은 입력이 모델을 통해 신뢰 높은 데이터에 접근하게 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "image-auto-fetch-exfil",
+   "label": "이미지 자동 로드 유출",
+   "parent": "echoleak",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "렌더링 중 자동 요청되는 이미지 URL로 데이터를 빼내는 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
