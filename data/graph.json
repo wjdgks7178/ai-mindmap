@@ -138029,12 +138029,16 @@
    "label": "IVFFlat 인덱스",
    "parent": "pgvector",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "리스트로 분할해 가까운 리스트만 탐색하는 인덱스.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "k-means",
+    "approximate-nearest-neighbor"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "vector-distance-operators",
@@ -149468,6 +149472,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 기반/무모델, 정책 최적화/Q러닝의 지도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ivfflat-lists-probes",
+   "label": "lists와 probes 튜닝",
+   "parent": "ivfflat-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "묶음 수와 탐색 묶음 수를 정하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "ivfflat-train-before-index",
+   "label": "데이터 적재 후 인덱스 생성",
+   "parent": "ivfflat-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IVFFlat이 학습 단계를 필요로 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "exact-vs-approximate-search",
+   "label": "정확 검색 vs 근사 검색",
+   "parent": "ivfflat-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인덱스 없이 전부 비교하는 방식과의 비용 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "parallel-index-build",
+   "label": "병렬 인덱스 빌드",
+   "parent": "ivfflat-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_parallel_maintenance_workers로 빌드 시간 줄이기.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
