@@ -138183,12 +138183,16 @@
    "label": "외부 마크다운 이미지 차단",
    "parent": "data-exfiltration-markdown",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "채팅 UI가 모델 출력의 외부 이미지를 불러오지 않기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "echoleak",
+    "csp-allowlist-hygiene"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "privileged-vs-untrusted-instructions",
@@ -149838,6 +149842,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "봇 토큰이 읽을 수 있는 채널을 최소로 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "forcedleak",
+   "label": "ForcedLeak (Agentforce)",
+   "parent": "block-external-markdown-images",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "만료 도메인을 CSP가 허용해 생긴 Salesforce 에이전트 유출 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gitlab-duo-exfiltration",
+   "label": "GitLab Duo 유출 사례",
+   "parent": "block-external-markdown-images",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "숨은 프롬프트로 병합 요청 데이터를 이미지 태그로 유출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "image-proxy-sanitization",
+   "label": "이미지 프록시와 URL 정제",
+   "parent": "block-external-markdown-images",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 이미지를 서버가 대신 받아 쿼리·경로를 제거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "trusted-urls-mechanism",
+   "label": "Trusted URLs 메커니즘",
+   "parent": "block-external-markdown-images",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트가 만든 링크를 신뢰 목록과 대조해 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "allowlisted-domain-abuse",
+   "label": "허용 도메인 악용",
+   "parent": "block-external-markdown-images",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용된 도메인이 데이터를 저장·전달해 우회로가 되는 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
