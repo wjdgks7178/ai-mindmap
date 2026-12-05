@@ -64612,11 +64612,12 @@
    "label": "GX 연 단위 배치의 비합산",
    "parent": "gx-batch-definition",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "연 정의가 여러 파일을 합치지 않고 하나만 고른 관찰.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "gx-filesystem-datasource",
@@ -150463,6 +150464,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "폴더 전체를 하나의 데이터로 다루는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gx-row-count-scope-check",
+   "label": "검증 범위 확인 기대치",
+   "parent": "gx-yearly-no-merge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행 수·경로로 내가 생각한 데이터 범위가 맞는지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gx-merge-before-validate",
+   "label": "합친 뒤 검증하기",
+   "parent": "gx-yearly-no-merge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 파일을 DataFrame으로 합쳐 메모리 asset에 전달.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gx-silent-coverage-gap",
+   "label": "조용한 검증 사각지대",
+   "parent": "gx-yearly-no-merge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름이 약속하는 범위와 실제 검증 범위의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gx-loop-monthly-batches",
+   "label": "월별 배치 반복 실행",
+   "parent": "gx-yearly-no-merge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월마다 배치를 만들어 모두 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gx-batch-spec-logging",
+   "label": "batch_spec 로깅",
+   "parent": "gx-yearly-no-merge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 대상 경로를 기록해 추적하는 습관.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
