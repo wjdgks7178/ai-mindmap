@@ -137894,12 +137894,13 @@
    "label": "기울기 누적과 zero_grad",
    "parent": "automatic-differentiation",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스텝마다 기울기를 비워야 하는 이유.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "numerical-vs-autodiff",
@@ -149069,6 +149070,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습 손실을 하나의 숫자로 만드는 이유와 sum·mean 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "gradient-accumulation",
+   "label": "그래디언트 누적 (gradient accumulation)",
+   "parent": "zero-grad-accumulation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 배치를 모아 큰 배치 효과를 내는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "set-to-none",
+   "label": "set_to_none 옵션",
+   "parent": "zero-grad-accumulation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "zero_grad가 0 대신 None으로 두는 최적화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "effective-batch-size",
+   "label": "유효 배치 크기",
+   "parent": "zero-grad-accumulation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치×누적 횟수×GPU 수로 정해지는 실제 배치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "training-loop-order",
+   "label": "학습 루프의 올바른 순서",
+   "parent": "zero-grad-accumulation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "zero_grad, forward, backward, step의 순서와 흔한 실수.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
