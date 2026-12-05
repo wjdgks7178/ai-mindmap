@@ -137882,12 +137882,13 @@
    "label": "파라미터 동결",
    "parent": "automatic-differentiation",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "미세 조정에서 기본 모델을 얼리고 일부만 학습.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-05"
   },
   {
    "id": "zero-grad-accumulation",
@@ -149003,18 +149004,6 @@
    "added": "2026-12-05"
   },
   {
-   "id": "freezing-layers",
-   "label": "층 고정 (freezing)",
-   "parent": "requires-grad",
-   "domain": "ml-fundamentals",
-   "status": "planned",
-   "priority": 3,
-   "summary": "사전학습 층의 requires_grad를 꺼서 일부만 학습.",
-   "aka": [],
-   "related": [],
-   "added": "2026-12-05"
-  },
-  {
    "id": "nn-parameter",
    "label": "nn.Parameter",
    "parent": "requires-grad",
@@ -149118,6 +149107,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "zero_grad, forward, backward, step의 순서와 흔한 실수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "feature-extractor-vs-finetune",
+   "label": "특징 추출기 vs 전체 미세 조정",
+   "parent": "freeze-parameters",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 양과 유사도에 따른 전이 학습 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "replace-classifier-head",
+   "label": "분류 헤드 교체",
+   "parent": "freeze-parameters",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전학습 모델의 마지막 층을 새 클래스 수에 맞게 바꾸기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "step-lr-scheduler",
+   "label": "StepLR 스케줄러",
+   "parent": "freeze-parameters",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일정 에폭마다 학습률을 gamma배로 줄이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "imagenet-normalization",
+   "label": "ImageNet 정규화",
+   "parent": "freeze-parameters",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전학습 모델 입력에 쓰는 평균·표준편차 정규화.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
