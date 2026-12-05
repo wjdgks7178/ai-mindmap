@@ -65176,11 +65176,12 @@
    "label": "정확 일치 지표의 함정",
    "parent": "label-format-mismatch",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "표기 차이가 지표를 0으로 만드는 경우.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-05"
   },
   {
    "id": "distribution-distance-sort",
@@ -152335,6 +152336,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "평판·문서가 아니라 실행으로 도입을 결정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "squad-normalize-answer",
+   "label": "SQuAD 답 정규화",
+   "parent": "exact-match-metric-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소문자·구두점·관사·공백 정리 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "token-f1-score",
+   "label": "토큰 F1 점수",
+   "parent": "exact-match-metric-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화한 토큰 겹침으로 부분 점수를 주는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "korean-answer-normalization",
+   "label": "한국어 답 정규화",
+   "parent": "exact-match-metric-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조사·띄어쓰기 변이를 다루는 별도 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "llm-as-judge-vs-em",
+   "label": "LLM 판정 vs EM",
+   "parent": "exact-match-metric-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표현이 다양한 생성형 답을 의미 기준으로 채점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-05"
+  },
+  {
+   "id": "metric-definition-versioning",
+   "label": "지표 정의 버전 관리",
+   "parent": "exact-match-metric-pitfall",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화 규칙이 바뀌면 점수 비교가 깨지는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-05"
