@@ -153737,11 +153737,15 @@
    "label": "개체명 인식",
    "parent": "nlp-overview",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "글에서 사람·장소·기관을 찾는 과제.",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "eval-set",
+    "sentiment-analysis"
+   ],
+   "done": "2026-12-05"
   },
   {
    "id": "machine-translation",
@@ -154126,6 +154130,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "기계번역 뒤 사람이 고치는 작업",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "precision-recall-f1",
+   "label": "정밀도·재현율·F1",
+   "parent": "named-entity-recognition",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추출 평가의 기본 세 지표",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "entity-linking",
+   "label": "개체 연결",
+   "parent": "named-entity-recognition",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추출한 이름을 실제 대상에 연결",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "span-exact-match",
+   "label": "범위 일치 평가",
+   "parent": "named-entity-recognition",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CoNLL식 엄격한 정답 기준",
+   "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "llm-json-extraction",
+   "label": "LLM JSON 추출",
+   "parent": "named-entity-recognition",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM으로 필드를 뽑는 실무 패턴",
    "added": "2026-12-05",
    "related": []
   }
