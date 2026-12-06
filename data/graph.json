@@ -156283,11 +156283,16 @@
    "label": "cuDNN·cuBLAS",
    "parent": "cuda",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "딥러닝용 GPU 라이브러리",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "cuda",
+    "tensor-core",
+    "low-precision-compute"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "systolic-array",
@@ -158006,6 +158011,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "순환과 병렬을 절충한 구조",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "gemm",
+   "label": "GEMM(일반 행렬곱)",
+   "parent": "cudnn-cublas",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "딥러닝 계산의 핵심 연산",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "cudnn-graph-api",
+   "label": "cuDNN 그래프 API",
+   "parent": "cudnn-cublas",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연산을 그래프로 기술해 실행 계획 선택",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "cublaslt",
+   "label": "cuBLASLt",
+   "parent": "cudnn-cublas",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GEMM 특화 경량 API",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "cuda-version-compat",
+   "label": "CUDA 버전 호환",
+   "parent": "cudnn-cublas",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "드라이버·라이브러리 짝 맞추기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "kernel-fusion",
+   "label": "커널 융합",
+   "parent": "cudnn-cublas",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 연산을 하나로 합쳐 메모리 이동 줄이기",
    "added": "2026-12-06",
    "related": []
   }
