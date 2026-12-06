@@ -155124,11 +155124,16 @@
    "label": "LLM+규칙 하이브리드 파이프라인",
    "parent": "rule-engine",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "추출은 LLM, 판정은 규칙",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "rule-engine",
+    "llm-plus-rules-validation",
+    "brms"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "lovelace-objection",
@@ -159968,6 +159973,17 @@
    "status": "planned",
    "priority": 4,
    "summary": "비슷하지만 다른 두 요구",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "extraction-then-decision",
+   "label": "추출 후 판정",
+   "parent": "hybrid-llm-rule-pipeline",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "읽기와 결정을 분리하는 설계",
    "added": "2026-12-06",
    "related": []
   }
