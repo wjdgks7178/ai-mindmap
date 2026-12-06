@@ -155746,11 +155746,15 @@
    "label": "보폭과 패딩",
    "parent": "convolution-filter",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "필터 이동 간격과 가장자리 채우기",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "convolution-filter",
+    "output-size-formula"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "feature-map",
@@ -161595,6 +161599,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "결과가 정수인지 확인",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "zero-padding",
+   "label": "제로 패딩",
+   "parent": "stride-padding",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0으로 둘레를 채우기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "downsampling-by-stride",
+   "label": "보폭으로 해상도 낮추기",
+   "parent": "stride-padding",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "풀링 없이 크기 줄이기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "border-pixel-usage",
+   "label": "가장자리 픽셀 활용",
+   "parent": "stride-padding",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "패딩이 없으면 가장자리가 적게 쓰임",
    "added": "2026-12-06",
    "related": []
   }
