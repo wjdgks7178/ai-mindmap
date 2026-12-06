@@ -156149,11 +156149,15 @@
    "label": "낮은 정밀도 연산",
    "parent": "tensor-core",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "FP16·INT8로 속도 얻기",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "quantization",
+    "tensor-core"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "tpu",
@@ -157911,6 +157915,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "LLM 출력을 NER 채점기로 비교",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "bf16-vs-fp16",
+   "label": "BF16 대 FP16",
+   "parent": "low-precision-compute",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "범위와 정밀도의 맞바꿈",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "master-weights",
+   "label": "마스터 가중치",
+   "parent": "low-precision-compute",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "FP32 사본으로 갱신하는 이유",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "autocast-amp",
+   "label": "자동 혼합 정밀도(AMP)",
+   "parent": "low-precision-compute",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "torch.autocast 사용법",
    "added": "2026-12-06",
    "related": []
   }
