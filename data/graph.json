@@ -157114,11 +157114,15 @@
    "label": "잡음 제거 학습 목표",
    "parent": "t5-span-corruption",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "손상된 입력을 복원",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "masked-language-modeling",
+    "t5-span-corruption"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "unified-nlp-framework",
@@ -163856,6 +163860,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "항상 최선을 골랐을 때와의 보상 차이",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "sentinel-token",
+   "label": "센티넬 토큰",
+   "parent": "denoising-objective",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지워진 구간을 대신하는 고유 표지",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "corruption-rate",
+   "label": "손상 비율",
+   "parent": "denoising-objective",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력의 몇 %를 가릴지 정하는 값",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "deshuffling-objective",
+   "label": "deshuffling 목표",
+   "parent": "denoising-objective",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "섞인 순서를 원래로 복원하는 학습",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "prefix-language-modeling",
+   "label": "접두어 언어 모델링",
+   "parent": "denoising-objective",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞부분을 입력, 뒷부분을 타깃으로 두는 학습",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "denoising-autoencoder",
+   "label": "잡음 제거 오토인코더",
+   "parent": "denoising-objective",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훼손된 입력에서 원본을 복원하는 모델",
    "added": "2026-12-06",
    "related": []
   }
