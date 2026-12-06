@@ -154766,11 +154766,15 @@
    "label": "기울기 클리핑",
    "parent": "vanishing-gradient",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "폭발을 막는 상한",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "exploding-gradient",
+    "amp"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "numerical-stability-softmax",
@@ -159244,6 +159248,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "앞 층 특징을 뒤에서 다시 쓰기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "value-clipping",
+   "label": "값 클리핑",
+   "parent": "gradient-clipping",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "성분별로 자르는 클리핑",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "unscale-before-clip",
+   "label": "AMP에서 unscale 후 클리핑",
+   "parent": "gradient-clipping",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스케일러와 클리핑의 순서",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "gradient-norm-logging",
+   "label": "기울기 노름 로깅",
+   "parent": "gradient-clipping",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "폭발 징후를 관찰하는 법",
    "added": "2026-12-06",
    "related": []
   }
