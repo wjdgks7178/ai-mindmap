@@ -157561,11 +157561,15 @@
    "label": "의견 단위",
    "parent": "voice-of-customer",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "리뷰를 라벨·근거·점수 단위로 분해",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "voice-of-customer",
+    "aspect-based-sentiment"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "bertopic",
@@ -165408,6 +165412,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "단어 분포를 확률로 모델링한 고전 주제 모델",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "overall-experience-filter",
+   "label": "전반적 경험 제거",
+   "parent": "opinion-unit",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 주제가 없는 일반 진술을 빼는 단계",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "few-shot-extraction-prompt",
+   "label": "퓨샷 추출 프롬프트",
+   "parent": "opinion-unit",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예시로 의견 단위를 뽑게 하는 프롬프트",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "review-aspect-separation",
+   "label": "리뷰 측면 분리",
+   "parent": "opinion-unit",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 문장의 칭찬과 불만을 따로 다루기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "excerpt-context-loss",
+   "label": "발췌 맥락 손실",
+   "parent": "opinion-unit",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM 발췌가 맥락을 잃는 문제",
    "added": "2026-12-06",
    "related": []
   }
