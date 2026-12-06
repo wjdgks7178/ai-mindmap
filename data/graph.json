@@ -157026,11 +157026,14 @@
    "label": "추출 평가 세트",
    "parent": "llm-json-extraction",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정답 필드 표를 만들어 F1 계산",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "precision-recall-f1"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "autoregressive-generation",
@@ -163585,6 +163588,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "주석 결과의 정확성을 확인하는 단계",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "field-level-f1",
+   "label": "필드 단위 F1",
+   "parent": "extraction-eval-set",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추출 값마다 TP·FP·FN을 세어 계산",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "object-level-accuracy",
+   "label": "객체 단위 정확도",
+   "parent": "extraction-eval-set",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "객체의 모든 필드가 맞아야 정답",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "null-vs-missing-errors",
+   "label": "null과 누락 오류",
+   "parent": "extraction-eval-set",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생략과 환각을 구분하는 오류 범주",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "value-normalization",
+   "label": "값 정규화",
+   "parent": "extraction-eval-set",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단위·날짜·공백을 맞춘 뒤 비교",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "extractbench",
+   "label": "ExtractBench",
+   "parent": "extraction-eval-set",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PDF에서 JSON을 뽑는 능력의 벤치마크",
    "added": "2026-12-06",
    "related": []
   }
