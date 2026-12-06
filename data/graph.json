@@ -154298,11 +154298,15 @@
    "label": "범위 일치 평가",
    "parent": "named-entity-recognition",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "CoNLL식 엄격한 정답 기준",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "eval-set",
+    "named-entity-recognition"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "llm-json-extraction",
@@ -157852,6 +157856,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "needs_review를 사람에게 넘기는 설계",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "bio-tagging-schemes",
+   "label": "BIO·IOBES 태깅",
+   "parent": "span-exact-match",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개체 경계를 표시하는 태그 방식",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "micro-vs-macro-f1",
+   "label": "micro·macro F1",
+   "parent": "span-exact-match",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평균 내는 방식에 따라 달라지는 점수",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "nervaluate-partial-match",
+   "label": "부분 일치 채점",
+   "parent": "span-exact-match",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경계가 겹칠 때 점수 주기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "conlleval",
+   "label": "conlleval",
+   "parent": "span-exact-match",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CoNLL 공식 채점 스크립트",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "llm-ner-evaluation",
+   "label": "LLM 개체 추출 평가",
+   "parent": "span-exact-match",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM 출력을 NER 채점기로 비교",
    "added": "2026-12-06",
    "related": []
   }
