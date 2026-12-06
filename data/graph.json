@@ -156557,11 +156557,14 @@
    "label": "자동 혼합 정밀도 AMP",
    "parent": "fp16-mixed-precision",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "프레임워크의 켜기 옵션",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "low-precision-compute"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "stockfish",
@@ -158100,6 +158103,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "결합확률을 조건부 확률의 곱으로",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "gradscaler",
+   "label": "GradScaler",
+   "parent": "amp",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PyTorch의 손실 스케일러",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "autocast-op-lists",
+   "label": "autocast 연산 목록",
+   "parent": "amp",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어떤 연산이 16비트·32비트인가",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "bce-with-logits",
+   "label": "BCEWithLogitsLoss",
+   "parent": "amp",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "autocast에서 안전한 이진 손실",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "torch-compile",
+   "label": "torch.compile",
+   "parent": "amp",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "그래프 컴파일로 속도 높이기",
    "added": "2026-12-06",
    "related": []
   }
