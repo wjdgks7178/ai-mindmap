@@ -157034,11 +157034,15 @@
    "label": "자기회귀 생성",
    "parent": "causal-masking",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 토큰씩 이어 만들기",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "next-token-prediction",
+    "kv-cache"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "thompson-sampling",
@@ -163479,6 +163483,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "환경 모델을 배워 계획하는 강화학습",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "stopping-criteria",
+   "label": "생성 종료 조건",
+   "parent": "autoregressive-generation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종료 토큰·최대 길이로 생성을 멈추는 규칙",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "repetition-problem",
+   "label": "반복 문제",
+   "parent": "autoregressive-generation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐욕 탐색에서 같은 구절이 되풀이되는 현상",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "non-autoregressive-generation",
+   "label": "비자기회귀 생성",
+   "parent": "autoregressive-generation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 토큰을 한 번에 만드는 방식",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "error-accumulation",
+   "label": "오차 누적",
+   "parent": "autoregressive-generation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞선 잘못된 토큰이 뒤 예측을 흔드는 현상",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "generation-config",
+   "label": "생성 설정 GenerationConfig",
+   "parent": "autoregressive-generation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_new_tokens 같은 생성 옵션 묶음",
    "added": "2026-12-06",
    "related": []
   }
