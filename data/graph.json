@@ -157751,11 +157751,15 @@
    "label": "기권 임계값",
    "parent": "lee-sedol-move-78",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "승률 20% 아래에서 기권",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "lee-sedol-move-78",
+    "agent-verification"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "human-ai-complementarity",
@@ -158678,6 +158682,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "강한 수순이 탐색 밖에 놓이는 문제",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "win-rate-estimation",
+   "label": "승률 추정",
+   "parent": "resignation-threshold",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가치망과 롤아웃이 만드는 승률",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "false-resign",
+   "label": "잘못된 기권",
+   "parent": "resignation-threshold",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승률 추정 오류로 이길 판을 포기",
    "added": "2026-12-06",
    "related": []
   }
