@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05",
+ "updated": "2026-12-06",
  "nodes": [
   {
    "id": "ai",
@@ -154028,11 +154028,15 @@
    "label": "LLM과 규칙 검증 결합",
    "parent": "neuro-symbolic-ai",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "LLM 출력에 규칙 검사를 붙이는 실무 패턴",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "agent-verification",
+    "hallucination"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "ilsvrc",
@@ -157816,6 +157820,39 @@
    "priority": 3,
    "summary": "2017년 Ke Jie 3–0",
    "added": "2026-12-05",
+   "related": []
+  },
+  {
+   "id": "retry-policy-for-llm",
+   "label": "LLM 재시도 정책",
+   "parent": "llm-plus-rules-validation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "언제 다시 묻고 언제 포기하나",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "source-grounding-check",
+   "label": "원문 대조 검사",
+   "parent": "llm-plus-rules-validation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인용·금액을 원문과 코드로 대조",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "human-review-routing",
+   "label": "사람 검토 분기",
+   "parent": "llm-plus-rules-validation",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "needs_review를 사람에게 넘기는 설계",
+   "added": "2026-12-06",
    "related": []
   }
  ]
