@@ -157666,11 +157666,15 @@
    "label": "NNUE",
    "parent": "chess-evaluation-function",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "효율적으로 갱신 가능한 신경망",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "chess-evaluation-function",
+    "alphazero"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "quiescence-search",
@@ -158450,6 +158454,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "수를 둘 때 변한 부분만 다시 계산",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "accumulator-nnue",
+   "label": "accumulator",
+   "parent": "nnue",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "NNUE의 증분 갱신 첫 은닉층",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "integer-quantization-nnue",
+   "label": "NNUE 정수 양자화",
+   "parent": "nnue",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오차 누적을 막는 정수 표현",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "nodchip-stockfish-nnue",
+   "label": "Nodchip과 Stockfish NNUE",
+   "parent": "nnue",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "장기 기법을 체스에 이식",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "alphazero-vs-stockfish",
+   "label": "AlphaZero 대 Stockfish",
+   "parent": "nnue",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신경망 탐색과 고전 탐색의 대비",
    "added": "2026-12-06",
    "related": []
   }
