@@ -156545,11 +156545,15 @@
    "label": "망각 게이트",
    "parent": "lstm",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오래된 정보를 버림",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "lstm",
+    "constant-error-carousel"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "constant-error-carousel",
@@ -162091,6 +162095,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "두 구조를 섞는 설계",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "cell-state",
+   "label": "셀 상태",
+   "parent": "forget-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LSTM의 컨베이어 벨트식 기억",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "input-gate",
+   "label": "입력 게이트",
+   "parent": "forget-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 정보를 얼마나 쓸지",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "output-gate",
+   "label": "출력 게이트",
+   "parent": "forget-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무엇을 밖으로 내보낼지",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "sigmoid-gate",
+   "label": "시그모이드 게이트",
+   "parent": "forget-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0~1 값으로 조절하는 문",
    "added": "2026-12-06",
    "related": []
   }
