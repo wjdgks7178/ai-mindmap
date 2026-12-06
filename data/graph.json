@@ -156648,11 +156648,15 @@
    "label": "bfloat16",
    "parent": "tpu",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습용 16비트 형식",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "mixed-precision-training",
+    "quantization"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "edge-tpu",
@@ -162369,6 +162373,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "리뷰가 놓친 문제를 나중에 연결",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "fp8-format",
+   "label": "FP8 형식",
+   "parent": "bfloat16",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "8비트 부동소수점, 최신 GPU 학습·추론용",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "denormal-flush",
+   "label": "비정규 수 0 처리",
+   "parent": "bfloat16",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아주 작은 수를 0으로 버리는 동작",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "accumulation-precision",
+   "label": "누적 정밀도",
+   "parent": "bfloat16",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "곱은 낮게 합은 높게 하는 이유",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "autocast",
+   "label": "autocast 자동 혼합 정밀도",
+   "parent": "bfloat16",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프레임워크가 형식을 자동 변환",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "floating-point-basics",
+   "label": "부동소수점 기초",
+   "parent": "bfloat16",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부호·지수·가수로 수를 표현하는 법",
    "added": "2026-12-06",
    "related": []
   }
