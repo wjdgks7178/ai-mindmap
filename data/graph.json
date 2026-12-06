@@ -155623,11 +155623,16 @@
    "label": "시험 세트 잡음과 순위",
    "parent": "imagenet-label-errors",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "라벨 오류가 모델 선택을 바꿈",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "imagenet-label-errors",
+    "eval-set",
+    "ai-evaluation"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "label-audit-sampling",
@@ -161237,6 +161242,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "물체의 위치까지 맞히기",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "corrected-test-sets",
+   "label": "보정된 시험 세트",
+   "parent": "test-set-noise-ranking",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오류를 고친 평가용 데이터",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "capacity-vs-label-noise",
+   "label": "용량과 라벨 잡음",
+   "parent": "test-set-noise-ranking",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 모델이 잡음에 약해질 수 있음",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "leaderboard-small-gaps",
+   "label": "리더보드의 작은 차이",
+   "parent": "test-set-noise-ranking",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "소수점 차이를 믿으면 안 되는 이유",
    "added": "2026-12-06",
    "related": []
   }
