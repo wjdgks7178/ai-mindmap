@@ -155806,11 +155806,15 @@
    "label": "평균 풀링",
    "parent": "pooling-layer",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "블록 평균 남기기",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "pooling-layer",
+    "max-pooling"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "strided-convolution",
@@ -161695,6 +161699,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "풀링 없이 합성곱만 쓰는 구조",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "global-average-pooling",
+   "label": "전역 평균 풀링",
+   "parent": "average-pooling",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지도 전체를 평균 내 한 값으로",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "count-include-pad",
+   "label": "count_include_pad",
+   "parent": "average-pooling",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0 패딩을 평균에 포함할지",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "pooling-choice",
+   "label": "풀링 종류의 선택",
+   "parent": "average-pooling",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최대·평균·학습형 중 고르기",
    "added": "2026-12-06",
    "related": []
   }
