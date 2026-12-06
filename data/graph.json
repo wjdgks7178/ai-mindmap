@@ -156856,11 +156856,16 @@
    "label": "FP32 마스터 가중치",
    "parent": "fp16-mixed-precision",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "누적용 정밀 복사본",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "amp",
+    "loss-scaling",
+    "low-precision-compute"
+   ],
+   "done": "2026-12-06"
   },
   {
    "id": "amp",
@@ -161929,6 +161934,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "간격을 두어 시야를 넓히는 합성곱",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "fp16-update-underflow",
+   "label": "FP16에서 작은 갱신이 사라지는 문제",
+   "parent": "fp32-master-weights",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "범위·정밀도 한계",
+   "added": "2026-12-06",
+   "related": []
+  },
+  {
+   "id": "optimizer-state-memory",
+   "label": "옵티마이저 상태 메모리",
+   "parent": "fp32-master-weights",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "마스터 가중치와 함께 드는 메모리",
    "added": "2026-12-06",
    "related": []
   }
