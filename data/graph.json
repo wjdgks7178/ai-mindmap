@@ -65503,33 +65503,36 @@
    "label": "Deequ 기본 구간 전략 확인",
    "parent": "wilson-completeness-bound",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "권장(Wilson)과 기본값이 다를 수 있어 버전별로 점검.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "retain-completeness-rule",
    "label": "RetainCompletenessRule",
    "parent": "wilson-completeness-bound",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "관측 완전성이 0.2 초과 1.0 미만일 때 하한을 제안하는 규칙.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "small-sample-suggestion-risk",
    "label": "소표본 제안의 위험",
    "parent": "wilson-completeness-bound",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "표본이 작을 때 자동 제안 기준이 정상 데이터에서 실패.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "spark-version-env-var",
@@ -167038,6 +167041,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "Wald·Wilson·정확 구간",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "deequ-constraint-suggestion",
+   "label": "Deequ 제약 제안",
+   "parent": "retain-completeness-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프로파일에서 검증 규칙 자동 제안",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "false-failure-rate",
+   "label": "거짓 실패율",
+   "parent": "small-sample-suggestion-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 데이터가 실패하는 비율",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "profile-sample-size-planning",
+   "label": "프로파일 표본 크기 정하기",
+   "parent": "small-sample-suggestion-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제안 전 필요한 표본 수",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "explicit-strategy-config",
+   "label": "전략 명시 설정",
+   "parent": "deequ-default-interval-strategy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본값에 의존하지 않기",
    "added": "2026-12-07",
    "related": []
   }
