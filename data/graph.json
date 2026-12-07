@@ -64750,22 +64750,24 @@
    "label": "고정 기준 대 직전 비교",
    "parent": "tfdv-drift-comparator",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기준 시점 고정과 직전 날짜 비교의 병행.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "pipeline-drift-gate",
    "label": "파이프라인 드리프트 게이트",
    "parent": "tfdv-drift-comparator",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "drift 경보 시 학습을 멈추는 단계.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "schema-presence-min-fraction",
@@ -166734,6 +166736,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "실력 수치화 방식",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "gradual-drift",
+   "label": "점진 드리프트",
+   "parent": "baseline-vs-rolling-comparison",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서서히 쌓이는 분포 변화",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "data-validation-gate-severity",
+   "label": "검증 경보 심각도",
+   "parent": "pipeline-drift-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차단과 경고 구분",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "retraining-trigger",
+   "label": "재학습 트리거",
+   "parent": "pipeline-drift-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언제 다시 학습할까",
    "added": "2026-12-07",
    "related": []
   }
