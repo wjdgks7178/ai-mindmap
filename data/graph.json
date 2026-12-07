@@ -157770,22 +157770,24 @@
    "label": "갱신 게이트",
    "parent": "gru",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이전 상태와 후보를 섞는 비율",
    "added": "2026-12-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-07"
   },
   {
    "id": "reset-gate",
    "label": "리셋 게이트",
    "parent": "gru",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "과거 상태 반영 정도",
    "added": "2026-12-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-07"
   },
   {
    "id": "minimal-gated-unit",
@@ -165964,6 +165966,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "장기·병변 윤곽 따기",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "candidate-hidden-state",
+   "label": "후보 은닉 상태",
+   "parent": "reset-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "게이트로 걸러 만든 새 상태 h̃",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "leaky-integration",
+   "label": "누수 적분 유닛",
+   "parent": "update-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이전 값을 비율로 유지",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "gating-mechanism",
+   "label": "게이팅 메커니즘",
+   "parent": "update-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정보 흐름을 곱셈으로 조절",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "hadamard-product",
+   "label": "원소별 곱",
+   "parent": "reset-gate",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "게이트가 쓰는 연산",
    "added": "2026-12-07",
    "related": []
   }
