@@ -65635,44 +65635,48 @@
    "label": "DQDL 집계 함수",
    "parent": "dynamic-rules-last",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "avg·median·max·min·sum·std·abs·index로 과거 값 줄이기.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "dqdl-analyzers-block",
    "label": "DQDL Analyzers 블록",
    "parent": "dynamic-rules-last",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조건 없이 통계만 쌓아 이상 탐지에 쓰는 분석기.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "dqdl-exclude-statistics",
    "label": "동적 규칙 통계 제외",
    "parent": "dynamic-rules-last",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "일괄 적재 등 왜곡 값을 평균 계산에서 빼는 기능.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "dqdl-first-run-baseline",
    "label": "첫 실행 기준선 문제",
    "parent": "dynamic-rules-last",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이력이 없을 때 last()가 0.0이라 규칙이 무의미한 문제.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "composite-rule-parentheses",
@@ -167214,6 +167218,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "InMemory와 영속 저장소 선택",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dqdl-distribution-analyzer",
+   "label": "DQDL Distribution 분석기",
+   "parent": "dqdl-analyzers-block",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 경계 고정과 자동 재구간",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dqdl-composite-rules",
+   "label": "DQDL 복합 규칙",
+   "parent": "dynamic-rules-last",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "and·or와 행 단위 평가",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dqdl-ruleset-maturity",
+   "label": "규칙 성숙도 단계",
+   "parent": "dqdl-analyzers-block",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분석기에서 규칙으로 승격",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "backfill-handling",
+   "label": "백필 데이터 처리",
+   "parent": "dqdl-exclude-statistics",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일괄 적재가 지표에 미치는 영향",
    "added": "2026-12-07",
    "related": []
   }
