@@ -86165,11 +86165,12 @@
    "label": "에이전트 도구의 멱등 설계",
    "parent": "idempotency",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "재시도·리플레이에도 안전한 도구.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "exactly-once-myth",
@@ -86220,11 +86221,12 @@
    "label": "승인 흐름 설계",
    "parent": "edit-state-resume",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "예/아니오·수정 입력을 받는 승인 단계.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "threshold-from-capacity",
@@ -167633,6 +167635,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "단계마다 쌓이는 저장량",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "side-effect-placement",
+   "label": "부작용 배치 원칙",
+   "parent": "agent-tool-idempotency",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "interrupt 뒤로 옮기기",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "interrupt-validation-loop",
+   "label": "인터럽트 입력 검증 루프",
+   "parent": "approval-flow-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조건부 엣지로 재요청",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "interrupt-payload-design",
+   "label": "인터럽트 payload 설계",
+   "parent": "approval-flow-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사람이 판단할 맥락 담기",
    "added": "2026-12-07",
    "related": []
   }
