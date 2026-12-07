@@ -65539,44 +65539,48 @@
    "label": "SPARK_VERSION 환경 변수",
    "parent": "spark-version-matching",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "import 전에 Spark 버전에 맞는 Deequ 빌드를 고르는 설정.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "deequ-maven-coordinate",
    "label": "Deequ Maven 좌표",
    "parent": "spark-version-matching",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "spark.jars.packages에 jar를 지정하는 방법.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "managed-spark-jar-install",
    "label": "관리형 Spark의 jar 설치",
    "parent": "spark-version-matching",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Databricks 등에서 세션 대신 클러스터에 jar를 올리는 방법.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "pydeequ-1-6-legacy-spark",
    "label": "PyDeequ 1.6.0과 구 Spark",
    "parent": "spark-version-matching",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Spark 3.1~3.4에서 쓰는 마지막 릴리스.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "filesystem-metrics-repository",
@@ -167085,6 +167089,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "기본값에 의존하지 않기",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "ivy-dependency-resolution",
+   "label": "Ivy 의존성 해석",
+   "parent": "deequ-maven-coordinate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Spark가 Maven jar를 받는 방식",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "offline-spark-jars",
+   "label": "폐쇄망 jar 배포",
+   "parent": "deequ-maven-coordinate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Maven 없이 jar 설치",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "databricks-library-allowlist",
+   "label": "Databricks 라이브러리 허용 목록",
+   "parent": "managed-spark-jar-install",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좌표 승인 절차",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "python-package-pinning",
+   "label": "파이썬 패키지 버전 고정",
+   "parent": "pydeequ-1-6-legacy-spark",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "requirements pin 전략",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "spark-upgrade-planning",
+   "label": "Spark 업그레이드 계획",
+   "parent": "pydeequ-1-6-legacy-spark",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구 버전에서 3.5로 이전",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "import-time-configuration",
+   "label": "import 시점 설정",
+   "parent": "spark-version-env-var",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모듈 로드 때 결정되는 값",
    "added": "2026-12-07",
    "related": []
   }
