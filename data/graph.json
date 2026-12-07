@@ -65897,44 +65897,48 @@
    "label": "문자열 입력의 타입 추론",
    "parent": "column-profile",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문자열로 저장된 숫자·불리언을 감지하는 기능.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "low-cardinality-histogram",
    "label": "저카디널리티 히스토그램",
    "parent": "column-profile",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "고유값이 적은 컬럼의 전체 분포 표시.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "profiling-three-passes",
    "label": "프로파일링의 세 번 훑기",
    "parent": "column-profile",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "셔플 없이 세 번 읽어 대용량에 확장하는 방식.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "numeric-column-profile",
    "label": "NumericColumnProfile",
    "parent": "column-profile",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "숫자 컬럼의 최소·최대·평균·표준편차 읽기.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "distribution-analyzer-frozen-edges",
@@ -167399,6 +167403,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 시기 데이터의 한계",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "predefined-types",
+   "label": "미리 지정한 타입",
+   "parent": "string-typed-type-inference",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "타입 추론 건너뛰기",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "kll-sketch",
+   "label": "KLL 스케치",
+   "parent": "numeric-column-profile",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분위수 근사 자료구조",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "zeros-count",
+   "label": "ZerosCount",
+   "parent": "numeric-column-profile",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0 값 비율 점검",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "approx-count-distinct",
+   "label": "근사 고유값 수",
+   "parent": "low-cardinality-histogram",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HyperLogLog 기반 추정",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "profiling-cache-reuse",
+   "label": "프로파일링 캐시·재사용",
+   "parent": "profiling-three-passes",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지표 저장소로 계산 절약",
    "added": "2026-12-07",
    "related": []
   }
