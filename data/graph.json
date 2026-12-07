@@ -85170,11 +85170,12 @@
    "label": "체크포인터 저장소 종류",
    "parent": "state-vs-memory",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "InMemory·Sqlite·Postgres 선택 기준.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "store-namespaces",
@@ -85294,11 +85295,12 @@
    "label": "Command(goto, update)",
    "parent": "langgraph-multi-agent",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "노드가 다음 이동과 상태 갱신을 함께 지정.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "llava-projection",
@@ -167587,6 +167589,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "이미지 비용 계산 방식 차이",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "command-parent-graph",
+   "label": "Command.PARENT",
+   "parent": "command-goto-update",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서브그래프에서 부모로 이동",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dynamic-vs-static-edges",
+   "label": "동적·정적 엣지 혼용 주의",
+   "parent": "command-goto-update",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Command와 add_edge 중복",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "sqlite-saver",
+   "label": "SqliteSaver",
+   "parent": "checkpointer-savers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파일 기반 체크포인터",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "checkpoint-history-size",
+   "label": "체크포인트 이력 크기",
+   "parent": "checkpointer-savers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단계마다 쌓이는 저장량",
    "added": "2026-12-07",
    "related": []
   }
