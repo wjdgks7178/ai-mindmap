@@ -65587,44 +65587,48 @@
    "label": "FileSystemMetricsRepository",
    "parent": "result-key-tags",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "지표를 JSON으로 디스크·HDFS·S3에 저장하는 저장소.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "in-memory-metrics-repository",
    "label": "InMemoryMetricsRepository",
    "parent": "result-key-tags",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "메모리에 지표를 보관하는 실험·예제용 저장소.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "with-tag-values-filter",
    "label": "withTagValues 필터",
    "parent": "result-key-tags",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "태그로 저장된 지표를 골라 DataFrame으로 조회.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "deequ-anomaly-check",
    "label": "Deequ 이상 탐지 검사",
    "parent": "result-key-tags",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "addAnomalyCheck로 이전 지표 대비 급변을 감지.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "dqdl-last-aggregation-functions",
@@ -167155,6 +167159,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "모듈 로드 때 결정되는 값",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "absolute-change-strategy",
+   "label": "절대 변화 전략",
+   "parent": "deequ-anomaly-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값 차이의 크기로 이상 판정",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "relative-rate-of-change-strategy",
+   "label": "상대 변화율 전략",
+   "parent": "deequ-anomaly-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이전 값 대비 비율로 판정",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "metrics-history-design",
+   "label": "지표 이력 설계",
+   "parent": "filesystem-metrics-repository",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 지표를 얼마나 쌓을지",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "tag-naming-convention",
+   "label": "태그 이름 규칙",
+   "parent": "with-tag-values-filter",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "env·table 같은 키 통일",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "repository-test-vs-prod",
+   "label": "저장소 테스트 대 운영",
+   "parent": "in-memory-metrics-repository",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "InMemory와 영속 저장소 선택",
    "added": "2026-12-07",
    "related": []
   }
