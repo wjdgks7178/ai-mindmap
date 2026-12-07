@@ -31,7 +31,7 @@ flowchart TB
 
 ## 예시
 - `nn.Linear(20,30)`에 `torch.randn(128,20)` → `(128,30)`.
-- 입력이 `(128, 21)`이면 `mat1 and mat2 shapes cannot be multiplied` 류의 에러가 난다.
+- 입력이 `(128, 21)`이면 크기 불일치 에러가 난다(PyTorch의 정확한 메시지는 이 실행에서 확인하지 못했다).
 
 ## 헷갈리는 것과 비교
 | 개념 | 차이 |
