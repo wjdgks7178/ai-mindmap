@@ -158075,33 +158075,36 @@
    "label": "다중 머리 신경망",
    "parent": "policy-value-heads",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공유 몸통에 여러 출력",
    "added": "2026-12-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-07"
   },
   {
    "id": "policy-network",
    "label": "정책망",
    "parent": "policy-value-heads",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "수를 고르는 확률 분포",
    "added": "2026-12-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-07"
   },
   {
    "id": "value-network",
    "label": "가치망",
    "parent": "policy-value-heads",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "승자를 예측",
    "added": "2026-12-05",
-   "related": []
+   "related": [],
+   "done": "2026-12-07"
   },
   {
    "id": "hip",
@@ -166247,6 +166250,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 명령으로 여러 값 처리",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dirichlet-noise",
+   "label": "디리클레 잡음",
+   "parent": "policy-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐험을 위한 사전 확률 잡음",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "policy-loss-cross-entropy",
+   "label": "정책 손실(교차엔트로피)",
+   "parent": "policy-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐색 확률에 맞추는 손실",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "action-space-encoding",
+   "label": "행동 공간 인코딩",
+   "parent": "policy-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "8×8×73 평면 같은 행동 표현",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "state-value-function",
+   "label": "상태 가치 함수",
+   "parent": "value-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "강화학습 V(s)",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "hand-crafted-evaluation",
+   "label": "수작업 평가 함수",
+   "parent": "value-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전통 체스 엔진 평가",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "multi-task-loss-weighting",
+   "label": "멀티태스크 손실 가중치",
+   "parent": "multi-head-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "머리별 손실 균형",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "shared-trunk",
+   "label": "공유 몸통",
+   "parent": "multi-head-network",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 머리가 쓰는 표현",
    "added": "2026-12-07",
    "related": []
   }
