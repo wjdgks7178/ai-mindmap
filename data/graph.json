@@ -65683,44 +65683,48 @@
    "label": "복합 규칙의 괄호 규칙",
    "parent": "dqdl-composite-row-evaluation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "각 규칙을 괄호로 감싸야 and·or로 묶을 수 있음.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "ratio-rules-row-eval-unsupported",
    "label": "행 평가 미지원 규칙",
    "parent": "dqdl-composite-row-evaluation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비율·threshold 기반 규칙은 ROW 방식을 쓸 수 없음.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "composite-rule-evaluation-method",
    "label": "compositeRuleEvaluation.method",
    "parent": "dqdl-composite-row-evaluation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "COLUMN과 ROW 평가 방식을 고르는 옵션.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "where-filtered-row-label",
    "label": "where로 걸러진 행의 라벨",
    "parent": "dqdl-where-clause",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기본 Passed와 SKIPPED 옵션의 차이.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "glue-4-where-support",
@@ -167262,6 +167266,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "일괄 적재가 지표에 미치는 영향",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "null-empty-whitespace-keywords",
+   "label": "NULL·EMPTY·WHITESPACES_ONLY 키워드",
+   "parent": "composite-rule-evaluation-method",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문자열 빈 값 판별",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "row-level-results",
+   "label": "행 단위 결과",
+   "parent": "where-filtered-row-label",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패한 행 식별",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dqdl-with-threshold",
+   "label": "DQDL with threshold",
+   "parent": "ratio-rules-row-eval-unsupported",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건 충족 비율 지정",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "dqdl-expressions",
+   "label": "DQDL 표현식",
+   "parent": "composite-rule-parentheses",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "between·in·matches 등",
    "added": "2026-12-07",
    "related": []
   }
