@@ -12,7 +12,7 @@ NVIDIA용으로 쓴 레시피(CUDA)를 AMD 주방에서 쓰려면 도구 이름�
 - **CUDA와의 관계**: hipFFT·hipBLAS 같은 ROCm 라이브러리는 CUDA 대응 라이브러리와 API 호환을 제공한다. 그러나 문서는 HIP이 **드롭인 대체가 아니며** 이식에 수작업 코딩과 성능 튜닝이 보통 필요하다고 명시한다.
 - **HIPIFY 도구**: clang 프런트엔드와 Perl 기반. `hipify-clang`은 CUDA를 Clang으로 파싱해 문법·API 호출·커널 실행 차이까지 변환하고, `hipify-perl`은 단순 치환이라 간단한 프로그램에 적합하지만 변환 실패 탐지는 약하다. CUDA 런타임 API 호출, 커널 실행 구문, `__global__`·`__device__` 같은 키워드, HIP 대응 라이브러리 함수를 바꿀 수 있다.
 - **한계**: 모든 CUDA 코드를 매끄럽게 변환하지 못한다. HIP 대응이 없는 CUDA·서드파티 라이브러리는 변환 불가. NVIDIA에 맞춰 튜닝한 코드는 AMD에서 재작업이 필요할 수 있다. 변환 후 정확성 검토·미지원 구문 교체·테스트·성능 튜닝을 한다.
-- 문서 페이지는 HIP의 대상을 AMD GPU로 설명했다(NVIDIA 지원 여부는 그 페이지에서 확인 못 함).
+- **NVIDIA에서도 빌드**: Cornell CVW 문서에 따르면 HIP은 AMD·NVIDIA 양쪽을 겨냥해 설계됐고, 컴파일러 래퍼 `hipcc`가 NVIDIA 하드웨어용 빌드에서는 CUDA 컴파일러로 전환한다. 문법이 CUDA와 매우 비슷해 대부분의 API 호출이 단순한 이름 변환이며, 핵심 기능(메모리 할당·커널 실행)만 쓰는 코드는 비교적 쉽게 옮길 수 있다고 한다.
 
 ## 그림으로 보기
 ```mermaid
@@ -41,5 +41,6 @@ flowchart TB
 | [ROCm](#rocm) | HIP이 속한 AMD GPU 소프트웨어 스택 |
 
 ## 더 읽을거리
+- [GPU portability interfaces (Cornell CVW)](https://cvw.cac.cornell.edu/gpu-migration-portability/gpu-portability-solutions/gpu-portability-interfaces) — HIP과 CUDA 이식성 비교
 - [HIP이란? (ROCm 문서)](https://rocm.docs.amd.com/projects/HIP/en/latest/what_is_hip.html) — 개요와 특징
 - [HIPIFY (ROCm 문서)](https://rocm.docs.amd.com/projects/HIPIFY/en/latest/index.html) — 변환 도구와 한계
