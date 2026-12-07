@@ -65419,33 +65419,36 @@
    "label": "질문에서 기준일 추출",
    "parent": "as-of-date-filter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자연어 질문의 시점을 날짜로 바꾸는 단계.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "close-validity-not-delete",
    "label": "삭제 대신 종료일 닫기",
    "parent": "as-of-date-filter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "옛 버전을 지우지 않고 과거 질문에도 답하게 하는 개정 방식.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "empty-result-no-evidence-answer",
    "label": "유효 문서 없음 처리",
    "parent": "as-of-date-filter",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "필터 후 빈 결과일 때 근거 없음으로 답하는 규칙.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-07"
   },
   {
    "id": "temporal-intent-classification",
@@ -166888,6 +166891,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "대표 공개 데이터 저장소",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "relative-date-parsing",
+   "label": "상대 날짜 파싱",
+   "parent": "date-extraction-from-query",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작년·지난달 같은 표현 해석",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "llm-date-extraction",
+   "label": "LLM 날짜 추출",
+   "parent": "date-extraction-from-query",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오늘 날짜를 주고 시점 뽑기",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "validity-overlap-check",
+   "label": "유효기간 겹침 검사",
+   "parent": "close-validity-not-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버전 날짜 충돌 검증",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "bitemporal-data",
+   "label": "이중 시간 데이터",
+   "parent": "close-validity-not-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유효 시간과 기록 시간 구분",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "refusal-with-alternatives",
+   "label": "대안 제시형 거절",
+   "parent": "empty-result-no-evidence-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거 없을 때 다른 시점 안내",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "empty-retrieval-monitoring",
+   "label": "빈 검색 모니터링",
+   "parent": "empty-result-no-evidence-answer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0건 비율 추적",
    "added": "2026-12-07",
    "related": []
   }
