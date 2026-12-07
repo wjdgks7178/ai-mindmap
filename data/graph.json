@@ -85305,44 +85305,48 @@
    "label": "LLaVA의 선형 투영",
    "parent": "fusion-architectures",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이미지 특징을 단어 임베딩 차원의 토큰으로 바꾸는 방식.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "cross-attention-fusion",
    "label": "교차 어텐션 융합",
    "parent": "fusion-architectures",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "LLM 중간에 시각 정보를 참조하는 층 삽입.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "q-former",
    "label": "Q-Former(BLIP-2)",
    "parent": "fusion-architectures",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "학습 가능한 질의로 이미지 요점을 추출.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "image-token-cost",
    "label": "이미지 토큰 비용",
    "parent": "fusion-architectures",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이미지 한 장이 차지하는 토큰 수.",
    "related": [],
-   "added": "2026-11-25"
+   "added": "2026-11-25",
+   "done": "2026-12-07"
   },
   {
    "id": "inference-latency-throughput",
@@ -167506,6 +167510,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "분석기에서 규칙으로 옮길 때",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "perceiver-resampler",
+   "label": "Perceiver Resampler",
+   "parent": "cross-attention-fusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가변 시각 특징을 고정 토큰으로",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "gated-cross-attention",
+   "label": "게이티드 교차 어텐션",
+   "parent": "cross-attention-fusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "tanh 게이트로 안정적 삽입",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "visual-instruction-tuning",
+   "label": "시각 지시 튜닝",
+   "parent": "llava-projection",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GPT-4로 만든 이미지 지시 데이터",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "frozen-encoder-frozen-llm",
+   "label": "고정 인코더·고정 LLM 연결",
+   "parent": "q-former",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 비용을 줄이는 설계",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "learnable-queries",
+   "label": "학습 가능한 질의",
+   "parent": "q-former",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질의 벡터로 정보 추출",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "image-downscaling-policy",
+   "label": "이미지 축소 정책",
+   "parent": "image-token-cost",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 절약을 위한 사전 리사이즈",
+   "added": "2026-12-07",
+   "related": []
+  },
+  {
+   "id": "patch-vs-tile-tokenization",
+   "label": "패치 대 타일 토큰화",
+   "parent": "image-token-cost",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이미지 비용 계산 방식 차이",
    "added": "2026-12-07",
    "related": []
   }
