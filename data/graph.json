@@ -171227,12 +171227,15 @@
    "label": "log-sum-exp 트릭",
    "parent": "catastrophic-cancellation",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "softmax 오버플로·상쇄 방지",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "underflow-overflow"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-08"
   },
   {
    "id": "kahan-summation",
@@ -175482,6 +175485,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "나오면 안 되는 값이 나올 때의 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "stable-softmax",
+   "label": "안정적 softmax",
+   "parent": "log-sum-exp-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최댓값을 빼서 계산하는 softmax",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "logits-cross-entropy-fused",
+   "label": "로짓 직접 교차 엔트로피",
+   "parent": "log-sum-exp-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "softmax와 log를 합친 안정적 손실",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "smooth-maximum",
+   "label": "매끄러운 최댓값",
+   "parent": "log-sum-exp-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LSE로 max를 미분 가능하게 근사",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "softplus",
+   "label": "softplus",
+   "parent": "log-sum-exp-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "log(1+eˣ)의 안정적 계산",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "temperature-lse",
+   "label": "온도와 LSE",
+   "parent": "log-sum-exp-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "t로 스케일해 max에 가깝게",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
