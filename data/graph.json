@@ -66270,11 +66270,14 @@
    "label": "삭제 후 재수집 경합",
    "parent": "canary-document-probe",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "진행 중이던 수집 작업이 삭제 뒤 문서를 되살리는 문제.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "tombstone-pattern"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "cache-and-memory-residue",
@@ -176326,6 +176329,46 @@
    "status": "planned",
    "priority": 5,
    "summary": "시험 해석을 위한 비교 문서 구성",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "generation-number",
+   "label": "세대 번호",
+   "parent": "reingestion-race-after-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "삭제·수집 순서를 가르는 단조 증가 값",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "idempotent-delete",
+   "label": "멱등 삭제",
+   "parent": "reingestion-race-after-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중복 이벤트에도 같은 결과",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "test-barriers-hooks",
+   "label": "결정적 경합 시험 배리어",
+   "parent": "reingestion-race-after-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "후보 선택 후·프롬프트 조립 후에 멈추기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "restore-as-new-version",
+   "label": "복원은 새 버전으로",
+   "parent": "reingestion-race-after-delete",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "삭제 후 복원을 재수집으로 처리",
    "added": "2026-12-08"
   }
  ]
