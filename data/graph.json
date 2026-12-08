@@ -171242,12 +171242,16 @@
    "label": "카한 합산",
    "parent": "catastrophic-cancellation",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합산 중 반올림 오차 보정",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "numerically-stable-variance",
+    "machine-epsilon"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-08"
   },
   {
    "id": "dynamic-loss-scaling",
@@ -175545,6 +175549,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "t로 스케일해 max에 가깝게",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "neumaier-summation",
+   "label": "노이마이어 합산",
+   "parent": "kahan-summation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "카한의 약점을 보완한 변형",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "pairwise-summation",
+   "label": "쌍대(pairwise) 합산",
+   "parent": "kahan-summation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트리 순서로 더해 오차를 줄임",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "floating-point-associativity",
+   "label": "부동소수점의 비결합성",
+   "parent": "kahan-summation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더하는 순서가 결과를 바꿈",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "parallel-reduction-nondeterminism",
+   "label": "병렬 리덕션의 비결정성",
+   "parent": "kahan-summation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 합산 순서가 결과에 미치는 영향",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "compiler-fast-math-risks",
+   "label": "fast-math 최적화의 위험",
+   "parent": "kahan-summation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컴파일러가 보정 코드를 없애는 경우",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
