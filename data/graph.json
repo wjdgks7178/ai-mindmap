@@ -84529,11 +84529,15 @@
    "label": ".env.example 만들기",
    "parent": "env-secrets",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "값 없는 예시 파일로 설정 항목 공유.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "frontend-secret-exposure",
+    "secret-leak-response"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-08"
   },
   {
    "id": "prompt-no-secrets",
@@ -172872,6 +172876,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "엣지·서버리스에서 키를 숨기는 법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "env-validation-at-startup",
+   "label": "시작 시 환경 변수 검증",
+   "parent": "env-example-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필수 변수가 없으면 즉시 실패시키기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "prompt-env-example-instruction",
+   "label": "AI에게 .env.example 갱신시키기",
+   "parent": "env-example-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트 습관과 규칙 파일",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "secret-scanning-precommit",
+   "label": "커밋 전 비밀 탐지",
+   "parent": "env-example-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "pre-commit으로 키 커밋을 막기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "config-per-deploy",
+   "label": "배포별 설정 분리",
+   "parent": "env-example-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 코드를 여러 환경에 배포하는 방식",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
