@@ -27667,11 +27667,15 @@
    "label": "설명의 충실성",
    "parent": "explainability",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "설명이 실제 모델 계산을 반영하는지의 문제.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "lime-method",
+    "local-vs-global-explanation"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "attribution-graph",
@@ -172744,6 +172748,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "평균형 설명이 놓치는 것",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "attention-is-not-explanation",
+   "label": "어텐션은 설명이 아니다",
+   "parent": "explanation-faithfulness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어텐션 가중치를 근거로 삼을 때의 한계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "deletion-insertion-test",
+   "label": "삭제·삽입 검사",
+   "parent": "explanation-faithfulness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중요 특성을 지우거나 넣어 충실도를 측정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sanity-checks-saliency",
+   "label": "살리언시 건전성 검사",
+   "parent": "explanation-faithfulness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델을 무작위화해도 설명이 같으면 의심",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cot-faithfulness",
+   "label": "추론 과정의 충실도",
+   "parent": "explanation-faithfulness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM이 쓴 사고 과정이 실제 계산과 같은가",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "intervention-vs-correlation-explanations",
+   "label": "개입 기반과 상관 기반 설명",
+   "parent": "explanation-faithfulness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인과적 검증이 필요한 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
