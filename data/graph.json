@@ -169252,12 +169252,16 @@
    "label": "선택적 활성값 체크포인팅",
    "parent": "activation-memory-for-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비싼 연산만 저장하는 정책",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "reverse-mode-vs-forward-mode-ad",
+    "tensor-autograd"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "gradient-accumulation-microbatch",
@@ -171403,6 +171407,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "깊은 그래프의 재귀 한도와 합산 시점",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cpu-offload-activations",
+   "label": "활성값 CPU 오프로드",
+   "parent": "selective-activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메모리 대신 전송 시간을 쓰는 선택",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "recompute-cost-model",
+   "label": "재계산 비용 모델",
+   "parent": "selective-activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 연산을 저장할지 판단하는 기준",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "reentrant-vs-non-reentrant-checkpoint",
+   "label": "재진입/비재진입 체크포인트",
+   "parent": "selective-activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "use_reentrant 옵션의 차이",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "torch-compile-min-cut-partitioner",
+   "label": "min-cut 파티셔너",
+   "parent": "selective-activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컴파일러가 저장·재계산을 자동 결정",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
