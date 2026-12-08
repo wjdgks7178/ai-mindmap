@@ -169412,12 +169412,16 @@
    "label": "LoRA와 저랭크 분해",
    "parent": "layer-order-matters",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "큰 행렬을 작은 두 행렬 곱으로",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "gpu-memory-budget-training",
+    "matrix-chain-multiplication-cost"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "broadcasting",
@@ -171887,6 +171891,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "2mnk 공식과 모델 비용 추정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "lora-rank-and-alpha",
+   "label": "LoRA의 랭크 r과 alpha",
+   "parent": "lora-low-rank-factorization",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어느 값이 표현력과 비용을 좌우하는가",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "lora-merge-and-serve",
+   "label": "LoRA 병합과 서빙",
+   "parent": "lora-low-rank-factorization",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합쳐 배포하거나 어댑터를 교체",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "peft-methods-overview",
+   "label": "PEFT 기법 개관",
+   "parent": "lora-low-rank-factorization",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LoRA·어댑터·프롬프트 튜닝 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "svd-low-rank-approx",
+   "label": "SVD와 저랭크 근사",
+   "parent": "lora-low-rank-factorization",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행렬을 작은 랭크로 근사하는 수학",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
