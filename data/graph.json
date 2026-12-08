@@ -136965,12 +136965,15 @@
    "label": "연산 최적 학습",
    "parent": "chinchilla-optimal",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 예산에서 크기와 데이터를 함께 늘리는 원칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "scaling-laws"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-08"
   },
   {
    "id": "undertrained-models",
@@ -177317,6 +177320,36 @@
    "status": "planned",
    "priority": 3,
    "summary": "pⁿ으로 보는 긴 추론의 취약성",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "flops-6nd-approximation",
+   "label": "학습 연산 6ND 근사",
+   "parent": "compute-optimal-training",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FLOPs ≈ 6 × 파라미터 × 토큰",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "inference-aware-scaling",
+   "label": "추론 비용을 고려한 스케일링",
+   "parent": "compute-optimal-training",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서비스 규모가 최적 크기를 바꾸는 이유",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "data-exhaustion",
+   "label": "고품질 데이터 고갈",
+   "parent": "compute-optimal-training",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 토큰 한계 문제",
    "added": "2026-12-08"
   }
  ]
