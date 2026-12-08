@@ -66182,22 +66182,24 @@
    "label": "코퍼스 위험도별 SLA",
    "parent": "rag-freshness-sla",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오답 비용이 큰 문서일수록 짧은 허용 지연.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "stale-citation-rate",
    "label": "오래된 인용 비율",
    "parent": "rag-freshness-sla",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "답변이 낡은·삭제된 청크를 인용한 비율 지표.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "audit-query-generation",
@@ -176155,6 +176157,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "삭제 문서가 색인에 남아 있는 시간",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "ttl-days-field",
+   "label": "ttl_days 필수 필드",
+   "parent": "sla-by-corpus-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "수집 시점에 TTL을 메타데이터로 강제",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "time-decay-scoring",
+   "label": "시간 감쇠 점수",
+   "parent": "sla-by-corpus-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "유사도에 문서 나이를 섞는 재순위",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "corpus-risk-classification",
+   "label": "코퍼스 위험 분류 절차",
+   "parent": "sla-by-corpus-risk",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오답 비용으로 3~4단계로 나누기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "citation-provenance-fields",
+   "label": "인용 출처 메타데이터",
+   "parent": "stale-citation-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서 ID·색인 시각·모델 버전 저장",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "answer-date-display",
+   "label": "근거 날짜 표시",
+   "parent": "stale-citation-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "UI에서 근거의 날짜를 보여 주기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "permission-leak-rate",
+   "label": "권한 유출 비율",
+   "parent": "stale-citation-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "권한 회수된 사용자에게 인용이 노출되는 비율",
    "added": "2026-12-08"
   }
  ]
