@@ -66135,11 +66135,14 @@
    "label": "통계 제외 감사 기록",
    "parent": "exclude-statistics-baseline",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제외 사유·담당자·날짜를 남기는 절차.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "baseline-contamination"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "one-off-event-flagging",
@@ -176062,6 +176065,36 @@
    "status": "planned",
    "priority": 5,
    "summary": "대량 적재를 즉시 제외하는 운영",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cloudtrail-glue-events",
+   "label": "CloudTrail의 Glue 이벤트",
+   "parent": "exclusion-audit-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "콘솔 조작이 기록되는 방식과 보존 기간",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "exclusion-approval-flow",
+   "label": "제외 승인 절차",
+   "parent": "exclusion-audit-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "권한 분리와 리뷰어 확인",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "exclusion-expiry-date",
+   "label": "제외 해제 예정일",
+   "parent": "exclusion-audit-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "영구 제외를 막는 만료 규칙",
    "added": "2026-12-08"
   }
  ]
