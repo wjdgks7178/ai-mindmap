@@ -169300,12 +169300,16 @@
    "label": "torch.compile의 min-cut 분할",
    "parent": "activation-memory-for-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "저장·재계산 균형을 자동으로",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "selective-activation-checkpointing",
+    "gpu-memory-budget-training"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "residual-connection-gradient-flow",
@@ -171559,6 +171563,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "배치를 키울 때 학습률을 조정하는 규칙",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "aot-autograd",
+   "label": "AOT Autograd",
+   "parent": "torch-compile-min-cut",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역전파까지 미리 추적하는 컴파일 단계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "operator-fusion",
+   "label": "연산 융합",
+   "parent": "torch-compile-min-cut",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메모리 대역폭에 묶인 연산을 합쳐 속도를 올림",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "joint-graph-optimization",
+   "label": "joint graph 최적화",
+   "parent": "torch-compile-min-cut",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순·역전파를 함께 보고 하는 최적화",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
