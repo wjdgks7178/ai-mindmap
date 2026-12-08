@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-07",
+ "updated": "2026-12-08",
  "nodes": [
   {
    "id": "ai",
@@ -168999,12 +168999,15 @@
    "label": "그래디언트 체크",
    "parent": "central-vs-forward-difference",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "수치 미분으로 역전파 검증",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "automatic-differentiation-vs-numerical"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "truncation-error",
@@ -170661,6 +170664,54 @@
    "aka": [],
    "related": [],
    "added": "2026-12-07"
+  },
+  {
+   "id": "gradcheck-pytorch",
+   "label": "torch.autograd.gradcheck",
+   "parent": "gradient-checking",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PyTorch에서 커스텀 연산의 기울기 검증",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "relative-error-metric",
+   "label": "상대 오차 지표",
+   "parent": "gradient-checking",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "절대 오차 대신 크기에 무관한 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "kinks-in-gradient-check",
+   "label": "꺾이는 점 문제",
+   "parent": "gradient-checking",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ReLU·max에서 수치·해석 기울기 불일치",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "double-precision-for-checks",
+   "label": "검증용 배정밀도",
+   "parent": "gradient-checking",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "float32로는 맞는 기울기도 오차가 크다",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
   }
  ]
 }
