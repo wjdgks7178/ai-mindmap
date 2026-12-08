@@ -66231,11 +66231,14 @@
    "label": "논리 삭제 vs 물리 삭제 시간",
    "parent": "deletion-audit-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "접근 차단까지와 실제 제거까지를 따로 재는 지표.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "rag-freshness-sla"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "canary-fixture-design",
@@ -176250,6 +176253,46 @@
    "status": "planned",
    "priority": 4,
    "summary": "캐시·옛 버전·타 테넌트를 일부러 포함",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "tombstone-pattern",
+   "label": "톰스톤 패턴",
+   "parent": "time-to-denial-vs-purge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제를 \"제공 금지\" 증거로 남기는 설계",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "deletion-layer-inventory",
+   "label": "삭제 계층 목록",
+   "parent": "time-to-denial-vs-purge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "벡터·키워드·캐시·요약·대화 기록의 복사본 파악",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "conversation-memory-purge",
+   "label": "대화 기록의 삭제",
+   "parent": "time-to-denial-vs-purge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "채팅 기록에 복사된 청크 정리",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "compliance-deletion-deadline",
+   "label": "법적 삭제 기한",
+   "parent": "time-to-denial-vs-purge",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GDPR 등 요구에 맞춘 purge 기한 설정",
    "added": "2026-12-08"
   }
  ]
