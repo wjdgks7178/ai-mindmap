@@ -171187,12 +171187,16 @@
    "label": "흡수(작은 수 더하기 무시)",
    "parent": "machine-epsilon",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "큰 수에 작은 수를 더해도 변하지 않는 현상",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "kahan-summation",
+    "mixed-precision-loss-scaling"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-08"
   },
   {
    "id": "log1p-expm1",
@@ -175609,6 +175613,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "컴파일러가 보정 코드를 없애는 경우",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "add-small-first-rule",
+   "label": "작은 수부터 더하기",
+   "parent": "floating-point-absorption",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합산 순서로 흡수를 줄이는 요령",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "weight-update-absorption",
+   "label": "가중치 갱신의 흡수",
+   "parent": "floating-point-absorption",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습률×기울기가 가중치에 흡수되는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "accumulator-precision",
+   "label": "누적기 정밀도",
+   "parent": "floating-point-absorption",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합산만 더 높은 정밀도로 하는 설계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "binary-representation-error",
+   "label": "이진 표현 오차",
+   "parent": "floating-point-absorption",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.1을 정확히 못 나타내는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "reproducibility-float-order",
+   "label": "부동소수점 순서와 재현성",
+   "parent": "floating-point-absorption",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서가 달라지면 결과가 달라지는 문제",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
