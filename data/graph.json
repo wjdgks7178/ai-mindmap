@@ -137004,12 +137004,15 @@
    "label": "MMLU 벤치마크",
    "parent": "chinchilla-optimal",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "57개 분야 지식·추론을 재는 객관식 평가.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "benchmark-contamination"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-08"
   },
   {
    "id": "code-verifier-challenge",
@@ -177350,6 +177353,36 @@
    "status": "planned",
    "priority": 4,
    "summary": "학습 토큰 한계 문제",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "few-shot-vs-zero-shot-eval",
+   "label": "0-shot과 5-shot 평가",
+   "parent": "mmlu-benchmark",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트 설정이 점수에 미치는 영향",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "benchmark-confidence-interval",
+   "label": "벤치마크 점수의 신뢰구간",
+   "parent": "mmlu-benchmark",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문항 수로 보는 오차 범위",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "answer-order-sensitivity",
+   "label": "선택지 순서 민감도",
+   "parent": "mmlu-benchmark",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "선택지 순서에 따라 점수가 변함",
    "added": "2026-12-08"
   }
  ]
