@@ -169236,12 +169236,16 @@
    "label": "의존성 카운트 기반 역전파",
    "parent": "topological-order-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서를 세어서 보장하는 구현",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "kahn-algorithm",
+    "gradient-accumulation-in-graph"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "selective-activation-checkpointing",
@@ -171363,6 +171367,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "소실을 피하도록 순환 자체를 바꾼 계열",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "ready-queue-parallel-backward",
+   "label": "준비 큐와 병렬 역전파",
+   "parent": "dependency-counting-autograd",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 노드를 여러 스레드가 동시에 처리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "derivatives-yaml",
+   "label": "derivatives.yaml과 연산별 역전파 정의",
+   "parent": "dependency-counting-autograd",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PyTorch가 기본 연산의 VJP를 등록하는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "recursive-backprop-pitfalls",
+   "label": "재귀 역전파의 함정",
+   "parent": "dependency-counting-autograd",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깊은 그래프의 재귀 한도와 합산 시점",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
