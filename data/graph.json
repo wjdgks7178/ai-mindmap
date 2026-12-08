@@ -169189,24 +169189,31 @@
    "label": "Kahn 알고리즘",
    "parent": "topological-order-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "진입 차수 0부터 제거하는 위상 정렬",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "directed-acyclic-graph"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "directed-acyclic-graph",
    "label": "방향 비순환 그래프(DAG)",
    "parent": "topological-order-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "AI 계산·워크플로우의 기본 구조",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "langgraph",
+    "tensor-autograd"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "unrolling-rnn-for-bptt",
@@ -171232,6 +171239,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "역전파를 위해 중간값을 보관하는 비용",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cycle-detection",
+   "label": "순환 검출",
+   "parent": "kahn-algorithm",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위상 정렬이 실패하는 이유 찾기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dfs-topological-sort",
+   "label": "DFS 위상 정렬",
+   "parent": "kahn-algorithm",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후위 순서를 뒤집는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "task-scheduling-dag",
+   "label": "DAG 기반 작업 스케줄링",
+   "parent": "kahn-algorithm",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Airflow류 워크플로 엔진의 원리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "bayesian-network-dag",
+   "label": "베이지안 네트워크",
+   "parent": "directed-acyclic-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DAG로 표현한 확률적 인과 관계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "git-commit-dag",
+   "label": "Git 커밋 DAG",
+   "parent": "directed-acyclic-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병합 커밋과 이력 구조",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "unrolled-rnn-dag",
+   "label": "펼친 RNN",
+   "parent": "directed-acyclic-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순환 구조를 시간으로 펼쳐 DAG로",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
