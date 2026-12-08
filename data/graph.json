@@ -169751,12 +169751,16 @@
    "label": "잡음 예측 학습 목표",
    "parent": "forward-diffusion-process",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델이 ε을 맞히는 손실",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "ddpm",
+    "reverse-diffusion-denoising"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "benchmark-item-correlation",
@@ -175911,6 +175915,46 @@
    "status": "planned",
    "priority": 5,
    "summary": "코사인 외의 곡선 설계 대안",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "simple-vs-vlb-loss",
+   "label": "L_simple과 변분 하한",
+   "parent": "noise-prediction-objective",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가중치 차이와 FID·NLL 트레이드오프",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "score-matching-link",
+   "label": "스코어 매칭과의 연결",
+   "parent": "noise-prediction-objective",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ε 예측 = 스코어 예측",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "loss-weighting-snr",
+   "label": "SNR 기반 손실 가중",
+   "parent": "noise-prediction-objective",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 5,
+   "summary": "min-SNR 등 t별 가중 설계",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "timestep-embedding",
+   "label": "타임스텝 임베딩",
+   "parent": "noise-prediction-objective",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델에 t를 알려주는 방법",
    "added": "2026-12-08"
   }
  ]
