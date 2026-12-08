@@ -12886,11 +12886,15 @@
    "label": "확산 모델 증류",
    "parent": "few-step-generation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "교사 모델의 여러 단계를 학생 모델의 적은 단계로 압축.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "reverse-diffusion-denoising",
+    "probability-flow-ode"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "adversarial-diffusion-distillation",
@@ -174173,6 +174177,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "오일러·헌·DPM-Solver의 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "progressive-distillation",
+   "label": "점진적 증류",
+   "parent": "distillation-diffusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계 수를 라운드마다 절반으로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "consistency-models",
+   "label": "일관성 모델",
+   "parent": "distillation-diffusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 노이즈를 데이터로 매핑",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "teacher-student-distillation",
+   "label": "교사-학생 증류",
+   "parent": "distillation-diffusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 모델의 행동을 작은 모델이 모방",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "few-step-diversity-loss",
+   "label": "소수 단계의 다양성 저하",
+   "parent": "distillation-diffusion",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증류가 샘플 다양성에 미치는 영향",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
