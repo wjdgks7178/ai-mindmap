@@ -169220,12 +169220,16 @@
    "label": "RNN 펼치기와 BPTT",
    "parent": "topological-order-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순환을 DAG로 바꿔 역전파",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "directed-acyclic-graph",
+    "gradient-accumulation-in-graph"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "dependency-counting-autograd",
@@ -171311,6 +171315,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "순환 구조를 시간으로 펼쳐 DAG로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "truncated-bptt",
+   "label": "절단 BPTT",
+   "parent": "unrolling-rnn-for-bptt",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간마다 기울기를 끊어 메모리를 제한",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "spectral-radius-rnn",
+   "label": "스펙트럼 반지름과 RNN 안정성",
+   "parent": "unrolling-rnn-for-bptt",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순환 가중치의 크기가 기울기 폭발·소실을 결정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "lstm-gating-gradient-flow",
+   "label": "LSTM 게이트와 기울기 흐름",
+   "parent": "unrolling-rnn-for-bptt",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "덧셈 경로로 소실을 완화",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "state-space-models-linear-recurrence",
+   "label": "선형 순환과 상태 공간 모델",
+   "parent": "unrolling-rnn-for-bptt",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소실을 피하도록 순환 자체를 바꾼 계열",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
