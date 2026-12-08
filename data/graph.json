@@ -107439,11 +107439,14 @@
    "label": "Best-of-N 샘플링",
    "parent": "rejection-sampling-safety",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "N개 중 최고 점수 하나를 고르는 일반 기법.",
    "added": "2026-11-29",
-   "related": []
+   "related": [
+    "goodharts-law"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "rs-vs-rlhf-compute",
@@ -176968,6 +176971,26 @@
    "status": "planned",
    "priority": 5,
    "summary": "정점에서 최적화 멈추기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rejection-sampling-fine-tuning",
+   "label": "거절 샘플링 미세조정",
+   "parent": "best-of-n-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "BoN 결과로 모델을 학습",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "verifier-guided-selection",
+   "label": "검증기 기반 선택",
+   "parent": "best-of-n-sampling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트·수학 검증으로 후보 거르기",
    "added": "2026-12-08"
   }
  ]
