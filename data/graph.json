@@ -12901,11 +12901,15 @@
    "label": "적대적 확산 증류(ADD)",
    "parent": "few-step-generation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "판별기를 써서 1~4단계에서 품질을 유지하는 증류.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "lcm-lora",
+    "distillation-diffusion"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "multimodal-vector-db",
@@ -174225,6 +174229,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "증류가 샘플 다양성에 미치는 영향",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "score-distillation",
+   "label": "점수 증류",
+   "parent": "adversarial-diffusion-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선생 확산 모델의 점수를 학생이 따라 하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "gan-discriminator-loss",
+   "label": "GAN 판별기 손실",
+   "parent": "adversarial-diffusion-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "진짜/가짜를 가르는 적대적 학습",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "one-step-generation",
+   "label": "1단계 생성",
+   "parent": "adversarial-diffusion-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번의 순전파로 이미지 만들기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "latency-quality-selection",
+   "label": "지연·품질에 따른 모델 선택",
+   "parent": "adversarial-diffusion-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1단계와 4단계 중 고르는 기준",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "foundation-model-distillation",
+   "label": "파운데이션 모델 증류",
+   "parent": "adversarial-diffusion-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대형 모델을 소수 단계로 압축하는 흐름",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
