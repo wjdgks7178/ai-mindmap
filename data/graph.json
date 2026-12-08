@@ -66284,11 +66284,14 @@
    "label": "캐시·대화 기억 잔류",
    "parent": "canary-document-probe",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "색인을 지워도 캐시 답변과 기억에 옛 내용이 남는 문제.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "semantic-cache"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "feature-allow-list-logging",
@@ -176369,6 +176372,36 @@
    "status": "planned",
    "priority": 5,
    "summary": "삭제 후 복원을 재수집으로 처리",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "semantic-cache-provenance",
+   "label": "의미 캐시 출처 추적",
+   "parent": "cache-and-memory-residue",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "캐시된 답과 근거 버전 연결",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cache-key-design-tenant",
+   "label": "캐시 키에 테넌트·정책 넣기",
+   "parent": "cache-and-memory-residue",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가시성 변화에 안전한 키",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "conversation-history-deletion-policy",
+   "label": "대화 기록 삭제 정책",
+   "parent": "cache-and-memory-residue",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "지울 것과 둘 것을 명시",
    "added": "2026-12-08"
   }
  ]
