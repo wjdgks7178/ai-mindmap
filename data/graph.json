@@ -5152,11 +5152,15 @@
    "label": "임베딩 모델 교체와 재색인",
    "parent": "text-embedding",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "모델을 바꿀 때 전체 재임베딩과 버전 관리.",
    "added": "2026-11-02",
-   "related": []
+   "related": [
+    "embedding-model-choice",
+    "dimension-of-embedding"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "swe-bench-verified",
@@ -173264,6 +173268,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "제출·튜닝으로 점수가 부풀 수 있는 경로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "embedding-model-metadata",
+   "label": "임베딩 모델 메타데이터",
+   "parent": "embedding-drift",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문서마다 모델·버전·차원을 기록",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "vector-renormalization",
+   "label": "벡터 재정규화",
+   "parent": "embedding-drift",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "잘라낸 임베딩의 길이를 1로 맞추기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "incremental-reindexing",
+   "label": "점진적 재색인",
+   "parent": "embedding-drift",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "우선순위 문서부터 나눠 다시 임베딩",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cross-model-alignment",
+   "label": "모델 간 임베딩 정렬",
+   "parent": "embedding-drift",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서로 다른 공간을 대응시키려는 연구 주제",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
