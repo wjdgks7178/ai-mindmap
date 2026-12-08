@@ -169125,12 +169125,16 @@
    "label": "그래프에서의 기울기 누적",
    "parent": "micro-autograd",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 변수가 여러 번 쓰일 때 합산",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "gradient-checking",
+    "automatic-differentiation-vs-numerical"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "reverse-mode-vs-forward-mode-ad",
@@ -171060,6 +171064,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "넘치면 최대값에 고정하는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "multivariate-chain-rule",
+   "label": "다변수 연쇄 법칙",
+   "parent": "gradient-accumulation-in-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분기마다 항을 더하는 수학적 근거",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "topological-sort-backprop",
+   "label": "위상 정렬과 역전파 순서",
+   "parent": "gradient-accumulation-in-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 사용처가 끝난 뒤 처리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "batch-gradient-accumulation",
+   "label": "배치 기울기 누적 학습",
+   "parent": "gradient-accumulation-in-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 GPU에서 큰 배치 효과",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "zero-grad",
+   "label": "zero_grad와 기울기 초기화",
+   "parent": "gradient-accumulation-in-graph",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 간 누적을 끊는 규칙",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
