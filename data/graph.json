@@ -176978,10 +176978,14 @@
    "label": "거절 샘플링 미세조정",
    "parent": "best-of-n-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "BoN 결과로 모델을 학습",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "done": "2026-12-08",
+   "related": [
+    "rlhf"
+   ]
   },
   {
    "id": "verifier-guided-selection",
@@ -176991,6 +176995,46 @@
    "status": "planned",
    "priority": 4,
    "summary": "테스트·수학 검증으로 후보 거르기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "iterative-rlhf-versions",
+   "label": "반복 RLHF 버전 관리",
+   "parent": "rejection-sampling-fine-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "V1~V5처럼 보상 모델·데이터를 갱신하며 반복",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sampling-temperature-exploration",
+   "label": "샘플링 온도와 탐색",
+   "parent": "rejection-sampling-fine-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다양성이 BoN·RFT 이득을 좌우",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "catastrophic-forgetting-rlhf",
+   "label": "RLHF의 망각",
+   "parent": "rejection-sampling-fine-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 반복 샘플을 포함해 퇴보 방지",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "self-improvement-loop",
+   "label": "자기 개선 루프",
+   "parent": "rejection-sampling-fine-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성→검증→재학습 반복",
    "added": "2026-12-08"
   }
  ]
