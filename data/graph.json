@@ -12871,11 +12871,15 @@
    "label": "확률 흐름 ODE",
    "parent": "few-step-generation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확산 과정을 결정론적 경로로 바꿔 푸는 관점.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "reverse-diffusion-denoising",
+    "noise-schedule-snr"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "distillation-diffusion",
@@ -174109,6 +174113,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "소수 단계 덕분에 가능해진 응용",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "score-function",
+   "label": "점수 함수(score)",
+   "parent": "probability-flow-ode",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그밀도의 기울기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "continuous-normalizing-flow",
+   "label": "연속 정규화 흐름",
+   "parent": "probability-flow-ode",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가역 ODE로 밀도를 변환하는 생성 모델",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "predictor-corrector-sampling",
+   "label": "예측자-교정자 샘플링",
+   "parent": "probability-flow-ode",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이산화 오차를 보정하는 샘플링",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "deterministic-sampling-seed",
+   "label": "결정론적 샘플링과 시드",
+   "parent": "probability-flow-ode",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 시드에서 같은 결과가 나오는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "ode-solvers-for-diffusion",
+   "label": "확산용 ODE 해법기",
+   "parent": "probability-flow-ode",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오일러·헌·DPM-Solver의 비교",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
