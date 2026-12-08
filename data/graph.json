@@ -66160,22 +66160,22 @@
    "label": "임베딩 지연 SLO",
    "parent": "rag-freshness-sla",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "변경→임베딩→색인 반영 지연을 목표와 경보로 관리.",
-   "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "indexing-latency-p95",
    "label": "색인 반영 지연 백분위",
    "parent": "rag-freshness-sla",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "source_last_modified와 indexed_at 차의 p95 추적.",
-   "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "sla-by-corpus-risk",
@@ -176095,6 +176095,66 @@
    "status": "planned",
    "priority": 5,
    "summary": "영구 제외를 막는 만료 규칙",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "lag-stage-timestamps",
+   "label": "구간별 타임스탬프",
+   "parent": "embedding-lag-slo",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "감지·청킹·임베딩·색인 단계별 지연 분해",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "oldest-unprocessed-age",
+   "label": "가장 오래된 미처리 항목 나이",
+   "parent": "embedding-lag-slo",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큐 정체를 잡는 보조 지표",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "slo-window-alerting",
+   "label": "윈도 기반 경보",
+   "parent": "embedding-lag-slo",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "단일 점이 아니라 구간 평균으로 경보",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "clock-sync-timestamps",
+   "label": "타임스탬프 시계 동기화",
+   "parent": "indexing-latency-p95",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시스템 간 시각 차이가 지연 측정에 미치는 영향",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "multi-chunk-doc-latency",
+   "label": "청크 여러 개 문서의 지연",
+   "parent": "indexing-latency-p95",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "가장 늦은 청크를 반영 시각으로",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "deletion-latency",
+   "label": "삭제 반영 지연",
+   "parent": "indexing-latency-p95",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "삭제 문서가 색인에 남아 있는 시간",
    "added": "2026-12-08"
   }
  ]
