@@ -66768,11 +66768,14 @@
    "label": "엡실론 그리디",
    "parent": "exploration-randomization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확률 ε로 무작위, 나머지는 최선을 고르는 탐색 전략.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "contextual-bandit"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "explore-then-commit",
@@ -176766,6 +176769,36 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 선택지를 시험하는 비용",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "epsilon-decay",
+   "label": "ε 감쇠",
+   "parent": "epsilon-greedy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간이 갈수록 탐색을 줄이기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "optimistic-initial-values",
+   "label": "낙관적 초기값",
+   "parent": "epsilon-greedy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "초기 Q를 높게 두어 탐색 유도",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "incremental-mean-update",
+   "label": "증분 평균 갱신",
+   "parent": "epsilon-greedy",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Q ← Q + (r−Q)/N",
    "added": "2026-12-08"
   }
  ]
