@@ -169169,12 +169169,16 @@
    "label": "연산별 로컬 미분 규칙",
    "parent": "micro-autograd",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "덧셈·곱셈·relu가 흘려보내는 기울기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "gradient-accumulation-in-graph",
+    "automatic-differentiation-vs-numerical"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "kahn-algorithm",
@@ -171140,6 +171144,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "함수 변환으로 미분·컴파일·배치화",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sigmoid-gradient-saturation",
+   "label": "시그모이드 포화와 기울기 소실",
+   "parent": "local-derivative-rules",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대 0.25라 깊은 층에서 기울기가 작아짐",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "softmax-cross-entropy-gradient",
+   "label": "softmax+교차 엔트로피의 기울기",
+   "parent": "local-derivative-rules",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p − y 라는 깔끔한 형태",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "matrix-multiply-backward",
+   "label": "행렬곱의 역전파",
+   "parent": "local-derivative-rules",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전치 행렬을 곱하는 규칙",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "backprop-by-hand-exercise",
+   "label": "손으로 하는 역전파 연습",
+   "parent": "local-derivative-rules",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 회로를 직접 되짚기",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
