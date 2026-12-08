@@ -28183,11 +28183,14 @@
    "label": "성공 1건당 비용",
    "parent": "agent-cost-latency",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "총비용을 성공한 작업 수로 나눈 에이전트 핵심 지표.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "compounding-errors"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "parallel-tool-calls",
@@ -173085,6 +173088,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "어느 단계에 승인을 넣을 것인가",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "human-fallback-cost",
+   "label": "사람 대체 처리 비용",
+   "parent": "cost-per-success",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패한 작업을 사람이 처리할 때의 비용",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "success-definition-for-agents",
+   "label": "에이전트 성공 정의",
+   "parent": "cost-per-success",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무엇을 성공으로 셀 것인가",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cost-by-difficulty-segmentation",
+   "label": "난이도별 비용 분리",
+   "parent": "cost-per-success",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쉬운 작업과 어려운 작업을 따로 계산",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "model-routing-by-cost",
+   "label": "비용에 따른 모델 라우팅",
+   "parent": "cost-per-success",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쉬운 건 싼 모델, 어려운 건 비싼 모델",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "roi-of-ai-automation",
+   "label": "AI 자동화의 ROI 계산",
+   "parent": "cost-per-success",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간 절감과 총비용을 함께 보기",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
