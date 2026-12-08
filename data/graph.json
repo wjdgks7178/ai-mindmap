@@ -148396,12 +148396,16 @@
    "label": "슬라이딩 윈도 어텐션",
    "parent": "restricted-self-attention",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "고정 크기 창 안의 위치만 보는 변형.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-04"
+   "related": [
+    "attention-quadratic-complexity",
+    "linear-attention"
+   ],
+   "added": "2026-12-04",
+   "done": "2026-12-08"
   },
   {
    "id": "local-global-attention",
@@ -175354,6 +175358,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "곱셈 순서를 바꿔 비용을 줄이는 원리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "global-attention-tokens",
+   "label": "전역 어텐션 토큰",
+   "parent": "sliding-window-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질문·[CLS]에 전체 어텐션을 주는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "receptive-field-growth",
+   "label": "층에 따른 수용 영역 확대",
+   "parent": "sliding-window-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이웃을 거쳐 정보가 퍼지는 원리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "led-long-document-seq2seq",
+   "label": "LED(긴 문서 seq2seq)",
+   "parent": "sliding-window-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Longformer의 인코더-디코더 확장",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sparse-attention-patterns",
+   "label": "희소 어텐션 패턴",
+   "parent": "sliding-window-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도우·팽창·블록 패턴 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "long-document-qa-design",
+   "label": "긴 문서 QA 설계",
+   "parent": "sliding-window-attention",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도우+전역 vs 검색(RAG) 선택",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
