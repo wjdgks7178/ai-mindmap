@@ -176632,10 +176632,14 @@
    "label": "시간 순 분할",
    "parent": "point-in-time-leakage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "무작위 분할이 만드는 누수 피하기",
-   "added": "2026-12-08"
+   "added": "2026-12-08",
+   "done": "2026-12-08",
+   "related": [
+    "target-leakage"
+   ]
   },
   {
    "id": "sklearn-pipeline-leakage",
@@ -176665,6 +176669,36 @@
    "status": "planned",
    "priority": 4,
    "summary": "누수 진단 체크리스트",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "gap-between-train-test",
+   "label": "학습·평가 간격(gap)",
+   "parent": "time-based-split",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "윈도 특징이 평가 구간으로 번지는 것 방지",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "concept-drift-evaluation",
+   "label": "개념 드리프트와 평가",
+   "parent": "time-based-split",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간이 지나며 분포가 변하는 문제",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "seasonality-coverage",
+   "label": "계절성 포함 기간",
+   "parent": "time-based-split",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "최소 1년 이상 포함하는 이유",
    "added": "2026-12-08"
   }
  ]
