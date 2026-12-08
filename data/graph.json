@@ -174675,12 +174675,16 @@
    "label": "종단 SNR 0",
    "parent": "sigma-min-max",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "마지막 시점의 신호를 완전히 없애는 스케줄",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "v-prediction",
+    "sigma-min-max"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-08"
   },
   {
    "id": "v-prediction",
@@ -174790,6 +174794,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "v 예측의 출처 논문",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "train-inference-mismatch",
+   "label": "학습-추론 불일치",
+   "parent": "terminal-snr-zero",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 때와 추론 때 입력 분포가 다른 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "brightness-bias-diffusion",
+   "label": "확산 모델의 밝기 편향",
+   "parent": "terminal-snr-zero",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중간 밝기 이미지에 쏠리는 현상",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "low-frequency-leakage",
+   "label": "저주파 정보 누출",
+   "parent": "terminal-snr-zero",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 시점의 잔여 신호가 평균 밝기를 새게 함",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "rescale-betas-algorithm",
+   "label": "베타 재조정 알고리즘",
+   "parent": "terminal-snr-zero",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "√ᾱ를 이동·확대해 종단 SNR을 0으로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "noise-schedule-audit",
+   "label": "노이즈 스케줄 점검",
+   "parent": "terminal-snr-zero",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 설정에서 종단 SNR을 확인하는 법",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
