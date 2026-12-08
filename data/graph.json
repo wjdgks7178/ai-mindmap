@@ -169443,12 +169443,16 @@
    "label": "어텐션 점수 행렬의 크기",
    "parent": "matrix-shape-compatibility",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Q·Kᵀ가 (토큰×토큰)인 이유",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "broadcasting",
+    "gpu-memory-budget-training"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "tensor-shape-debugging",
@@ -171990,6 +171994,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "배치·헤드 축으로 마스크를 확장",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "scaled-dot-product-scaling",
+   "label": "√d 스케일링",
+   "parent": "attention-score-matrix-shape",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내적 분산을 1로 맞춰 softmax 포화 방지",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "flash-attention-idea",
+   "label": "FlashAttention의 아이디어",
+   "parent": "attention-score-matrix-shape",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 행렬을 만들지 않고 타일로 계산",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "self-vs-cross-attention",
+   "label": "자기어텐션과 교차어텐션",
+   "parent": "attention-score-matrix-shape",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Q와 K의 출처에 따른 구분",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
