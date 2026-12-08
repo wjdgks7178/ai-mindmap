@@ -169268,12 +169268,16 @@
    "label": "그래디언트 누적(마이크로배치)",
    "parent": "activation-memory-for-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작은 배치를 모아 큰 배치 효과",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "gradient-accumulation-in-graph",
+    "gpu-memory-budget-training"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "gpu-memory-budget-training",
@@ -171519,6 +171523,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "점수 행렬이 길이의 제곱으로 커짐",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "token-normalized-loss",
+   "label": "토큰 단위 손실 정규화",
+   "parent": "gradient-accumulation-microbatch",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이가 다른 마이크로배치의 가중 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "batchnorm-and-microbatch",
+   "label": "배치 정규화와 작은 배치",
+   "parent": "gradient-accumulation-microbatch",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치 통계가 마이크로배치에 흔들리는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "large-batch-learning-rate-scaling",
+   "label": "큰 배치와 학습률 스케일링",
+   "parent": "gradient-accumulation-microbatch",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치를 키울 때 학습률을 조정하는 규칙",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
