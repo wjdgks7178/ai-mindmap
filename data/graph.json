@@ -6052,11 +6052,14 @@
    "label": "페이지네이션과 속도 제한",
    "parent": "rest-json",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "큰 목록을 나눠 받고 호출 횟수 제한 다루기.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "frontend-secret-exposure"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "preview-vs-production",
@@ -172924,6 +172927,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "같은 코드를 여러 환경에 배포하는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "exponential-backoff",
+   "label": "지수 백오프",
+   "parent": "pagination-rate-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패할수록 대기 시간을 늘리는 재시도",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "link-header-pagination",
+   "label": "Link 헤더 페이지네이션",
+   "parent": "pagination-rate-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다음 페이지 URL을 헤더로 알려 주는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cursor-vs-offset-pagination",
+   "label": "커서 vs 오프셋 페이지네이션",
+   "parent": "pagination-rate-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "목록이 바뀌어도 안전한 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "api-quota-token-bucket",
+   "label": "토큰 버킷",
+   "parent": "pagination-rate-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "속도 제한의 대표 알고리즘",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
