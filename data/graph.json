@@ -66334,11 +66334,14 @@
    "label": "로그 선택 편향",
    "parent": "serving-log-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기록된 것만 학습할 때 생기는 편향.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "inverse-probability-weighting-logs"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "delayed-label-join-window",
@@ -176425,6 +176428,46 @@
    "status": "planned",
    "priority": 3,
    "summary": "레코드마다 p를 남기는 규칙",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "feedback-loop-bias",
+   "label": "되먹임 고리 편향",
+   "parent": "logging-selection-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 보여 준 것만 배워 더 편향되는 순환",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "random-exploration-slot",
+   "label": "무작위 탐색 슬롯",
+   "parent": "logging-selection-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부 요청에 무작위 노출로 편향 없는 로그 확보",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "survivorship-bias-logs",
+   "label": "로그의 생존자 편향",
+   "parent": "logging-selection-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패·타임아웃 요청이 기록에서 빠짐",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "randomized-holdout-log",
+   "label": "무작위 홀드아웃 로그",
+   "parent": "logging-selection-bias",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "평가 전용의 편향 없는 로그",
    "added": "2026-12-08"
   }
  ]
