@@ -169078,12 +169078,15 @@
    "label": "상쇄 오차",
    "parent": "floating-point-roundoff-step",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비슷한 수를 뺄 때 자릿수 소실",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "machine-epsilon"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "mixed-precision-loss-scaling",
@@ -170929,6 +170932,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 수에 작은 수를 더해도 변하지 않는 현상",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "log1p-expm1",
+   "label": "log1p와 expm1",
+   "parent": "catastrophic-cancellation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 x에서 정확한 로그·지수",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "numerically-stable-variance",
+   "label": "수치적으로 안정적인 분산",
+   "parent": "catastrophic-cancellation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Welford 알고리즘",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "log-sum-exp-trick",
+   "label": "log-sum-exp 트릭",
+   "parent": "catastrophic-cancellation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "softmax 오버플로·상쇄 방지",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "kahan-summation",
+   "label": "카한 합산",
+   "parent": "catastrophic-cancellation",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합산 중 반올림 오차 보정",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
