@@ -66217,11 +66217,14 @@
    "label": "누수 비율 합격선",
    "parent": "deletion-audit-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "표본 감사에서 몇 %까지 허용할지 정하는 기준.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "tolerance-ratio-design"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "time-to-denial-vs-purge",
@@ -176217,6 +176220,36 @@
    "status": "planned",
    "priority": 4,
    "summary": "권한 회수된 사용자에게 인용이 노출되는 비율",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "leak-path-analysis",
+   "label": "누수 경로 분석",
+   "parent": "leak-rate-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "후보·프롬프트·답·인용 중 어디서 샀는지",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cumulative-audit-sampling",
+   "label": "누적 표본 감사",
+   "parent": "leak-rate-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "매주 소량씩 쌓아 표본 늘리기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "stratified-audit-hard-cases",
+   "label": "어려운 경로 층화",
+   "parent": "leak-rate-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "캐시·옛 버전·타 테넌트를 일부러 포함",
    "added": "2026-12-08"
   }
  ]
