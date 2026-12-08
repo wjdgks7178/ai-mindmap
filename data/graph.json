@@ -66320,11 +66320,14 @@
    "label": "역확률 가중 보정",
    "parent": "serving-log-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샘플링 확률의 역수로 학습·평가를 보정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "tolerance-ratio-design"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "logging-selection-bias",
@@ -176402,6 +176405,26 @@
    "status": "planned",
    "priority": 5,
    "summary": "지울 것과 둘 것을 명시",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "weight-clipping",
+   "label": "가중치 상한 처리",
+   "parent": "inverse-probability-weighting-logs",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 확률의 거대 가중이 분산을 키우는 문제",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "store-sampling-probability",
+   "label": "샘플링 확률 필드 저장",
+   "parent": "inverse-probability-weighting-logs",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "레코드마다 p를 남기는 규칙",
    "added": "2026-12-08"
   }
  ]
