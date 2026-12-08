@@ -169093,12 +169093,16 @@
    "label": "혼합 정밀도와 손실 스케일링",
    "parent": "floating-point-roundoff-step",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "float16 학습에서 작은 기울기 지키기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "machine-epsilon",
+    "catastrophic-cancellation"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "underflow-overflow",
@@ -170980,6 +170984,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "합산 중 반올림 오차 보정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "dynamic-loss-scaling",
+   "label": "동적 손실 스케일링",
+   "parent": "mixed-precision-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Inf/NaN을 보고 S를 자동 조절",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "gradient-underflow",
+   "label": "기울기 언더플로",
+   "parent": "mixed-precision-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 기울기가 0으로 사라지는 현상",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
