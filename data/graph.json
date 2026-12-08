@@ -12591,11 +12591,14 @@
    "label": "타깃 누수",
    "parent": "data-leakage",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "정답에서 파생된 특성을 쓰는 실수.",
    "added": "2026-11-09",
-   "related": []
+   "related": [
+    "benchmark-contamination"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "contamination-parameter",
@@ -176632,6 +176635,36 @@
    "status": "planned",
    "priority": 3,
    "summary": "무작위 분할이 만드는 누수 피하기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sklearn-pipeline-leakage",
+   "label": "Pipeline으로 누수 막기",
+   "parent": "target-leakage",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변환을 폴드 안에서만 fit",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "duplicate-leakage",
+   "label": "중복 표본 누수",
+   "parent": "target-leakage",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 데이터가 양쪽에 있는 경우",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "suspiciously-high-score-check",
+   "label": "점수가 너무 좋을 때의 점검",
+   "parent": "target-leakage",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누수 진단 체크리스트",
    "added": "2026-12-08"
   }
  ]
