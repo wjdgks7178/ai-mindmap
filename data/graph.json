@@ -12775,11 +12775,14 @@
    "label": "Pooled 텍스트 임베딩",
    "parent": "mmdit",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문장 전체를 요약한 벡터로 조건을 주입하는 방법.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "contrastive-loss-clip"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "flux-architecture",
@@ -174444,6 +174447,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "이미지 원본은 객체 저장소, DB에는 참조만",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sd3-three-text-encoders",
+   "label": "SD3의 텍스트 인코더 3개",
+   "parent": "pooled-text-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CLIP·OpenCLIP·T5를 함께 쓰는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "t5-text-encoder-memory",
+   "label": "T5 인코더와 메모리",
+   "parent": "pooled-text-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "T5-XXL을 빼거나 양자화하는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "prompt-embeds-weighting",
+   "label": "프롬프트 임베딩 가중치 조정",
+   "parent": "pooled-text-embedding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미리 계산한 임베딩으로 단어 강조",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
