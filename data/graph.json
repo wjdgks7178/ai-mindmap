@@ -84514,11 +84514,15 @@
    "label": "프론트엔드 비밀 노출",
    "parent": "env-secrets",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "브라우저 코드에 들어간 키가 보이는 이유.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "public-vs-secret-keys",
+    "secret-leak-response"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-08"
   },
   {
    "id": "env-example-file",
@@ -172808,6 +172812,66 @@
    "status": "planned",
    "priority": 4,
    "summary": "인과적 검증이 필요한 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "backend-proxy-pattern",
+   "label": "백엔드 프록시 패턴",
+   "parent": "frontend-secret-exposure",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "브라우저와 외부 API 사이에 서버를 두는 구조",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "key-restriction-referrer",
+   "label": "키 제한(도메인·IP)",
+   "parent": "frontend-secret-exposure",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공개 키라도 사용 범위를 제한하는 설정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "build-time-vs-runtime-env",
+   "label": "빌드 타임 vs 런타임 환경 변수",
+   "parent": "frontend-secret-exposure",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "값이 고정되는 시점의 차이",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "inspect-bundle-devtools",
+   "label": "개발자 도구로 번들 살펴보기",
+   "parent": "frontend-secret-exposure",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내 앱의 노출 범위를 직접 확인",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "serverless-function-secrets",
+   "label": "서버리스 함수의 비밀 보관",
+   "parent": "frontend-secret-exposure",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "엣지·서버리스에서 키를 숨기는 법",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
