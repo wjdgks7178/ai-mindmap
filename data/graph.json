@@ -66005,11 +66005,14 @@
    "label": "중앙값 대 평균 기준선",
    "parent": "exclude-statistics-baseline",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이상 값에 덜 민감한 집계 선택.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "exclude-statistics-baseline"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "exclusion-audit-log",
@@ -172398,6 +172401,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "확산과 점수 기반 모델의 연결",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "mad-robust-scale",
+   "label": "MAD(중앙값 절대 편차)",
+   "parent": "median-vs-mean-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상치에 강한 산포 척도",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "trimmed-mean",
+   "label": "절사평균",
+   "parent": "median-vs-mean-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양끝을 잘라낸 평균",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "seasonal-baseline",
+   "label": "계절성을 반영한 기준선",
+   "parent": "median-vs-mean-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요일·월별 패턴을 고려한 정상 범위",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "anomaly-detection-zscore-vs-robust",
+   "label": "z-점수와 강건 z-점수",
+   "parent": "median-vs-mean-baseline",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상 탐지에서 표준편차 대신 MAD",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
