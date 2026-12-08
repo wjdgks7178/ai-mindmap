@@ -66469,11 +66469,14 @@
    "label": "시점 누수",
    "parent": "feature-consistency-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 특징에 미래 정보가 섞이는 문제.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "feature-consistency-check"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-08"
   },
   {
    "id": "feature-view-definition",
@@ -176609,6 +176612,26 @@
    "status": "planned",
    "priority": 4,
    "summary": "불균형 데이터에서 소수 클래스 강조",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "merge-asof-join",
+   "label": "시점 기준 조인(merge_asof)",
+   "parent": "point-in-time-leakage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사건 이전 가장 가까운 값을 붙이기",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "time-based-split",
+   "label": "시간 순 분할",
+   "parent": "point-in-time-leakage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무작위 분할이 만드는 누수 피하기",
    "added": "2026-12-08"
   }
  ]
