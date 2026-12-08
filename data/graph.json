@@ -175678,12 +175678,16 @@
    "label": "부동소수점 순서와 재현성",
    "parent": "floating-point-absorption",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서가 달라지면 결과가 달라지는 문제",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "kahan-summation",
+    "add-small-first-rule"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-08"
   },
   {
    "id": "stochastic-rounding",
@@ -175801,6 +175805,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 수+작은 수 반복 케이스 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "deterministic-mode-frameworks",
+   "label": "프레임워크의 결정론적 모드",
+   "parent": "reproducibility-float-order",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 입력에서 같은 결과를 강제하는 옵션",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "atomic-add-nondeterminism",
+   "label": "원자 덧셈의 비결정성",
+   "parent": "reproducibility-float-order",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 병렬 합산 순서가 바뀌는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "tolerance-based-comparison",
+   "label": "허용 오차 비교",
+   "parent": "reproducibility-float-order",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "allclose와 상대·절대 오차",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "seed-vs-sum-order",
+   "label": "시드와 합산 순서",
+   "parent": "reproducibility-float-order",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "난수 고정만으로 재현이 안 되는 경우",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "training-divergence-from-tiny-diffs",
+   "label": "작은 차이의 확대",
+   "parent": "reproducibility-float-order",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반올림 차이가 학습에서 커지는 현상",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
