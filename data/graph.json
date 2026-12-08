@@ -66107,11 +66107,14 @@
    "label": "기준선 오염",
    "parent": "exclude-statistics-baseline",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이상 값이 평균에 섞여 이후 판정이 왜곡되는 현상.",
-   "related": [],
-   "added": "2026-11-22"
+   "related": [
+    "dqdl-first-run-baseline"
+   ],
+   "added": "2026-11-22",
+   "done": "2026-12-08"
   },
   {
    "id": "median-vs-mean-baseline",
@@ -176029,6 +176032,36 @@
    "status": "planned",
    "priority": 5,
    "summary": "분기마다 임계값을 점검하는 운영",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "robust-baseline-median",
+   "label": "강건한 기준선 median",
+   "parent": "baseline-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이상 값에 덜 흔들리는 집계 선택",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "missed-detection-low-outlier",
+   "label": "낮은 이상 값의 미탐",
+   "parent": "baseline-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준선이 낮아져 진짜 감소를 놓치는 위험",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "backfill-marking",
+   "label": "백필 표시 절차",
+   "parent": "baseline-contamination",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 5,
+   "summary": "대량 적재를 즉시 제외하는 운영",
    "added": "2026-12-08"
   }
  ]
