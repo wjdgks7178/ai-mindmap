@@ -12804,11 +12804,14 @@
    "label": "EDM 전처리",
    "parent": "karras-sigmas",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "입력·출력 스케일을 σ에 맞춰 조정해 학습을 안정화하는 설계.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "noise-schedule-snr"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "exponential-beta-sigmas",
@@ -174483,6 +174486,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "미리 계산한 임베딩으로 단어 강조",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "c-skip-c-out-c-in",
+   "label": "c_skip·c_out·c_in 계수",
+   "parent": "edm-preconditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전처리의 세 계수와 직관",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sigma-data-assumption",
+   "label": "σ_data 가정",
+   "parent": "edm-preconditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 표준편차를 상수로 두는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "edm-loss-weighting",
+   "label": "EDM 손실 가중",
+   "parent": "edm-preconditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "σ에 따라 손실을 가중해 균형 맞추기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "network-evaluations-nfe",
+   "label": "네트워크 평가 횟수(NFE)",
+   "parent": "edm-preconditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플링 비용을 재는 단위",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "heun-second-order-sampler",
+   "label": "헌 2차 샘플러",
+   "parent": "edm-preconditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오일러보다 정확한 ODE 적분",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
