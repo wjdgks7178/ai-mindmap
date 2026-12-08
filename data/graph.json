@@ -169332,12 +169332,16 @@
    "label": "학습 루프의 zero_grad",
    "parent": "gradient-accumulation-fan-out",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기울기가 쌓이는 걸 끊는 시점",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "gradient-accumulation-microbatch",
+    "tensor-autograd"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "multivariable-chain-rule",
@@ -171639,6 +171643,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "게이트로 지름길을 조절한 선행 연구",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "set-to-none-zero-grad",
+   "label": "set_to_none 옵션",
+   "parent": "zero-grad-in-training-loop",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0으로 채우는 대신 None으로 비우기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "training-loop-anatomy",
+   "label": "학습 루프의 구조",
+   "parent": "zero-grad-in-training-loop",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "zero→forward→backward→step 네 단계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "optimizer-step",
+   "label": "optimizer.step()",
+   "parent": "zero-grad-in-training-loop",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기로 파라미터를 갱신하는 단계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "common-training-loop-bugs",
+   "label": "학습 루프 흔한 버그",
+   "parent": "zero-grad-in-training-loop",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서 오류·누락으로 생기는 증상",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
