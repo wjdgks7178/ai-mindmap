@@ -169109,12 +169109,16 @@
    "label": "언더플로와 오버플로",
    "parent": "floating-point-roundoff-step",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "너무 작거나 큰 수의 표현 한계",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "mixed-precision-loss-scaling",
+    "machine-epsilon"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "gradient-accumulation-in-graph",
@@ -171008,6 +171012,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "작은 기울기가 0으로 사라지는 현상",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "subnormal-numbers",
+   "label": "비정규 수",
+   "parent": "underflow-overflow",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언더플로 간격을 메우는 IEEE 754 장치",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "nan-and-inf-debugging",
+   "label": "NaN·inf 디버깅",
+   "parent": "underflow-overflow",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 중 NaN이 났을 때 추적하는 법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "log-probability-trick",
+   "label": "로그 확률 계산",
+   "parent": "underflow-overflow",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 곱의 언더플로를 로그 합으로 회피",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "saturating-arithmetic",
+   "label": "포화 연산",
+   "parent": "underflow-overflow",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "넘치면 최대값에 고정하는 방식",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
