@@ -12848,11 +12848,15 @@
    "label": "sigma_min·sigma_max",
    "parent": "karras-sigmas",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샘플링 노이즈 범위를 정하는 두 값.",
    "added": "2026-11-10",
-   "related": []
+   "related": [
+    "noise-schedule-snr",
+    "euler-sampler"
+   ],
+   "done": "2026-12-08"
   },
   {
    "id": "consistency-model",
@@ -174662,6 +174666,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 시드·단계로 공정하게 비교하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "terminal-snr-zero",
+   "label": "종단 SNR 0",
+   "parent": "sigma-min-max",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 시점의 신호를 완전히 없애는 스케줄",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "v-prediction",
+   "label": "v-예측",
+   "parent": "sigma-min-max",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잡음 대신 속도(v)를 예측하는 학습 목표",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "cfg-rescale",
+   "label": "CFG 재조정",
+   "parent": "sigma-min-max",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가이던스 과노출을 막는 재조정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "start-from-last-timestep",
+   "label": "마지막 시점에서 시작하기",
+   "parent": "sigma-min-max",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추론 시작점을 학습과 맞추는 수정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sigma-from-alpha-bar",
+   "label": "ᾱ에서 σ 계산",
+   "parent": "sigma-min-max",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "σ=√((1−ᾱ)/ᾱ) 변환",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
