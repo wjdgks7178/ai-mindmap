@@ -169280,12 +169280,16 @@
    "label": "학습 GPU 메모리 구성",
    "parent": "activation-memory-for-backprop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가중치·옵티마이저·활성값의 몫",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "mixed-precision-loss-scaling",
+    "selective-activation-checkpointing"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "torch-compile-min-cut",
@@ -171455,6 +171459,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "컴파일러가 저장·재계산을 자동 결정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "adam-optimizer-states",
+   "label": "Adam 옵티마이저 상태",
+   "parent": "gpu-memory-budget-training",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모멘텀과 분산이 메모리를 두 배로 쓰는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "zero-fsdp-sharding",
+   "label": "ZeRO와 FSDP 분할",
+   "parent": "gpu-memory-budget-training",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태를 GPU에 나눠 담아 메모리를 줄임",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "lora-memory-savings",
+   "label": "LoRA의 메모리 절감",
+   "parent": "gpu-memory-budget-training",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동결로 기울기·옵티마이저 상태를 제거",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "8bit-optimizers",
+   "label": "8비트 옵티마이저",
+   "parent": "gpu-memory-budget-training",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "bitsandbytes로 상태 압축",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "attention-quadratic-memory",
+   "label": "어텐션의 제곱 메모리",
+   "parent": "gpu-memory-budget-training",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 행렬이 길이의 제곱으로 커짐",
    "aka": [],
    "related": [],
    "added": "2026-12-08"
