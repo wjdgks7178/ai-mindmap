@@ -169735,12 +169735,16 @@
    "label": "분산 스케줄 β",
    "parent": "forward-diffusion-process",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "선형·코사인 스케줄의 차이",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "ddpm",
+    "noise-schedule-snr"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-08"
   },
   {
    "id": "noise-prediction-objective",
@@ -175867,6 +175871,46 @@
    "summary": "반올림 차이가 학습에서 커지는 현상",
    "aka": [],
    "related": [],
+   "added": "2026-12-08"
+  },
+  {
+   "id": "terminal-snr-problem",
+   "label": "마지막 단계 SNR 문제",
+   "parent": "variance-schedule-beta",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형 스케줄 끝에서 ᾱ가 0이 아닌 문제와 제로 터미널 SNR",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "resolution-noise-shift",
+   "label": "해상도에 따른 스케줄 이동",
+   "parent": "variance-schedule-beta",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고해상도일수록 잡음 쪽으로 옮기는 이유",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "beta-clipping-0999",
+   "label": "β 상한 0.999 클리핑",
+   "parent": "variance-schedule-beta",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 5,
+   "summary": "코사인 스케줄 끝의 특이점 방지",
+   "added": "2026-12-08"
+  },
+  {
+   "id": "sigmoid-schedule",
+   "label": "시그모이드 스케줄",
+   "parent": "variance-schedule-beta",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 5,
+   "summary": "코사인 외의 곡선 설계 대안",
    "added": "2026-12-08"
   }
  ]
