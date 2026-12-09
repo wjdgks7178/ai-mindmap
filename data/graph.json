@@ -67040,11 +67040,14 @@
    "label": "다음 날 성능 기준 정규화 튜닝",
    "parent": "holdout-vs-next-day",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "보류가 아닌 다음 날 성능을 최대화하도록 조정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "time-series-split"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "retraining-frequency",
@@ -179330,6 +179333,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "운영 모델과 파이프라인 단계의 나이를 감시.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "ridge-alpha",
+   "label": "릿지 정규화 강도 α",
+   "parent": "next-day-regularization-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계수 축소 정도를 정하는 값.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "cv-gap",
+   "label": "교차검증 gap",
+   "parent": "next-day-regularization-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습과 시험 사이에 간격을 둬 누수를 줄이는 옵션.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "multi-period-averaging",
+   "label": "여러 시점 평균 평가",
+   "parent": "next-day-regularization-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특이한 구간에 과적합하지 않도록 여러 구간을 평균.",
    "related": [],
    "added": "2026-12-09"
   }
