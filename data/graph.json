@@ -67384,11 +67384,12 @@
    "label": "DR 리전 서비스 할당량",
    "parent": "pilot-light-vs-warm-standby",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확장을 막지 않도록 복구 리전 한도를 미리 올림.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "iac-for-dr",
@@ -180255,6 +180256,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "복구 후 기본 리전으로 되돌리는 절차.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "quota-gap-check",
+   "label": "DR 한도 차이 점검",
+   "parent": "service-quota-dr-region",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 리전과 DR 리전의 한도 차이를 정기 비교.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "quota-increase-lead-time",
+   "label": "한도 증설 소요 시간",
+   "parent": "service-quota-dr-region",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증설 검토에 시간이 걸려 사전 요청이 필요한 이유.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "quota-utilization-alert",
+   "label": "한도 사용률 알림",
+   "parent": "service-quota-dr-region",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도 소진 전에 알림을 받는 설정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "llm-api-rate-limit-fallback",
+   "label": "LLM API 한도와 폴백",
+   "parent": "service-quota-dr-region",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 모델 API 한도를 폴백 공급자까지 점검.",
    "related": [],
    "added": "2026-12-09"
   }
