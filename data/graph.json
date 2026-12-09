@@ -67458,11 +67458,12 @@
    "label": "Airflow·Spark·dbt 계보 연동",
    "parent": "openlineage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스케줄러·엔진이 계보 이벤트를 자동 발행.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "prov-entity-activity-agent",
@@ -180516,6 +180517,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "dev와 prod 계보를 namespace로 나눔.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "spark-openlineage-listener",
+   "label": "Spark OpenLineage 리스너",
+   "parent": "lineage-integration-airflow-spark-dbt",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Spark에 리스너를 등록해 계보를 자동 발행.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dbt-ol-wrapper",
+   "label": "dbt-ol 래퍼",
+   "parent": "lineage-integration-airflow-spark-dbt",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "dbt 실행 명령을 감싸 이벤트를 내보내는 도구.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "airflow-openlineage-provider",
+   "label": "Airflow OpenLineage 제공자",
+   "parent": "lineage-integration-airflow-spark-dbt",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Airflow 태스크의 계보를 내보내는 패키지.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lineage-transport-failure-tolerance",
+   "label": "계보 전송 실패 허용",
+   "parent": "lineage-integration-airflow-spark-dbt",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계보 서버 장애가 작업을 막지 않게 설정.",
    "related": [],
    "added": "2026-12-09"
   }
