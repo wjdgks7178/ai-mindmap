@@ -68842,11 +68842,12 @@
    "label": "오래된·빈 파티션 정리",
    "parent": "partition-key-selection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "쓰지 않는 파티션 메타데이터를 제거해 계획 시간을 줄임.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "optimize-for-common-queries",
@@ -183798,6 +183799,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "IN 조회가 많으면 이득이 줄어듦.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "retention-drop-partition-pair",
+   "label": "보존 기간과 DROP PARTITION 짝",
+   "parent": "remove-old-empty-partitions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 삭제와 카탈로그 정리를 한 작업으로.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "msck-no-removal",
+   "label": "MSCK는 제거하지 않는다",
+   "parent": "remove-old-empty-partitions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 파티션만 추가하는 한계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "glue-crawler-partitions",
+   "label": "Glue 크롤러로 파티션 관리",
+   "parent": "remove-old-empty-partitions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크롤러로 등록·갱신하는 방식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "retention-compliance-check",
+   "label": "보존 요건 확인",
+   "parent": "remove-old-empty-partitions",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 전 감사·법규 보존 점검.",
    "related": [],
    "added": "2026-12-09"
   }
