@@ -67195,11 +67195,12 @@
    "label": "최신성 SLA",
    "parent": "data-currentness",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "목적별로 허용하는 최대 지연을 약속.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "batch-latency-staleness",
@@ -179626,6 +179627,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "의심 표본을 사람이 검토·정정하는 절차.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dbt-source-freshness",
+   "label": "dbt 소스 신선도",
+   "parent": "freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소스 테이블의 최대 적재 시각을 SLA와 비교하는 기능.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "freshness-gate",
+   "label": "신선도 게이트",
+   "parent": "freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SLA 위반 시 하류 작업을 막는 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "loaded-at-field-integrity",
+   "label": "loaded_at 필드 무결성",
+   "parent": "freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적재 시각 열이 백필로 오염되지 않게 관리.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "purpose-specific-sla",
+   "label": "목적별 SLA",
+   "parent": "freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "용도마다 허용 지연을 따로 약속하는 방법.",
    "related": [],
    "added": "2026-12-09"
   }
