@@ -66639,11 +66639,12 @@
    "label": "특징 신선도 SLA",
    "parent": "feature-ttl",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서빙에서 허용하는 값의 최대 나이 약속.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "ttl-choice-by-update-cycle",
@@ -178269,6 +178270,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "마지막 활동 후 일정 시간 지나면 세션 특징을 지움.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "staleness-gauge",
+   "label": "staleness 게이지",
+   "parent": "feature-freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특징 묶음별 마지막 갱신 후 경과 시간 지표.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "known-entity-canary-read",
+   "label": "알려진 엔티티 카나리 읽기",
+   "parent": "feature-freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서빙 경로로 통제된 엔티티를 읽어 신선도를 확인.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "stale-feature-fallback",
+   "label": "낡은 특징 폴백",
+   "parent": "feature-freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SLA를 넘은 값 대신 기본값을 쓰는 정책.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "alert-suppression-upstream-lag",
+   "label": "업스트림 지연 시 경보 억제",
+   "parent": "feature-freshness-sla",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원인 경보가 있을 때 파생 경보를 줄이는 방법.",
    "related": [],
    "added": "2026-12-09"
   }
