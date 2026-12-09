@@ -66873,11 +66873,14 @@
    "label": "탐색 비율 일정",
    "parent": "exploration-randomization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시간에 따라 ε를 어떻게 줄일지 정하기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "thompson-sampling"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "cold-start-exploration",
@@ -178916,6 +178919,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "극단적 가중치를 상한으로 제한하는 정책.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "epsilon-decay-shapes",
+   "label": "ε 감소 모양",
+   "parent": "exploration-rate-schedule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형·지수·역수 감소의 차이.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "re-exploration-trigger",
+   "label": "재탐색 트리거",
+   "parent": "exploration-rate-schedule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 업데이트나 환경 변화 때 탐색을 다시 늘림.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "exploration-budget",
+   "label": "탐색 예산",
+   "parent": "exploration-rate-schedule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐색으로 잃을 수 있는 노출 비율의 상한.",
    "related": [],
    "added": "2026-12-09"
   }
