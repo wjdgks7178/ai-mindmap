@@ -66312,11 +66312,14 @@
    "label": "특징 허용 목록 로깅",
    "parent": "serving-log-sampling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델이 쓰는 특징만 기록해 페이로드를 줄이는 방법.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "training-serving-skew"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "impression-filtered-logging",
@@ -177508,6 +177511,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "정상 삭제 전파 시간을 재서 유예 값을 정하는 법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "feature-name-id-mapping",
+   "label": "특징 이름 ID 매핑",
+   "parent": "feature-allow-list-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 특징 이름을 정수 ID로 바꿔 직렬화 크기를 줄임.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "allow-list-versioning",
+   "label": "허용 목록 버전 관리",
+   "parent": "feature-allow-list-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 버전과 함께 로깅 목록을 갱신하는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "sequence-feature-flattening",
+   "label": "시퀀스 특징 평탄화",
+   "parent": "feature-allow-list-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배열 특징을 원소별 키-값으로 펼쳐 로깅.",
    "related": [],
    "added": "2026-12-09"
   }
