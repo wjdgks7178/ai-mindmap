@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-08",
+ "updated": "2026-12-09",
  "nodes": [
   {
    "id": "ai",
@@ -66158,11 +66158,12 @@
    "label": "일회성 이벤트 표시",
    "parent": "exclude-statistics-baseline",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "마이그레이션·백필 실행을 즉시 표시하는 습관.",
    "related": [],
-   "added": "2026-11-22"
+   "added": "2026-11-22",
+   "done": "2026-12-09"
   },
   {
    "id": "embedding-lag-slo",
@@ -177384,6 +177385,50 @@
    "priority": 4,
    "summary": "선택지 순서에 따라 점수가 변함",
    "added": "2026-12-08"
+  },
+  {
+   "id": "backfill-annotation",
+   "label": "백필 주석 달기",
+   "parent": "one-off-event-flagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대시보드·로그에 백필 구간을 주석으로 남기는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "mad-modified-z-score",
+   "label": "MAD 수정 Z점수",
+   "parent": "one-off-event-flagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중앙값·MAD로 이상값을 찾는 강한 통계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "cusum-drift-detection",
+   "label": "CUSUM 누적 변화 감지",
+   "parent": "one-off-event-flagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작지만 지속되는 변화를 잡는 누적합 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "type-aware-thresholds",
+   "label": "유형별 경보 임계값",
+   "parent": "one-off-event-flagging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업 유형마다 다른 기준선·임계값을 쓰는 법.",
+   "related": [],
+   "added": "2026-12-09"
   }
  ]
 }
