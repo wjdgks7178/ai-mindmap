@@ -67026,11 +67026,14 @@
    "label": "시간 민감 특징 점검",
    "parent": "holdout-vs-next-day",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시간이 지나며 낡는 특징을 찾아내는 방법.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "adversarial-validation"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "next-day-regularization-tuning",
@@ -179249,6 +179252,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "앙상블과 기본 모델을 섞지 않는 원칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "relative-time-features",
+   "label": "상대 시간 특징",
+   "parent": "time-sensitive-feature-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "절대 날짜 대신 경과 일수로 바꾼 특징.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "walk-forward-evaluation",
+   "label": "워크포워드 평가",
+   "parent": "time-sensitive-feature-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 순서로 학습 구간을 밀며 평가하는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "feature-cardinality-tracking",
+   "label": "특징 카디널리티 추적",
+   "parent": "time-sensitive-feature-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고유 값 수 변화를 날짜별로 감시.",
    "related": [],
    "added": "2026-12-09"
   }
