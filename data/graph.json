@@ -67146,11 +67146,12 @@
    "label": "의미 대조 검사",
    "parent": "data-accuracy-syntactic-semantic",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "권위 있는 기준 데이터와 값을 대조.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "data-model-accuracy",
@@ -179555,6 +179556,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증에 실패한 행을 따로 모아 두는 설계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "referential-integrity-check",
+   "label": "참조 무결성 검사",
+   "parent": "semantic-reference-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값이 마스터 테이블에 존재하는지 확인.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "reconciliation-check",
+   "label": "재조정(합계 대조)",
+   "parent": "semantic-reference-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 시스템의 합계·건수를 맞춰 보는 검사.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "unknown-status-handling",
+   "label": "미확인 상태 처리",
+   "parent": "semantic-reference-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준 데이터에 없는 값을 오류와 구분.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "store-failures-audit",
+   "label": "실패 행 저장",
+   "parent": "semantic-reference-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검사 실패 행을 감사용 테이블에 보존.",
    "related": [],
    "added": "2026-12-09"
   }
