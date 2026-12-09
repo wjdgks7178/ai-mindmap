@@ -68734,11 +68734,12 @@
    "label": "파티션 인덱스",
    "parent": "hive-style-partitioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파티션이 매우 많을 때 카탈로그 조회를 빠르게.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "s3-slowdown-error",
@@ -183404,6 +183405,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "복사 후 삭제라는 점과 비용.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "partition-index-first-key",
+   "label": "인덱스 첫 키 규칙",
+   "parent": "partition-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표현식에 첫 키가 없으면 색인이 안 쓰인다.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "partition-index-and-only",
+   "label": "AND만 지원하는 색인",
+   "parent": "partition-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OR·IN·LIKE·NOT은 무시된다.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "partition-index-cost",
+   "label": "파티션 인덱스 비용",
+   "parent": "partition-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n×m 색인 항목과 저장 요금.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "athena-partition-filtering-property",
+   "label": "partition_filtering.enabled",
+   "parent": "partition-index",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Athena에서 인덱스를 쓰려면 켜는 속성.",
    "related": [],
    "added": "2026-12-09"
   }
