@@ -67296,11 +67296,12 @@
    "label": "복원 검증 항목",
    "parent": "backup-restore-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "행 수·체크섬·핵심 질의로 복원 결과 확인.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "random-recovery-point-selection",
@@ -180003,6 +180004,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "규정상 중요한 시점은 지정해 복원.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "restore-health-check",
+   "label": "복원 후 헬스체크",
+   "parent": "restore-validation-checks",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복원된 서비스가 응답하는지 요청으로 확인.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "row-count-checksum",
+   "label": "행 수·체크섬 대조",
+   "parent": "restore-validation-checks",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본 대비 건수와 해시를 비교.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "event-driven-validation",
+   "label": "이벤트 기반 검증",
+   "parent": "restore-validation-checks",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복원 완료 이벤트로 검증 작업을 자동 실행.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "restore-time-recording",
+   "label": "복원 시간 기록",
+   "parent": "restore-validation-checks",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복원 소요 시간을 RTO와 비교.",
    "related": [],
    "added": "2026-12-09"
   }
