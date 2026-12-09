@@ -10,6 +10,7 @@
 - **워터마크**: 시각 t의 워터마크는 "t까지는 대체로 다 왔다"는 신호다. 짧게 기다리면 빠르지만 불완전하고 오래 기다리면 완전하지만 느리다. `forBoundedOutOfOrderness(20초)`는 이벤트가 최대 20초까지 늦는다고 가정해 워터마크를 최신 시각보다 그만큼 뒤에 둔다.
 - **허용 지연**: 기본은 0이라 늦은 이벤트는 버려진다. `allowedLateness`를 주면 창 상태를 더 보관해 늦은 이벤트를 다시 반영하고(late firing), 그보다 더 늦은 건 side output으로 따로 받을 수 있다.
 - **ML에서의 뜻(일반 설명)**: 특징을 만들 때 "예측 시점에 이미 원천 테이블에 있던 행"만 쓰려면, 이벤트 시각이 아니라 **도착(적재) 시각**이 예측 시점 이전인 행으로 제한해야 한다. 원천 지연이 하루인 테이블은 어제 일어난 일이 오늘 오전에야 보이므로, 서빙에서 보이지 않던 값을 학습이 쓰면 누수가 생긴다.
+- **Azure ML의 `source_delay`**: 시각 t의 사건이 t+x에 원천 테이블에 도착하면 x가 원천 지연이다. 학습에서 지연을 무시하면 가까운 과거 값을 쓰지만 서빙은 최소 x만큼 늦은 값만 쓰므로 점수가 떨어진다. 그래서 시점 조인은 `t − source_delay`까지의 값만 허용한다(기본값 0, Microsoft Learn).
 - **측정**: `적재 시각 − 이벤트 시각`의 분포(p50, p99)를 원천별로 잰다. 이 값이 시점 조인의 "안전 마진"과 materialization 주기를 정하는 근거다.
 - **주의**: 지연이 일정하지 않으면(장애 후 한꺼번에 도착) 평균보다 꼬리(p99)가 중요하다.
 
@@ -38,4 +39,5 @@ Note over P: 적재 시각이 예측 이후면 사용 금지
 | 지연 정답 조인 창 | 정답(레이블)이 늦게 오는 문제([지연 정답 조인 창](#delayed-label-join-window)) |
 
 ## 더 읽을거리
+- [Azure ML: point-in-time join](https://learn.microsoft.com/en-us/azure/machine-learning/offline-retrieval-point-in-time-join-concepts) — `source_delay` 정의와 누수 설명
 - [Apache Flink: Streaming Analytics](https://nightlies.apache.org/flink/flink-docs-master/docs/learn-flink/streaming_analytics/) — 이벤트 시간, 워터마크, 허용 지연, side output
