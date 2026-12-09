@@ -66566,11 +66566,12 @@
    "label": "원천 지연(source delay)",
    "parent": "point-in-time-join",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사건이 원천 테이블에 도착하기까지의 지연.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "lookback-window",
@@ -178008,6 +178009,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "Spark 스트리밍에서 배치마다 저장소에 쓰는 패턴.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "watermark",
+   "label": "워터마크",
+   "parent": "source-delay",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스트림에서 여기까지 도착했다는 진행 신호.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "arrival-time-filter",
+   "label": "적재 시각 필터",
+   "parent": "source-delay",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 시점 이전에 적재된 행만 쓰는 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "allowed-lateness",
+   "label": "허용 지연",
+   "parent": "source-delay",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "늦게 온 이벤트를 창에 다시 반영하는 유예.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "source-delay-p99-monitoring",
+   "label": "원천 지연 p99 감시",
+   "parent": "source-delay",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적재-발생 시차의 꼬리를 재서 마진을 정함.",
    "related": [],
    "added": "2026-12-09"
   }
