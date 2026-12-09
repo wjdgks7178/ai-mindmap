@@ -68722,11 +68722,12 @@
    "label": "파티션 경로 소문자 규칙",
    "parent": "hive-style-partitioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "카멜 케이스 경로가 파티션 등록을 막는 문제.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "partition-index",
@@ -183359,6 +183360,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "기본 key=value가 아닌 경로에 대응.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "silent-missing-partition",
+   "label": "조용한 파티션 누락",
+   "parent": "partition-path-case-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명령은 성공처럼 보이는데 파티션이 없다.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "show-partitions-check",
+   "label": "SHOW PARTITIONS로 점검",
+   "parent": "partition-path-case-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적재 후 기대 파티션이 있는지 확인.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "path-key-constant",
+   "label": "경로 키 상수화",
+   "parent": "partition-path-case-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적재 코드에서 키 이름을 소문자 상수로 고정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "s3-rename-cost",
+   "label": "S3 경로 이름 바꾸기",
+   "parent": "partition-path-case-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복사 후 삭제라는 점과 비용.",
    "related": [],
    "added": "2026-12-09"
   }
