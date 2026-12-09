@@ -68746,11 +68746,12 @@
    "label": "S3 SlowDown 오류",
    "parent": "too-many-small-files",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청 한도 초과 시 나는 오류와 대응.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "file-compaction",
@@ -183449,6 +183450,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "Athena에서 인덱스를 쓰려면 켜는 속성.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "s3-request-rate-limit",
+   "label": "S3 요청 속도 한도",
+   "parent": "s3-slowdown-error",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인덱스 파티션당 초당 5,500건.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "concurrent-query-coordination",
+   "label": "동시 질의 조율",
+   "parent": "s3-slowdown-error",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큐와 재시도로 같은 파일 동시 읽기를 줄이기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "slowdown-triage",
+   "label": "SlowDown 원인 가르기",
+   "parent": "s3-slowdown-error",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단일 질의인지 동시 질의인지 판단.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "other-apps-share-request-quota",
+   "label": "다른 애플리케이션과 요청 한도 공유",
+   "parent": "s3-slowdown-error",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 파일을 읽는 다른 앱도 합산.",
    "related": [],
    "added": "2026-12-09"
   }
