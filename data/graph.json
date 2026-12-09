@@ -66661,11 +66661,12 @@
    "label": "온라인 저장소 만료",
    "parent": "feature-ttl",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "온라인 저장소에서 값이 자동 삭제되는 TTL.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "scd-type2-valid-range-join",
@@ -178224,6 +178225,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "열마다 어떤 시각인지 문서화하는 습관.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "redis-set-ex-atomic-ttl",
+   "label": "SET EX로 값과 TTL 동시에",
+   "parent": "online-store-ttl-expiry",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값 쓰기와 만료 설정을 한 명령으로 하는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "passive-active-expiration",
+   "label": "수동·능동 만료",
+   "parent": "online-store-ttl-expiry",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키 만료를 접근 시와 주기 검사로 처리하는 방식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "ttl-reset-on-overwrite",
+   "label": "덮어쓰기로 TTL 사라지는 문제",
+   "parent": "online-store-ttl-expiry",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SET이 만료를 지우는 함정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "session-feature-expiry",
+   "label": "세션 특징 만료 패턴",
+   "parent": "online-store-ttl-expiry",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 활동 후 일정 시간 지나면 세션 특징을 지움.",
    "related": [],
    "added": "2026-12-09"
   }
