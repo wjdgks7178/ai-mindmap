@@ -67372,11 +67372,12 @@
    "label": "장애 조치 자동화(버튼 한 번)",
    "parent": "pilot-light-vs-warm-standby",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "수동 개시라도 단계는 자동화.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "service-quota-dr-region",
@@ -180210,6 +180211,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "GPU 재고·예약으로 복구 용량을 확보.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "application-recovery-controller-switch",
+   "label": "ARC 라우팅 스위치",
+   "parent": "failover-automation-button",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "켜고 끄는 헬스 체크로 트래픽을 전환하는 data plane 방식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "two-person-failover-approval",
+   "label": "페일오버 2인 승인",
+   "parent": "failover-automation-button",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전환 실행에 두 명의 승인을 요구하는 절차.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "idempotent-runbook-steps",
+   "label": "멱등한 런북 단계",
+   "parent": "failover-automation-button",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중간에 멈춰도 다시 실행 가능한 전환 단계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "failback-procedure",
+   "label": "페일백 절차",
+   "parent": "failover-automation-button",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복구 후 기본 리전으로 되돌리는 절차.",
    "related": [],
    "added": "2026-12-09"
   }
