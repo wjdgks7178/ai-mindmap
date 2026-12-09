@@ -66554,11 +66554,12 @@
    "label": "스트리밍 특징 push",
    "parent": "online-offline-feature-parity",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실시간 특징을 오프라인·온라인에 동시 반영.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "source-delay",
@@ -177963,6 +177964,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "파일 대신 DB에 레지스트리를 두는 방식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "push-mode-online-offline",
+   "label": "PushMode 선택",
+   "parent": "streaming-feature-push",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온라인·오프라인 중 어디에 쓸지 정하는 옵션.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "idempotent-feature-write",
+   "label": "멱등한 특징 쓰기",
+   "parent": "streaming-feature-push",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 값을 여러 번 써도 결과가 같게 하는 설계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "late-event-handling",
+   "label": "늦게 온 이벤트 처리",
+   "parent": "streaming-feature-push",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이벤트 시각 기준으로 덮어쓰고 보정하는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "spark-foreachbatch-push",
+   "label": "foreachBatch로 push",
+   "parent": "streaming-feature-push",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Spark 스트리밍에서 배치마다 저장소에 쓰는 패턴.",
    "related": [],
    "added": "2026-12-09"
   }
