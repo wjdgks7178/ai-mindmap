@@ -67307,11 +67307,12 @@
    "label": "무작위 복구 지점 선택",
    "parent": "backup-restore-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오래된 백업도 정상인지 보려고 무작위로 복원.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "control-plane-vs-data-plane-recovery",
@@ -179958,6 +179959,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "RTO·RPO가 실제로 달성되는지 훈련으로 확인.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "restore-testing-plan",
+   "label": "복원 테스트 계획",
+   "parent": "random-recovery-point-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주기·대상·복구 지점 선택을 정한 자동 복원 점검.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "selection-window-days",
+   "label": "선택 창 일수",
+   "parent": "random-recovery-point-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복구 지점 후보를 가져올 기간.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "generational-backup-coverage",
+   "label": "백업 세대 골고루 시험",
+   "parent": "random-recovery-point-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일·주·월 백업을 번갈아 복원해 보기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "pinned-restore-point-test",
+   "label": "특정 시점 지정 시험",
+   "parent": "random-recovery-point-selection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규정상 중요한 시점은 지정해 복원.",
    "related": [],
    "added": "2026-12-09"
   }
