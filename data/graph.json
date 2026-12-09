@@ -67359,11 +67359,12 @@
    "label": "멀티 사이트 액티브/액티브",
    "parent": "pilot-light-vs-warm-standby",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 리전이 동시에 트래픽을 처리하는 DR 전략.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "failover-automation-button",
@@ -180120,6 +180121,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "각 복구 단계가 어느 층에 의존하는지 표시.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "write-global-strategy",
+   "label": "write global 전략",
+   "parent": "multi-site-active-active",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 쓰기를 한 리전에 보내고 장애 시 승격.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "write-local-strategy",
+   "label": "write local 전략",
+   "parent": "multi-site-active-active",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가까운 리전에 쓰고 충돌은 규칙으로 해결.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "write-partitioned-strategy",
+   "label": "write partitioned 전략",
+   "parent": "multi-site-active-active",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파티션 키로 쓰기 담당 리전을 나눔.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "read-local-pattern",
+   "label": "read local 패턴",
+   "parent": "multi-site-active-active",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "읽기를 사용자와 가까운 리전에서 처리.",
    "related": [],
    "added": "2026-12-09"
   }
