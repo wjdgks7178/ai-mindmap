@@ -67790,11 +67790,12 @@
    "label": "S3 파일 최신성 검사",
    "parent": "dq-data-freshness-rule",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파일 수정 시각을 열로 만들어 최신성 검사.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "table-level-freshness-vs-row-level",
@@ -181783,6 +181784,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "last 연산자로 과거 지표와 비교하는 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "file-freshness-timezone",
+   "label": "최신성 규칙의 시간대",
+   "parent": "s3-file-freshness-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "UTC 기본값과 timeZone 옵션.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "file-freshness-filter-order",
+   "label": "recentFiles와 uriRegex 순서",
+   "parent": "s3-file-freshness-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필터 적용 순서에 따라 대상이 0개가 되는 함정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "upload-time-vs-event-time",
+   "label": "업로드 시각과 사건 시각",
+   "parent": "s3-file-freshness-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일 수정 시각이 데이터 생성 시각과 다른 문제.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "file-freshness-auto-path",
+   "label": "경로 자동 추론",
+   "parent": "s3-file-freshness-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터프레임에서 파일 경로를 자동으로 찾는 기능.",
    "related": [],
    "added": "2026-12-09"
   }
