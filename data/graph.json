@@ -67348,11 +67348,12 @@
    "label": "핫 스탠바이",
    "parent": "pilot-light-vs-warm-standby",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "복구 리전이 전체 부하를 감당하도록 미리 용량을 둔 구성.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "multi-site-active-active",
@@ -180165,6 +180166,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "읽기를 사용자와 가까운 리전에서 처리.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "static-capacity-reservation",
+   "label": "정적 용량 예약",
+   "parent": "hot-standby",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장애 전에 용량을 확보해 확장 의존을 없앰.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "hybrid-prescale-then-autoscale",
+   "label": "초기 용량+자동 확장 혼합",
+   "parent": "hot-standby",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기 트래픽만 감당하고 이후 자동 확장.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dr-cost-of-idle-capacity",
+   "label": "대기 용량 비용",
+   "parent": "hot-standby",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "놀고 있는 DR 용량을 정당화하는 비용 분석.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "gpu-capacity-for-dr",
+   "label": "DR용 GPU 용량 확보",
+   "parent": "hot-standby",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 재고·예약으로 복구 용량을 확보.",
    "related": [],
    "added": "2026-12-09"
   }
