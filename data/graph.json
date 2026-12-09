@@ -68770,11 +68770,12 @@
    "label": "쓰기 쪽 버퍼링",
    "parent": "too-many-small-files",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "더 오래 모아 한 번에 큰 파일로 쓰기.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "flat-partition-layout",
@@ -183528,6 +183529,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "앞부터 읽어야 하는 압축 형식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "buffer-size-time-tradeoff",
+   "label": "버퍼 크기와 시간의 맞교환",
+   "parent": "write-side-buffering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일 크기와 데이터 지연 사이의 균형.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "repartition-before-write",
+   "label": "쓰기 전 재분할",
+   "parent": "write-side-buffering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출력 파티션 수를 제한해 파일 수 줄이기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "streaming-buffer-hints",
+   "label": "스트리밍 전송 버퍼 설정",
+   "parent": "write-side-buffering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전송 서비스의 크기·간격 설정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "buffer-loss-risk",
+   "label": "버퍼링의 유실 위험",
+   "parent": "write-side-buffering",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장애 시 모아 둔 레코드가 사라질 수 있음.",
    "related": [],
    "added": "2026-12-09"
   }
