@@ -68806,11 +68806,12 @@
    "label": "파티션 키는 STRING",
    "parent": "partition-key-selection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Athena에서 푸시다운을 위해 STRING 타입을 쓰는 규칙.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "equality-predicate-on-all-keys",
@@ -183663,6 +183664,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "흔한 질의 시간 단위에 맞추기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "string-date-format-sortability",
+   "label": "문자열 날짜의 정렬",
+   "parent": "partition-key-string-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 길이 형식이어야 사전순이 날짜순.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "cast-in-query",
+   "label": "질의에서 형변환",
+   "parent": "partition-key-string-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파티션 키는 문자열, 연산 때 cast.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "predicate-pushdown-glue",
+   "label": "Glue 푸시다운",
+   "parent": "partition-key-string-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필터를 카탈로그로 내려 보내는 조건.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "index-vs-athena-type-requirement",
+   "label": "인덱스와 Athena의 타입 요구 차이",
+   "parent": "partition-key-string-type",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 기능의 자료형 요건 비교.",
    "related": [],
    "added": "2026-12-09"
   }
