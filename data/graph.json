@@ -66488,11 +66488,16 @@
    "label": "skew 임계값 조정",
    "parent": "feature-consistency-check",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기본값 0.3을 특징별 영향에 맞게 바꾸기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "jensen-shannon-divergence",
+    "l-infinity-distance",
+    "alert-fatigue"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "point-in-time-leakage",
@@ -177812,6 +177817,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "금액처럼 오차를 허용하지 않는 계산 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "two-level-alerting",
+   "label": "경고·위험 2단계 경보",
+   "parent": "skew-threshold-tuning",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주의와 조치를 나눠 경보하는 설계.",
    "related": [],
    "added": "2026-12-09"
   }
