@@ -67331,11 +67331,14 @@
    "label": "AI 색인 스냅샷 복원",
    "parent": "backup-restore-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "벡터 색인·모델 설정 백업을 복원해 검색 품질 확인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "golden-query-set"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "hot-standby",
@@ -180048,6 +180051,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "복원 소요 시간을 RTO와 비교.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "embedding-model-version-pinning",
+   "label": "임베딩 모델 버전 고정",
+   "parent": "ai-index-snapshot-restore",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인 생성 때와 같은 임베딩 버전을 기록·고정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "snapshot-priority-option",
+   "label": "스냅샷 복원 priority",
+   "parent": "ai-index-snapshot-restore",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기존 데이터와 스냅샷 중 무엇을 우선할지 정하는 옵션.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "alias-migration",
+   "label": "별칭 이전",
+   "parent": "ai-index-snapshot-restore",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컬렉션 스냅샷에 없는 별칭을 따로 옮기는 일.",
    "related": [],
    "added": "2026-12-09"
   }
