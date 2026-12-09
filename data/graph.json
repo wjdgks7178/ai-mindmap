@@ -66378,11 +66378,14 @@
    "label": "로그 필드 허용 목록·가명화",
    "parent": "feature-log-privacy-retention",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "남길 필드를 제한하고 식별자를 해시·가명 처리.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "pseudonymisation-vs-anonymisation"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "audit-log-keys-not-values",
@@ -177634,6 +177637,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "분포가 달라진 학습 샘플의 가중치를 고치는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "hmac-pseudonymization",
+   "label": "HMAC 가명화",
+   "parent": "log-field-allowlist-pseudonymization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비밀 키 있는 해시로 식별자를 바꾸는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "free-text-log-redaction",
+   "label": "자유 텍스트 로그 정리",
+   "parent": "log-field-allowlist-pseudonymization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트·오류 메시지의 개인정보를 가리는 법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "pseudonym-key-rotation",
+   "label": "가명화 키 교체",
+   "parent": "log-field-allowlist-pseudonymization",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키 분리 보관과 정기 교체 설계.",
    "related": [],
    "added": "2026-12-09"
   }
