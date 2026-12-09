@@ -68698,11 +68698,12 @@
    "label": "비 Hive 파티션 수동 등록",
    "parent": "hive-style-partitioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "ALTER TABLE ADD PARTITION으로 경로를 하나씩 등록.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "partition-projection",
@@ -183269,6 +183270,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "파이프라인에서 등록 단계를 두는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "add-partition-if-not-exists",
+   "label": "IF NOT EXISTS로 중복 오류 피하기",
+   "parent": "non-hive-partition-add",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미 있는 파티션 재등록 오류 방지.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "partition-value-differs-from-path",
+   "label": "파티션 값과 경로가 달라도 되는 점",
+   "parent": "non-hive-partition-add",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "dt 값과 S3 키의 독립성.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "daily-add-partition-script",
+   "label": "일 1회 파티션 추가 스크립트",
+   "parent": "non-hive-partition-add",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 날짜 파티션을 자동 등록.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "drop-partition",
+   "label": "파티션 제거",
+   "parent": "non-hive-partition-add",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ALTER TABLE DROP PARTITION.",
    "related": [],
    "added": "2026-12-09"
   }
