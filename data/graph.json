@@ -66613,11 +66613,14 @@
    "label": "백필 누수",
    "parent": "point-in-time-join",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "나중에 정정·채운 값이 학습에 새는 문제.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "bitemporal-data"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "ttl-null-rate-parity",
@@ -178143,6 +178146,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "최근 N일 합계처럼 값을 계산하는 기간.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "append-only-corrections",
+   "label": "정정은 추가로 기록",
+   "parent": "backfill-leakage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "덮어쓰기 대신 새 행으로 이력을 남기는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "too-good-offline-metric",
+   "label": "오프라인 지표가 너무 좋을 때",
+   "parent": "backfill-leakage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누수를 의심해야 하는 신호.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "label-vs-feature-time-split",
+   "label": "라벨·특징 시점 분리",
+   "parent": "backfill-leakage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라벨은 정정본, 특징은 당시 값으로 쓰는 구분.",
    "related": [],
    "added": "2026-12-09"
   }
