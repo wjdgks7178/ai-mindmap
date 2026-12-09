@@ -68710,11 +68710,12 @@
    "label": "파티션 프로젝션",
    "parent": "hive-style-partitioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "메타데이터 조회 대신 설정으로 파티션 값을 계산.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "partition-path-case-rule",
@@ -183314,6 +183315,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "ALTER TABLE DROP PARTITION.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "projection-silent-empty-result",
+   "label": "프로젝션의 조용한 빈 결과",
+   "parent": "partition-projection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "범위 밖·없는 파티션은 오류 없이 0행.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "projection-ignores-catalog",
+   "label": "프로젝션 시 카탈로그 무시",
+   "parent": "partition-projection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "켜면 등록된 파티션 메타데이터를 쓰지 않음.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "projection-supported-types",
+   "label": "프로젝션 지원 유형",
+   "parent": "partition-projection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정수·날짜·열거·주입 유형.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "projection-custom-path-template",
+   "label": "사용자 정의 경로 템플릿",
+   "parent": "partition-projection",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 key=value가 아닌 경로에 대응.",
    "related": [],
    "added": "2026-12-09"
   }
