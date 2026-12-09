@@ -67208,11 +67208,12 @@
    "label": "배치 지연과 낡음",
    "parent": "data-currentness",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "하루 한 번 배치가 만드는 묵은 데이터.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "knowledge-cutoff-currentness",
@@ -180957,6 +180958,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "실행에 쓴 코드·설정 버전을 이벤트에 기록.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "staleness-budget-formula",
+   "label": "낡음 예산 계산",
+   "parent": "batch-latency-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치 주기+처리+지연을 합산해 최대 나이를 계산.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "hybrid-batch-stream-features",
+   "label": "배치·스트림 혼합 특징",
+   "parent": "batch-latency-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감한 특징만 실시간으로 처리.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "incremental-batch",
+   "label": "증분 배치",
+   "parent": "batch-latency-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경분만 자주 처리해 낡음을 줄이는 방식.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "data-age-as-model-input",
+   "label": "데이터 나이를 입력으로",
+   "parent": "batch-latency-staleness",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 낡음을 알고 대응하게 하는 설계.",
    "related": [],
    "added": "2026-12-09"
   }
