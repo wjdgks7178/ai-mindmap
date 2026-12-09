@@ -66270,11 +66270,14 @@
    "label": "삭제 전파 허용 지연",
    "parent": "canary-document-probe",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "복제 지연을 고려해 경보 전 기다리는 시간과 재시도.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "exponential-backoff-jitter"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "reingestion-race-after-delete",
@@ -177472,6 +177475,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "문서에서 질의를 생성해 문서에 덧붙이는 검색 개선 기법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tombstone-compaction",
+   "label": "톰스톤과 압축",
+   "parent": "delete-propagation-grace-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 표시와 물리 제거 시점의 차이.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "read-your-writes-consistency",
+   "label": "내 쓰기 읽기 일관성",
+   "parent": "delete-propagation-grace-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내가 한 쓰기를 곧바로 읽게 보장하는 수준.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "propagation-delay-p99",
+   "label": "전파 지연 p99 측정",
+   "parent": "delete-propagation-grace-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 삭제 전파 시간을 재서 유예 값을 정하는 법.",
    "related": [],
    "added": "2026-12-09"
   }
