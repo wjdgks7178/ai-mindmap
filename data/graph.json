@@ -67106,11 +67106,14 @@
    "label": "정상 기간 기준선",
    "parent": "acceptable-skew-threshold",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정상 트래픽에서 skew를 먼저 재어 기준 잡기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "percentile-threshold"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "alert-fatigue-thresholds",
@@ -179438,6 +179441,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "한쪽에만 있는 범주로 무한대가 되는 문제 해결.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "seasonality-aware-baseline",
+   "label": "계절성 반영 기준선",
+   "parent": "baseline-skew-from-good-period",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요일·월말 효과를 고려해 같은 구간끼리 비교.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "reference-dataset-choice",
+   "label": "기준 데이터셋 선택",
+   "parent": "baseline-skew-from-good-period",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "드리프트 비교의 기준을 무엇으로 삼을지 정하는 일.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "minimum-sample-guard",
+   "label": "최소 표본 수 가드",
+   "parent": "baseline-skew-from-good-period",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본이 적을 때 거리 판정을 보류하는 규칙.",
    "related": [],
    "added": "2026-12-09"
   }
