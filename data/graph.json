@@ -67766,11 +67766,12 @@
    "label": "DQDL NULL 처리",
    "parent": "dq-data-freshness-rule",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "NULL 행이 실패하는 규칙과 허용하는 복합 규칙.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "dqdl-composite-rule-evaluation",
@@ -181715,6 +181716,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "널·특수문자·중복·날짜 경계로 매핑 검증.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dqdl-empty-string-trap",
+   "label": "빈 문자열 함정",
+   "parent": "dqdl-null-handling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식 변환으로 널이 빈 문자열이 되는 문제.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "dqdl-skipped-row-label",
+   "label": "SKIPPED 행 라벨",
+   "parent": "dqdl-null-handling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필터로 빠진 행을 PASSED 대신 SKIPPED로 표시.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "null-policy-documentation",
+   "label": "널 정책 문서화",
+   "parent": "dqdl-null-handling",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "널 허용 여부를 규칙 문서에 명시하기.",
    "related": [],
    "added": "2026-12-09"
   }
