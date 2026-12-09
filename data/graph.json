@@ -67320,11 +67320,14 @@
    "label": "control plane vs data plane 복구",
    "parent": "backup-restore-testing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "복구 때 어느 계층 작업에 의존할지.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "graceful-degradation"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "ai-index-snapshot-restore",
@@ -180084,6 +180087,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "컬렉션 스냅샷에 없는 별칭을 따로 옮기는 일.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "static-stability",
+   "label": "정적 안정성",
+   "parent": "control-plane-vs-data-plane-recovery",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장애 때 변경 없이 계속 동작하는 설계 성질.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "pre-provisioning",
+   "label": "사전 프로비저닝",
+   "parent": "control-plane-vs-data-plane-recovery",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장애에 대비해 용량을 미리 확보.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "recovery-runbook-plane-tagging",
+   "label": "복구 절차의 plane 표기",
+   "parent": "control-plane-vs-data-plane-recovery",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 복구 단계가 어느 층에 의존하는지 표시.",
    "related": [],
    "added": "2026-12-09"
   }
