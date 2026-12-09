@@ -66859,11 +66859,14 @@
    "label": "선택 확률(propensity) 로깅",
    "parent": "exploration-randomization",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "무작위 노출 때 선택 확률을 기록해 평가에 쓰기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "off-policy-evaluation"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "exploration-rate-schedule",
@@ -178880,6 +178883,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "변경을 분리해 효과를 추적하는 습관.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "inverse-propensity-weighting",
+   "label": "역확률 가중(IPW)",
+   "parent": "propensity-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선택 확률의 역수로 로그를 재가중하는 추정량.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "snips-estimator",
+   "label": "자기 정규화 IPS",
+   "parent": "propensity-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IPS의 분산을 줄이는 추정량.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "propensity-clipping",
+   "label": "확률 클리핑",
+   "parent": "propensity-logging",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "극단적 가중치를 상한으로 제한하는 정책.",
    "related": [],
    "added": "2026-12-09"
   }
