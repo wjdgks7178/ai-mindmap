@@ -66678,11 +66678,12 @@
    "label": "Type 2 유효 구간 조인",
    "parent": "slowly-changing-dimension",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "valid_from·valid_to 범위로 사건 시점 값을 붙이는 SQL.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "surrogate-key",
@@ -178395,6 +178396,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "갱신 주기·지연·의미 수명을 정리한 표.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "half-open-interval-join",
+   "label": "반개방 구간 조인",
+   "parent": "scd-type2-valid-range-join",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계 중복을 막는 from 이상 to 미만 조건.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "scd-interval-integrity-check",
+   "label": "SCD 구간 무결성 점검",
+   "parent": "scd-type2-valid-range-join",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간이 겹치거나 비는지 확인하는 쿼리.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "valid-to-sentinel-date",
+   "label": "현재 행 종료일 표시",
+   "parent": "scd-type2-valid-range-join",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 행을 9999-12-31 같은 값으로 표시.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "scd-type1-vs-type2",
+   "label": "SCD Type 1 대 Type 2",
+   "parent": "scd-type2-valid-range-join",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "덮어쓰기와 이력 보존의 차이.",
    "related": [],
    "added": "2026-12-09"
   }
