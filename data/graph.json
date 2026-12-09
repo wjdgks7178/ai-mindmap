@@ -67078,11 +67078,14 @@
    "label": "skew vs drift",
    "parent": "acceptable-skew-threshold",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 대 서빙의 차이와 시간에 따른 변화 구분.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "concept-drift"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "psi-ks-thresholds",
@@ -179366,6 +179369,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "특이한 구간에 과적합하지 않도록 여러 구간을 평균.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "training-baseline-distribution",
+   "label": "학습 기준 분포",
+   "parent": "skew-vs-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "skew 비교의 기준이 되는 학습 데이터 분포.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "production-history-baseline",
+   "label": "운영 이력 기준선",
+   "parent": "skew-vs-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "drift 비교의 기준이 되는 과거 운영 분포.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "output-drift",
+   "label": "출력 드리프트",
+   "parent": "skew-vs-drift",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 예측 분포의 시간 변화.",
    "related": [],
    "added": "2026-12-09"
   }
