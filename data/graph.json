@@ -66578,11 +66578,12 @@
    "label": "룩백 윈도우",
    "parent": "point-in-time-join",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "너무 오래된 특징 값을 조인에서 제외하는 기간.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "asof-join-sql",
@@ -178098,6 +178099,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "짝지어진 시각이 SELECT *에서 안 보이는 함정.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "feature-ttl-alignment",
+   "label": "학습·서빙 TTL 일치",
+   "parent": "lookback-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "룩백과 서빙 신선도 기준을 같은 값으로 맞추기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lookback-missing-value-policy",
+   "label": "룩백 결측 처리 정책",
+   "parent": "lookback-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "범위 안에 값이 없을 때 채우는 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lookback-selection-by-refresh-rate",
+   "label": "갱신 주기 기반 룩백 선택",
+   "parent": "lookback-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특징 갱신 주기에 맞춰 기간을 정하는 법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "aggregation-window",
+   "label": "집계 윈도우",
+   "parent": "lookback-window",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 N일 합계처럼 값을 계산하는 기간.",
    "related": [],
    "added": "2026-12-09"
   }
