@@ -67132,11 +67132,14 @@
    "label": "구문 검증 규칙",
    "parent": "data-accuracy-syntactic-semantic",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "형식·도메인을 정규식·스키마로 검사.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "validation-failure-rate"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "semantic-reference-check",
@@ -179519,6 +179522,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "호출 빈도를 추적해 분기마다 검토.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "regex-format-check",
+   "label": "정규식 형식 검사",
+   "parent": "syntactic-validation-rules",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드·전화번호 등을 정규식으로 검사.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "lazy-validation",
+   "label": "지연 검증",
+   "parent": "syntactic-validation-rules",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 오류에서 멈추지 않고 모든 실패를 모음.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "quarantine-table",
+   "label": "격리 테이블",
+   "parent": "syntactic-validation-rules",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증에 실패한 행을 따로 모아 두는 설계.",
    "related": [],
    "added": "2026-12-09"
   }
