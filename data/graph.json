@@ -67430,11 +67430,12 @@
    "label": "OpenLineage RunEvent",
    "parent": "openlineage",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실행 시작·종료 시점에 보내는 이벤트.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "lineage-naming-conventions",
@@ -180345,6 +180346,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "IaC만으로 빈 리전에 환경을 복원해 시간을 잼.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "openlineage-job-run-dataset",
+   "label": "Job·Run·Dataset",
+   "parent": "openlineage-run-event",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OpenLineage의 세 핵심 객체.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "run-event-terminal-states",
+   "label": "종료 상태 규칙",
+   "parent": "openlineage-run-event",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "COMPLETE·ABORT·FAIL 뒤에는 이벤트를 보내지 않는 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "openlineage-other-event",
+   "label": "OTHER 이벤트",
+   "parent": "openlineage-run-event",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표준 주기 밖의 추가 메타데이터 전송.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "runid-uuidv7",
+   "label": "runId와 UUIDv7",
+   "parent": "openlineage-run-event",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트가 만드는 실행 식별자.",
    "related": [],
    "added": "2026-12-09"
   }
