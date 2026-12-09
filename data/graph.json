@@ -68830,11 +68830,12 @@
    "label": "버킷팅(높은 카디널리티)",
    "parent": "partition-key-selection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사용자 ID처럼 값이 많은 키의 단건 조회 최적화.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "remove-old-empty-partitions",
@@ -183753,6 +183754,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "목록 필터 비용이 커지는 규모.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bucket-count-choice",
+   "label": "버킷 수 정하기",
+   "parent": "bucketing-high-cardinality",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버킷 수와 파일 크기의 관계.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "bucketing-vs-partitioning",
+   "label": "버킷팅과 파티셔닝의 차이",
+   "parent": "bucketing-high-cardinality",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고카디널리티와 저카디널리티 키.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "ctas-bucketing",
+   "label": "CTAS로 버킷팅 테이블 만들기",
+   "parent": "bucketing-high-cardinality",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Athena에서 버킷 테이블 생성.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "multi-value-lookup-bucketing-limit",
+   "label": "여러 값 조회의 한계",
+   "parent": "bucketing-high-cardinality",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IN 조회가 많으면 이득이 줄어듦.",
    "related": [],
    "added": "2026-12-09"
   }
