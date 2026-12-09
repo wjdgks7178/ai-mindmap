@@ -68686,11 +68686,12 @@
    "label": "MSCK REPAIR TABLE",
    "parent": "hive-style-partitioning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Hive 스타일 폴더에서 파티션을 자동 등록하는 명령.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "non-hive-partition-add",
@@ -183224,6 +183225,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "확장 결정의 근거와 승인자 기록.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "s3-protocol-requirement",
+   "label": "파티션 위치는 s3 프로토콜",
+   "parent": "msck-repair-table",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "s3a 경로는 MSCK 실행 때 실패.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "separate-folder-per-table",
+   "label": "테이블별 폴더 분리",
+   "parent": "msck-repair-table",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하위 폴더까지 스캔해 다른 테이블 파티션이 섞인다.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "msck-scan-cost",
+   "label": "파티션이 많을 때 MSCK 시간",
+   "parent": "msck-repair-table",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스캔 시간이 길어지는 문제와 대안.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "msck-in-pipeline",
+   "label": "적재 후 MSCK 실행 위치",
+   "parent": "msck-repair-table",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이프라인에서 등록 단계를 두는 방법.",
    "related": [],
    "added": "2026-12-09"
   }
