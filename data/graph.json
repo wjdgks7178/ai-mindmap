@@ -68818,11 +68818,12 @@
    "label": "모든 파티션 키에 등호 조건",
    "parent": "partition-key-selection",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "등호 조건이 있으면 파티션 메타데이터를 바로 로드.",
    "related": [],
-   "added": "2026-11-23"
+   "added": "2026-11-23",
+   "done": "2026-12-09"
   },
   {
    "id": "bucketing-high-cardinality",
@@ -183708,6 +183709,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 기능의 자료형 요건 비교.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "explain-partition-check",
+   "label": "EXPLAIN으로 파티션 확인",
+   "parent": "equality-predicate-on-all-keys",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스캔될 파티션 값 목록 보기.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "date-list-expansion",
+   "label": "날짜 목록 전개",
+   "parent": "equality-predicate-on-all-keys",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "범위를 IN 목록으로 바꾸는 방법.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "query-template-all-keys",
+   "label": "질의 템플릿에 모든 키",
+   "parent": "equality-predicate-on-all-keys",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건 누락을 막는 팀 규칙.",
+   "related": [],
+   "added": "2026-12-09"
+  },
+  {
+   "id": "tens-of-thousands-partitions",
+   "label": "파티션 수만 개의 오버헤드",
+   "parent": "equality-predicate-on-all-keys",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목록 필터 비용이 커지는 규모.",
    "related": [],
    "added": "2026-12-09"
   }
