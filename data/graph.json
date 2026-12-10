@@ -68877,22 +68877,24 @@
       "label": "EXPLAIN (TYPE IO)",
       "parent": "explain-analyze-scan-files",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "질의가 읽는 테이블·스키마 정보를 보는 옵션.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "explain-fragment-types",
       "label": "EXPLAIN 조각 유형",
       "parent": "explain-analyze-scan-files",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "SINGLE·HASH·BROADCAST·SOURCE 조각의 의미.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "broadcast-join-memory",
@@ -184797,6 +184799,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "상위 비트가 바뀌는 경계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "explain-type-validate",
+      "label": "EXPLAIN (TYPE VALIDATE)",
+      "parent": "explain-type-io",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문장이 유효한지만 검사.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "input-table-column-info",
+      "label": "inputTableColumnInfos",
+      "parent": "explain-type-io",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "읽을 테이블·열 제약 JSON 필드.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "explain-before-run",
+      "label": "실행 전 영향 범위 점검",
+      "parent": "explain-type-io",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 쿼리 전에 EXPLAIN 쓰는 습관.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "remote-source-exchange",
+      "label": "RemoteSource와 exchange",
+      "parent": "explain-fragment-types",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조각 간 데이터 교환 지점.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "partial-final-aggregation",
+      "label": "부분·최종 집계",
+      "parent": "explain-fragment-types",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SOURCE에서 부분, HASH에서 최종.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "round-robin-fragment",
+      "label": "ROUND_ROBIN 조각",
+      "parent": "explain-fragment-types",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순환 분배 방식.",
       "related": [],
       "added": "2026-12-10"
     }
