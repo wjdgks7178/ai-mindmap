@@ -70269,55 +70269,60 @@
       "label": "NaN vs null",
       "parent": "nan-inf-checks",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정의되지 않은 수와 값 없음의 구분.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "nan-self-inequality",
       "label": "NaN의 자기 불일치",
       "parent": "nan-inf-checks",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "NaN은 자기 자신과도 같지 않아 ==로 찾을 수 없음.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "overflow-to-inf",
       "label": "오버플로와 Inf",
       "parent": "nan-inf-checks",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "범위를 넘은 계산이 무한대가 되는 현상.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "division-by-zero-handling",
       "label": "0 나눗셈 처리",
       "parent": "nan-inf-checks",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "언어·엔진마다 NaN·null·오류로 달라지는 처리.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "numeric-cleaning-rule-parity",
       "label": "수치 정리 규칙의 학습·서빙 일치",
       "parent": "nan-inf-checks",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "제거·대체 방식을 양쪽에서 똑같이 적용.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "l1-distance-categorical",
@@ -186258,6 +186263,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "읽기 권한 역할.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pandas-nullable-dtypes",
+      "label": "pandas 널 허용 dtype",
+      "parent": "nan-vs-null",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Int64·string·boolean.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "isna-function",
+      "label": "isna() 함수",
+      "parent": "nan-vs-null",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결측 판별의 표준 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "nan-in-join-groupby",
+      "label": "조인·그룹의 NaN 처리",
+      "parent": "nan-self-inequality",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "NaN 키 취급은 도구마다 다름.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "inf-as-missing-option",
+      "label": "Inf를 결측으로 취급",
+      "parent": "overflow-to-inf",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "replace 후 isna.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "safe-division-pattern",
+      "label": "안전한 나눗셈 패턴",
+      "parent": "division-by-zero-handling",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분모 0 사전 점검.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "shared-transform-code",
+      "label": "변환 코드 공유",
+      "parent": "numeric-cleaning-rule-parity",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습·서빙 단일 정의.",
       "related": [],
       "added": "2026-12-10"
     }
