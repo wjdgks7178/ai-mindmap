@@ -150080,36 +150080,39 @@
       "label": "확률비 (probability ratio)",
       "parent": "clipped-surrogate-objective",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 정책과 옛 정책이 같은 행동에 주는 확률의 비.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "ppo-early-stopping-kl",
       "label": "PPO 조기 종료 (target_kl)",
       "parent": "clipped-surrogate-objective",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "평균 KL이 임계값을 넘으면 업데이트를 멈추는 안전장치.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "gae",
       "label": "GAE (일반화 어드밴티지 추정)",
       "parent": "clipped-surrogate-objective",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "어드밴티지 추정의 편향·분산을 λ로 조절.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "grpo",
@@ -150131,24 +150134,26 @@
       "label": "가치 함수 V(s)",
       "parent": "advantage-function",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상태에서 정책을 따를 때의 기대 수익.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "action-value-q",
       "label": "행동 가치 Q(s,a)",
       "parent": "advantage-function",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "첫 행동을 고정했을 때의 기대 수익.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "policy-gradient-baseline",
@@ -150191,24 +150196,26 @@
       "label": "자연 정책 기울기",
       "parent": "trpo",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "KL 곡률 H⁻¹로 방향을 보정한 정책 기울기.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "conjugate-gradient",
       "label": "켤레기울기법",
       "parent": "trpo",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "역행렬 없이 Hx=g를 푸는 반복법.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "backtracking-line-search",
@@ -150227,12 +150234,13 @@
       "label": "신뢰 영역 (trust region)",
       "parent": "trpo",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "근사가 믿을 만한 범위 안에서만 움직이는 최적화 원리.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "monotonic-improvement",
@@ -188712,6 +188720,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "빌드 진행 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "clipped-objective-ppo",
+      "label": "클리핑 목적함수",
+      "parent": "probability-ratio",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "min(r·A, 클리핑된 항).",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ppo-epsilon",
+      "label": "PPO ε",
+      "parent": "probability-ratio",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "일반 0.1~0.3.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "train-pi-iters",
+      "label": "train_pi_iters",
+      "parent": "ppo-early-stopping-kl",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "에폭당 경사 단계 수 상한.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gae-lambda-default",
+      "label": "GAE lam 기본값",
+      "parent": "gae",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문서 기본 0.97.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bellman-equation",
+      "label": "벨만 방정식",
+      "parent": "value-function",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가치의 자기 일관성.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "optimal-value-functions",
+      "label": "최적 가치 함수 V*·Q*",
+      "parent": "action-value-q",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "행동에 대한 max.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "kl-constraint-delta",
+      "label": "KL 제약 δ",
+      "parent": "trust-region",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균 KL 상한.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "linear-system-hx-g",
+      "label": "Hx = g 풀이",
+      "parent": "conjugate-gradient",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "TRPO의 핵심 연산.",
       "related": [],
       "added": "2026-12-10"
     }
