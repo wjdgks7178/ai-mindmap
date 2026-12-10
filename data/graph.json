@@ -137444,24 +137444,26 @@
       "label": "code_verifier와 code_challenge",
       "parent": "pkce",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "난수 verifier와 그 SHA-256 해시 challenge의 관계.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "authorization-code-interception",
       "label": "인가 코드 가로채기",
       "parent": "pkce",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "커스텀 URI 스킴을 노린 코드 탈취 공격.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "public-client-vs-confidential",
@@ -137492,24 +137494,26 @@
       "label": "ID 토큰 검증",
       "parent": "oidc",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서명·iss·aud·exp·nonce를 확인하는 단계.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "nonce-replay",
       "label": "nonce와 재생 공격",
       "parent": "oidc",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "토큰을 세션에 묶어 재사용을 막는 값.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "userinfo-endpoint",
@@ -137528,12 +137532,13 @@
       "label": "sub 대 이메일",
       "parent": "oidc",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자 식별은 바뀌지 않는 sub로 해야 하는 이유.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "csp-nonce",
@@ -188097,6 +188102,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "tool_result에 tool_reference.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "s256-challenge-method",
+      "label": "S256 챌린지 방식",
+      "parent": "code-verifier-challenge",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SHA-256 + base64url.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "plain-pkce-downgrade",
+      "label": "plain 다운그레이드 위험",
+      "parent": "code-verifier-challenge",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "S256 실패 시 plain 금지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "custom-uri-scheme-risk",
+      "label": "커스텀 URI 스킴 위험",
+      "parent": "authorization-code-interception",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 스킴 악성 앱.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jws-signature-verification",
+      "label": "JWS 서명 검증",
+      "parent": "id-token-validation",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "발급자 키 사용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "aud-claim",
+      "label": "aud 클레임",
+      "parent": "id-token-validation",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대상 client ID 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "nonce-entropy",
+      "label": "nonce 엔트로피",
+      "parent": "nonce-replay",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추측 불가능한 값.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "issuer-sub-key",
+      "label": "(issuer, sub) 키",
+      "parent": "sub-vs-email",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "계정 식별 키 구성.",
       "related": [],
       "added": "2026-12-10"
     }
