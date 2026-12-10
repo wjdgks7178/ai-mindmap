@@ -125796,55 +125796,60 @@
       "label": "WebAuthn 등록 의식",
       "parent": "webauthn",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "챌린지·create()·공개 키 저장 순서.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "webauthn-authentication",
       "label": "WebAuthn 인증 의식",
       "parent": "webauthn",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "챌린지 서명·get()·서버 검증.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "discoverable-credential",
       "label": "발견 가능 자격 증명",
       "parent": "webauthn",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "인증기에 저장돼 자동 완성 로그인을 가능하게 함.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "platform-vs-roaming-authenticator",
       "label": "플랫폼 vs 로밍 인증기",
       "parent": "webauthn",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "기기 내장과 보안 키의 차이.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "webauthn-origin-binding",
       "label": "출처 결합과 피싱 저항",
       "parent": "webauthn",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서명이 사이트 출처에 묶이는 원리.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "backup-eligible-flag",
@@ -125873,11 +125878,12 @@
       "label": "기기 간 인증",
       "parent": "synced-vs-device-bound-passkeys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "QR 코드와 블루투스로 폰이 노트북 로그인을 승인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "passkey-risk-tiering",
@@ -186938,6 +186944,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "같은 스레드에서 이어 호출.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "relying-party",
+      "label": "신뢰 당사자 RP",
+      "parent": "webauthn-registration",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공개키를 저장하고 서명을 검증하는 서버.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "webauthn-challenge",
+      "label": "챌린지",
+      "parent": "webauthn-registration",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서버가 보내는 무작위 값.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "attestation",
+      "label": "증명(attestation)",
+      "parent": "webauthn-registration",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인증기 종류를 증명하는 선택 정보.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "no-authenticator-allowlist",
+      "label": "인증기 허용 목록 지양",
+      "parent": "webauthn-registration",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "RP가 목록을 관리하지 말라는 권고.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "conditional-mediation",
+      "label": "조건부 중재(자동완성)",
+      "parent": "webauthn-authentication",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "mediation conditional.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "user-verification-required",
+      "label": "userVerification",
+      "parent": "webauthn-authentication",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자 확인 수준.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "resident-key-option",
+      "label": "residentKey 옵션",
+      "parent": "discoverable-credential",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "발견형 생성 제어.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "passkey-always-discoverable",
+      "label": "패스키는 항상 발견형",
+      "parent": "discoverable-credential",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MDN 설명.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "client-capabilities",
+      "label": "getClientCapabilities",
+      "parent": "platform-vs-roaming-authenticator",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기능 확인 API.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "rp-id-check",
+      "label": "RP ID 검증",
+      "parent": "webauthn-origin-binding",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서버 측 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ctap-hybrid",
+      "label": "CTAP 하이브리드 전송",
+      "parent": "cross-device-authentication",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기기 간 통신 방식.",
       "related": [],
       "added": "2026-12-10"
     }
