@@ -27375,11 +27375,12 @@
       "label": "지수 백오프와 지터",
       "parent": "rate-limit-retry",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "대기를 배로 늘리고 무작위를 섞어 재시도 동시 폭주를 막는 기법.",
       "added": "2026-11-16",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "token-bucket",
@@ -191087,6 +191088,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "선택률 비율 기준을 맥락 없이 적용할 때의 문제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "full-jitter",
+      "label": "Full Jitter",
+      "parent": "exponential-backoff-jitter",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0과 백오프 상한 사이에서 균등 무작위로 대기하는 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "decorrelated-jitter",
+      "label": "Decorrelated Jitter",
+      "parent": "exponential-backoff-jitter",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "직전 대기 값에 기반해 상한을 늘리는 지터.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "thundering-herd",
+      "label": "몰림 현상",
+      "parent": "exponential-backoff-jitter",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "장애 복구 직후 재시도가 동시에 몰려 다시 장애를 만드는 현상.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "retry-after-priority",
+      "label": "Retry-After 우선 규칙",
+      "parent": "exponential-backoff-jitter",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서버가 준 대기 시간을 계산식보다 먼저 따르는 규칙.",
       "related": [],
       "added": "2026-12-10"
     }
