@@ -123726,7 +123726,7 @@
         "budget-headroom",
         "llm-run-cost-in-tco"
       ],
-      "done": "2026-12-02"
+      "done": "2026-12-10"
     },
     {
       "id": "budget-warning-threshold",
@@ -126134,44 +126134,48 @@
       "label": "modelUsage 모델별 집계",
       "parent": "cost-estimate-vs-bill",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서브에이전트 포함 모델별 비용 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "session-resume-double-count",
       "label": "세션 재개 이중 집계",
       "parent": "cost-estimate-vs-bill",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "재개한 호출 결과를 합산하면 중복되는 문제.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "cache-ttl-cost-tradeoff",
       "label": "캐시 TTL과 비용 맞교환",
       "parent": "cost-estimate-vs-bill",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "5분 기본과 1시간 TTL의 쓰기 단가 차이.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "estimate-vs-invoice-calibration",
       "label": "추정치와 청구서 보정",
       "parent": "cost-estimate-vs-bill",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "월말 대조로 보정 비율을 기록.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "single-shot-query-exception",
@@ -126200,33 +126204,36 @@
       "label": "SessionStore 어댑터",
       "parent": "resume-after-limit",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "세션을 외부 저장소에 미러링해 다른 호스트에서 재개.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "fork-session",
       "label": "세션 fork",
       "parent": "resume-after-limit",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "이력을 복사해 다른 접근을 시도하되 원본 유지.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "sessions-not-filesystem",
       "label": "세션은 파일을 보존하지 않는다",
       "parent": "resume-after-limit",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "대화만 복원, 파일 변경은 체크포인팅.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "resume-approval-step",
@@ -187264,6 +187271,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "오류 모니터링에 안 잡힘.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cost-basis-field",
+      "label": "costBasis 필드",
+      "parent": "model-usage-breakdown",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "list·managed·unknown.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "data-residency-pricing",
+      "label": "데이터 상주 가격 1.1배",
+      "parent": "cost-estimate-vs-bill",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "inference_geo us 배율.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "model-pricing-table",
+      "label": "modelPricing 표",
+      "parent": "cost-estimate-vs-bill",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가격표 재정의.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "streaming-input-cost-tracking",
+      "label": "스트리밍 입력 모드 비용 추적",
+      "parent": "session-resume-double-count",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마지막 결과가 누계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "dedupe-by-message-id",
+      "label": "메시지 ID 중복 제거",
+      "parent": "session-resume-double-count",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "병렬 도구 호출.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "monthly-reconciliation",
+      "label": "월간 대조",
+      "parent": "estimate-vs-invoice-calibration",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추정치와 청구액 비교.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "continue-resume-fork",
+      "label": "continue·resume·fork 비교",
+      "parent": "session-store-adapter",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션 이어가기 3방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "file-checkpointing",
+      "label": "파일 체크포인팅",
+      "parent": "fork-session",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일 변경 되돌리기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "persist-session-false",
+      "label": "persistSession false",
+      "parent": "sessions-not-filesystem",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "디스크 기록 방지.",
       "related": [],
       "added": "2026-12-10"
     }
