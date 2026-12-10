@@ -125687,33 +125687,36 @@
       "label": "ABAC와 ReBAC",
       "parent": "deny-by-default",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "속성·관계 기반 접근 제어.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "authorization-every-request",
       "label": "모든 요청 권한 확인",
       "parent": "deny-by-default",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "미들웨어로 전역 검사하고 객체 단위로 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "agent-allowlist",
       "label": "에이전트 허용 목록",
       "parent": "deny-by-default",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "도구·경로·도메인을 허용 목록으로 시작.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "open-policy-agent",
@@ -125774,33 +125777,36 @@
       "label": "소유권 확인",
       "parent": "server-side-authorization",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자가 자기 레코드에만 동작하게 검사.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "authn-vs-authz",
       "label": "인증과 인가",
       "parent": "server-side-authorization",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "누구인지와 무엇을 할 수 있는지의 구분.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "rag-permission-filter",
       "label": "RAG 권한 필터",
       "parent": "server-side-authorization",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "질의한 사용자가 볼 수 있는 문서만 검색 후보로.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "webauthn-registration",
@@ -187558,6 +187564,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "환경 묶음의 한계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "central-failure-handling",
+      "label": "실패 처리 중앙화",
+      "parent": "authorization-every-request",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "거부 응답을 한곳에서 처리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "client-side-checks-ux-only",
+      "label": "클라이언트 검사는 UX용",
+      "parent": "authorization-every-request",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서버가 강제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "policy-management-enforcement-split",
+      "label": "정책 관리와 집행 분리",
+      "parent": "abac-rebac",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "ABAC 업데이트 용이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "idor-vulnerability",
+      "label": "IDOR",
+      "parent": "ownership-check",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "객체 ID 변조 접근.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "derive-object-from-identity",
+      "label": "신원에서 객체 도출",
+      "parent": "ownership-check",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "ID 노출 최소화.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "least-privilege-horizontal-vertical",
+      "label": "수평·수직 최소 권한",
+      "parent": "authn-vs-authz",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OWASP 원칙.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "owasp-llm08-vector-embedding",
+      "label": "LLM08 벡터·임베딩 약점",
+      "parent": "rag-permission-filter",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OWASP LLM Top 10 2025.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "acl-at-index-time",
+      "label": "인덱싱 시점 ACL 저장",
+      "parent": "rag-permission-filter",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문서 권한 메타데이터.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "owasp-llm06-excessive-agency",
+      "label": "LLM06 과도한 권한",
+      "parent": "agent-allowlist",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OWASP LLM Top 10 2025.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "human-approval-high-risk",
+      "label": "고위험 동작 사람 승인",
+      "parent": "agent-allowlist",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "삭제·결제 등.",
       "related": [],
       "added": "2026-12-10"
     }
