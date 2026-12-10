@@ -125939,55 +125939,60 @@
       "label": "Pregel 메시지 전달 모델",
       "parent": "super-step",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "노드가 메시지를 받아 활성화되는 LangGraph 실행 모델.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "parallel-nodes-super-step",
       "label": "병렬 노드와 슈퍼스텝",
       "parent": "super-step",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "A 다음 B·C 동시 실행이 한 슈퍼스텝인 이유.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "remaining-steps",
       "label": "RemainingSteps",
       "parent": "super-step",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "남은 슈퍼스텝을 상태에서 읽는 레시피.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "recursion-limit-default",
       "label": "재귀 한도 기본값",
       "parent": "super-step",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "1.1.4 이상 10,007과 환경 변수 설정.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "resume-with-higher-limit",
       "label": "한도를 올려 재개",
       "parent": "graph-recursion-error",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "get_state 확인 후 invoke(None)로 이어 실행.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "loop-root-cause",
@@ -186856,6 +186861,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "도구 결과·코드 실행.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pregel-system",
+      "label": "Pregel",
+      "parent": "pregel-message-passing",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구글의 그래프 처리 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "super-step-counting",
+      "label": "슈퍼스텝 세기",
+      "parent": "parallel-nodes-super-step",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한도가 세는 단위.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "recursion-limit-config-key",
+      "label": "recursion_limit 설정 위치",
+      "parent": "recursion-limit-default",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "configurable에 넣지 않기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "graph-recursion-error-catch",
+      "label": "GraphRecursionError 처리",
+      "parent": "recursion-limit-default",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "try/except 패턴.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "langgraph-step-metadata",
+      "label": "langgraph_step 메타데이터",
+      "parent": "remaining-steps",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "현재 단계 읽기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "proactive-vs-reactive-limit",
+      "label": "선제 vs 사후 한도 처리",
+      "parent": "remaining-steps",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "RemainingSteps와 예외.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "thread-checkpoint-resume",
+      "label": "체크포인트로 재개",
+      "parent": "resume-with-higher-limit",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 스레드에서 이어 호출.",
       "related": [],
       "added": "2026-12-10"
     }
