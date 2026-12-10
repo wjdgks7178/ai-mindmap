@@ -124413,44 +124413,48 @@
       "label": "의미 기반 캐시",
       "parent": "llm-response-caching",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "임베딩 유사도로 비슷한 질문에 같은 답을 주는 캐시.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "cache-key-design",
       "label": "캐시 키 설계",
       "parent": "llm-response-caching",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자·테넌트·모델을 키에 넣어 답이 섞이지 않게 하기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "cache-invalidation-llm",
       "label": "LLM 캐시 무효화",
       "parent": "llm-response-caching",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "TTL·수동 삭제로 낡은 답을 막는 방법.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "provider-prompt-caching",
       "label": "제공자 프롬프트 캐싱",
       "parent": "llm-response-caching",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "입력 앞부분 계산 재사용으로 비용을 줄이는 기능.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "cooldown-circuit-breaker",
@@ -186411,6 +186415,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "점검 결과 템플릿.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cache-breakpoints",
+      "label": "캐시 중단점",
+      "parent": "provider-prompt-caching",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "cache_control을 둘 위치.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cache-prewarming",
+      "label": "캐시 사전 워밍",
+      "parent": "provider-prompt-caching",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "max_tokens 0으로 미리 캐시 쓰기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cache-hierarchy-invalidation",
+      "label": "캐시 계층과 무효화 표",
+      "parent": "provider-prompt-caching",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "tools→system→messages.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cache-min-tokens",
+      "label": "최소 캐시 가능 길이",
+      "parent": "provider-prompt-caching",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델별 512~4,096토큰.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "similarity-threshold-tuning",
+      "label": "유사도 임계값 튜닝",
+      "parent": "semantic-cache",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오답 위험과 적중률의 균형.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "semantic-cache-scope",
+      "label": "시맨틱 캐시 범위",
+      "parent": "semantic-cache",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키·최종 사용자 단위 분리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "volatile-field-exclusion",
+      "label": "변동 필드 제외",
+      "parent": "cache-key-design",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "타임스탬프를 키에서 빼기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cache-control-headers-llm",
+      "label": "요청별 캐시 제어",
+      "parent": "cache-invalidation-llm",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "no-cache·no-store·s-maxage.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "prompt-version-in-key",
+      "label": "프롬프트 버전 키",
+      "parent": "cache-invalidation-llm",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변경 시 자동 무효화.",
       "related": [],
       "added": "2026-12-10"
     }
