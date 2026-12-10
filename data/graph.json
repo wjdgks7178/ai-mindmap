@@ -185779,11 +185779,12 @@
       "label": "멤버십 추론 공격",
       "parent": "ai-model-anonymity",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "특정 데이터가 학습에 쓰였는지 추정.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "model-inversion-attack",
@@ -185801,11 +185802,12 @@
       "label": "학습 데이터 재생",
       "parent": "ai-model-anonymity",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "생성 모델이 학습 문장을 그대로 출력.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "differential-privacy",
@@ -185881,6 +185883,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "공급받은 모델의 학습 데이터 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "overfitting-leakage",
+      "label": "과적합과 정보 유출",
+      "parent": "membership-inference-attack",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과적합 모델일수록 구분이 쉬움.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "black-box-access",
+      "label": "블랙박스 접근",
+      "parent": "membership-inference-attack",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "내부는 보지 못하고 입출력만 보는 접근.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mia-defenses",
+      "label": "멤버십 추론 방어",
+      "parent": "membership-inference-attack",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정규화·차등 프라이버시 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "data-deduplication-memorization",
+      "label": "중복 제거와 암기",
+      "parent": "training-data-regurgitation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중복이 많을수록 외우기 쉬운 경향.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "extraction-attack-gpt2",
+      "label": "GPT-2 추출 실험",
+      "parent": "training-data-regurgitation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Carlini 등 2021 사례.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "output-filtering-pii",
+      "label": "출력 PII 필터",
+      "parent": "training-data-regurgitation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재생된 개인정보 차단.",
       "related": [],
       "added": "2026-12-10"
     }
