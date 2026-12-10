@@ -68901,11 +68901,12 @@
       "label": "BROADCAST 조인과 메모리",
       "parent": "explain-analyze-scan-files",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "복제되는 테이블이 크면 메모리 오류가 나는 이유.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "query-stats-bytes-scanned",
@@ -184865,6 +184866,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "순환 분배 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "join-distribution-type",
+      "label": "join_distribution_type",
+      "parent": "broadcast-join-memory",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조인 분배 방식을 고르는 세션 속성.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "join-reordering-strategy",
+      "label": "join_reordering_strategy",
+      "parent": "broadcast-join-memory",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조인 순서 재배치 전략 (AUTOMATIC 등).",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "partitioned-join-shuffle",
+      "label": "PARTITIONED 조인과 셔플",
+      "parent": "broadcast-join-memory",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양쪽 해시 재분배 비용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "build-vs-probe-side",
+      "label": "빌드·프로브 쪽",
+      "parent": "broadcast-join-memory",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "해시 조인의 두 입력.",
       "related": [],
       "added": "2026-12-10"
     }
