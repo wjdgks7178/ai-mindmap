@@ -125640,33 +125640,36 @@
       "label": "설정과 코드의 구분",
       "parent": "twelve-factor-config",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "배포마다 달라지는 값만 설정으로 보기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "open-source-litmus-test",
       "label": "오픈소스 공개 판별 시험",
       "parent": "twelve-factor-config",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "자격 증명 유출 없이 공개 가능한지로 점검.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "named-environments-antipattern",
       "label": "이름 붙은 환경 묶음 안티패턴",
       "parent": "twelve-factor-config",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "dev·test·prod 묶음이 조합 폭발하는 문제.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "ai-app-config-items",
@@ -126046,55 +126049,60 @@
       "label": "비밀번호 재사용",
       "parent": "credential-stuffing",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한 유출이 여러 계정 탈취로 번지는 근본 원인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "breached-password-check",
       "label": "유출 비밀번호 검사",
       "parent": "credential-stuffing",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 비밀번호를 유출 데이터셋과 대조.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "risk-based-mfa",
       "label": "위험 기반 MFA",
       "parent": "credential-stuffing",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 기기·낯선 위치에서만 추가 인증.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "login-rate-limiting",
       "label": "로그인 속도 제한",
       "parent": "credential-stuffing",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "단계적 제한과 IP 이력 추적.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "connection-fingerprinting",
       "label": "연결 지문",
       "parent": "credential-stuffing",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "JA3 같은 지문으로 위조된 클라이언트 탐지.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "single-response-max-cost",
@@ -187440,6 +187448,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "구조화 출력 재시도 한도.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "credential-stuffing-link",
+      "label": "크리덴셜 스터핑",
+      "parent": "password-reuse",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재사용을 노린 자동 공격.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pwned-passwords",
+      "label": "Pwned Passwords",
+      "parent": "breached-password-check",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유출 비밀번호 조회 서비스.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "asvs-2-1-7",
+      "label": "ASVS 2.1.7",
+      "parent": "breached-password-check",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유출 비밀번호 검사 요건.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "step-up-mfa",
+      "label": "단계 상승 MFA",
+      "parent": "risk-based-mfa",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고위험 행동에 추가 인증.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "graduated-response",
+      "label": "단계적 대응",
+      "parent": "login-rate-limiting",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지연→CAPTCHA→차단.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ja3-fingerprint",
+      "label": "JA3",
+      "parent": "connection-fingerprinting",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "TLS 클라이언트 지문.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "device-fingerprinting",
+      "label": "기기 지문",
+      "parent": "connection-fingerprinting",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OS·브라우저·화면 정보.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "env-vars-orthogonal",
+      "label": "환경 변수의 직교성",
+      "parent": "config-vs-code",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변수끼리 독립.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "secret-scanning-history",
+      "label": "커밋 이력 비밀 스캔",
+      "parent": "open-source-litmus-test",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과거 커밋까지 검사.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "config-combinatorial-explosion",
+      "label": "설정 조합 폭발",
+      "parent": "named-environments-antipattern",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "환경 묶음의 한계.",
       "related": [],
       "added": "2026-12-10"
     }
