@@ -126244,44 +126244,48 @@
       "label": "stop_details 범주",
       "parent": "stop-reason-refusal",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "거절을 일으킨 정책 범주 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "stop-reason-table",
       "label": "stop_reason 값 표",
       "parent": "stop-reason-refusal",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "end_turn·max_tokens·tool_use·pause_turn 등.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "pause-turn-handling",
       "label": "pause_turn 처리",
       "parent": "stop-reason-refusal",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서버 도구 루프가 멈췄을 때 이어서 보내기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "refusal-rate-monitoring",
       "label": "거절 비율 모니터링",
       "parent": "stop-reason-refusal",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "갑자기 늘면 입력 변화·오탐을 점검.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "progress-score-design",
@@ -187172,6 +187176,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "충돌 표시 스타일 지정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "max-tokens-continue",
+      "label": "max_tokens 이어쓰기",
+      "parent": "stop-reason-table",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한도 상향 또는 이어 생성.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "model-context-window-exceeded",
+      "label": "model_context_window_exceeded",
+      "parent": "stop-reason-table",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "컨텍스트 창을 채운 응답.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "streaming-stop-reason-null",
+      "label": "스트리밍의 stop_reason",
+      "parent": "stop-reason-table",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "message_delta에서 제공.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "server-tool-loop-limit",
+      "label": "서버 도구 루프 한도",
+      "parent": "pause-turn-handling",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기본 10회.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "container-id-resend",
+      "label": "container ID 재전송",
+      "parent": "pause-turn-handling",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일 유지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "client-side-fallback",
+      "label": "클라이언트 측 폴백",
+      "parent": "stop-details-categories",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Haiku 5.5 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "reasoning-extraction-refusal",
+      "label": "reasoning_extraction 거절",
+      "parent": "stop-details-categories",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "프롬프트 변경 필요.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "refusal-http-200",
+      "label": "거절은 HTTP 200",
+      "parent": "refusal-rate-monitoring",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 모니터링에 안 잡힘.",
       "related": [],
       "added": "2026-12-10"
     }
