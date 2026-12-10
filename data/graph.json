@@ -93398,11 +93398,12 @@
       "label": "재시도 정책",
       "parent": "durable-execution",
       "domain": "langgraph",
-      "status": "planned",
+      "status": "done",
       "priority": 5,
       "summary": "최대 횟수·타임아웃·오류 핸들러.",
       "added": "2026-11-26",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "durability-modes",
@@ -186764,22 +186765,24 @@
       "label": "allowed_fails 카운트 모드",
       "parent": "cooldown-circuit-breaker",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "실패 횟수 기반 쿨다운.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "weighted-failover",
       "label": "enable_weighted_failover",
       "parent": "cooldown-circuit-breaker",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 모델 그룹 내 재시도.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "content-policy-fallback",
@@ -189508,6 +189511,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "인식기 설계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "disable-cooldowns",
+      "label": "disable_cooldowns",
+      "parent": "allowed-fails-counting-mode",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "쿨다운 끄기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "num-retries-precedence",
+      "label": "num_retries 우선순위",
+      "parent": "retry-policy",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "헤더>본문>배포>설정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "order-priority-levels",
+      "label": "order 우선순위 단계",
+      "parent": "weighted-failover",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단계별 재시도.",
       "related": [],
       "added": "2026-12-10"
     }
