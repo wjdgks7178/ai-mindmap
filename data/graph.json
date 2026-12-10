@@ -6285,11 +6285,12 @@
       "label": "승인 피로",
       "parent": "approval-policy",
       "domain": "langgraph",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "승인 창이 많으면 무심코 허용하게 되는 문제.",
       "added": "2026-11-04",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "approval-queue",
@@ -190557,6 +190558,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "main에 합쳐도 될 상태로 세션을 마치는 규칙.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "transcript-classifier",
+      "label": "트랜스크립트 분류기",
+      "parent": "approval-fatigue",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "에이전트 동작을 실행 전 평가해 승인을 대신하는 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "reasoning-blind-classifier",
+      "label": "추론 비공개 분류기",
+      "parent": "approval-fatigue",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분류기가 에이전트 자신의 설명을 보지 못하게 하는 설계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "filesystem-network-isolation",
+      "label": "파일·네트워크 이중 격리",
+      "parent": "approval-fatigue",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샌드박스가 두 격리를 함께 요구하는 이유.",
       "related": [],
       "added": "2026-12-10"
     }
