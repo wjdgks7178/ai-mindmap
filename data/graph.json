@@ -27431,11 +27431,12 @@
       "label": "custom_id 매칭",
       "parent": "batch-api",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "순서가 보장되지 않는 결과를 입력과 짝짓는 키.",
       "added": "2026-11-16",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "batch-expiration",
@@ -191132,6 +191133,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "서버가 준 대기 시간을 계산식보다 먼저 따르는 규칙.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "custom-id-naming-scheme",
+      "label": "custom_id 작명 규칙",
+      "parent": "custom-id-matching",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원본 키·접두어·해시로 추적 가능한 이름 짓기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "partial-batch-retry",
+      "label": "배치 부분 재시도",
+      "parent": "custom-id-matching",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실패·만료 요청만 골라 다시 제출하는 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "result-order-independence",
+      "label": "결과 순서 비의존 설계",
+      "parent": "custom-id-matching",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순서에 기대지 않고 키로 결합하는 데이터 설계.",
       "related": [],
       "added": "2026-12-10"
     }
