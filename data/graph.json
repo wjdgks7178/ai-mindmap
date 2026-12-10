@@ -27443,11 +27443,12 @@
       "label": "배치 만료와 재제출",
       "parent": "batch-api",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "24시간 안에 끝나지 않은 요청을 다시 보내는 법.",
       "added": "2026-11-16",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "jsonl-format",
@@ -191166,6 +191167,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "순서에 기대지 않고 키로 결합하는 데이터 설계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "batch-size-splitting",
+      "label": "배치 크기 분할",
+      "parent": "batch-expiration",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "10만 건·256MB 한도와 만료를 고려해 나누는 법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "batch-demand-delay",
+      "label": "수요에 따른 배치 지연",
+      "parent": "batch-expiration",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "혼잡 시 처리가 느려지고 만료가 늘 수 있는 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "batch-result-retention",
+      "label": "배치 결과 보관 기간",
+      "parent": "batch-expiration",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "29일 보관과 created_at 기준 계산.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "batch-polling",
+      "label": "배치 상태 폴링",
+      "parent": "batch-expiration",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "processing_status를 주기적으로 확인하는 방법.",
       "related": [],
       "added": "2026-12-10"
     }
