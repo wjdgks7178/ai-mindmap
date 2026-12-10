@@ -124615,11 +124615,12 @@
       "label": "위치 편향과 순서 교환",
       "parent": "judge-labeled-augmentation",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "답 순서를 바꿔 두 번 판정해 일치만 채택.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "judge-self-preference",
@@ -124895,44 +124896,48 @@
       "label": "퍼플렉시티 익숙함 편향",
       "parent": "judge-self-preference-bias",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "낮은 퍼플렉시티 출력을 선호하는 현상.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "family-bias",
       "label": "계열 편향",
       "parent": "judge-self-preference-bias",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 모델 계열의 출력에 후한 점수.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "multi-judge-consensus",
       "label": "다중 판정자 합의",
       "parent": "judge-self-preference-bias",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서로 다른 모델 여러 명의 판정을 합치기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "third-party-calibration",
       "label": "제3자 보정",
       "parent": "judge-self-preference-bias",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전문가 평가로 편향을 분리하는 통계적 방법.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "global-exception-handler",
@@ -186701,6 +186706,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "제공자 클라이언트 래핑.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "perplexity-measure",
+      "label": "퍼플렉시티",
+      "parent": "perplexity-familiarity-bias",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "텍스트가 모델에 얼마나 익숙한지의 척도.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cross-family-judging",
+      "label": "타 계열 판정",
+      "parent": "family-bias",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "생성과 다른 계열 판정자 사용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "majority-vote-judging",
+      "label": "다수결 판정",
+      "parent": "multi-judge-consensus",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "판정자 투표.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "human-golden-set-calibration",
+      "label": "사람 골든 세트 보정",
+      "parent": "third-party-calibration",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "소량 사람 라벨로 판정자 점검.",
       "related": [],
       "added": "2026-12-10"
     }
