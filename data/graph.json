@@ -5851,11 +5851,12 @@
       "label": "프라이빗 엔드포인트",
       "parent": "api-vs-self-host",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "클라우드 안에서 격리해 모델을 쓰는 방식.",
       "added": "2026-11-03",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "output-token-cost",
@@ -190704,6 +190705,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "같은 모델을 쓰는 서비스가 같은 공격에 동시에 뚫리는 위험.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vpc-endpoint-policy",
+      "label": "VPC 엔드포인트 정책",
+      "parent": "private-endpoint",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "엔드포인트에서 허용할 주체·동작·자원을 제한하는 IAM 정책.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "private-dns-endpoint",
+      "label": "프라이빗 DNS",
+      "parent": "private-endpoint",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기본 서비스 주소가 사설 경로로 풀리게 해 코드 변경을 없애는 설정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bedrock-endpoint-types",
+      "label": "Bedrock 엔드포인트 종류",
+      "parent": "private-endpoint",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "컨트롤·런타임·에이전트별 엔드포인트 분리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "private-vs-selfhost-choice",
+      "label": "사설 연결 vs 셀프호스트 선택",
+      "parent": "private-endpoint",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 운영 책임과 네트워크 격리 수준의 트레이드오프.",
       "related": [],
       "added": "2026-12-10"
     }
