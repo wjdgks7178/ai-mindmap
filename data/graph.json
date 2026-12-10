@@ -27455,11 +27455,12 @@
       "label": "JSONL 형식",
       "parent": "batch-api",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "한 줄에 JSON 하나씩 담는 대량 입출력 포맷.",
       "added": "2026-11-16",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "batch-vs-realtime-tradeoff",
@@ -191211,6 +191212,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "processing_status를 주기적으로 확인하는 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jsonl-validation",
+      "label": "JSONL 검증",
+      "parent": "jsonl-format",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "빈 줄·BOM·줄 중간 개행 같은 오류를 잡는 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jsonl-streaming-read",
+      "label": "JSONL 스트리밍 읽기",
+      "parent": "jsonl-format",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 파일을 한 줄씩 읽어 메모리를 아끼는 패턴.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jsonl-vs-json-array",
+      "label": "JSONL vs JSON 배열",
+      "parent": "jsonl-format",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스트리밍·이어 붙이기에서의 차이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jsonl-gzip",
+      "label": "JSONL 압축 보관",
+      "parent": "jsonl-format",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 3,
+      "summary": ".jsonl.gz로 줄여 저장하는 관례.",
       "related": [],
       "added": "2026-12-10"
     }
