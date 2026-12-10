@@ -68991,22 +68991,24 @@
       "label": "dataSkippingNumIndexedCols",
       "parent": "data-skipping-statistics",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "통계를 모을 열 수를 정하는 Delta 속성.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "analyze-compute-delta-statistics",
       "label": "ANALYZE TABLE COMPUTE DELTA STATISTICS",
       "parent": "data-skipping-statistics",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "기존 데이터의 스킵 통계를 다시 계산.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "min-max-range-overlap",
@@ -69024,11 +69026,12 @@
       "label": "긴 문자열 통계 잘림",
       "parent": "data-skipping-statistics",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "긴 문자열 열은 통계에서 제외를 고려.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "parquet-page-min-max",
@@ -184525,6 +184528,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "자동 유지보수의 비용 구조.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "data-skipping-stats-columns",
+      "label": "dataSkippingStatsColumns",
+      "parent": "delta-data-skipping-num-indexed-cols",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "열 이름으로 통계 대상을 지정 (DBR 13.3+).",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "stats-column-order",
+      "label": "열 순서와 통계",
+      "parent": "delta-data-skipping-num-indexed-cols",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "앞쪽 열만 통계가 잡히는 규칙.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "iceberg-stats-columns",
+      "label": "Iceberg 통계 열 속성",
+      "parent": "delta-data-skipping-num-indexed-cols",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "iceberg.dataSkippingStatsColumns.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "stats-not-recomputed",
+      "label": "설정 변경과 기존 통계",
+      "parent": "analyze-compute-delta-statistics",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "속성을 바꿔도 옛 통계는 그대로인 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "file-level-stats",
+      "label": "파일별 통계",
+      "parent": "analyze-compute-delta-statistics",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "min·max·null 수·레코드 수.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "stats-on-write",
+      "label": "쓰기 시점 통계 수집",
+      "parent": "analyze-compute-delta-statistics",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "데이터를 쓸 때 자동으로 모이는 통계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "exclude-unfiltered-columns",
+      "label": "필터 안 쓰는 열 제외",
+      "parent": "long-string-stats-truncation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "통계 대상 슬롯 아끼기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "string-prefix-stats",
+      "label": "문자열 접두 통계",
+      "parent": "long-string-stats-truncation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잘린 문자열 min/max의 한계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "wide-table-stats-cost",
+      "label": "넓은 테이블의 통계 비용",
+      "parent": "long-string-stats-truncation",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "열이 많을 때의 수집 부담.",
       "related": [],
       "added": "2026-12-10"
     }
