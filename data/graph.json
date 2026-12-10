@@ -27260,11 +27260,12 @@
       "label": "CRAG(교정형 RAG)",
       "parent": "agentic-rag",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "검색 품질을 평가해 나쁘면 웹 검색 등으로 보완하는 방식.",
       "added": "2026-11-16",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "self-rag",
@@ -191346,6 +191347,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "학습 없이 채점·재작성 단계를 붙여 흉내 내는 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "retrieval-evaluator",
+      "label": "검색 평가기",
+      "parent": "corrective-rag",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검색 결과 전체의 신뢰도를 점수로 내는 가벼운 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "decompose-recompose",
+      "label": "분해-재조합 정제",
+      "parent": "corrective-rag",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검색 문서를 잘게 나눠 핵심만 골라 다시 조립하는 단계.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "web-search-fallback",
+      "label": "웹 검색 보완",
+      "parent": "corrective-rag",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "내부 검색이 부족할 때 웹으로 확장하는 방식과 위험.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "crag-in-langgraph",
+      "label": "LangGraph로 구현하는 CRAG",
+      "parent": "corrective-rag",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "채점·분기 노드를 그래프로 연결하는 패턴.",
       "related": [],
       "added": "2026-12-10"
     }
