@@ -42,4 +42,4 @@ flowchart TD
 
 ## 더 읽을거리
 - [When "A Helpful Assistant" Is Not Really Helpful (arXiv 2311.10054)](https://arxiv.org/abs/2311.10054) — 162개 역할 평가, 초록 직접 읽음.
-- [Marked Personas/CoMPosT: Characterizing and Evaluating Caricature in LLM Simulations (arXiv 2310.11501)](https://arxiv.org/abs/2310.11501) — 희화화 측정, 초록 직접 읽음.
+- [CoMPosT: Characterizing and Evaluating Caricature in LLM Simulations (arXiv 2310.11501)](https://arxiv.org/abs/2310.11501) — 희화화 측정, 초록 직접 읽음.
