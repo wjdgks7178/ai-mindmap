@@ -70183,22 +70183,24 @@
       "label": "tfdv.StatsOptions",
       "parent": "anomaly-example-level-validation",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "통계 생성 옵션(스키마 지정, 의미 도메인 통계 등).",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "anomalous-example-stats",
       "label": "이상 예제 통계",
       "parent": "anomaly-example-level-validation",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "이상별로 예제 집합의 통계를 모은 결과.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "example-validation-cost",
@@ -70425,11 +70427,12 @@
       "label": "지정 값 슬라이서",
       "parent": "slice-cardinality-cost",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "관심 값만 골라 조각 수를 고정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "slice-stats-storage-cost",
@@ -70458,33 +70461,36 @@
       "label": "not_in_environment",
       "parent": "label-column-handling",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "특징을 특정 환경에서 제외하는 스키마 설정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "default-environment",
       "label": "default_environment",
       "parent": "label-column-handling",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모든 특징이 기본으로 속하는 환경 집합.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "single-schema-multiple-environments",
       "label": "스키마 하나·환경 여럿",
       "parent": "label-column-handling",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "스키마를 두 벌 만들지 않고 환경으로 구분.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "schema-missing-column",
@@ -70535,22 +70541,24 @@
       "label": "특징 존재 규칙(presence)",
       "parent": "tfx-schema-proto",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "min_fraction·min_count로 특징 존재 비율을 규정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "value-count-constraint",
       "label": "값 개수 규칙(value_count)",
       "parent": "tfx-schema-proto",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예제당 값 개수의 min·max.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "feature-lifecycle-stage",
@@ -186042,6 +186050,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "Dremel 계보.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "in-environment",
+      "label": "in_environment",
+      "parent": "default-environment",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특정 환경에만 존재하는 특징 표시.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "label-missing-at-serving",
+      "label": "서빙에서 라벨 부재",
+      "parent": "not-in-environment",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정상적 누락과 오류 누락 구분.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "schema-mostly-static",
+      "label": "스키마는 비교적 정적",
+      "parent": "single-schema-multiple-environments",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "통계와 스키마의 역할 구분.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "semantic-domain-stats",
+      "label": "의미 도메인 통계",
+      "parent": "tfdv-stats-options",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이미지·텍스트 통계 옵션.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "validate-examples-in-tfrecord",
+      "label": "validate_examples_in_tfrecord",
+      "parent": "anomalous-example-stats",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예제 단위 검증 함수.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "slice-all-values-none",
+      "label": "None으로 모든 값 슬라이싱",
+      "parent": "specified-value-slicer",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고유 값마다 조각 생성.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "slice-cross-features",
+      "label": "교차 슬라이싱",
+      "parent": "specified-value-slicer",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "두 특징의 값 쌍으로 조각.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "infer-schema-heuristics",
+      "label": "infer_schema 휴리스틱",
+      "parent": "feature-presence-constraint",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보수적 추론과 검토 필요.",
       "related": [],
       "added": "2026-12-10"
     }
