@@ -149884,96 +149884,104 @@
       "label": "야코비안 행렬",
       "parent": "vector-jacobian-product",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "벡터 함수의 모든 편미분을 모은 행렬.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "reverse-vs-forward-mode",
       "label": "역방향 vs 순방향 모드 미분",
       "parent": "vector-jacobian-product",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "출력이 적을 때 역방향이 유리한 이유.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "jacobian-vector-product",
       "label": "야코비안-벡터 곱 (JVP)",
       "parent": "vector-jacobian-product",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "순방향 모드의 대응 연산. 입력이 적을 때 유리.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "scalar-loss-requirement",
       "label": "스칼라 손실이 필요한 이유",
       "parent": "vector-jacobian-product",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "학습 손실을 하나의 숫자로 만드는 이유와 sum·mean 선택.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "gradient-accumulation",
       "label": "그래디언트 누적 (gradient accumulation)",
       "parent": "zero-grad-accumulation",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "작은 배치를 모아 큰 배치 효과를 내는 기법.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "set-to-none",
       "label": "set_to_none 옵션",
       "parent": "zero-grad-accumulation",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "zero_grad가 0 대신 None으로 두는 최적화.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "effective-batch-size",
       "label": "유효 배치 크기",
       "parent": "zero-grad-accumulation",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "배치×누적 횟수×GPU 수로 정해지는 실제 배치.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "training-loop-order",
       "label": "학습 루프의 올바른 순서",
       "parent": "zero-grad-accumulation",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "zero_grad, forward, backward, step의 순서와 흔한 실수.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "feature-extractor-vs-finetune",
@@ -188904,6 +188912,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "모델 일부 얼리기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "autograd-vjp-engine",
+      "label": "autograd는 VJP 엔진",
+      "parent": "jacobian-matrix",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Jᵀ·v를 계산.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "backprop-one-pass",
+      "label": "역전파 한 번의 의미",
+      "parent": "reverse-vs-forward-mode",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스칼라 손실의 모든 기울기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gradient-argument-backward",
+      "label": "backward(gradient=...)",
+      "parent": "scalar-loss-requirement",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "벡터 출력용 인자.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "accum-steps-loss-scale",
+      "label": "누적 시 손실 스케일",
+      "parent": "gradient-accumulation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "accum_steps로 나누기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "grad-none-step-skip",
+      "label": "None 기울기는 스텝 건너뜀",
+      "parent": "set-to-none",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "옵티마이저 동작 차이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "batchnorm-with-accumulation",
+      "label": "누적과 BatchNorm",
+      "parent": "effective-batch-size",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "미니배치 통계 차이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "missing-zero-grad-bug",
+      "label": "zero_grad 누락 버그",
+      "parent": "training-loop-order",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기울기 오염.",
       "related": [],
       "added": "2026-12-10"
     }
