@@ -69278,33 +69278,36 @@
       "label": "bin-packing 압축",
       "parent": "delta-optimize-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "디스크 크기를 고르게 맞추도록 파일을 묶는 방식.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "optimize-where-partition-predicate",
       "label": "OPTIMIZE의 WHERE 파티션 조건",
       "parent": "delta-optimize-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "일부 파티션만 압축해 비용을 줄이기.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "snapshot-isolation-during-optimize",
       "label": "OPTIMIZE 중 스냅샷 격리",
       "parent": "delta-optimize-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "압축 중에도 읽기가 끊기지 않는 이유.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "optimize-repartition-option",
@@ -185092,6 +185095,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "표본이 적은 칸을 합치는 방법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "idempotent-operation",
+      "label": "멱등 연산",
+      "parent": "bin-packing-compaction",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 번 해도 결과가 같은 연산.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "small-file-problem",
+      "label": "작은 파일 문제",
+      "parent": "bin-packing-compaction",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일이 많아 메타데이터 비용이 커지는 문제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "storage-size-vs-row-count",
+      "label": "저장 크기 vs 행 수",
+      "parent": "bin-packing-compaction",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "균등화 기준이 바이트라는 점.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "partial-compaction-cost",
+      "label": "부분 압축 비용 절감",
+      "parent": "optimize-where-partition-predicate",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "범위를 좁혀 비용 줄이기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "partition-column-predicate",
+      "label": "파티션 열 조건",
+      "parent": "optimize-where-partition-predicate",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "WHERE에 쓸 수 있는 조건 종류.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "recent-partition-maintenance",
+      "label": "최근 파티션 우선 유지보수",
+      "parent": "optimize-where-partition-predicate",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자주 쓰는 구간만 정리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "delta-transaction-log",
+      "label": "Delta 트랜잭션 로그",
+      "parent": "snapshot-isolation-during-optimize",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "버전별 파일 목록을 기록.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vacuum-after-optimize",
+      "label": "OPTIMIZE 뒤 VACUUM",
+      "parent": "snapshot-isolation-during-optimize",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "옛 파일의 실제 삭제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "read-consistency",
+      "label": "읽기 일관성",
+      "parent": "snapshot-isolation-during-optimize",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 쿼리가 같은 결과를 보는 성질.",
       "related": [],
       "added": "2026-12-10"
     }
