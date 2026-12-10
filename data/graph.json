@@ -137752,36 +137752,39 @@
       "label": "푸시 보호 우회와 감사",
       "parent": "push-protection",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사유 선택·알림·감사 로그와 위임 우회.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "pre-commit-secret-scanner",
       "label": "커밋 전 시크릿 스캐너",
       "parent": "push-protection",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "gitleaks·git-secrets로 로컬에서 차단.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "ai-detected-secrets",
       "label": "AI 탐지 비밀",
       "parent": "push-protection",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정형이 아닌 비밀번호를 맥락으로 탐지하는 프리뷰 기능.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "rotate-before-rewrite",
@@ -137824,60 +137827,65 @@
       "label": "제한 API 키",
       "parent": "public-vs-secret-keys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "필요한 권한만 부여해 유출 피해를 줄인 서버 키.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "key-rotation-grace-period",
       "label": "키 회전 유예 기간",
       "parent": "public-vs-secret-keys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "옛·새 키가 함께 동작해 무중단 교체.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "agent-tagged-key",
       "label": "에이전트용 키와 승인 규칙",
       "parent": "public-vs-secret-keys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "AI 에이전트 키에 위험 작업 승인을 요구.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "key-access-policy",
       "label": "키 접근 정책",
       "parent": "public-vs-secret-keys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "IP·ASN·국가로 키 사용 출처를 제한.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "webhook-signing-secret",
       "label": "웹훅 서명 비밀",
       "parent": "public-vs-secret-keys",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "웹훅이 진짜인지 검증하는 별도 비밀.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "secret-versions",
@@ -188392,6 +188400,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "HTML만 허용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bypass-open-alert",
+      "label": "'나중에 고침' 열린 알림",
+      "parent": "push-protection-bypass",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추적 대상.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "git-pre-commit-hook",
+      "label": "git pre-commit 훅",
+      "parent": "pre-commit-secret-scanner",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "커밋 전 검사.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "secret-pattern-types",
+      "label": "시크릿 패턴 4종",
+      "parent": "ai-detected-secrets",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파트너·일반·사용자 정의·AI.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "one-key-per-service",
+      "label": "서비스당 키 하나",
+      "parent": "restricted-api-key",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "영향 범위 제한.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "elevated-risk-permissions",
+      "label": "고위험 권한",
+      "parent": "restricted-api-key",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자금 이동·계정 제어 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "read-over-write",
+      "label": "쓰기보다 읽기",
+      "parent": "restricted-api-key",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "권한 최소화.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "rotation-monitor-before-expire",
+      "label": "만료 전 모니터링",
+      "parent": "key-rotation-grace-period",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "옛 키 요청 0 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "approval-rules",
+      "label": "승인 규칙",
+      "parent": "agent-tagged-key",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "민감 작업 사람 승인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "webhook-ip-allowlist",
+      "label": "웹훅 IP 허용 목록",
+      "parent": "webhook-signing-secret",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "발송 IP 제한.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "advanced-access-policy",
+      "label": "고급 접근 정책",
+      "parent": "key-access-policy",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "ASN·국가·소스 규칙.",
       "related": [],
       "added": "2026-12-10"
     }
