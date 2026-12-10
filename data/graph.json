@@ -69441,22 +69441,24 @@
       "label": "Parquet row group 크기",
       "parent": "target-file-size",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한 번에 읽히는 단위, 512MB~1GB 권장.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "parquet-data-page-size",
       "label": "Parquet 데이터 페이지 크기",
       "parent": "target-file-size",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "8KB 권장, 세밀한 읽기와 헤더 오버헤드의 절충.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "disk-size-vs-memory-size-target",
@@ -69782,55 +69784,60 @@
       "label": "LZ4_RAW vs LZ4",
       "parent": "parquet-compression-codecs",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "폐기된 LZ4와 권장 대체 LZ4_RAW의 차이.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "zstd-compression-level",
       "label": "zstd 압축 수준",
       "parent": "parquet-compression-codecs",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "수준이 높을수록 크기는 줄고 쓰기가 느려짐.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "per-column-compression",
       "label": "열별 압축 설정",
       "parent": "parquet-compression-codecs",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "열 성격에 맞춰 다른 코덱을 지정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "parquet-dictionary-encoding",
       "label": "Parquet 딕셔너리 인코딩",
       "parent": "parquet-compression-codecs",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "반복 값이 많은 열을 사전으로 줄이는 인코딩.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "compression-vs-encoding",
       "label": "압축 vs 인코딩",
       "parent": "parquet-compression-codecs",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "표현 방식과 바이트 압축의 구분.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "select-star-cost",
@@ -185332,6 +185339,149 @@
       "status": "planned",
       "priority": 3,
       "summary": "최적화된 쓰기와 함께 쓰지 않기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "parquet-codec-list",
+      "label": "Parquet 지원 코덱 목록",
+      "parent": "lz4-raw-vs-lz4",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "UNCOMPRESSED·SNAPPY·GZIP·LZO·BROTLI·LZ4·ZSTD·LZ4_RAW.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "lz4-block-format",
+      "label": "LZ4 블록 형식",
+      "parent": "lz4-raw-vs-lz4",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "LZ4_RAW가 쓰는 형식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "rfc-8878-zstd",
+      "label": "RFC 8878",
+      "parent": "zstd-compression-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Zstandard 규격 문서.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "write-vs-read-cost-tradeoff",
+      "label": "쓰기·읽기 비용 절충",
+      "parent": "zstd-compression-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "압축 수준에 따른 비용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "column-chunk-codec",
+      "label": "컬럼 청크별 코덱 기록",
+      "parent": "per-column-compression",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일 메타데이터에 코덱이 남는 위치.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "dictionary-fallback",
+      "label": "딕셔너리 폴백",
+      "parent": "parquet-dictionary-encoding",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사전이 커지면 PLAIN으로 전환.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "rle-bit-packing-hybrid",
+      "label": "RLE/비트패킹 하이브리드",
+      "parent": "parquet-dictionary-encoding",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "ID를 저장하는 인코딩.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "dictionary-page",
+      "label": "사전 페이지",
+      "parent": "parquet-dictionary-encoding",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "컬럼 청크의 사전 저장 위치.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "page-compression-unit",
+      "label": "페이지 압축 단위",
+      "parent": "compression-vs-encoding",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "압축이 적용되는 단위.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "hdfs-block-alignment",
+      "label": "HDFS 블록 정렬",
+      "parent": "parquet-row-group-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "row group을 블록에 맞추기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "write-buffering-cost",
+      "label": "쓰기 버퍼 비용",
+      "parent": "parquet-row-group-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 row group의 메모리 부담.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "page-index",
+      "label": "페이지 인덱스",
+      "parent": "parquet-data-page-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "페이지 단위 통계·위치 인덱스.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "point-lookup-vs-scan",
+      "label": "점 조회 vs 스캔",
+      "parent": "parquet-data-page-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "워크로드별 페이지 선택.",
       "related": [],
       "added": "2026-12-10"
     }
