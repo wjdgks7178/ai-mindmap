@@ -5612,11 +5612,12 @@
       "label": "표 추출",
       "parent": "ocr-doc-ai",
       "domain": "multimodal",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "병합 셀이 있는 표를 구조 그대로 복원하는 문제.",
       "added": "2026-11-03",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "structured-output-extraction",
@@ -190332,6 +190333,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "제목·표 경계를 따라 문서를 자르는 RAG 전처리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "teds-metric",
+      "label": "TEDS 표 구조 점수",
+      "parent": "table-extraction",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표 구조의 정확도를 트리 편집 거리로 재는 지표.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tableformer",
+      "label": "TableFormer",
+      "parent": "table-extraction",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "트랜스포머로 표 구조를 인식하는 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "table-sum-check",
+      "label": "표 합계 검산",
+      "parent": "table-extraction",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추출 후 행·열 합으로 오류를 잡는 검증.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "vlm-vs-pipeline-table",
+      "label": "VLM vs 전용 파이프라인 표 추출",
+      "parent": "table-extraction",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "간편함과 환각 위험의 트레이드오프.",
       "related": [],
       "added": "2026-12-10"
     }
