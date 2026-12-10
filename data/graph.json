@@ -189553,11 +189553,12 @@
       "label": "num_retries 우선순위",
       "parent": "retry-policy",
       "domain": "langgraph",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "헤더>본문>배포>설정.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "order-priority-levels",
@@ -189832,6 +189833,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "대체 모델 단가 차이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "double-retry-amplification",
+      "label": "이중 재시도 증폭",
+      "parent": "num-retries-precedence",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SDK·라우터 재시도가 겹쳐 호출이 (1+N)²로 불어나는 현상.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "per-request-retry-override",
+      "label": "요청별 재시도 재정의",
+      "parent": "num-retries-precedence",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "헤더로 한 요청만 재시도를 0으로 끄는 법.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "idempotency-and-retries",
+      "label": "멱등성과 재시도",
+      "parent": "num-retries-precedence",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중복 실행이 위험한 호출은 재시도를 어떻게 다루나.",
       "related": [],
       "added": "2026-12-10"
     }
