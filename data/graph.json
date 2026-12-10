@@ -69119,44 +69119,48 @@
       "label": "Z-order 열 선택",
       "parent": "zorder-column-limit",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "필터에 자주 쓰는 고카디널리티 열을 고르는 기준.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "colocation-effect",
       "label": "colocation 효과",
       "parent": "zorder-column-limit",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "비슷한 값이 같은 파일에 모이는 정도.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "compaction-vs-zorder",
       "label": "컴팩션 vs Z-order",
       "parent": "zorder-column-limit",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "파일 합치기와 값 모으기의 효과 차이.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "multi-column-skipping-tradeoff",
       "label": "다열 스킵의 절충",
       "parent": "zorder-column-limit",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "열을 더할 때 단일 열 질의가 느려질 수 있는 문제.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "compatibility-assessment-factors",
@@ -189356,6 +189360,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "표본 잡음 측정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "zorder-not-idempotent",
+      "label": "Z-order는 멱등이 아님",
+      "parent": "zorder-column-selection",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 데이터 없으면 효과 없음.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "zorder-needs-stats",
+      "label": "Z-order와 통계",
+      "parent": "zorder-column-selection",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "통계 없는 열 제외.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pick-few-columns",
+      "label": "소수 열 선택",
+      "parent": "multi-column-skipping-tradeoff",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가장 자주 쓰는 열만.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "liquid-clustering-recommended",
+      "label": "liquid clustering 권장",
+      "parent": "compaction-vs-zorder",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파티션·ZORDER 대체.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "file-min-max-ranges",
+      "label": "파일별 min/max 범위",
+      "parent": "colocation-effect",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스킵 판단 근거.",
       "related": [],
       "added": "2026-12-10"
     }
