@@ -69943,55 +69943,60 @@
       "label": "반복 수준",
       "parent": "dremel-nested-encoding",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "값이 어느 반복 필드에서 되풀이되는지 나타내는 수준.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "definition-level",
       "label": "정의 수준",
       "parent": "dremel-nested-encoding",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "경로의 선택 필드 중 몇 개가 정의됐는지 나타내는 수준.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "empty-list-vs-null-list",
       "label": "빈 리스트 vs null 리스트",
       "parent": "dremel-nested-encoding",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정의 수준으로 둘을 구별하는 방법.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "level-rle-encoding",
       "label": "수준의 RLE 인코딩",
       "parent": "dremel-nested-encoding",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "수준 값을 RLE로 압축해 저장.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "dremel-paper",
       "label": "Dremel 논문",
       "parent": "dremel-nested-encoding",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "중첩 데이터를 열 형식으로 질의하는 Google 시스템.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "refresh-interval-minutes",
@@ -185949,6 +185954,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "재생된 개인정보 차단.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "max-definition-level",
+      "label": "최대 정의 수준",
+      "parent": "definition-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스키마에서 계산되는 최댓값.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "level-bit-width",
+      "label": "수준의 비트 폭",
+      "parent": "definition-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최대 수준이 정하는 저장 비트 수.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "record-boundary-level-zero",
+      "label": "레코드 경계(수준 0)",
+      "parent": "repetition-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 레코드 시작 표시.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "nested-list-reassembly",
+      "label": "중첩 리스트 복원",
+      "parent": "repetition-level",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "수준으로 구조를 다시 짜는 과정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "roundtrip-null-semantics-test",
+      "label": "null 의미 라운드트립 시험",
+      "parent": "empty-list-vs-null-list",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "엔진 간 변환 시 구분 유지 확인.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bit-packed-deprecated",
+      "label": "BIT_PACKED 수준 인코딩",
+      "parent": "level-rle-encoding",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "RLE로 대체된 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "multilevel-execution-tree",
+      "label": "다단계 실행 트리",
+      "parent": "dremel-paper",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의를 트리로 나눠 병렬 처리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bigquery-origin",
+      "label": "BigQuery와 Dremel",
+      "parent": "dremel-paper",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Dremel 계보.",
       "related": [],
       "added": "2026-12-10"
     }
