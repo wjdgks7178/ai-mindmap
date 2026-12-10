@@ -126101,22 +126101,24 @@
       "label": "응답 하나의 최대 비용",
       "parent": "budget-headroom",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "컨텍스트·출력 길이로 한 응답 상한 가늠하기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "subagent-spend-cap",
       "label": "서브에이전트 지출 상한",
       "parent": "budget-headroom",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예산이 서브에이전트까지 합산되는 방식.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "hard-limit-at-key-level",
@@ -126182,22 +126184,24 @@
       "label": "단발 query의 예외 동작",
       "parent": "result-subtype-handling",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "오류 결과 뒤 예외를 던지므로 try로 감싸기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "subtype-aware-alerting",
       "label": "subtype별 알림 정책",
       "parent": "result-subtype-handling",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한도형과 실행 오류를 다르게 알리기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "session-store-adapter",
@@ -187370,6 +187374,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "디스크 기록 방지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "budget-cap-margin",
+      "label": "예산 상한 여유",
+      "parent": "single-response-max-cost",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "응답 1회 비용만큼 확보.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "max-subagent-spawn-depth",
+      "label": "CLAUDE_CODE_MAX_SUBAGENT_SPAWN_DEPTH",
+      "parent": "subagent-spend-cap",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서브에이전트 중첩 깊이.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "max-concurrent-subagents",
+      "label": "CLAUDE_CODE_MAX_CONCURRENT_SUBAGENTS",
+      "parent": "subagent-spend-cap",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동시 서브에이전트 수.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "opus-5-delegation",
+      "label": "Opus 5의 위임 경향",
+      "parent": "subagent-spend-cap",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서브에이전트를 더 쉽게 만듦.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "streaming-input-session",
+      "label": "스트리밍 입력 세션",
+      "parent": "single-shot-query-exception",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 후에도 세션 유지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "error-max-structured-output-retries",
+      "label": "error_max_structured_output_retries",
+      "parent": "subtype-aware-alerting",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구조화 출력 재시도 한도.",
       "related": [],
       "added": "2026-12-10"
     }
