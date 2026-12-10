@@ -125409,33 +125409,36 @@
       "label": "한 브랜치 한 worktree 규칙",
       "parent": "branch-per-agent-task",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 브랜치 중복 체크아웃 금지와 우회.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "parallel-agent-file-partition",
       "label": "병렬 에이전트 파일 분할",
       "parent": "branch-per-agent-task",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "충돌을 줄이도록 파일 단위로 작업 나누기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "branch-naming-ai",
       "label": "AI 브랜치 이름 규칙",
       "parent": "branch-per-agent-task",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "ai/<날짜>-<작업> 형식과 정리 주기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "merge-commit-strategy",
@@ -125627,22 +125630,24 @@
       "label": "git rm --cached",
       "parent": "gitignore-env",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "이미 추적 중인 파일의 추적만 해제.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "rotate-leaked-secret",
       "label": "노출된 비밀 폐기·교체",
       "parent": "gitignore-env",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "커밋된 키는 즉시 rotate.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "config-vs-code",
@@ -187815,6 +187820,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "템플릿 선택.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "git-worktree-add",
+      "label": "git worktree add",
+      "parent": "worktree-one-branch-rule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 worktree 만들기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "worktree-lock",
+      "label": "worktree lock",
+      "parent": "worktree-one-branch-rule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이동식 드라이브 등 보호.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "shared-file-ownership",
+      "label": "공유 파일 담당 정하기",
+      "parent": "parallel-agent-file-partition",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "겹치는 파일의 단일 담당.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "branch-cleanup-after-merge",
+      "label": "병합 후 브랜치 정리",
+      "parent": "branch-naming-ai",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "에이전트 브랜치 삭제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "gitignore-tracked-files",
+      "label": "이미 추적 중인 파일과 .gitignore",
+      "parent": "git-rm-cached",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "untrack가 필요한 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "recontamination-risk",
+      "label": "재오염 위험",
+      "parent": "rotate-leaked-secret",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "협업자가 되살릴 수 있음.",
       "related": [],
       "added": "2026-12-10"
     }
