@@ -70003,22 +70003,24 @@
       "label": "refresh_interval_minutes",
       "parent": "max-staleness",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "구체화 뷰 자동 갱신 주기 설정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "mv-three-day-refresh-rule",
       "label": "3일 갱신 규칙",
       "parent": "max-staleness",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "3일 넘게 갱신 안 되면 쿼리가 실패할 수 있다는 운영 제약.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "cdc-staleness-twice-rule",
@@ -70047,11 +70049,12 @@
       "label": "allow_non_incremental_definition",
       "parent": "incremental-refresh",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "비증분 구체화 뷰를 만들기 위한 옵션.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "mv-supported-sql-limits",
@@ -70091,44 +70094,48 @@
       "label": "재작성 조건(열·행 포함)",
       "parent": "smart-tuning",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "뷰가 쿼리의 모든 열·행을 포함해야 재작성됨.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "materialized-view-statistics",
       "label": "materialized_view_statistics",
       "parent": "smart-tuning",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "작업 통계로 뷰 사용 여부와 거부 이유를 확인.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "mv-rejected-reason-cost",
       "label": "rejected_reason COST",
       "parent": "smart-tuning",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "더 효율적인 원본이 있어 뷰를 쓰지 않은 경우.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "tables-get-permission-for-tuning",
       "label": "smart tuning에 필요한 권한",
       "parent": "smart-tuning",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "tables.get·getData 권한이 있어야 혜택을 받음.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "mv-cost-benefit-calculation",
@@ -186174,6 +186181,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "빈 칸에 작은 값을 더해 KL 안정화.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "enable-refresh-option",
+      "label": "enable_refresh",
+      "parent": "refresh-interval-minutes",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자동 새로 고침 on/off.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "refresh-monitoring-alert",
+      "label": "갱신 모니터링 경보",
+      "parent": "mv-three-day-refresh-rule",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "3일 규칙 위반 방지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mv-full-refresh",
+      "label": "전체 새로 고침",
+      "parent": "allow-non-incremental-definition",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비증분 뷰의 갱신 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mv-rewrite-exclusions",
+      "label": "재작성 제외 사례",
+      "parent": "mv-rewrite-conditions",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "UNION ALL·LEFT OUTER JOIN 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "jobs-information-schema",
+      "label": "INFORMATION_SCHEMA.JOBS",
+      "parent": "materialized-view-statistics",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업 이력 조회 뷰.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mv-direct-query-check",
+      "label": "뷰 직접 질의 점검",
+      "parent": "mv-rejected-reason-cost",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "거절 원인 진단 절차.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "bigquery-data-viewer-role",
+      "label": "BigQuery Data Viewer 역할",
+      "parent": "tables-get-permission-for-tuning",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "읽기 권한 역할.",
       "related": [],
       "added": "2026-12-10"
     }
