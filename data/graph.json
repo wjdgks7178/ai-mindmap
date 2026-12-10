@@ -58591,7 +58591,7 @@
       "summary": "replace·redact·mask·hash·encrypt·custom·keep. 직접 실행: 솔트 없는 hash는 실행마다 값이 다르고, encrypt는 decrypt로만 복원, 복호화 대상은 암호화 개체만.",
       "added": "2026-11-21",
       "related": [],
-      "done": "2026-11-29"
+      "done": "2026-12-10"
     },
     {
       "id": "korean-pii-recognizers",
@@ -186984,22 +186984,24 @@
       "label": "Presidio 사용자 정의 인식기",
       "parent": "korean-pii-detection",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한국어 이름·주소 보완.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "hash-consistent-salt",
       "label": "일관된 솔트 해시",
       "parent": "pii-masking-vs-blocking",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "참조 무결성 유지.",
       "related": [],
-      "added": "2026-12-10"
+      "added": "2026-12-10",
+      "done": "2026-12-10"
     },
     {
       "id": "improvement-threshold-stop",
@@ -189451,6 +189453,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "통계 활용 불가.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "presidio-default-replace",
+      "label": "기본 replace 동작",
+      "parent": "presidio-operators",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "DEFAULT 키 없을 때.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "presidio-decrypt",
+      "label": "decrypt",
+      "parent": "presidio-operators",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 키로 복원.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "salt-128-bit-minimum",
+      "label": "솔트 128비트 이상",
+      "parent": "hash-consistent-salt",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문서 권장.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "brute-force-small-domain",
+      "label": "좁은 값 범위의 역산 위험",
+      "parent": "hash-consistent-salt",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전화번호 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "regex-context-checksum",
+      "label": "정규식+문맥+체크섬",
+      "parent": "custom-recognizer-presidio",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인식기 설계.",
       "related": [],
       "added": "2026-12-10"
     }
