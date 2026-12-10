@@ -124725,22 +124725,24 @@
       "label": "거절 응답 처리",
       "parent": "structured-outputs-strict",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "strict 출력에서도 refusal을 먼저 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "grammar-compile-latency",
       "label": "문법 컴파일 지연과 캐시",
       "parent": "structured-outputs-strict",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 스키마 첫 요청이 느린 이유.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "cross-field-validation",
@@ -124780,11 +124782,12 @@
       "label": "reask 패턴",
       "parent": "validation-error-feedback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "오류를 대화에 덧붙여 모델이 고치게 하는 구조.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "retry-token-budget",
@@ -124802,22 +124805,24 @@
       "label": "오류 메시지 설계",
       "parent": "validation-error-feedback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모델이 행동할 수 있게 구체적으로 쓰기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "instructor-library",
       "label": "Instructor 라이브러리",
       "parent": "validation-error-feedback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Pydantic으로 구조화 출력·재시도를 다루는 오픈소스.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "gated-checklist-scoring",
@@ -186608,6 +186613,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "폴백 빈도 모니터링.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "incomplete-response-check",
+      "label": "incomplete 응답 점검",
+      "parent": "refusal-handling",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "max tokens 초과 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "business-rule-validation",
+      "label": "업무 규칙 검증",
+      "parent": "refusal-handling",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스키마가 못 잡는 조건.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "schema-stability",
+      "label": "스키마 고정 운영",
+      "parent": "grammar-compile-latency",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "요청마다 바꾸지 않기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "schema-prewarm",
+      "label": "스키마 워밍",
+      "parent": "grammar-compile-latency",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배포 후 첫 요청 지연 회피.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "json-decode-error-reask",
+      "label": "JSON 디코딩 오류 reask",
+      "parent": "reask-pattern",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파싱 실패도 재시도.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "validation-context-arg",
+      "label": "검증 컨텍스트(context)",
+      "parent": "error-message-design",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "런타임 데이터를 검증기에 전달.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "pydantic-error-url",
+      "label": "Pydantic 오류 URL 제거",
+      "parent": "error-message-design",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토큰 절약.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "from-provider",
+      "label": "from_provider",
+      "parent": "instructor-library",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "제공자 클라이언트 래핑.",
       "related": [],
       "added": "2026-12-10"
     }
