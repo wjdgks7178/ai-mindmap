@@ -6734,11 +6734,12 @@
       "label": "faster-whisper",
       "parent": "whisper",
       "domain": "multimodal",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "CTranslate2 기반으로 Whisper를 더 빠르게 돌리는 구현.",
       "added": "2026-11-04",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "speaker-diarization",
@@ -191639,6 +191640,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "낮은 WER이 곧 높은 의미 이해는 아니라는 점.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ctranslate2",
+      "label": "CTranslate2",
+      "parent": "faster-whisper",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "트랜스포머 모델을 빠르게 추론하는 엔진.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "distil-whisper",
+      "label": "Distil-Whisper",
+      "parent": "faster-whisper",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Whisper를 증류해 줄인 빠른 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "whisper-batched-transcription",
+      "label": "배치 전사",
+      "parent": "faster-whisper",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 구간을 묶어 처리해 속도를 높이는 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "transcribe-generator-gotcha",
+      "label": "segments 제너레이터 주의",
+      "parent": "faster-whisper",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순회해야 전사가 실제로 실행되는 함정.",
       "related": [],
       "added": "2026-12-10"
     }
