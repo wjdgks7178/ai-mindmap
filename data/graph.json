@@ -139564,24 +139564,26 @@
       "label": "Retry-After 헤더",
       "parent": "rate-limiting-429",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "초 또는 날짜로 재시도 시점을 알려 주는 헤더.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "llm-api-rate-limits",
       "label": "LLM API 속도 제한",
       "parent": "rate-limiting-429",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분당 토큰·요청 한도와 대응 방법.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "rate-limit-key-scope",
@@ -139600,36 +139602,39 @@
       "label": "Problem Details (RFC 9457)",
       "parent": "error-response-format",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "application/problem+json 표준 오류 형식.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "error-extension-members",
       "label": "오류 확장 멤버",
       "parent": "error-response-format",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "문제 유형별 추가 필드와 클라이언트의 무시 규칙.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "error-info-leak",
       "label": "오류 정보 노출 주의",
       "parent": "error-response-format",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "스택 트레이스·SQL을 응답에 싣지 않기.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "synchronizer-token",
@@ -189108,6 +189113,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "둘 다 막기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "problem-json-media-type",
+      "label": "application/problem+json",
+      "parent": "problem-details-rfc9457",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 미디어 타입.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "type-uri-about-blank",
+      "label": "type 기본값 about:blank",
+      "parent": "problem-details-rfc9457",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상태 외 의미 없음.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "ignore-unknown-extensions",
+      "label": "모르는 확장 무시",
+      "parent": "error-extension-members",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "호환성 원칙.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "request-id-correlation",
+      "label": "요청 ID 추적",
+      "parent": "error-info-leak",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그와 응답을 연결.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "token-bucket-rate-limit",
+      "label": "토큰 버킷",
+      "parent": "llm-api-rate-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "연속 보충 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "spend-cap-429",
+      "label": "지출 상한 429",
+      "parent": "llm-api-rate-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "retry-after 없음.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "backoff-with-jitter",
+      "label": "백오프와 지터",
+      "parent": "retry-after-header",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재시도 분산.",
       "related": [],
       "added": "2026-12-10"
     }
