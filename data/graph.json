@@ -4996,11 +4996,12 @@
       "label": "서브그래프",
       "parent": "langgraph-send-map-reduce",
       "domain": "langgraph",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "그래프 안에 그래프를 넣어 재사용하고 병렬화.",
       "added": "2026-11-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "langgraph-interrupt",
@@ -191954,6 +191955,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "특성 척도를 맞추는 것이 좋은 관행인 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "subgraph-wrapper-node",
+      "label": "서브그래프 래퍼 노드",
+      "parent": "langgraph-subgraph",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상태 스키마가 다를 때 입출력을 변환하는 노드 함수.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "subgraph-shared-state",
+      "label": "서브그래프와 공유 상태",
+      "parent": "langgraph-subgraph",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상태 키를 공유하면 add_node에 바로 추가하는 방식.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "subgraph-interface-contract",
+      "label": "서브그래프 인터페이스 계약",
+      "parent": "langgraph-subgraph",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "입출력 스키마만 지키면 팀이 독립 개발할 수 있는 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "subgraph-private-history",
+      "label": "에이전트별 비공개 이력",
+      "parent": "langgraph-subgraph",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서브그래프로 에이전트마다 별도 메시지 이력을 두는 설계.",
       "related": [],
       "added": "2026-12-10"
     }
