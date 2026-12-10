@@ -149780,96 +149780,104 @@
       "label": "grad_fn",
       "parent": "computational-graph",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "텐서가 어떤 연산으로 만들어졌는지 가리키는 그래프 진입점.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "leaf-tensor",
       "label": "잎 텐서 (leaf tensor)",
       "parent": "computational-graph",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자가 직접 만든, grad_fn 없는 텐서. .grad가 쌓이는 곳.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "saved-tensors",
       "label": "저장 텐서 (saved tensors)",
       "parent": "computational-graph",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "역전파용으로 순전파 때 저장하는 중간값. 학습 메모리 사용의 원인.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "dynamic-vs-static-graph",
       "label": "동적 그래프 vs 정적 그래프",
       "parent": "computational-graph",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "매 반복 새로 그리는 PyTorch 방식과 미리 정의하는 방식의 차이.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "retain-graph",
       "label": "retain_graph",
       "parent": "computational-graph",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "backward 후 그래프를 해제하는 기본 동작과 두 번 backward하는 법.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "inference-mode",
       "label": "inference_mode",
       "parent": "requires-grad",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "no_grad보다 강한 추론 전용 모드. 속도와 제약.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "no-grad-context",
       "label": "torch.no_grad()",
       "parent": "requires-grad",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "구역 안 연산을 그래프에 기록하지 않는 컨텍스트.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "nn-parameter",
       "label": "nn.Parameter",
       "parent": "requires-grad",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "requires_grad가 기본 True인 학습 대상 텐서.",
       "aka": [],
       "related": [],
-      "added": "2026-12-05"
+      "added": "2026-12-05",
+      "done": "2026-12-10"
     },
     {
       "id": "jacobian-matrix",
@@ -188808,6 +188816,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "TRPO의 핵심 연산.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "backward-graph-dag",
+      "label": "역전파 그래프(DAG)",
+      "parent": "grad-fn",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "연쇄 법칙으로 거꾸로 계산.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "retain-grad",
+      "label": "retain_grad",
+      "parent": "leaf-tensor",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비잎 텐서의 기울기 보존.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "save-for-backward",
+      "label": "save_for_backward",
+      "parent": "saved-tensors",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자 정의 Function.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "version-counter",
+      "label": "버전 카운터",
+      "parent": "saved-tensors",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인플레이스 수정 감지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "concurrent-backward-race",
+      "label": "동시 backward 경쟁",
+      "parent": "retain-graph",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공유 파라미터 .grad.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "eval-vs-no-grad",
+      "label": "eval()과 no_grad의 차이",
+      "parent": "no-grad-context",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모듈 동작 vs 기울기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "serving-inference-mode",
+      "label": "서빙에서 inference_mode",
+      "parent": "inference-mode",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추론 전용 최적화.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "freeze-requires-grad-false",
+      "label": "requires_grad_(False)",
+      "parent": "nn-parameter",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 일부 얼리기.",
       "related": [],
       "added": "2026-12-10"
     }
