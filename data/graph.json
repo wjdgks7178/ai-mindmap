@@ -137212,60 +137212,65 @@
       "label": "tool_reference 블록",
       "parent": "defer-loading",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "검색 결과로 도구를 가리키는 블록, API가 전체 정의로 확장.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "non-deferred-core-tools",
       "label": "핵심 도구 비지연 유지",
       "parent": "defer-loading",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "자주 쓰는 3~5개는 검색 없이 쓰게 둔다.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "defer-loading-cache-control",
       "label": "defer_loading과 캐시",
       "parent": "defer-loading",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "지연 도구에는 cache_control 불가, 캐시 지점은 비지연 도구에.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "mcp-toolset-defer",
       "label": "MCP 툴셋 지연 설정",
       "parent": "defer-loading",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "mcp_toolset의 default_config로 서버 단위 지연.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "regex-tool-search",
       "label": "Regex 도구 검색",
       "parent": "bm25-search",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Python 정규식 패턴으로 도구를 찾는 변형.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "tool-discoverability",
@@ -137284,12 +137289,13 @@
       "label": "키워드 vs 의미 검색",
       "parent": "bm25-search",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "BM25와 임베딩의 강점·약점 비교.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "embedding-tool-search",
@@ -187992,6 +187998,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "줄인 뒤 평가.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "server-tool-use-search",
+      "label": "server_tool_use 검색 호출",
+      "parent": "tool-reference-block",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "srvtoolu ID와 결과.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "empty-search-result",
+      "label": "빈 검색 결과",
+      "parent": "tool-reference-block",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류가 아닌 빈 배열.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "all-tools-deferred-error",
+      "label": "모든 도구 지연 오류",
+      "parent": "non-deferred-core-tools",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최소 하나는 비지연.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tool-namespace-prefix",
+      "label": "도구 이름 접두어",
+      "parent": "non-deferred-core-tools",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "github_·slack_.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tool-use-prompt-caching",
+      "label": "도구 사용과 프롬프트 캐싱",
+      "parent": "defer-loading-cache-control",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무엇이 캐시를 깨는가.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "mcp-connector",
+      "label": "MCP 커넥터",
+      "parent": "mcp-toolset-defer",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원격 MCP 서버 연결.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tool-count-selection-accuracy",
+      "label": "도구 수와 선택 정확도",
+      "parent": "mcp-toolset-defer",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "30~50개 초과 시 하락.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tool-search-error-codes",
+      "label": "도구 검색 오류 코드",
+      "parent": "regex-tool-search",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "invalid_tool_input 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "custom-tool-search-impl",
+      "label": "직접 만든 도구 검색",
+      "parent": "keyword-vs-semantic-search",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 3,
+      "summary": "tool_result에 tool_reference.",
       "related": [],
       "added": "2026-12-10"
     }
