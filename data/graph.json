@@ -137545,84 +137545,91 @@
       "label": "CSP nonce",
       "parent": "csp",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "응답마다 난수를 만들어 허용 스크립트에만 붙이는 방식.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "strict-dynamic",
       "label": "strict-dynamic",
       "parent": "csp",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "nonce 스크립트가 불러온 스크립트를 허용하는 키워드.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "frame-ancestors",
       "label": "frame-ancestors",
       "parent": "csp",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "누가 내 페이지를 임베드할 수 있는지 제한(클릭재킹 방어).",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "unsafe-inline-eval",
       "label": "unsafe-inline·unsafe-eval",
       "parent": "csp",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "피해야 할 CSP 키워드와 리팩터링 방법.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "samesite-cookie",
       "label": "SameSite 쿠키",
       "parent": "cookie-attributes",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "교차 사이트 요청에 쿠키를 붙일지 정하는 속성.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "host-cookie-prefix",
       "label": "__Host- 접두사",
       "parent": "cookie-attributes",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Secure·Path=/·Domain 없음을 브라우저가 강제.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "localstorage-token-risk",
       "label": "localStorage 토큰 위험",
       "parent": "cookie-attributes",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "XSS로 JWT를 훔칠 수 있어 HttpOnly 쿠키가 대안.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "rls-policy-per-operation",
@@ -188179,6 +188186,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "계정 식별 키 구성.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "csp-hash-source",
+      "label": "CSP 해시 소스",
+      "parent": "csp-nonce",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정적 스크립트용 sha256 허용.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "strict-csp",
+      "label": "엄격한 CSP",
+      "parent": "strict-dynamic",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "nonce/해시 + object-src none + base-uri none.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "clickjacking",
+      "label": "클릭재킹",
+      "parent": "frame-ancestors",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "투명 프레임으로 클릭 유도.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "trusted-types-eval",
+      "label": "trusted-types-eval",
+      "parent": "unsafe-inline-eval",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "eval 대안(지원 브라우저).",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "csrf-token-with-samesite",
+      "label": "CSRF 토큰 병용",
+      "parent": "samesite-cookie",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SameSite만으로는 불충분.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "cookie-tossing",
+      "label": "쿠키 토싱",
+      "parent": "host-cookie-prefix",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "하위 도메인에서 쿠키 덮어쓰기.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "httponly-cookie-session",
+      "label": "HttpOnly 쿠키 세션",
+      "parent": "localstorage-token-risk",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "JS가 못 읽는 세션.",
       "related": [],
       "added": "2026-12-10"
     }
