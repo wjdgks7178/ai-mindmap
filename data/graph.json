@@ -128108,33 +128108,36 @@
       "label": "종료 사유 기준선",
       "parent": "stop-reason-dashboard",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정상 비율을 먼저 재서 알림 임계값을 정하는 법.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "truncation-rate-alert",
       "label": "잘림 비율 알림",
       "parent": "stop-reason-dashboard",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "max_tokens 비율이 0이 아닐 때 울리는 알림 설계.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "refusal-rate-regression",
       "label": "거절 비율 회귀 감시",
       "parent": "stop-reason-dashboard",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "프롬프트 변경 뒤 refusal 급증을 잡는 법.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "empty-end-turn-detection",
@@ -189283,6 +189286,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "표본 감사.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "stop-reason-segmentation",
+      "label": "종료 사유 분류 단위",
+      "parent": "stop-reason-baseline",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서비스·모델·프롬프트 버전별.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "json-truncation-parse-error",
+      "label": "JSON 잘림과 파싱 오류",
+      "parent": "truncation-rate-alert",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구조화 출력 위험.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "eval-set-refusal-check",
+      "label": "평가 세트 거절 점검",
+      "parent": "refusal-rate-regression",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변경 전후 비교.",
       "related": [],
       "added": "2026-12-10"
     }
