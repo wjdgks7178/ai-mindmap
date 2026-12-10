@@ -137636,84 +137636,91 @@
       "label": "작업별 RLS 정책",
       "parent": "rls-row-level-security",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "SELECT·INSERT·UPDATE·DELETE마다 using·with check를 분리.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "service-role-key-server-only",
       "label": "service_role 키 서버 전용",
       "parent": "rls-row-level-security",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "RLS를 우회하는 키를 브라우저에 노출하지 않기.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "view-security-invoker",
       "label": "뷰 security_invoker",
       "parent": "rls-row-level-security",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "뷰가 RLS를 우회하지 않게 하는 설정.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "rls-performance-select-wrap",
       "label": "RLS 성능: select 감싸기",
       "parent": "rls-row-level-security",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "auth.uid()를 (select ...)로 감싸 문장당 한 번 평가.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "pgtap-rls-tests",
       "label": "pgTAP RLS 테스트",
       "parent": "rls-row-level-security",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "역할별 허용·거부 케이스를 자동 검증.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "mutation-xss",
       "label": "mutation XSS",
       "parent": "dompurify",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정제 후 브라우저가 HTML을 재해석하며 생기는 우회.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "dom-clobbering",
       "label": "DOM clobbering",
       "parent": "dompurify",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "id·name 속성으로 전역 객체를 덮어쓰는 공격.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "textcontent-vs-innerhtml",
@@ -137732,12 +137739,13 @@
       "label": "정제는 마지막 단계",
       "parent": "dompurify",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정제 뒤에 마크업을 수정하지 않는 원칙.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-10"
     },
     {
       "id": "push-protection-bypass",
@@ -188263,6 +188271,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "JS가 못 읽는 세션.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "grants-vs-policies",
+      "label": "grant와 policy",
+      "parent": "rls-policy-per-operation",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업 가능 여부 vs 대상 행.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "auth-uid-null-anon",
+      "label": "anon의 auth.uid()는 null",
+      "parent": "rls-policy-per-operation",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "or null 분기 금지.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "app-meta-vs-user-meta",
+      "label": "app vs user 메타데이터",
+      "parent": "rls-policy-per-operation",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "권한에는 app_metadata.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "rls-bypass-keys",
+      "label": "RLS 우회 키",
+      "parent": "service-role-key-server-only",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비밀 키의 위험.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "postgres-15-security-invoker",
+      "label": "Postgres 15 security_invoker",
+      "parent": "view-security-invoker",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "옵션 지원 버전.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "security-definer-search-path",
+      "label": "security definer와 search_path",
+      "parent": "rls-performance-select-wrap",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "빈 search_path와 스키마 명시.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "policy-recursion-42p17",
+      "label": "정책 순환 42P17",
+      "parent": "rls-performance-select-wrap",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재귀 정책 오류.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "supabase-test-db",
+      "label": "supabase test db",
+      "parent": "pgtap-rls-tests",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "DB 테스트 실행.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "dompurify-wiki",
+      "label": "DOMPurify 위키",
+      "parent": "mutation-xss",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공격 부류 상세.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "sanitize-named-props",
+      "label": "SANITIZE_NAMED_PROPS",
+      "parent": "dom-clobbering",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "user-content- 접두어.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "use-profiles-html",
+      "label": "USE_PROFILES html",
+      "parent": "sanitize-last-step",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "HTML만 허용.",
       "related": [],
       "added": "2026-12-10"
     }
