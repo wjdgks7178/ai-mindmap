@@ -19,7 +19,7 @@ SELECT * FROM items ORDER BY embedding <-> $1 LIMIT 5; -- 다른 연산자: 이 
 ## 그림으로 보기
 ```mermaid
 flowchart TD
-  I["인덱스: vector_cosine_ops"] --> Q{"쿼리 연산자 <=> ?"}
+  I["인덱스: vector_cosine_ops"] --> Q{"쿼리 연산자 &lt;=> ?"}
   Q -->|예| U["인덱스 사용"]
   Q -->|아니오| S["전체 스캔"]
 ```

@@ -18,7 +18,7 @@ CREATE INDEX ON items USING hnsw (embedding vector_l2_ops);
 ## 그림으로 보기
 ```mermaid
 flowchart LR
-  A["쿼리 벡터"] --> D["<-> L2 거리"]
+  A["쿼리 벡터"] --> D["&lt;-> L2 거리"]
   D --> O["가까운 순 정렬 LIMIT k"]
 ```
 

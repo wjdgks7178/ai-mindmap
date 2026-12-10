@@ -19,7 +19,7 @@ def route_decision(state) -> Literal["reasoning_node", "fallback_node"]:
 ## 그림으로 보기
 ```mermaid
 flowchart TD
-  R["reasoning_node"] --> D{"remaining_steps <= 2?"}
+  R["reasoning_node"] --> D{"remaining_steps &lt;= 2?"}
   D -->|예| F["fallback_node → END"]
   D -->|아니오| R
 ```

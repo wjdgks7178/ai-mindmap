@@ -19,7 +19,7 @@ SELECT 1 - (embedding <=> '[3,1,2]') AS cosine_similarity FROM items;
 ## 그림으로 보기
 ```mermaid
 flowchart TD
-  Q["질의 벡터"] --> N["<#> 음의 내적"]
+  Q["질의 벡터"] --> N["&lt;#> 음의 내적"]
   N --> S["ORDER BY ASC = 내적 큰 순"]
   N --> R["* -1 = 실제 내적"]
 ```

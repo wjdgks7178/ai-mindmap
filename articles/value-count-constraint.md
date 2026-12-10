@@ -17,7 +17,7 @@ value_count { min: 1 max: 1 }
 ## 그림으로 보기
 ```mermaid
 flowchart LR
-  V["예제의 값들"] --> C{"min <= 개수 <= max?"}
+  V["예제의 값들"] --> C{"min &lt;= 개수 &lt;= max?"}
   C -->|예| OK["정상"]
   C -->|아니오| AN["이상"]
 ```
