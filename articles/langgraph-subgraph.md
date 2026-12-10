@@ -20,11 +20,11 @@
 ```mermaid
 flowchart LR
   S["START"] --> N1["노드 1"]
-  N1 --> SG["서브그래프 노드"]
-  subgraph SG["서브그래프"]
+  N1 --> A
+  subgraph SUB["서브그래프 (부모에게는 노드 하나)"]
     A["단계 A"] --> B["단계 B"]
   end
-  SG --> N3["노드 3"]
+  B --> N3["노드 3"]
   N3 --> E["END"]
 ```
 ```mermaid
