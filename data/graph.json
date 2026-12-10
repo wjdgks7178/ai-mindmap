@@ -124380,33 +124380,36 @@
       "label": "키별 예산과 속도 제한",
       "parent": "virtual-api-keys",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "max_budget·tpm·rpm으로 비용과 폭주를 막는 설정.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "model-alias-routing",
       "label": "모델 별칭 매핑",
       "parent": "virtual-api-keys",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "클라이언트 수정 없이 모델을 바꾸는 aliases.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "spend-attribution",
       "label": "지출 귀속",
       "parent": "virtual-api-keys",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "키·팀 단위로 LLM 비용을 나눠 청구하기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "semantic-cache",
@@ -124461,33 +124464,36 @@
       "label": "쿨다운과 서킷 브레이커",
       "parent": "provider-fallback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "실패가 쌓인 배포를 잠깐 제외하는 장치.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "context-window-fallback",
       "label": "컨텍스트 창 폴백",
       "parent": "provider-fallback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "긴 입력이면 더 긴 컨텍스트 모델로 넘기기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "fallback-quality-check",
       "label": "폴백 후 품질 점검",
       "parent": "provider-fallback",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "대체 모델의 출력 형식·품질·데이터 경로 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "pii-masking-vs-blocking",
@@ -186514,6 +186520,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "변경 시 자동 무효화.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "upperbound-key-params",
+      "label": "키 생성 상한 설정",
+      "parent": "key-budget-and-rate-limit",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "upperbound_key_generate_params.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "tpm-rpm-limits",
+      "label": "tpm·rpm 제한",
+      "parent": "key-budget-and-rate-limit",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분당 토큰·요청.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "actual-model-logging",
+      "label": "실제 응답 모델 기록",
+      "parent": "model-alias-routing",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "별칭 사용 시 추적.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "budget-alerts",
+      "label": "예산 경보",
+      "parent": "spend-attribution",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지출 임계 알림.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "allowed-fails-counting-mode",
+      "label": "allowed_fails 카운트 모드",
+      "parent": "cooldown-circuit-breaker",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실패 횟수 기반 쿨다운.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "weighted-failover",
+      "label": "enable_weighted_failover",
+      "parent": "cooldown-circuit-breaker",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 모델 그룹 내 재시도.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "content-policy-fallback",
+      "label": "콘텐츠 정책 폴백",
+      "parent": "context-window-fallback",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정책 거절 시 대체 모델.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "fallback-rate-dashboard",
+      "label": "폴백 비율 대시보드",
+      "parent": "fallback-quality-check",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "폴백 빈도 모니터링.",
       "related": [],
       "added": "2026-12-10"
     }
