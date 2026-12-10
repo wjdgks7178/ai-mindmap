@@ -69325,33 +69325,36 @@
       "label": "autoCompact.minNumFiles",
       "parent": "auto-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "압축을 시작하는 최소 작은 파일 수 설정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "autocompact-max-file-size",
       "label": "autoCompact.maxFileSize",
       "parent": "auto-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "자동 압축의 출력 파일 크기 설정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "synchronous-compaction-write-latency",
       "label": "동기 압축과 쓰기 지연",
       "parent": "auto-compaction",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "쓰기 직후 압축이 쓰기 시간을 늘리는 문제.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "streaming-small-file-accumulation",
@@ -69402,33 +69405,36 @@
       "label": "쓰기 시점 vs 쓰기 후 압축",
       "parent": "optimized-write",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "작은 파일을 막을지 합칠지의 설계 선택.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "delta-target-file-size-property",
       "label": "delta.targetFileSize",
       "parent": "target-file-size",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "테이블 속성으로 목표 파일 크기를 수동 지정.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "file-size-autotune",
       "label": "파일 크기 자동 조정",
       "parent": "target-file-size",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "테이블 크기에 따라 256MB~1GB를 고르는 기능.",
       "related": [],
-      "added": "2026-11-23"
+      "added": "2026-11-23",
+      "done": "2026-12-10"
     },
     {
       "id": "parquet-row-group-size",
@@ -185194,6 +185200,138 @@
       "status": "planned",
       "priority": 3,
       "summary": "같은 쿼리가 같은 결과를 보는 성질.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "autocompact-property-values",
+      "label": "autoCompact 속성 값",
+      "parent": "autocompact-min-num-files",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "auto·legacy·true·false 의미.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "history-auto-flag",
+      "label": "이력의 auto 표시",
+      "parent": "autocompact-min-num-files",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OPTIMIZE 이력 operationParameters.auto.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "session-level-override",
+      "label": "세션 수준 설정 우선",
+      "parent": "autocompact-max-file-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션 false가 테이블 설정을 덮음.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "iceberg-autocompact-conf",
+      "label": "Iceberg 자동 압축 설정",
+      "parent": "autocompact-max-file-size",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "spark.databricks.iceberg.* 대응 설정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "background-auto-compaction",
+      "label": "백그라운드 자동 압축",
+      "parent": "synchronous-compaction-write-latency",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "UC 관리형 테이블의 비동기 압축.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "migrate-autocompact-legacy",
+      "label": "레거시 자동 압축 이전",
+      "parent": "synchronous-compaction-write-latency",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "설정 제거와 UNSET 절차.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "best-effort-file-size",
+      "label": "최선 노력 크기 적용",
+      "parent": "delta-target-file-size-property",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "목표 크기가 보장이 아닌 이유.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "uc-managed-optimize-only",
+      "label": "관리형 테이블은 OPTIMIZE만 준수",
+      "parent": "delta-target-file-size-property",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "DBR 11.3+ 조건.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "existing-files-not-rewritten",
+      "label": "기존 파일은 재작성 안 됨",
+      "parent": "file-size-autotune",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "목표가 커져도 작은 파일 잔존.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "autotune-table-size-curve",
+      "label": "테이블 크기별 목표 곡선",
+      "parent": "file-size-autotune",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "2.56TB~10TB 선형 구간.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "optimized-write-defaults",
+      "label": "최적화된 쓰기 기본 활성 범위",
+      "parent": "write-time-vs-post-write-compaction",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MERGE·CTAS·INSERT 등.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "coalesce-repartition-caution",
+      "label": "coalesce·repartition 주의",
+      "parent": "write-time-vs-post-write-compaction",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적화된 쓰기와 함께 쓰지 않기.",
       "related": [],
       "added": "2026-12-10"
     }
