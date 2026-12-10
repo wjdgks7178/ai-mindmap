@@ -6768,11 +6768,12 @@
       "label": "끼어들기(barge-in)",
       "parent": "voice-agent",
       "domain": "multimodal",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "AI가 말하는 중 사용자가 끊고 들어오는 상황 처리.",
       "added": "2026-11-04",
-      "related": []
+      "related": [],
+      "done": "2026-12-10"
     },
     {
       "id": "webrtc",
@@ -191684,6 +191685,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "순회해야 전사가 실제로 실행되는 함정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "turn-detection",
+      "label": "턴 감지",
+      "parent": "barge-in",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자가 말을 끝냈는지 판단해 응답 시점을 정하는 기술.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "false-interruption",
+      "label": "거짓 끼어들기",
+      "parent": "barge-in",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "소음을 말로 오인해 멈췄다가 다시 이어 말하는 처리.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "backchannel",
+      "label": "맞장구(backchannel)",
+      "parent": "barge-in",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "짧은 반응과 진짜 끼어들기를 구별하는 문제.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "uninterruptible-speech",
+      "label": "끼어들기 불가 발화",
+      "parent": "barge-in",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중요 고지를 끝까지 말하게 하는 설정.",
+      "related": [],
+      "added": "2026-12-10"
+    },
+    {
+      "id": "history-truncation-on-interrupt",
+      "label": "끼어들기 시 기록 자르기",
+      "parent": "barge-in",
+      "domain": "multimodal",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자가 들은 부분까지만 대화 이력에 남기는 이유.",
       "related": [],
       "added": "2026-12-10"
     }
