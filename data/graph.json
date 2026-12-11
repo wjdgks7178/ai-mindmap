@@ -190922,11 +190922,16 @@
    "label": "광범위 허용 규칙의 위험",
    "parent": "risk-tiering",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "셸·인터프리터 와일드카드가 분류기를 우회하는 문제.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "risk-tiering",
+    "transcript-classifier",
+    "filesystem-network-isolation"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "fpr-fnr-tradeoff",
@@ -195262,6 +195267,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "종료 전 임시 코드 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "wildcard-interpreter-rule",
+   "label": "인터프리터 와일드카드",
+   "parent": "blanket-permission-rule-risk",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "python *·node *가 임의 실행을 허용.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "narrow-allow-rule",
+   "label": "좁은 허용 규칙",
+   "parent": "blanket-permission-rule-risk",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "명령·인자까지 구체적으로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "allowlist-audit",
+   "label": "허용 목록 점검",
+   "parent": "blanket-permission-rule-risk",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오래된 규칙을 정기적으로 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "classifier-bypass",
+   "label": "분류기 우회",
+   "parent": "blanket-permission-rule-risk",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 규칙이 안전 장치를 건너뛰는 경로.",
    "added": "2026-12-11",
    "related": []
   }
