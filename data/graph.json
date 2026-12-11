@@ -191851,11 +191851,16 @@
    "label": "실시간+배치 혼합 설계",
    "parent": "batch-vs-realtime-tradeoff",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "화면용과 분석용 호출을 나누는 구조.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-vs-realtime-tradeoff",
+    "batch-cost-estimate",
+    "batch-unsupported-params"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "reflection-tokens",
@@ -197698,6 +197703,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "플랫폼별 조건 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "async-job-queue",
+   "label": "비동기 작업 큐",
+   "parent": "hybrid-realtime-batch-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치 대상을 큐에 쌓아 주기 제출.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "shared-call-wrapper",
+   "label": "공통 호출 래퍼",
+   "parent": "hybrid-realtime-batch-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모드만 바꿔 실시간·배치를 전환.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expired-to-realtime",
+   "label": "만료 건 실시간 보완",
+   "parent": "hybrid-realtime-batch-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "급한 건만 즉시 호출로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "workload-cost-split",
+   "label": "용도별 비용 분리 기록",
+   "parent": "hybrid-realtime-batch-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실시간·배치 비용을 따로 측정.",
    "added": "2026-12-11",
    "related": []
   }
