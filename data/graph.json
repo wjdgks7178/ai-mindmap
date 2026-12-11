@@ -190145,11 +190145,16 @@
    "label": "지연-처리량 트레이드오프",
    "parent": "inference-latency-throughput",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치 크기에 따라 두 값이 반대로 움직이는 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ttft-metric",
+    "continuous-batching",
+    "memory-bandwidth-bound"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "metric-choice-effect",
@@ -192846,6 +192851,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "입력 모양을 제한해 컴파일 반복을 막기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "model-bandwidth-utilization",
+   "label": "MBU 모델 대역폭 활용률",
+   "parent": "latency-throughput-tradeoff",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "달성 메모리 대역폭을 최대치와 비교하는 지표.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "compute-bound-vs-memory-bound",
+   "label": "연산 병목 vs 메모리 병목",
+   "parent": "latency-throughput-tradeoff",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치 크기에 따라 병목이 바뀌는 현상.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "static-vs-dynamic-batching",
+   "label": "정적·동적 배칭",
+   "parent": "latency-throughput-tradeoff",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요청을 묶는 고전적 방식과 한계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "serving-sla-design",
+   "label": "서빙 SLA 설계",
+   "parent": "latency-throughput-tradeoff",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "TTFT·ITL·처리량 목표를 함께 정하기.",
    "added": "2026-12-11",
    "related": []
   }
