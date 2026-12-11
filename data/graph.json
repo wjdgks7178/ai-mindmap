@@ -190897,11 +190897,15 @@
    "label": "분류기 차단 규칙 묶음",
    "parent": "risk-tiering",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파괴·보안 약화·신뢰 경계·검토 우회의 네 묶음.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "risk-tiering",
+    "transcript-classifier"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "blanket-permission-rule-risk",
@@ -195116,6 +195120,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "키를 샌드박스 밖에 두고 프록시가 붙임.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "narrow-allow-exceptions",
+   "label": "좁은 허용 예외",
+   "parent": "classifier-block-rule-groups",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "차단 규칙의 예외는 최소로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "org-agent-policy",
+   "label": "조직 에이전트 정책",
+   "parent": "classifier-block-rule-groups",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "네 묶음을 뼈대로 정책 작성.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "overeager-behavior",
+   "label": "과욕 행동",
+   "parent": "classifier-block-rule-groups",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요청 범위를 넘어서는 에이전트 행동.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "protected-branch-force-push",
+   "label": "보호 브랜치 강제 푸시",
+   "parent": "classifier-block-rule-groups",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검토 우회의 대표 사례.",
    "added": "2026-12-11",
    "related": []
   }
