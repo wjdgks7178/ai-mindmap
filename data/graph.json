@@ -191962,11 +191962,16 @@
    "label": "웹 검색 보완",
    "parent": "corrective-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "내부 검색이 부족할 때 웹으로 확장하는 방식과 위험.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "corrective-rag",
+    "retrieval-evaluator",
+    "reasoning-blind-classifier"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "crag-in-langgraph",
@@ -198067,6 +198072,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "application/jsonl은 미표준.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "allowed-domain-list",
+   "label": "허용 도메인 목록",
+   "parent": "web-search-fallback",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "웹 검색 범위를 신뢰 출처로 제한.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "query-sanitization",
+   "label": "질의 정제",
+   "parent": "web-search-fallback",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내부 정보가 외부로 나가지 않게.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "web-result-provenance",
+   "label": "웹 결과 출처 기록",
+   "parent": "web-search-fallback",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "URL·날짜를 함께 남김.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "web-prompt-injection",
+   "label": "웹 프롬프트 인젝션",
+   "parent": "web-search-fallback",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "웹 페이지에 심은 지시의 위험.",
    "added": "2026-12-11",
    "related": []
   }
