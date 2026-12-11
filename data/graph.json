@@ -191702,11 +191702,16 @@
    "label": "WER과 이해의 차이",
    "parent": "wer",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "낮은 WER이 곧 높은 의미 이해는 아니라는 점.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "wer",
+    "cer",
+    "wer-normalization"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "ctranslate2",
@@ -192970,6 +192975,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "철자 숫자와 아라비아 숫자를 맞추는 처리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "semantic-distance-semdist",
+   "label": "SemDist 의미 거리",
+   "parent": "wer-vs-understanding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문장 임베딩 거리로 인식 오류의 의미 차이를 재는 지표.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "slot-f1",
+   "label": "슬롯 F1",
+   "parent": "wer-vs-understanding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화 시스템이 핵심 정보를 뽑은 정확도.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "asr-llm-cascade",
+   "label": "ASR-LLM 캐스케이드",
+   "parent": "wer-vs-understanding",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "음성 인식 결과를 LLM에 넘기는 파이프라인과 오류 전파.",
    "added": "2026-12-11",
    "related": []
   }
