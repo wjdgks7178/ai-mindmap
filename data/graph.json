@@ -189948,11 +189948,15 @@
    "label": "GraphRecursionError 처리",
    "parent": "langgraph-recursion-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한도 초과 오류를 잡아 대체 응답·로그로 연결.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-recursion-limit",
+    "langgraph-remaining-steps"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "langgraph-step-counter",
@@ -193055,6 +193059,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "config 최상위 키와 환경변수.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "partial-result-recovery",
+   "label": "부분 결과 복구",
+   "parent": "graph-recursion-error-handling",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오류 뒤 체크포인트에서 마지막 상태를 읽기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "loop-termination-guarantee",
+   "label": "루프 종료 보장",
+   "parent": "graph-recursion-error-handling",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "종료 조건을 코드로 보장하는 설계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "agent-loop-diagnosis",
+   "label": "에이전트 루프 원인 진단",
+   "parent": "graph-recursion-error-handling",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복되는 노드를 트레이스로 찾기.",
    "added": "2026-12-11",
    "related": []
   }
