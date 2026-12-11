@@ -190604,11 +190604,15 @@
    "label": "OCR 교차 대조",
    "parent": "ocr-hallucination",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전용 OCR과 VLM 결과를 비교해 불일치를 걸러내는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ocr-hallucination",
+    "ocr-confidence-routing"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "ocr-confidence-routing",
@@ -194365,6 +194369,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "OCR 텍스트와 이미지를 함께 검색.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "field-type-tolerance",
+   "label": "필드 유형별 허용 오차",
+   "parent": "ocr-cross-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "숫자는 완전 일치, 이름은 편집 거리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "dual-extraction",
+   "label": "이중 추출",
+   "parent": "ocr-cross-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 방식으로 뽑아 비교.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "correlated-errors",
+   "label": "상관된 오류",
+   "parent": "ocr-cross-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 방식이 같은 열화에 같이 틀리는 경우.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "high-risk-field-policy",
+   "label": "고위험 필드 정책",
+   "parent": "ocr-cross-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "금액·계좌에만 엄격 검증.",
    "added": "2026-12-11",
    "related": []
   }
