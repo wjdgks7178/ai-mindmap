@@ -189934,11 +189934,14 @@
    "label": "RemainingSteps",
    "parent": "langgraph-recursion-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "남은 step 수를 읽어 한도 직전 마무리 경로로 보내기.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-recursion-limit"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "graph-recursion-error-handling",
@@ -193008,6 +193011,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "음성 인식 결과를 LLM에 넘기는 파이프라인과 오류 전파.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "managed-values",
+   "label": "관리 값 managed values",
+   "parent": "langgraph-remaining-steps",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상태에 선언하면 런타임이 채우는 값.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fallback-node-pattern",
+   "label": "폴백 노드 패턴",
+   "parent": "langgraph-remaining-steps",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한도 직전 최선의 답으로 마무리하는 노드.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "superstep",
+   "label": "슈퍼스텝",
+   "parent": "langgraph-remaining-steps",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬 노드를 한 묶음으로 세는 실행 단위.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "recursion-limit-config",
+   "label": "recursion_limit 설정 위치",
+   "parent": "langgraph-remaining-steps",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "config 최상위 키와 환경변수.",
    "added": "2026-12-11",
    "related": []
   }
