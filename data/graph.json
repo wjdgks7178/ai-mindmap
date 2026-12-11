@@ -190654,11 +190654,15 @@
    "label": "PP-OCR",
    "parent": "ocr-hallucination",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "경량 전용 OCR 모델 계열.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ocr-hallucination",
+    "ocr-cross-check"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "madr",
@@ -194499,6 +194503,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "두 오류가 서로 가려 못 잡는 경우.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "pp-structurev3",
+   "label": "PP-StructureV3",
+   "parent": "pp-ocr",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복잡한 PDF를 Markdown·JSON으로 변환.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "paddleocr-vl",
+   "label": "PaddleOCR-VL",
+   "parent": "pp-ocr",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0.9B 문서 파싱 비전-언어 모델.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "text-detection-recognition",
+   "label": "검출-인식 분업",
+   "parent": "pp-ocr",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "글자 위치 찾기와 읽기를 나눈 구조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "lightweight-ocr-edge",
+   "label": "경량 OCR과 엣지 배포",
+   "parent": "pp-ocr",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "수 MB 모델로 CPU·모바일에서 구동.",
    "added": "2026-12-11",
    "related": []
   }
