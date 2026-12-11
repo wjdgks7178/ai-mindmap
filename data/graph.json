@@ -190530,11 +190530,16 @@
    "label": "레이아웃 기반 청킹",
    "parent": "layout-analysis",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제목·표 경계를 따라 문서를 자르는 RAG 전처리.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "layout-analysis",
+    "reading-order",
+    "docling"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "teds-metric",
@@ -194133,6 +194138,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "정답 순서와의 일치도 측정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "hierarchical-chunker",
+   "label": "HierarchicalChunker",
+   "parent": "layout-aware-chunking",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서 구조 요소별로 청크를 만드는 청커.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "hybrid-chunker",
+   "label": "HybridChunker",
+   "parent": "layout-aware-chunking",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 한도에 맞춰 분할·병합하는 청커.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "contextualize-chunk",
+   "label": "청크 contextualize",
+   "parent": "layout-aware-chunking",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제목 경로 메타데이터를 합친 임베딩 입력.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "table-header-repeat",
+   "label": "표 헤더 반복",
+   "parent": "layout-aware-chunking",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쪼갠 표 조각마다 헤더를 붙이기.",
    "added": "2026-12-11",
    "related": []
   }
