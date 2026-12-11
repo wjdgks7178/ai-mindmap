@@ -191218,11 +191218,16 @@
    "label": "idf 평활",
    "parent": "tf-idf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "1+N, 1+n_t 보정으로 0 나눔을 피하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "tf-idf",
+    "bag-of-words",
+    "tf-variants"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "bag-of-words",
@@ -195921,6 +195926,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "지속적인 공격 시험과 수정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "l2-normalization-tfidf",
+   "label": "L2 정규화",
+   "parent": "idf-smoothing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서 벡터 길이를 1로 맞추기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "tfidf-transformer",
+   "label": "TfidfTransformer",
+   "parent": "idf-smoothing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "카운트를 tf-idf로 바꾸는 변환기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "tfidf-vectorizer",
+   "label": "TfidfVectorizer",
+   "parent": "idf-smoothing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CountVectorizer+TfidfTransformer 결합.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "library-formula-differences",
+   "label": "구현별 공식 차이",
+   "parent": "idf-smoothing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "라이브러리마다 평활·+1이 다름.",
    "added": "2026-12-11",
    "related": []
   }
