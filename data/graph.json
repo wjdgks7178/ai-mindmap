@@ -193088,11 +193088,12 @@
    "label": "Self-Instruct",
    "parent": "instruction-dataset",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델이 만든 지시·응답을 걸러 다시 학습하는 부트스트랩 방식.",
    "related": [],
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "instruction-data-quality",
@@ -201024,6 +201025,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 데이터셋이 학습을 지배하지 않게 비율을 조절.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "seed-tasks",
+   "label": "시드 과제",
+   "parent": "self-instruct",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성 지시 데이터 생성을 시작하는 사람 작성 예시.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "rouge-l-dedup-filter",
+   "label": "ROUGE-L 중복 필터",
+   "parent": "self-instruct",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유사도 0.7 미만만 채택하는 지시 중복 제거.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "output-first-generation",
+   "label": "출력 먼저 생성",
+   "parent": "self-instruct",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 과제에서 라벨 쏠림을 줄이는 생성 순서.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "alpaca-style-data",
+   "label": "Alpaca식 합성 데이터",
+   "parent": "self-instruct",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Self-Instruct에서 이어진 합성 지시 데이터 사례.",
    "related": [],
    "added": "2026-12-11"
   }
