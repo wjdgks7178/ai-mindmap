@@ -191919,11 +191919,16 @@
    "label": "프롬프트로 구현한 자기 점검 RAG",
    "parent": "self-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 없이 채점·재작성 단계를 붙여 흉내 내는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "self-rag",
+    "reflection-tokens",
+    "crag-in-langgraph"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "retrieval-evaluator",
@@ -198116,6 +198121,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "웹 페이지에 심은 지시의 위험.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "llm-grader",
+   "label": "LLM 채점기",
+   "parent": "prompt-based-self-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트로 관련성·근거를 판정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grounding-check",
+   "label": "근거 지지 확인",
+   "parent": "prompt-based-self-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "답의 주장이 문서에 근거하는지.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "answer-utility-check",
+   "label": "유용성 확인",
+   "parent": "prompt-based-self-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질문에 실제로 답했는지.",
    "added": "2026-12-11",
    "related": []
   }
