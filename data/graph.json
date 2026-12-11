@@ -190828,11 +190828,16 @@
    "label": "한 번에 기능 하나",
    "parent": "fresh-session-handoff",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "과욕으로 컨텍스트가 끊기는 실패를 막는 규칙.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "fresh-session-handoff",
+    "initializer-agent",
+    "progress-file"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "clean-state-end",
@@ -195164,6 +195169,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "검토 우회의 대표 사례.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "one-shot-failure",
+   "label": "원샷 시도 실패",
+   "parent": "one-feature-at-a-time",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앱 전체를 한 번에 만들려다 컨텍스트가 끊김.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "feature-sizing",
+   "label": "기능 크기 가늠",
+   "parent": "one-feature-at-a-time",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 컨텍스트에서 끝낼 크기로 쪼개기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "verified-before-complete",
+   "label": "검증 후 완료 표시",
+   "parent": "one-feature-at-a-time",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트 통과 후에만 passes.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "session-single-goal",
+   "label": "세션당 단일 목표",
+   "parent": "one-feature-at-a-time",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "세션마다 목표를 하나로.",
    "added": "2026-12-11",
    "related": []
   }
