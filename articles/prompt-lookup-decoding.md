@@ -11,7 +11,7 @@
 - **파라미터**: `max_ngram_size`(실험 3), `num_pred_tokens`(실험 10). 저자는 이 값을 많이 튜닝하지 않았다고 밝힘.
 - **장점**: 추가 모델·모델 수정·외부 데이터 저장소가 필요 없다. 
 - **성능(저자 실험, Mistral-7B-Instruct-v0.1, A100 40GB, 그리디)**: 요약(CNN/DailyMail)·문맥 질의응답(HAGRID)에서 평균 약 2.4배. 입력 의존 작업 전반에서 2~4배라고 정리. 멀티턴 챗(MT-Bench)은 이득이 작고, 롤플레이는 반복 구절이 적어 가장 적었으며, 코딩은 코드 복사 때문에 2턴에서 큰 이득, 추출은 1턴에서 최대.
-- **미검증(저자가 열린 질문으로 적음)**: 샘플링 디코딩, FLOPs 대비 이득.
+- **미검증(저자가 열린 질문으로 적음)**: 샘플링 디코딩, FLOPs 대비 이득. 다만 Transformers 문서(llm_optims)는 `do_sample=True, temperature=0.7`와 함께 쓰는 예를 싣고 있어 샘플링도 지원된다.
 - **사용**: Hugging Face transformers에 내장 — `model.generate(**inputs, prompt_lookup_num_tokens=10)`. vLLM에서는 `speculative_model="[ngram]"`(README 기준, 현재 문법은 버전별 확인).
 - 출력은 검증을 거치므로 그리디 기준으로 본 모델 단독 결과와 같아야 한다는 것이 투기적 디코딩의 기본 성질이다.
 

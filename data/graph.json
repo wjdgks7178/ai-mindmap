@@ -190130,11 +190130,15 @@
    "label": "정적 KV 캐시와 torch.compile",
    "parent": "inference-latency-throughput",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "캐시 크기를 고정해 컴파일로 가속하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "kv-cache-memory",
+    "prompt-lookup-decoding"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "latency-throughput-tradeoff",
@@ -192831,6 +192835,17 @@
    "status": "planned",
    "priority": 4,
    "summary": "제안 토큰이 검증을 통과하는 비율.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "recompilation-guard",
+   "label": "재컴파일 방지",
+   "parent": "static-kv-cache-compile",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력 모양을 제한해 컴파일 반복을 막기.",
    "added": "2026-12-11",
    "related": []
   }
