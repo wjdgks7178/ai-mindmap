@@ -191604,11 +191604,16 @@
    "label": "몰림 현상",
    "parent": "exponential-backoff-jitter",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "장애 복구 직후 재시도가 동시에 몰려 다시 장애를 만드는 현상.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "exponential-backoff-jitter",
+    "full-jitter",
+    "decorrelated-jitter"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "retry-after-priority",
@@ -197049,6 +197054,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "횟수·시간 상한.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "load-shedding",
+   "label": "로드 셰딩",
+   "parent": "thundering-herd",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과부하 시 일부 요청 거절.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "cron-time-spread",
+   "label": "크론 시작 시각 분산",
+   "parent": "thundering-herd",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정각 몰림 피하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "gradual-ramp-up",
+   "label": "점진적 트래픽 증가",
+   "parent": "thundering-herd",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복구 후 부하를 서서히 올림.",
    "added": "2026-12-11",
    "related": []
   }
