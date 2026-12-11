@@ -192004,11 +192004,16 @@
    "label": "이진 관련성 채점기",
    "parent": "document-grading",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "yes/no 구조화 출력으로 분기를 단순하게 만드는 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "document-grading",
+    "retrieval-evaluator",
+    "grader-evaluation"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "grader-injection-defense",
@@ -198339,6 +198344,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "프롬프트 변경 때 재측정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "structured-grader-output",
+   "label": "구조화된 채점 출력",
+   "parent": "binary-relevance-grader",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "binary_score 필드로 파싱 안정화.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "three-level-grading",
+   "label": "3단계 채점",
+   "parent": "binary-relevance-grader",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관련·부분·무관.",
    "added": "2026-12-11",
    "related": []
   }
