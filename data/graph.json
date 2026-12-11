@@ -190115,11 +190115,15 @@
    "label": "프롬프트 룩업 디코딩",
    "parent": "inference-latency-throughput",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "프롬프트와 겹치는 구절을 후보 토큰으로 쓰는 투기적 디코딩 변형.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ttft-metric",
+    "inference-latency-throughput"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "static-kv-cache-compile",
@@ -192794,6 +192798,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "반복되는 앞부분을 재사용해 프리필을 줄이기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "ngram-matching-draft",
+   "label": "n-gram 매칭 초안",
+   "parent": "prompt-lookup-decoding",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자열 일치로 후보 토큰을 만드는 방식.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "input-grounded-tasks",
+   "label": "입력 의존 작업",
+   "parent": "prompt-lookup-decoding",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요약·추출처럼 출력이 입력을 많이 베끼는 작업.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "acceptance-rate",
+   "label": "후보 채택률",
+   "parent": "prompt-lookup-decoding",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제안 토큰이 검증을 통과하는 비율.",
    "added": "2026-12-11",
    "related": []
   }
