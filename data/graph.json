@@ -191012,11 +191012,16 @@
    "label": "다중 모델 이중화",
    "parent": "homogenization-risk",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 모델 의존을 줄이는 폴백·교차 확인 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "homogenization-risk",
+    "defect-inheritance",
+    "model-swap-abstraction"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "model-swap-abstraction",
@@ -195495,6 +195500,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "한 모델 의존의 위험.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "litellm-router",
+   "label": "LiteLLM Router",
+   "parent": "multi-model-redundancy",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 배포를 묶어 분산·재시도·폴백.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "cooldown-per-deployment",
+   "label": "배포 단위 쿨다운",
+   "parent": "multi-model-redundancy",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문제 배포만 잠시 제외.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "cross-model-verification",
+   "label": "교차 모델 검증",
+   "parent": "multi-model-redundancy",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서로 다른 모델로 결과 비교.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fallback-path-evaluation",
+   "label": "폴백 경로 평가",
+   "parent": "multi-model-redundancy",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대체 모델도 평가셋으로 시험.",
    "added": "2026-12-11",
    "related": []
   }
