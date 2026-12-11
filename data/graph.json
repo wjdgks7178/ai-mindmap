@@ -191070,11 +191070,15 @@
    "label": "프라이빗 DNS",
    "parent": "private-endpoint",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기본 서비스 주소가 사설 경로로 풀리게 해 코드 변경을 없애는 설정.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "private-endpoint",
+    "vpc-endpoint-policy"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "bedrock-endpoint-types",
@@ -195630,6 +195634,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "IAM과 엔드포인트 정책 병행.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "split-horizon-dns",
+   "label": "스플릿 호라이즌 DNS",
+   "parent": "private-dns-endpoint",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 이름이 안팎에서 다르게 풀림.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "endpoint-url-override",
+   "label": "endpoint_url 지정",
+   "parent": "private-dns-endpoint",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드에서 엔드포인트 주소를 명시.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "requester-managed-eni",
+   "label": "요청자 관리형 ENI",
+   "parent": "private-dns-endpoint",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "엔드포인트가 만드는 네트워크 인터페이스.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "no-public-ip-access",
+   "label": "공인 IP 없이 접근",
+   "parent": "private-dns-endpoint",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인터넷 경로 없는 서비스 호출.",
    "added": "2026-12-11",
    "related": []
   }
