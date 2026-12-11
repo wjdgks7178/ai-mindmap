@@ -191298,11 +191298,16 @@
    "label": "구문 검색과 위치 정보",
    "parent": "inverted-index",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "단어 수준 역색인이 이어진 단어를 찾는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "inverted-index",
+    "forward-index",
+    "posting-list-compression"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "posting-list-compression",
@@ -196166,6 +196171,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "정방향 정보로 역색인을 다시 만들기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "positional-index",
+   "label": "위치 색인",
+   "parent": "phrase-search-positions",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰의 문서 내 위치를 저장.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "proximity-search",
+   "label": "근접 검색",
+   "parent": "phrase-search-positions",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 단어가 N단어 이내인지 찾기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "biword-index",
+   "label": "바이그램 색인",
+   "parent": "phrase-search-positions",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 단어 묶음을 용어로 색인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "tokenization-cjk",
+   "label": "CJK 토큰화",
+   "parent": "phrase-search-positions",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공백 없는 언어의 단어 경계 문제.",
    "added": "2026-12-11",
    "related": []
   }
