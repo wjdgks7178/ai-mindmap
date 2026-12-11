@@ -192026,11 +192026,16 @@
    "label": "채점기 자체 평가",
    "parent": "document-grading",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "라벨 데이터로 채점기의 정밀도·재현율을 재는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "document-grading",
+    "success-criteria-before-prompting",
+    "retrieval-evaluator"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "grading-cost-latency",
@@ -198290,6 +198295,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "병합 후 같은 문서 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grader-confusion-matrix",
+   "label": "채점기 혼동 행렬",
+   "parent": "grader-evaluation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정밀도·재현율 계산 기반.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "inter-annotator-agreement-labels",
+   "label": "라벨러 간 일치도",
+   "parent": "grader-evaluation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정답 라벨의 신뢰성 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grader-consistency",
+   "label": "채점 일관성",
+   "parent": "grader-evaluation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복 채점의 흔들림 측정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grader-regression-test",
+   "label": "채점기 회귀 테스트",
+   "parent": "grader-evaluation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트 변경 때 재측정.",
    "added": "2026-12-11",
    "related": []
   }
