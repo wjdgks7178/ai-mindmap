@@ -190866,11 +190866,15 @@
    "label": "추론 비공개 분류기",
    "parent": "approval-fatigue",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류기가 에이전트 자신의 설명을 보지 못하게 하는 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "approval-fatigue",
+    "transcript-classifier"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "filesystem-network-isolation",
@@ -195041,6 +195045,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "3연속·20회 거부 시 사람에게.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "prompt-injection-probe",
+   "label": "인젝션 탐지 프로브",
+   "parent": "reasoning-blind-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 출력에서 하이재킹을 서버 측에서 탐지.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "action-based-judgment",
+   "label": "행동 기반 판정",
+   "parent": "reasoning-blind-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설명이 아니라 행동으로 판단.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "subagent-boundary-check",
+   "label": "서브에이전트 경계 검사",
+   "parent": "reasoning-blind-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위임 시 거부, 반환 시 경고.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "context-vs-safety-tradeoff",
+   "label": "맥락 부족과 오탐",
+   "parent": "reasoning-blind-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "맥락을 숨기면 정당한 행동도 막힐 수 있음.",
    "added": "2026-12-11",
    "related": []
   }
