@@ -191101,11 +191101,15 @@
    "label": "사설 연결 vs 셀프호스트 선택",
    "parent": "private-endpoint",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 운영 책임과 네트워크 격리 수준의 트레이드오프.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "private-endpoint",
+    "model-swap-abstraction"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "unrolled-gan",
@@ -195727,6 +195731,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "별도 엔드포인트·동작 이름을 가진 API.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "data-residency-requirement",
+   "label": "데이터 거주 요건",
+   "parent": "private-vs-selfhost-choice",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "데이터가 어디에 머물러야 하는지.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "hybrid-hosting",
+   "label": "혼합 호스팅",
+   "parent": "private-vs-selfhost-choice",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "민감 업무와 일반 업무를 나눠 운영.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "selfhost-operational-load",
+   "label": "셀프호스트 운영 부담",
+   "parent": "private-vs-selfhost-choice",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GPU·패치·장애 대응.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "open-weight-model",
+   "label": "오픈 웨이트 모델",
+   "parent": "private-vs-selfhost-choice",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가중치가 공개된 모델.",
    "added": "2026-12-11",
    "related": []
   }
