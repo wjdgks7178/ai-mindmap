@@ -191671,11 +191671,16 @@
    "label": "CER 문자 오류율",
    "parent": "wer",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문자 단위로 재는 오류율, 한국어·중국어 평가에 유용.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "wer",
+    "wer-normalization",
+    "wer-vs-understanding"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "wer-normalization",
@@ -192895,6 +192900,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "TTFT·ITL·처리량 목표를 함께 정하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "korean-spacing-normalization",
+   "label": "한국어 띄어쓰기 정규화",
+   "parent": "cer",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "띄어쓰기 차이를 점수에서 지우는 처리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "jiwer-library",
+   "label": "jiwer 라이브러리",
+   "parent": "cer",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "WER·CER을 계산하는 파이썬 도구.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "phoneme-error-rate",
+   "label": "음소 오류율 PER",
+   "parent": "cer",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "발음 단위로 비교하는 오류율.",
    "added": "2026-12-11",
    "related": []
   }
