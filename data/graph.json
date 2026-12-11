@@ -191615,11 +191615,16 @@
    "label": "Retry-After 우선 규칙",
    "parent": "exponential-backoff-jitter",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버가 준 대기 시간을 계산식보다 먼저 따르는 규칙.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "exponential-backoff-jitter",
+    "full-jitter",
+    "thundering-herd"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "custom-id-naming-scheme",
@@ -197011,6 +197016,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "대기가 무한히 늘지 않게.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "x-should-retry-header",
+   "label": "x-should-retry 헤더",
+   "parent": "retry-after-priority",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재시도 가부를 서버가 알림.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "idempotent-retry",
+   "label": "멱등 재시도",
+   "parent": "retry-after-priority",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중복 실행을 막는 설계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "retry-limit-policy",
+   "label": "재시도 한도 정책",
+   "parent": "retry-after-priority",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "횟수·시간 상한.",
    "added": "2026-12-11",
    "related": []
   }
