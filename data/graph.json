@@ -190007,11 +190007,15 @@
    "label": "병렬 가지의 종료",
    "parent": "langgraph-end-node",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 가지가 END에 닿아도 다른 가지가 남으면 계속되는 규칙.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-end-node",
+    "static-vs-dynamic-routing"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "partial-fit",
@@ -193395,6 +193399,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "연결 누락을 시각화로 찾기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "join-node-design",
+   "label": "합류 노드 설계",
+   "parent": "parallel-branch-termination",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬 결과를 모아 다음 단계로 넘기는 노드.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "early-exit-flag",
+   "label": "조기 종료 플래그",
+   "parent": "parallel-branch-termination",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상태 값으로 남은 가지가 일찍 반환하게 하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "superstep-execution-model",
+   "label": "슈퍼스텝 실행 모델",
+   "parent": "parallel-branch-termination",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬은 같은 스텝, 순차는 다른 스텝.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "small-experiment-verification",
+   "label": "작은 실험으로 확인",
+   "parent": "parallel-branch-termination",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서에 없는 동작은 예제로 검증.",
    "added": "2026-12-11",
    "related": []
   }
