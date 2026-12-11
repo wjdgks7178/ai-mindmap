@@ -191668,11 +191668,16 @@
    "label": "결과 순서 비의존 설계",
    "parent": "custom-id-matching",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서에 기대지 않고 키로 결합하는 데이터 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "custom-id-matching",
+    "custom-id-naming-scheme",
+    "partial-batch-retry"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-size-splitting",
@@ -197174,6 +197179,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "성공 건은 재제출하지 않기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "id-set-reconciliation",
+   "label": "제출·수신 ID 집합 대조",
+   "parent": "result-order-independence",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누락·중복 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "streaming-jsonl-processing",
+   "label": "JSONL 스트리밍 처리",
+   "parent": "result-order-independence",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 줄씩 읽어 즉시 저장.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "async-ordering-assumption",
+   "label": "비동기 순서 가정의 위험",
+   "parent": "result-order-independence",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큐·워커·웹훅도 순서 보장 안 됨.",
    "added": "2026-12-11",
    "related": []
   }
