@@ -191409,11 +191409,16 @@
    "label": "참양성률 동등",
    "parent": "equal-opportunity",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "TPR을 집단 간 맞추는 구체적 계산과 해석.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "equal-opportunity",
+    "post-processing-threshold",
+    "demographic-parity"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "post-processing-threshold",
@@ -196464,6 +196469,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "기저율이 낮을 때의 해석 차이.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "false-positive-rate-parity",
+   "label": "거짓양성률 동등",
+   "parent": "true-positive-rate-parity",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "FPR을 집단 간 맞추기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "recall-by-group",
+   "label": "집단별 재현율",
+   "parent": "true-positive-rate-parity",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "TPR을 집단별로 계산.",
    "added": "2026-12-11",
    "related": []
   }
