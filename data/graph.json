@@ -190626,11 +190626,15 @@
    "label": "OCR 노이즈와 RAG",
    "parent": "ocr-hallucination",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "의미·형식 노이즈가 검색 품질을 떨어뜨리는 경로.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ocr-hallucination",
+    "layout-aware-chunking"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "pp-ocr",
@@ -194317,6 +194321,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "모르는 칸은 답하지 않도록 훈련.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "ohrbench",
+   "label": "OHRBench",
+   "parent": "ocr-noise-rag",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "OCR가 RAG에 미치는 영향 평가 벤치마크.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "semantic-noise",
+   "label": "의미 노이즈",
+   "parent": "ocr-noise-rag",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "글자 오인식으로 의미가 바뀌는 노이즈.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "formatting-noise",
+   "label": "형식 노이즈",
+   "parent": "ocr-noise-rag",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "표·순서·구조가 깨지는 노이즈.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "multimodal-indexing",
+   "label": "원본 이미지 병행 인덱싱",
+   "parent": "ocr-noise-rag",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "OCR 텍스트와 이미지를 함께 검색.",
    "added": "2026-12-11",
    "related": []
   }
