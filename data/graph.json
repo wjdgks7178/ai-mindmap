@@ -191836,11 +191836,15 @@
    "label": "배치와 데이터 보존",
    "parent": "batch-vs-realtime-tradeoff",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "29일 보관과 ZDR 비대상의 의미.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-vs-realtime-tradeoff",
+    "batch-result-retention"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "hybrid-realtime-batch-design",
@@ -197650,6 +197654,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "한 배치에 서로 다른 요청.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "zdr-eligibility",
+   "label": "ZDR 자격",
+   "parent": "batch-data-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치는 제로 데이터 보존 비대상.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-delete-endpoint",
+   "label": "배치 삭제 엔드포인트",
+   "parent": "batch-data-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DELETE로 삭제, 진행 중이면 먼저 취소.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "pii-masking-before-batch",
+   "label": "배치 전 개인정보 마스킹",
+   "parent": "batch-data-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "식별 정보를 사전에 가리기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "data-retention-doc-check",
+   "label": "데이터 보존 문서 확인",
+   "parent": "batch-data-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "플랫폼별 조건 확인.",
    "added": "2026-12-11",
    "related": []
   }
