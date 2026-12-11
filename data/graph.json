@@ -191028,11 +191028,16 @@
    "label": "모델 교체 추상화 계층",
    "parent": "homogenization-risk",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델을 바꿔 끼울 수 있게 하는 인터페이스.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "homogenization-risk",
+    "multi-model-redundancy",
+    "model-swap-vs-prompt-tuning"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "shared-vulnerability",
@@ -195544,6 +195549,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "대체 모델도 평가셋으로 시험.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "openai-compatible-gateway",
+   "label": "OpenAI 호환 게이트웨이",
+   "parent": "model-swap-abstraction",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기존 클라이언트를 그대로 쓰는 프록시.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "model-name-in-config",
+   "label": "모델 이름 설정 분리",
+   "parent": "model-swap-abstraction",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드에 박지 않고 설정으로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "lowest-common-denominator",
+   "label": "최소공통분모 한계",
+   "parent": "model-swap-abstraction",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제공자 고유 기능이 늦게 반영됨.",
    "added": "2026-12-11",
    "related": []
   }
