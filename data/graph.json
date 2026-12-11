@@ -191806,11 +191806,15 @@
    "label": "배치 비용 추정",
    "parent": "batch-vs-realtime-tradeoff",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "50% 할인 가격표로 월 비용을 계산하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-vs-realtime-tradeoff",
+    "hybrid-realtime-batch-design"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-unsupported-params",
@@ -197554,6 +197558,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "separators로 공백 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "token-cost-formula",
+   "label": "토큰 비용 공식",
+   "parent": "batch-cost-estimate",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 ÷ 100만 × 단가.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-prompt-caching",
+   "label": "배치와 프롬프트 캐싱",
+   "parent": "batch-cost-estimate",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "1시간 캐시로 적중률 높이기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "price-tier-by-prompt-length",
+   "label": "프롬프트 길이별 가격 구간",
+   "parent": "batch-cost-estimate",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "10만 토큰 초과 구간 단가.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "monthly-cost-sampling",
+   "label": "샘플로 월 비용 추정",
+   "parent": "batch-cost-estimate",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요청당 평균 토큰 측정.",
    "added": "2026-12-11",
    "related": []
   }
