@@ -191722,11 +191722,16 @@
    "label": "배치 상태 폴링",
    "parent": "batch-expiration",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "processing_status를 주기적으로 확인하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-expiration",
+    "partial-batch-retry",
+    "batch-size-splitting"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "jsonl-validation",
@@ -197261,6 +197266,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "동시 처리로 한도를 조금 넘을 수 있음.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "request-counts",
+   "label": "request_counts",
+   "parent": "batch-polling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처리 중·유형별 요청 수.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "polling-interval-backoff",
+   "label": "폴링 간격 점증",
+   "parent": "batch-polling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시간이 지나며 간격을 늘림.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "scheduler-based-check",
+   "label": "스케줄러 기반 확인",
+   "parent": "batch-polling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프로세스를 붙잡지 않고 상태를 점검.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-id-tracking",
+   "label": "배치 ID 추적",
+   "parent": "batch-polling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "생성 응답·목록으로 ID 확보.",
    "added": "2026-12-11",
    "related": []
   }
