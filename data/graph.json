@@ -190588,11 +190588,16 @@
    "label": "VLM vs 전용 파이프라인 표 추출",
    "parent": "table-extraction",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "간편함과 환각 위험의 트레이드오프.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "table-extraction",
+    "ocr-hallucination",
+    "tableformer"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "ocr-cross-check",
@@ -194268,6 +194273,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "구조와 내용을 나눠 디코딩하는 구조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "ocr-hallucination-types",
+   "label": "OCR 환각 유형",
+   "parent": "vlm-vs-pipeline-table",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정규화 변형·없는 내용 생성·의미 대체.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "kie-hvqa",
+   "label": "KIE-HVQA",
+   "parent": "vlm-vs-pipeline-table",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "열화된 문서의 OCR 환각 평가 벤치마크.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "hybrid-extraction-crosscheck",
+   "label": "혼합 추출 대조",
+   "parent": "vlm-vs-pipeline-table",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "VLM과 파이프라인 결과를 서로 대조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "abstain-on-uncertainty",
+   "label": "불확실하면 거절",
+   "parent": "vlm-vs-pipeline-table",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모르는 칸은 답하지 않도록 훈련.",
    "added": "2026-12-11",
    "related": []
   }
