@@ -191425,11 +191425,16 @@
    "label": "집단별 임계값 사후 조정",
    "parent": "equal-opportunity",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습된 예측기를 건드리지 않고 판정 기준만 조정하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "equal-opportunity",
+    "true-positive-rate-parity",
+    "parity-constraint-training"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "oblivious-fairness-test",
@@ -196491,6 +196496,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "TPR을 집단별로 계산.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "group-specific-threshold",
+   "label": "집단별 임계값",
+   "parent": "post-processing-threshold",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "집단마다 다른 판정 기준.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "randomized-threshold",
+   "label": "무작위화 임계값",
+   "parent": "post-processing-threshold",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 목표를 맞추기 위한 확률적 판정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "threshold-legality",
+   "label": "집단별 기준의 적법성",
+   "parent": "post-processing-threshold",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관할별 법적 검토 필요.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fairlearn-threshold-optimizer",
+   "label": "Fairlearn 임계값 최적화기",
+   "parent": "post-processing-threshold",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사후 조정 도구.",
    "added": "2026-12-11",
    "related": []
   }
