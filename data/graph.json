@@ -190577,11 +190577,16 @@
    "label": "표 합계 검산",
    "parent": "table-extraction",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "추출 후 행·열 합으로 오류를 잡는 검증.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "table-extraction",
+    "extraction-validation-checks",
+    "ocr-cross-check"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "vlm-vs-pipeline-table",
@@ -194450,6 +194455,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "하향식으로 점검.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "unit-price-quantity-check",
+   "label": "단가×수량 검증",
+   "parent": "table-sum-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "금액 열 교차 계산.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "rounding-tolerance",
+   "label": "반올림 허용치",
+   "parent": "table-sum-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "합계 비교의 작은 오차 허용.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "percentage-column-check",
+   "label": "백분율 열 합 검증",
+   "parent": "table-sum-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "합이 100%에 가까운지.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "offsetting-errors",
+   "label": "상쇄되는 오류",
+   "parent": "table-sum-check",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 오류가 서로 가려 못 잡는 경우.",
    "added": "2026-12-11",
    "related": []
   }
