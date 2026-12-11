@@ -190619,11 +190619,15 @@
    "label": "OCR 신뢰도 기반 검수 분기",
    "parent": "ocr-hallucination",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "낮은 신뢰도 값만 사람에게 보내는 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "ocr-hallucination",
+    "ocr-cross-check"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "ocr-noise-rag",
@@ -194413,6 +194417,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "금액·계좌에만 엄격 검증.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "field-confidence-threshold",
+   "label": "필드별 신뢰도 임계값",
+   "parent": "ocr-confidence-routing",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고위험 필드는 높은 기준.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "human-in-the-loop-review",
+   "label": "사람 검수 루프",
+   "parent": "ocr-confidence-routing",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "낮은 신뢰도 값만 사람이 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "table-row-cell-confidence",
+   "label": "표·행·셀 신뢰도",
+   "parent": "ocr-confidence-routing",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하향식으로 점검.",
    "added": "2026-12-11",
    "related": []
   }
