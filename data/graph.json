@@ -189963,11 +189963,15 @@
    "label": "langgraph_step 카운터",
    "parent": "langgraph-recursion-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "config에서 현재 step 번호를 읽는 법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-recursion-limit",
+    "langgraph-remaining-steps"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "static-vs-dynamic-routing",
@@ -193139,6 +193143,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "도구 반환으로 라우팅하는 방법과 주의.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "runnable-config-metadata",
+   "label": "RunnableConfig metadata",
+   "parent": "langgraph-step-counter",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "노드가 받는 실행 메타데이터 딕셔너리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "step-level-logging",
+   "label": "스텝별 로깅",
+   "parent": "langgraph-step-counter",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스텝 번호를 로그에 붙여 반복 원인 찾기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "parallel-nodes-same-step",
+   "label": "병렬 노드와 같은 스텝",
+   "parent": "langgraph-step-counter",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 슈퍼스텝에 도는 노드는 같은 번호.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "config-key-stability",
+   "label": "메타데이터 키 안정성",
+   "parent": "langgraph-step-counter",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "버전 업그레이드 때 키 변화 확인.",
    "added": "2026-12-11",
    "related": []
   }
