@@ -191250,11 +191250,16 @@
    "label": "tf 변형",
    "parent": "tf-idf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원시·로그·불리언·증강 빈도의 차이.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "tf-idf",
+    "idf-smoothing",
+    "bag-of-words"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "karen-sparck-jones-idf",
@@ -196019,6 +196024,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "99% 이상이 0인 문서-단어 행렬.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "sublinear-tf",
+   "label": "sublinear_tf",
+   "parent": "tf-variants",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로그로 빈도를 눌러 주는 sklearn 옵션.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "length-normalization-tf",
+   "label": "문서 길이 정규화",
+   "parent": "tf-variants",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "긴 문서 편향을 줄이는 방식.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "binary-term-presence",
+   "label": "이진 출현 표시",
+   "parent": "tf-variants",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "있다/없다만 보는 표현.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "bm25-saturation",
+   "label": "BM25 포화",
+   "parent": "tf-variants",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "tf를 포화시키는 정교한 변형.",
    "added": "2026-12-11",
    "related": []
   }
