@@ -191711,11 +191711,15 @@
    "label": "배치 결과 보관 기간",
    "parent": "batch-expiration",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "29일 보관과 created_at 기준 계산.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-expiration",
+    "batch-polling"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-polling",
@@ -197310,6 +197314,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "생성 응답·목록으로 ID 확보.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "created-at-basis",
+   "label": "created_at 기준",
+   "parent": "batch-result-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보관 기간은 생성 시각부터 센다.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "result-archival",
+   "label": "결과 자체 저장",
+   "parent": "batch-result-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ended 직후 DB·스토리지로 이동.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expiry-vs-retention",
+   "label": "만료와 보관의 구분",
+   "parent": "batch-result-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "24시간 처리 만료 vs 29일 보관.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "retention-policy-pii",
+   "label": "개인정보 결과 보관 정책",
+   "parent": "batch-result-retention",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "암호화·삭제 기한 정하기.",
    "added": "2026-12-11",
    "related": []
   }
