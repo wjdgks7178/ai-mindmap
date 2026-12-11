@@ -190448,11 +190448,15 @@
    "label": "추출 시 거절·잘림 처리",
    "parent": "structured-output-extraction",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "refusal·max_tokens일 때 재요청 설계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "structured-output-extraction",
+    "pydantic-output-model"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "classification-schema",
@@ -193875,6 +193879,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "첫 호출 지연과 캐시 무효화.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "stop-reason-check",
+   "label": "stop_reason 확인",
+   "parent": "extraction-refusal-handling",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파싱 전에 종료 사유부터 보기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "bounded-retry",
+   "label": "재시도 상한",
+   "parent": "extraction-refusal-handling",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재시도 횟수를 제한하는 설계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "enum-case-insensitive",
+   "label": "enum 대소문자 방어",
+   "parent": "extraction-refusal-handling",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대소문자 무시 비교.",
    "added": "2026-12-11",
    "related": []
   }
