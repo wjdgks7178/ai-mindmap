@@ -191700,11 +191700,16 @@
    "label": "수요에 따른 배치 지연",
    "parent": "batch-expiration",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "혼잡 시 처리가 느려지고 만료가 늘 수 있는 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-expiration",
+    "batch-size-splitting",
+    "partial-batch-retry"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-result-retention",
@@ -197358,6 +197363,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "암호화·삭제 기한 정하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-sla-buffer",
+   "label": "배치 마감 여유",
+   "parent": "batch-demand-delay",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "24시간을 꽉 채우지 않기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expired-resubmission",
+   "label": "만료 건 재제출",
+   "parent": "batch-demand-delay",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "expired만 새 배치로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "urgent-vs-batch",
+   "label": "긴급 작업은 일반 API",
+   "parent": "batch-demand-delay",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지연에 민감한 작업의 분리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expiry-rate-measure",
+   "label": "만료 비율 측정",
+   "parent": "batch-demand-delay",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자기 작업의 만료율 확인.",
    "added": "2026-12-11",
    "related": []
   }
