@@ -191330,11 +191330,16 @@
    "label": "색인 시점 비용",
    "parent": "inverted-index",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서 추가 시 처리 비용과 검색 속도의 교환.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "inverted-index",
+    "forward-index",
+    "posting-list-compression"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "allocation-harm",
@@ -196264,6 +196269,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "압축률과 CPU 비용.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "incremental-indexing",
+   "label": "증분 색인",
+   "parent": "index-time-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작은 색인을 따로 만들고 나중에 병합.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-indexing",
+   "label": "배치 색인",
+   "parent": "index-time-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대량 적재 때 처리량 우선.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "near-real-time-search",
+   "label": "준실시간 검색",
+   "parent": "index-time-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "갱신 지연을 짧게 한 구조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "vector-index-build-cost",
+   "label": "벡터 색인 구축 비용",
+   "parent": "index-time-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "벡터 DB의 색인 생성·갱신 시간.",
    "added": "2026-12-11",
    "related": []
   }
