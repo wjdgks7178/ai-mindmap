@@ -191234,11 +191234,16 @@
    "label": "Bag-of-Words",
    "parent": "tf-idf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "단어 순서를 버리고 빈도만 보는 문서 표현.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "tf-idf",
+    "hashing-trick",
+    "idf-smoothing"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "tf-variants",
@@ -195970,6 +195975,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "라이브러리마다 평활·+1이 다름.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "countvectorizer",
+   "label": "CountVectorizer",
+   "parent": "bag-of-words",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰화·어휘 구축·카운트를 수행하는 도구.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "ngram-features",
+   "label": "n-gram 특징",
+   "parent": "bag-of-words",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연속된 단어로 지역 어순 보존.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "char-ngram-robustness",
+   "label": "문자 n-gram의 오탈자 강건성",
+   "parent": "bag-of-words",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "char_wb 분석기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "sparse-matrix-text",
+   "label": "희소 행렬",
+   "parent": "bag-of-words",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "99% 이상이 0인 문서-단어 행렬.",
    "added": "2026-12-11",
    "related": []
   }
