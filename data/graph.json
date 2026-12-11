@@ -191779,11 +191779,16 @@
    "label": "JSONL vs JSON 배열",
    "parent": "jsonl-format",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스트리밍·이어 붙이기에서의 차이.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "jsonl-format",
+    "jsonl-streaming-read",
+    "jsonl-validation"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "jsonl-gzip",
@@ -197505,6 +197510,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "개행 경계로 나눠 워커에 분배.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "ndjson",
+   "label": "NDJSON",
+   "parent": "jsonl-vs-json-array",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "줄바꿈 구분 JSON의 다른 이름.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "append-friendly-format",
+   "label": "append 친화 형식",
+   "parent": "jsonl-vs-json-array",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "끝에 한 줄만 추가.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "streaming-json-parser",
+   "label": "스트리밍 JSON 파서",
+   "parent": "jsonl-vs-json-array",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배열을 증분 파싱하는 도구.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "compact-json-dump",
+   "label": "한 줄 JSON 쓰기",
+   "parent": "jsonl-vs-json-array",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "separators로 공백 제거.",
    "added": "2026-12-11",
    "related": []
   }
