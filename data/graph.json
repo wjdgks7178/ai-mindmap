@@ -191687,11 +191687,15 @@
    "label": "WER 정규화",
    "parent": "wer",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "대소문자·구두점·숫자 표기를 맞춘 뒤 비교하는 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "wer",
+    "cer"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "wer-vs-understanding",
@@ -192933,6 +192937,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "발음 단위로 비교하는 오류율.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "whisper-normalizer",
+   "label": "Whisper 정규화기",
+   "parent": "wer-normalization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "OpenAI Whisper가 쓰는 영어 텍스트 정규화 구현.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "inverse-text-normalization",
+   "label": "역정규화 ITN",
+   "parent": "wer-normalization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "말한 그대로를 읽기 좋은 표기로 바꾸는 후처리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "number-normalization",
+   "label": "숫자 표기 통일",
+   "parent": "wer-normalization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "철자 숫자와 아라비아 숫자를 맞추는 처리.",
    "added": "2026-12-11",
    "related": []
   }
