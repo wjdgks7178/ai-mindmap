@@ -191941,11 +191941,16 @@
    "label": "분해-재조합 정제",
    "parent": "corrective-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검색 문서를 잘게 나눠 핵심만 골라 다시 조립하는 단계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "corrective-rag",
+    "retrieval-evaluator",
+    "layout-aware-chunking"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "web-search-fallback",
@@ -197920,6 +197925,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "자기 데이터로 임계값 정하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "knowledge-strips",
+   "label": "지식 스트립",
+   "parent": "decompose-recompose",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서를 작은 조각으로 나눈 단위.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "context-compression",
+   "label": "컨텍스트 압축",
+   "parent": "decompose-recompose",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "길이를 줄이면서 핵심을 유지.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "source-preservation",
+   "label": "출처 정보 유지",
+   "parent": "decompose-recompose",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재조합 후에도 문서 ID·위치 보존.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "relevance-threshold-filter",
+   "label": "관련도 임계값 필터",
+   "parent": "decompose-recompose",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "낮은 조각을 제거.",
    "added": "2026-12-11",
    "related": []
   }
