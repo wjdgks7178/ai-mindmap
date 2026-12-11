@@ -191572,11 +191572,16 @@
    "label": "Full Jitter",
    "parent": "exponential-backoff-jitter",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "0과 백오프 상한 사이에서 균등 무작위로 대기하는 방식.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "exponential-backoff-jitter",
+    "decorrelated-jitter",
+    "thundering-herd"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "decorrelated-jitter",
@@ -196924,6 +196929,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "TPR·FPR·정밀도 함께 보기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "capped-exponential-backoff",
+   "label": "상한 있는 지수 백오프",
+   "parent": "full-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대기를 상수배로 늘리되 최대값 제한.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "equal-jitter",
+   "label": "Equal Jitter",
+   "parent": "full-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상한의 절반은 유지, 나머지만 무작위.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "occ-contention",
+   "label": "OCC 경쟁",
+   "parent": "full-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동시 갱신 경쟁에서 작업량이 N².",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "sdk-retry-modes",
+   "label": "SDK 재시도 모드",
+   "parent": "full-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "standard·adaptive 모드.",
    "added": "2026-12-11",
    "related": []
   }
