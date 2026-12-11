@@ -191466,11 +191466,16 @@
    "label": "보정 공정성",
    "parent": "fairness-impossibility",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 점수가 집단과 무관하게 같은 의미를 갖는 조건.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "fairness-impossibility",
+    "base-rate-difference",
+    "recidivism-risk-scores"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "base-rate-difference",
@@ -196664,6 +196669,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 속성의 조합 집단 평가.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "balance-positive-class",
+   "label": "양성 클래스 균형",
+   "parent": "calibration-fairness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실제 양성의 평균 점수가 집단 간 같음.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "balance-negative-class",
+   "label": "음성 클래스 균형",
+   "parent": "calibration-fairness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실제 음성의 평균 점수가 집단 간 같음.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "risk-score-meaning",
+   "label": "위험 점수의 의미",
+   "parent": "calibration-fairness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 숫자가 같은 확률을 뜻하는가.",
    "added": "2026-12-11",
    "related": []
   }
