@@ -190100,11 +190100,15 @@
    "label": "TTFT 첫 토큰 시간",
    "parent": "inference-latency-throughput",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스트리밍에서 체감 속도를 정하는 지표.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "latency-throughput-tradeoff",
+    "kv-cache-memory"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "prompt-lookup-decoding",
@@ -192757,6 +192761,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "층을 나눠 한 번에 한 GPU만 일하는 방식.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "prefill-phase",
+   "label": "프리필 단계",
+   "parent": "ttft-metric",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력 프롬프트를 한꺼번에 처리해 KV 캐시를 만드는 단계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "inter-token-latency",
+   "label": "토큰 간 지연 ITL",
+   "parent": "ttft-metric",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "디코딩 중 토큰 사이 평균 간격.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "prompt-caching-ttft",
+   "label": "프롬프트 캐싱과 TTFT",
+   "parent": "ttft-metric",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복되는 앞부분을 재사용해 프리필을 줄이기.",
    "added": "2026-12-11",
    "related": []
   }
