@@ -191282,11 +191282,16 @@
    "label": "정방향 색인",
    "parent": "inverted-index",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서에서 단어로 가는 색인과 역색인의 관계.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "inverted-index",
+    "phrase-search-positions",
+    "index-time-cost"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "phrase-search-positions",
@@ -196117,6 +196122,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "확률·정보이론적 정당화 시도.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "record-level-index",
+   "label": "레코드 수준 색인",
+   "parent": "forward-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단어 → 문서 목록.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "word-level-index",
+   "label": "단어 수준 색인",
+   "parent": "forward-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위치까지 담는 전체 역색인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "async-indexing",
+   "label": "비동기 색인",
+   "parent": "forward-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정방향 단계로 병목을 피하는 방식.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "index-rebuild",
+   "label": "색인 재구성",
+   "parent": "forward-index",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정방향 정보로 역색인을 다시 만들기.",
    "added": "2026-12-11",
    "related": []
   }
