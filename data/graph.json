@@ -190850,11 +190850,16 @@
    "label": "트랜스크립트 분류기",
    "parent": "approval-fatigue",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "에이전트 동작을 실행 전 평가해 승인을 대신하는 모델.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "approval-fatigue",
+    "reasoning-blind-classifier",
+    "risk-tiering"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "reasoning-blind-classifier",
@@ -195003,6 +195008,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "짧은 소개 글 너머 원 사례 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "approval-fatigue-rate",
+   "label": "승인율 93%",
+   "parent": "transcript-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "수동 승인이 형식화되는 근거 수치.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fp-fn-tradeoff",
+   "label": "오탐·미탐 교환",
+   "parent": "transcript-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오탐을 줄이면 미탐이 늘어남.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "denial-escalation-limit",
+   "label": "거부 한도 에스컬레이션",
+   "parent": "transcript-classifier",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "3연속·20회 거부 시 사람에게.",
    "added": "2026-12-11",
    "related": []
   }
