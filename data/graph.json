@@ -191636,11 +191636,16 @@
    "label": "custom_id 작명 규칙",
    "parent": "custom-id-matching",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원본 키·접두어·해시로 추적 가능한 이름 짓기.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "custom-id-matching",
+    "result-order-independence",
+    "partial-batch-retry"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "partial-batch-retry",
@@ -197087,6 +197092,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "복구 후 부하를 서서히 올림.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "deterministic-id",
+   "label": "결정적 ID 생성",
+   "parent": "custom-id-naming-scheme",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 입력에서 항상 같은 이름.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "id-hash-fallback",
+   "label": "긴 키 해시 대체",
+   "parent": "custom-id-naming-scheme",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "64자 초과 시 해시와 매핑 테이블.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "no-pii-in-id",
+   "label": "ID에 개인정보 금지",
+   "parent": "custom-id-naming-scheme",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로그·결과에 남는 이름표 주의.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-uniqueness-check",
+   "label": "고유성 사전 검사",
+   "parent": "custom-id-naming-scheme",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제출 전 중복 확인.",
    "added": "2026-12-11",
    "related": []
   }
