@@ -190422,11 +190422,15 @@
    "label": "추출 결과 검증",
    "parent": "structured-output-extraction",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합계 대조·필수값 검사로 내용 오류를 잡는 법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "structured-output-extraction",
+    "pydantic-output-model"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "pydantic-output-model",
@@ -193912,6 +193916,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "대소문자 무시 비교.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "model-validator-after",
+   "label": "model_validator after",
+   "parent": "extraction-validation-checks",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 필드를 함께 검증.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "sum-total-reconciliation",
+   "label": "합계 대조",
+   "parent": "extraction-validation-checks",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "품목 합과 총액이 맞는지 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "self-correction-retry",
+   "label": "오류 메시지로 자기 수정",
+   "parent": "extraction-validation-checks",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검증 실패 메시지를 모델에 돌려주고 재시도.",
    "added": "2026-12-11",
    "related": []
   }
