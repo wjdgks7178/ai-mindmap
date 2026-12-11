@@ -190970,11 +190970,16 @@
    "label": "승인 만료와 기본 동작",
    "parent": "approval-queue",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "응답이 없으면 하지 않는다는 안전한 기본값.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "approval-queue",
+    "approval-request-record",
+    "risk-tiering"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "approval-digest-notification",
@@ -195398,6 +195403,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "서류만으로 판단 가능한 요청.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fail-closed",
+   "label": "fail-closed",
+   "parent": "approval-expiry-default",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "불확실하면 하지 않는 안전한 기본값.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "safe-subset-execution",
+   "label": "안전한 부분 실행",
+   "parent": "approval-expiry-default",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위험 없는 부분만 먼저 실행.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "revalidate-late-approval",
+   "label": "늦은 승인 재검증",
+   "parent": "approval-expiry-default",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조건이 바뀌었을 수 있어 다시 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expiry-by-risk",
+   "label": "위험도별 만료 시간",
+   "parent": "approval-expiry-default",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위험이 클수록 신중한 기본값.",
    "added": "2026-12-11",
    "related": []
   }
