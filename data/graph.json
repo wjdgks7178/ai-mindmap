@@ -190433,11 +190433,15 @@
    "label": "Pydantic 출력 모델",
    "parent": "structured-output-extraction",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마를 코드 타입으로 정의해 파싱까지 맡기는 방식.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "structured-output-extraction",
+    "extraction-validation-checks"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "extraction-refusal-handling",
@@ -193849,6 +193853,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "단순한 분포 밖 샘플의 함정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "json-schema-subset",
+   "label": "지원되는 JSON 스키마 범위",
+   "parent": "pydantic-output-model",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재귀·oneOf 미지원 같은 제한.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grammar-compile-cache",
+   "label": "문법 컴파일과 24시간 캐시",
+   "parent": "pydantic-output-model",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "첫 호출 지연과 캐시 무효화.",
    "added": "2026-12-11",
    "related": []
   }
