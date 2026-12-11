@@ -191898,11 +191898,16 @@
    "label": "인용 정확도",
    "parent": "self-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "생성한 주장이 인용한 근거와 실제로 맞는지의 정도.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "self-rag",
+    "reflection-tokens",
+    "ai-evaluation"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "prompt-based-self-rag",
@@ -197844,6 +197849,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "분류 오류가 환각으로 이어짐.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "claim-evidence-check",
+   "label": "주장-근거 대조",
+   "parent": "citation-accuracy",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "생성 후 인용 문서와 비교.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "partial-support-citation",
+   "label": "부분 지지 인용",
+   "parent": "citation-accuracy",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부만 맞는 인용.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "structured-citation-format",
+   "label": "구조화된 인용 형식",
+   "parent": "citation-accuracy",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문장 단위 출처 ID.",
    "added": "2026-12-11",
    "related": []
   }
