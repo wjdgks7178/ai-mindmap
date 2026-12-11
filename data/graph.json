@@ -191867,11 +191867,15 @@
    "label": "성찰 토큰",
    "parent": "self-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검색 필요성·관련성·근거 충실도를 표시하는 특수 토큰.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "self-rag",
+    "rag"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "adaptive-retrieval",
@@ -197747,6 +197751,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "실시간·배치 비용을 따로 측정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "retrieve-on-demand",
+   "label": "필요할 때만 검색",
+   "parent": "reflection-tokens",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색 토큰으로 검색 여부 결정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "critic-model",
+   "label": "Critic 모델",
+   "parent": "reflection-tokens",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "성찰 토큰 학습 데이터를 만드는 오프라인 모델.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "segment-beam-search",
+   "label": "세그먼트 빔 서치",
+   "parent": "reflection-tokens",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비평 토큰 확률로 후보 선택.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "inference-time-customization",
+   "label": "추론 시 맞춤화",
+   "parent": "reflection-tokens",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 가중치로 동작 조정.",
    "added": "2026-12-11",
    "related": []
   }
