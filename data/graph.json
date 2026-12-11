@@ -191747,11 +191747,16 @@
    "label": "JSONL 검증",
    "parent": "jsonl-format",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "빈 줄·BOM·줄 중간 개행 같은 오류를 잡는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "jsonl-format",
+    "jsonl-streaming-read",
+    "jsonl-vs-json-array"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "jsonl-streaming-read",
@@ -197407,6 +197412,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "자기 작업의 만료율 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "utf8-bom-handling",
+   "label": "UTF-8 BOM 처리",
+   "parent": "jsonl-validation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "utf-8-sig로 읽어 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "json-decode-error-position",
+   "label": "JSONDecodeError 위치",
+   "parent": "jsonl-validation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "lineno·colno로 오류 위치 파악.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "newline-escaping",
+   "label": "줄바꿈 이스케이프",
+   "parent": "jsonl-validation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자열 속 개행은 \\n으로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "validation-error-report",
+   "label": "검증 오류 모아서 보고",
+   "parent": "jsonl-validation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "줄 번호와 함께 일괄 보고.",
    "added": "2026-12-11",
    "related": []
   }
