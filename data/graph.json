@@ -190844,11 +190844,16 @@
    "label": "깨끗한 상태로 끝내기",
    "parent": "fresh-session-handoff",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "main에 합쳐도 될 상태로 세션을 마치는 규칙.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "fresh-session-handoff",
+    "one-feature-at-a-time",
+    "progress-file"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "transcript-classifier",
@@ -195213,6 +195218,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "세션마다 목표를 하나로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "mergeable-state",
+   "label": "병합 가능한 상태",
+   "parent": "clean-state-end",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "메인에 합쳐도 되는 코드 상태.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "descriptive-commit",
+   "label": "설명적 커밋",
+   "parent": "clean-state-end",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무엇을·왜 바꿨는지 적기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "startup-smoke-test",
+   "label": "시작 시 스모크 테스트",
+   "parent": "clean-state-end",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 세션의 잔여 버그 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "debug-code-cleanup",
+   "label": "디버그 코드 정리",
+   "parent": "clean-state-end",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "종료 전 임시 코드 제거.",
    "added": "2026-12-11",
    "related": []
   }
