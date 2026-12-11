@@ -191968,11 +191968,16 @@
    "label": "LangGraph로 구현하는 CRAG",
    "parent": "corrective-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "채점·분기 노드를 그래프로 연결하는 패턴.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "corrective-rag",
+    "retrieval-evaluator",
+    "langgraph-remaining-steps"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "binary-relevance-grader",
@@ -197969,6 +197974,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "낮은 조각을 제거.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "grade-documents-node",
+   "label": "grade_documents 노드",
+   "parent": "crag-in-langgraph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "구조화 출력으로 관련성 yes/no 판정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "rewrite-question-loop",
+   "label": "질문 재작성 루프",
+   "parent": "crag-in-langgraph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무관하면 질문을 다시 써서 재검색.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "custom-routing-function",
+   "label": "사용자 정의 라우팅 함수",
+   "parent": "crag-in-langgraph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "tools_condition 대신 직접 분기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "langsmith-tracing",
+   "label": "LangSmith 트레이싱",
+   "parent": "crag-in-langgraph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "각 단계를 추적해 디버깅.",
    "added": "2026-12-11",
    "related": []
   }
