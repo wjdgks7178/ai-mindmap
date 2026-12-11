@@ -192020,11 +192020,12 @@
    "label": "채점 프롬프트의 인젝션 방어",
    "parent": "document-grading",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서를 데이터로만 취급하라는 지시의 역할.",
    "related": [],
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "grader-evaluation",
@@ -198368,6 +198369,39 @@
    "summary": "관련·부분·무관.",
    "added": "2026-12-11",
    "related": []
+  },
+  {
+   "id": "canary-injection-test",
+   "label": "카나리 주입 테스트",
+   "parent": "grader-injection-defense",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부러 주입 문장을 심어 채점기가 속는지 점검.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "delimiter-defense",
+   "label": "구분자 방어",
+   "parent": "grader-injection-defense",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 경계를 표시하는 방식과 그 한계.",
+   "related": [],
+   "added": "2026-12-11"
+  },
+  {
+   "id": "judge-least-privilege",
+   "label": "채점기 권한 최소화",
+   "parent": "grader-injection-defense",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "채점기에게 도구를 주지 않아 피해 범위를 줄이기.",
+   "related": [],
+   "added": "2026-12-11"
   }
  ]
 }
