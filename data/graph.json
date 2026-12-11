@@ -191684,11 +191684,16 @@
    "label": "배치 크기 분할",
    "parent": "batch-expiration",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "10만 건·256MB 한도와 만료를 고려해 나누는 법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-expiration",
+    "partial-batch-retry",
+    "custom-id-matching"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-demand-delay",
@@ -197212,6 +197217,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "큐·워커·웹훅도 순서 보장 안 됨.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-limits",
+   "label": "배치 한도",
+   "parent": "batch-size-splitting",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "10만 건 또는 256MB.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-ledger",
+   "label": "배치 원장",
+   "parent": "batch-size-splitting",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치 ID와 custom_id 범위·상태 기록.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "priority-based-batches",
+   "label": "우선순위별 배치",
+   "parent": "batch-size-splitting",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "급한 건과 아닌 건 분리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "spend-limit-overshoot",
+   "label": "지출 한도 초과 가능성",
+   "parent": "batch-size-splitting",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동시 처리로 한도를 조금 넘을 수 있음.",
    "added": "2026-12-11",
    "related": []
   }
