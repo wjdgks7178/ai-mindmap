@@ -191588,11 +191588,16 @@
    "label": "Decorrelated Jitter",
    "parent": "exponential-backoff-jitter",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "직전 대기 값에 기반해 상한을 늘리는 지터.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "exponential-backoff-jitter",
+    "full-jitter",
+    "retry-after-priority"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "thundering-herd",
@@ -196973,6 +196978,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "standard·adaptive 모드.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "retry-state-minimal",
+   "label": "재시도 상태 최소화",
+   "parent": "decorrelated-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "직전 대기만 저장.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "jitter-choice-guide",
+   "label": "지터 선택 지침",
+   "parent": "decorrelated-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "호출 수 vs 완료 시간.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "backoff-cap",
+   "label": "백오프 상한",
+   "parent": "decorrelated-jitter",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대기가 무한히 늘지 않게.",
    "added": "2026-12-11",
    "related": []
   }
