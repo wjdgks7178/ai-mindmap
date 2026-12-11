@@ -191763,11 +191763,16 @@
    "label": "JSONL 스트리밍 읽기",
    "parent": "jsonl-format",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "큰 파일을 한 줄씩 읽어 메모리를 아끼는 패턴.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "jsonl-format",
+    "jsonl-validation",
+    "result-order-independence"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "jsonl-vs-json-array",
@@ -197456,6 +197461,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "줄 번호와 함께 일괄 보고.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "line-by-line-iteration",
+   "label": "줄 단위 순회",
+   "parent": "jsonl-streaming-read",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "for line in f로 한 줄씩.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "resumable-processing",
+   "label": "재개 가능한 처리",
+   "parent": "jsonl-streaming-read",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처리한 줄·오프셋 저장.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "gzip-jsonl",
+   "label": "gzip JSONL",
+   "parent": "jsonl-streaming-read",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "압축 파일도 같은 방식으로 스트리밍.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "chunked-parallel-read",
+   "label": "청크 병렬 읽기",
+   "parent": "jsonl-streaming-read",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개행 경계로 나눠 워커에 분배.",
    "added": "2026-12-11",
    "related": []
   }
