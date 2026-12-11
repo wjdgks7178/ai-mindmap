@@ -191795,11 +191795,16 @@
    "label": "JSONL 압축 보관",
    "parent": "jsonl-format",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": ".jsonl.gz로 줄여 저장하는 관례.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "jsonl-format",
+    "jsonl-streaming-read",
+    "jsonl-validation"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-cost-estimate",
@@ -198018,6 +198023,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "각 단계를 추적해 디버깅.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "zgrep-usage",
+   "label": "zgrep 사용",
+   "parent": "jsonl-gzip",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "압축 파일을 풀지 않고 검색.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "daily-file-rotation",
+   "label": "일 단위 파일 분할",
+   "parent": "jsonl-gzip",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "날짜·배치 ID로 압축 파일 관리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "integrity-before-delete",
+   "label": "무결성 확인 후 삭제",
+   "parent": "jsonl-gzip",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "압축 검증 뒤 원본 정리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "jsonl-mime-type",
+   "label": "JSONL MIME 타입",
+   "parent": "jsonl-gzip",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "application/jsonl은 미표준.",
    "added": "2026-12-11",
    "related": []
   }
