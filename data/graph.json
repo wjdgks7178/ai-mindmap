@@ -190701,11 +190701,16 @@
    "label": "ADR 대체·폐기 관리",
    "parent": "adr",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "옛 결정을 지우지 않고 superseded로 남기는 규칙.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "adr",
+    "decision-log",
+    "madr"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "decision-log",
@@ -194645,6 +194650,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "변경 이유를 한 문장으로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "adr-immutable-body",
+   "label": "ADR 본문 불변",
+   "parent": "adr-superseded",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상태 줄만 고치고 본문은 그대로.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "bidirectional-adr-links",
+   "label": "양방향 ADR 링크",
+   "parent": "adr-superseded",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 결정과 옛 결정이 서로 참조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "adr-status-lifecycle",
+   "label": "ADR 상태 수명주기",
+   "parent": "adr-superseded",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "proposed→accepted→superseded.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "agent-ignore-superseded",
+   "label": "에이전트가 superseded 무시",
+   "parent": "adr-superseded",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트 지침에 상태 필터 규칙.",
    "added": "2026-12-11",
    "related": []
   }
