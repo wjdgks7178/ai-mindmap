@@ -191085,11 +191085,16 @@
    "label": "Bedrock 엔드포인트 종류",
    "parent": "private-endpoint",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "컨트롤·런타임·에이전트별 엔드포인트 분리.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "private-endpoint",
+    "vpc-endpoint-policy",
+    "private-dns-endpoint"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "private-vs-selfhost-choice",
@@ -195678,6 +195683,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "인터넷 경로 없는 서비스 호출.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "control-plane-vs-runtime",
+   "label": "컨트롤 플레인 vs 런타임",
+   "parent": "bedrock-endpoint-types",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관리 API와 호출 API의 분리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fips-endpoint",
+   "label": "FIPS 엔드포인트",
+   "parent": "bedrock-endpoint-types",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "FIPS 규정 준수용 서비스 이름.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "endpoint-per-api",
+   "label": "API별 엔드포인트 생성",
+   "parent": "bedrock-endpoint-types",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필요한 것만 만들어 공격면 축소.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "bedrock-mantle",
+   "label": "Bedrock Mantle",
+   "parent": "bedrock-endpoint-types",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "별도 엔드포인트·동작 이름을 가진 API.",
    "added": "2026-12-11",
    "related": []
   }
