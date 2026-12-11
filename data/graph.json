@@ -191821,11 +191821,15 @@
    "label": "배치에서 못 쓰는 기능",
    "parent": "batch-vs-realtime-tradeoff",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "stream·fallbacks 등 배치 비지원 항목.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "batch-vs-realtime-tradeoff",
+    "partial-batch-retry"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "batch-data-retention",
@@ -197602,6 +197606,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "요청당 평균 토큰 측정.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "batch-validation-error",
+   "label": "배치 검증 오류",
+   "parent": "batch-unsupported-params",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "미지원 파라미터 포함 시 오류.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "fast-mode-batch",
+   "label": "Fast mode와 배치",
+   "parent": "batch-unsupported-params",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동기 지연 기능은 배치에 무관.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "server-side-fallback",
+   "label": "서버 측 폴백",
+   "parent": "batch-unsupported-params",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치에는 적용되지 않음.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "mixed-request-types",
+   "label": "요청 유형 혼합",
+   "parent": "batch-unsupported-params",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 배치에 서로 다른 요청.",
    "added": "2026-12-11",
    "related": []
   }
