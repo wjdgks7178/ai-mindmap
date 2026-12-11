@@ -190085,11 +190085,15 @@
    "label": "device_map auto와 모델 분할",
    "parent": "model-file-size",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 GPU에 안 들어가는 모델을 여러 GPU에 나눠 싣기.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "vram-rule-of-thumb",
+    "ai-infra"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "ttft-metric",
@@ -192709,6 +192713,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "배치·시퀀스에 비례하는 중간 계산 메모리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "init-empty-weights",
+   "label": "init_empty_weights",
+   "parent": "device-map-auto",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "meta 디바이스로 RAM 없이 빈 모델 만들기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "sharded-checkpoint",
+   "label": "샤드 체크포인트",
+   "parent": "device-map-auto",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가중치를 여러 파일로 쪼개고 index.json으로 연결.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "cpu-disk-offload",
+   "label": "CPU·디스크 오프로드",
+   "parent": "device-map-auto",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "넘치는 가중치를 RAM·디스크에 두고 필요할 때 올림.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "naive-model-parallelism",
+   "label": "순진한 모델 병렬",
+   "parent": "device-map-auto",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "층을 나눠 한 번에 한 GPU만 일하는 방식.",
    "added": "2026-12-11",
    "related": []
   }
