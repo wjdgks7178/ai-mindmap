@@ -191652,11 +191652,16 @@
    "label": "배치 부분 재시도",
    "parent": "custom-id-matching",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실패·만료 요청만 골라 다시 제출하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "custom-id-matching",
+    "batch-expiration",
+    "custom-id-naming-scheme"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "result-order-independence",
@@ -197136,6 +197141,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "제출 전 중복 확인.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "results-streaming",
+   "label": "결과 스트리밍",
+   "parent": "partial-batch-retry",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSONL을 한꺼번에 내려받지 않기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "retry-round-prefix",
+   "label": "재시도 차수 접두어",
+   "parent": "partial-batch-retry",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "r2- 같은 표식으로 추적.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "no-duplicate-billing",
+   "label": "중복 과금 방지",
+   "parent": "partial-batch-retry",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "성공 건은 재제출하지 않기.",
    "added": "2026-12-11",
    "related": []
   }
