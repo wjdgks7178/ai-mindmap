@@ -190881,11 +190881,16 @@
    "label": "파일·네트워크 이중 격리",
    "parent": "approval-fatigue",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샌드박스가 두 격리를 함께 요구하는 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "approval-fatigue",
+    "transcript-classifier",
+    "risk-tiering"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "classifier-block-rule-groups",
@@ -195089,6 +195094,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "맥락을 숨기면 정당한 행동도 막힐 수 있음.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "egress-proxy",
+   "label": "외부 통신 프록시",
+   "parent": "filesystem-network-isolation",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도메인 규칙을 적용하는 네트워크 관문.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "credential-isolation",
+   "label": "자격 증명 격리",
+   "parent": "filesystem-network-isolation",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "키를 샌드박스 밖에 두고 프록시가 붙임.",
    "added": "2026-12-11",
    "related": []
   }
