@@ -189974,11 +189974,14 @@
    "label": "정적 간선 vs 동적 라우팅",
    "parent": "langgraph-end-node",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 노드에서 두 방식을 섞으면 둘 다 실행될 수 있는 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-end-node"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "unreachable-node-send",
@@ -193092,6 +193095,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "반복되는 노드를 트레이스로 찾기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "command-goto",
+   "label": "Command(goto)",
+   "parent": "static-vs-dynamic-routing",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "노드가 상태 갱신과 이동을 한 번에 반환하는 객체.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "conditional-edges",
+   "label": "조건부 간선",
+   "parent": "static-vs-dynamic-routing",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "함수 결과로 다음 노드를 정하는 간선.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "unintended-parallel-branch",
+   "label": "의도치 않은 병렬 분기",
+   "parent": "static-vs-dynamic-routing",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "혼용으로 두 경로가 함께 도는 버그.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "tool-goto-routing",
+   "label": "도구에서 goto",
+   "parent": "static-vs-dynamic-routing",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 반환으로 라우팅하는 방법과 주의.",
    "added": "2026-12-11",
    "related": []
   }
