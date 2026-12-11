@@ -190954,11 +190954,16 @@
    "label": "승인 요청 레코드",
    "parent": "approval-queue",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "무엇을·왜·위험도·만료를 담는 대기열 항목 형식.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "approval-queue",
+    "risk-tiering",
+    "approval-expiry-default"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "approval-expiry-default",
@@ -195360,6 +195365,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "n=52 FN 수치의 한계.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "interrupt-resume",
+   "label": "interrupt와 resume",
+   "parent": "approval-request-record",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LangGraph에서 멈추고 값으로 재개.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "audit-log-decisions",
+   "label": "승인 결정 감사 로그",
+   "parent": "approval-request-record",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누가 언제 무엇을 결정했는지 보존.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "self-contained-request",
+   "label": "맥락 자립 요청",
+   "parent": "approval-request-record",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서류만으로 판단 가능한 요청.",
    "added": "2026-12-11",
    "related": []
   }
