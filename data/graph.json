@@ -191925,11 +191925,16 @@
    "label": "검색 평가기",
    "parent": "corrective-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검색 결과 전체의 신뢰도를 점수로 내는 가벼운 모델.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "corrective-rag",
+    "decompose-recompose",
+    "reflection-tokens"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "decompose-recompose",
@@ -197882,6 +197887,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "문장 단위 출처 ID.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "confidence-based-action",
+   "label": "신뢰도 기반 행동",
+   "parent": "retrieval-evaluator",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수에 따라 다음 검색 행동 선택.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "llm-judge-relevance",
+   "label": "LLM 관련성 판정",
+   "parent": "retrieval-evaluator",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트로 문서 관련성을 채점.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "evaluator-threshold",
+   "label": "평가기 임계값",
+   "parent": "retrieval-evaluator",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자기 데이터로 임계값 정하기.",
    "added": "2026-12-11",
    "related": []
   }
