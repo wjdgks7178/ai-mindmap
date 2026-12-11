@@ -189992,11 +189992,15 @@
    "label": "도달 불가 노드와 Send",
    "parent": "langgraph-end-node",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "간선이 없어도 Send로만 실행되는 노드.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "langgraph-end-node",
+    "parallel-branch-termination"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "parallel-branch-termination",
@@ -193347,6 +193351,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "새 모델을 자기 업무로 직접 시험하기.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "map-reduce-pattern",
+   "label": "맵-리듀스 패턴",
+   "parent": "unreachable-node-send",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "항목별로 나눠 처리하고 결과를 합치는 구조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "orchestrator-worker",
+   "label": "오케스트레이터-워커",
+   "parent": "unreachable-node-send",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "관리자가 작업을 쪼개 워커에 맡기는 구조.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "reducer-function",
+   "label": "리듀서 함수",
+   "parent": "unreachable-node-send",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬 쓰기를 상태 키에 합치는 규칙.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "draw-mermaid-check",
+   "label": "draw_mermaid로 구조 점검",
+   "parent": "unreachable-node-send",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연결 누락을 시각화로 찾기.",
    "added": "2026-12-11",
    "related": []
   }
