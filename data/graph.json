@@ -190055,11 +190055,15 @@
    "label": "총 파라미터 vs 활성 파라미터",
    "parent": "model-file-size",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "MoE에서 파일 크기와 연산량이 다른 이유.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "model-file-size",
+    "vram-rule-of-thumb"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "vram-rule-of-thumb",
@@ -192635,6 +192639,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "새 학습 결과를 검증 뒤에만 서비스에 반영.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "moe-router",
+   "label": "MoE 라우터",
+   "parent": "moe-total-vs-active-params",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰마다 전문가를 고르는 게이팅 네트워크.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "expert-parallelism",
+   "label": "전문가 병렬화",
+   "parent": "moe-total-vs-active-params",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전문가를 여러 GPU에 나눠 두는 배치.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "kv-cache-memory",
+   "label": "KV 캐시 메모리",
+   "parent": "moe-total-vs-active-params",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컨텍스트 길이에 따라 자라는 추가 메모리.",
    "added": "2026-12-11",
    "related": []
   }
