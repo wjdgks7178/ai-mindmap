@@ -190070,11 +190070,15 @@
    "label": "VRAM 어림 규칙",
    "parent": "model-file-size",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "2×X GB(bf16) 계산과 오차 요인.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "moe-total-vs-active-params",
+    "model-file-size"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-11"
   },
   {
    "id": "device-map-auto",
@@ -192672,6 +192676,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "컨텍스트 길이에 따라 자라는 추가 메모리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "accelerate-estimate-memory",
+   "label": "accelerate estimate-memory",
+   "parent": "vram-rule-of-thumb",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "meta 디바이스로 모델 메모리를 계산하는 CLI.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "adam-optimizer-memory",
+   "label": "Adam 옵티마이저 메모리",
+   "parent": "vram-rule-of-thumb",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 때 그래디언트·모멘트로 늘어나는 메모리.",
+   "added": "2026-12-11",
+   "related": []
+  },
+  {
+   "id": "activation-memory",
+   "label": "활성화 메모리",
+   "parent": "vram-rule-of-thumb",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "배치·시퀀스에 비례하는 중간 계산 메모리.",
    "added": "2026-12-11",
    "related": []
   }
