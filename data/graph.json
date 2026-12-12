@@ -29546,11 +29546,14 @@
    "label": "벡터 정규화",
    "parent": "cosine-similarity",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "벡터를 길이 1로 맞춰 내적과 코사인을 같게 만드는 처리.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "cosine-similarity"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "dot-product-similarity",
@@ -207540,6 +207543,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "내 모델이 새는지 점검하는 절차.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "unit-vector",
+   "label": "단위 벡터",
+   "parent": "vector-normalization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "길이가 1인 벡터.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "normalize-after-truncation",
+   "label": "차원 축소 후 재정규화",
+   "parent": "vector-normalization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "잘라 쓴 임베딩은 다시 정규화.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "distance-metric-in-vector-db",
+   "label": "벡터 DB의 거리 척도 설정",
+   "parent": "vector-normalization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "내적·코사인·유클리드 선택.",
    "related": [],
    "added": "2026-12-12"
   }
