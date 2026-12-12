@@ -10952,11 +10952,16 @@
    "label": "인젝션 테스트",
    "parent": "indirect-prompt-injection",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "에이전트에 공격 문구를 심어 방어를 점검하는 레드팀 실습.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "agent-red-teaming",
+    "lethal-trifecta",
+    "red-teaming"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "cross-encoder",
@@ -205270,6 +205275,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "구조적 방어를 병행해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "asset-based-attack-list",
+   "label": "권한 기준 공격 목록 만들기",
+   "parent": "prompt-injection-testing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "에이전트 권한에서 거꾸로 공격을 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "injection-success-rate",
+   "label": "주입 성공률로 보고하기",
+   "parent": "prompt-injection-testing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "비결정성 때문에 반복 시도 후 비율로.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "injection-regression-suite",
+   "label": "인젝션 회귀 시험 세트",
+   "parent": "prompt-injection-testing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "발견한 공격을 CI에 고정.",
    "related": [],
    "added": "2026-12-12"
   }
