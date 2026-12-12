@@ -10955,22 +10955,29 @@
    "label": "크로스 인코더",
    "parent": "reranking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "질문·문서를 한 번에 넣어 관련도를 채점하는 모델 구조.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "colbert-late-interaction",
+    "dual-encoder-vs-cross-encoder"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "bi-encoder",
    "label": "바이 인코더",
    "parent": "reranking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "질문과 문서를 각각 벡터로 만들어 비교하는 구조(임베딩 검색).",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "dual-encoder-vs-cross-encoder"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "top-k-retrieval",
@@ -205064,6 +205071,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "정답이 하나가 아닐 때의 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ann-search-basics",
+   "label": "근사 최근접 탐색 기초",
+   "parent": "bi-encoder",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "수백만 벡터에서 빠르게 가까운 것을 찾는 법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "precompute-doc-embeddings",
+   "label": "문서 임베딩 사전 계산",
+   "parent": "bi-encoder",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "오프라인 인덱싱과 갱신 전략.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rerank-candidate-count",
+   "label": "재정렬 후보 수 정하기",
+   "parent": "cross-encoder",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "N과 지연·정확도 균형.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pair-scoring-cost",
+   "label": "쌍 점수 계산 비용",
+   "parent": "cross-encoder",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "쌍 수가 제곱으로 늘어나는 문제.",
    "related": [],
    "added": "2026-12-12"
   }
