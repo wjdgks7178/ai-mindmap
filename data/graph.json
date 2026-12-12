@@ -29692,11 +29692,15 @@
    "label": "반복 단위 스케줄링",
    "parent": "batching-serving",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "토큰 단계마다 배치를 재구성하는 방식(Orca).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "continuous-batching",
+    "paged-attention"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "static-batching-waste",
@@ -205586,6 +205590,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "길이가 비슷한 오프라인 대량 작업.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "selective-batching",
+   "label": "선택적 배칭",
+   "parent": "iteration-level-scheduling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "일부 연산만 배칭해 반복 단위 스케줄링과 양립.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "chunked-prefill-interference",
+   "label": "프리필 끼어들기 문제",
+   "parent": "iteration-level-scheduling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 프리필이 기존 요청 생성을 늦추는 현상.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "serving-throughput-test",
+   "label": "서빙 처리량 시험",
+   "parent": "iteration-level-scheduling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "길이를 섞어 처리량·p95 지연 측정.",
    "related": [],
    "added": "2026-12-12"
   }
