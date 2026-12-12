@@ -29689,11 +29689,15 @@
    "label": "지연 시간 어림 계산",
    "parent": "inference-memory-bound",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "가중치 크기÷대역폭으로 토큰 속도 상한 추정.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "inference-memory-bound",
+    "quantization"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "iteration-level-scheduling",
@@ -205686,6 +205690,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "반복 프롬프트의 프리필을 건너뛰는 법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "tokens-per-second-ceiling",
+   "label": "초당 토큰 상한 계산",
+   "parent": "latency-estimation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "7B 모델 예시로 직접 계산.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "quantization-speed-effect",
+   "label": "양자화와 속도",
+   "parent": "latency-estimation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "가중치를 줄이면 이론상 빨라지는 이유와 한계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "estimate-vs-measured",
+   "label": "추정치와 실측의 차이",
+   "parent": "latency-estimation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "60~75% 수준이라는 보고.",
    "related": [],
    "added": "2026-12-12"
   }
