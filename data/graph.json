@@ -29725,11 +29725,16 @@
    "label": "KV 캐시 조각화",
    "parent": "batching-serving",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "요청마다 크기가 변해 메모리가 낭비되는 현상.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "kv-cache",
+    "paged-attention",
+    "vllm"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "serving-load-test",
@@ -205522,6 +205527,28 @@
    "status": "planned",
    "priority": 6,
    "summary": "헤드를 어디 볼지와 무엇 쓸지로 나누기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "block-table",
+   "label": "블록 테이블",
+   "parent": "kv-cache-fragmentation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "논리 위치와 물리 블록을 잇는 표.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "prefix-sharing",
+   "label": "프롬프트 공유 블록",
+   "parent": "kv-cache-fragmentation",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 프롬프트의 KV를 공유.",
    "related": [],
    "added": "2026-12-12"
   }
