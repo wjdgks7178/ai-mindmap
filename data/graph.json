@@ -29652,11 +29652,15 @@
    "label": "메모리 대역폭",
    "parent": "inference-memory-bound",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "초당 읽을 수 있는 데이터량과 GPU 선택.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "flash-attention",
+    "kv-cache"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "prefill-vs-decode",
@@ -205723,6 +205727,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "60~75% 수준이라는 보고.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "memory-capacity-vs-bandwidth",
+   "label": "용량 대 대역폭",
+   "parent": "memory-bandwidth",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "올릴 수 있는 크기와 읽는 속도의 구분.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "flash-attention-io",
+   "label": "FlashAttention의 메모리 접근 절감",
+   "parent": "memory-bandwidth",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "HBM 접근을 줄여 속도를 얻는 원리.",
    "related": [],
    "added": "2026-12-12"
   }
