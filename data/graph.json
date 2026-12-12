@@ -27487,11 +27487,14 @@
    "label": "서킷 브레이커",
    "parent": "rate-limit-retry",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "연속 실패 시 호출을 잠시 끊어 과부하를 막는 패턴.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-api-rate-limit-fallback"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "custom-id-matching",
@@ -204653,6 +204656,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "과부하 시 백엔드가 알리는 방법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "half-open-probe",
+   "label": "반열림 상태의 시험 호출",
+   "parent": "circuit-breaker",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "복귀를 판단하는 한 번의 호출.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "fallback-model-routing",
+   "label": "대체 모델로 우회하기",
+   "parent": "circuit-breaker",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "장애 시 보조 모델·공급자로 전환.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "breaker-thresholds",
+   "label": "임계값과 타임아웃 정하기",
+   "parent": "circuit-breaker",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "실패 횟수·비율·리셋 시간 정하는 법.",
    "related": [],
    "added": "2026-12-12"
   }
