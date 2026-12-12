@@ -29325,11 +29325,15 @@
    "label": "상대 점수 결합",
    "parent": "hybrid-search",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "min-max 정규화 후 가중합으로 점수 차를 보존하는 방식.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "hybrid-search",
+    "reciprocal-rank-fusion"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "semantic-ranker",
@@ -205786,6 +205790,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "순위만 쓰는 결합과 점수 크기를 쓰는 결합.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "min-max-normalization",
+   "label": "min-max 정규화",
+   "parent": "relative-score-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "점수를 0~1로 맞추는 방법과 이상치 문제.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "fusion-method-ab-test",
+   "label": "결합 방식 A/B 비교",
+   "parent": "relative-score-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "내 평가 세트로 두 방식 비교하기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "exact-match-boost",
+   "label": "정확 일치 점수 살리기",
+   "parent": "relative-score-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "키워드 격차를 반영해야 하는 경우.",
    "related": [],
    "added": "2026-12-12"
   }
