@@ -10863,11 +10863,16 @@
    "label": "어텐션의 n² 비용",
    "parent": "self-attention-qkv",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 6,
    "summary": "컨텍스트 길이가 늘면 연산·메모리가 제곱으로 커지는 문제.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "flash-attention",
+    "kv-cache",
+    "quadratic-attention-cost"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "grouped-query-attention",
@@ -206639,6 +206644,39 @@
    "status": "planned",
    "priority": 7,
    "summary": "한 문장을 한 번에 학습하는 방법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "sparse-attention-intro",
+   "label": "희소 어텐션 입문",
+   "parent": "attention-complexity",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "일부 토큰 쌍만 계산하는 방식.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "long-context-cost-design",
+   "label": "긴 컨텍스트 비용 설계",
+   "parent": "attention-complexity",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "요약·RAG로 입력을 줄이는 판단.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "attention-memory-calc",
+   "label": "어텐션 메모리 어림 계산",
+   "parent": "attention-complexity",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "헤드 수·바이트·길이로 계산.",
    "related": [],
    "added": "2026-12-12"
   }
