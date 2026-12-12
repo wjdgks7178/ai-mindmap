@@ -6817,11 +6817,15 @@
    "label": "음성 지연 시간",
    "parent": "voice-agent",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "첫 유용한 답까지 시간과 p50·p95 측정.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "voice-agent",
+    "webrtc"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "full-duplex",
@@ -206481,6 +206485,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "음성 전송 방식 선택 기준.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "endpointing",
+   "label": "엔드포인팅",
+   "parent": "voice-latency",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "말이 끝났는지 판단하는 단계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "voice-latency-measurement",
+   "label": "음성 지연 측정 방법",
+   "parent": "voice-latency",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "말 끝에서 첫 소리까지 재기와 p95.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "barge-in-flush",
+   "label": "끼어들기와 재생 버퍼 비우기",
+   "parent": "voice-latency",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "사용자가 끊을 때 오래된 음성 제거.",
    "related": [],
    "added": "2026-12-12"
   }
