@@ -28737,11 +28737,15 @@
    "label": "클러스터 표준오차",
    "parent": "sampling-temperature-eval",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "묶음이 있는 문제에서 오차를 과소평가하지 않는 계산.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "clustered-standard-error-eval",
+    "standard-error-of-mean"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "paired-difference-test",
@@ -207029,6 +207033,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "분산을 줄여 필요한 문제 수 줄이기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "randomization-unit",
+   "label": "무작위화 단위",
+   "parent": "clustered-standard-errors",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "군집을 정하는 기준.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "cluster-count-rule",
+   "label": "군집 수가 적을 때",
+   "parent": "clustered-standard-errors",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "수십 개 미만이면 불안정.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rag-eval-clusters",
+   "label": "RAG 평가의 군집",
+   "parent": "clustered-standard-errors",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문서당 여러 질문이 군집.",
    "related": [],
    "added": "2026-12-12"
   }
