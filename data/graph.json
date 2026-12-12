@@ -4947,13 +4947,17 @@
    "label": "체크포인트와 상태 저장",
    "parent": "stop-conditions",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "중단·재개를 위해 실행 상태를 저장하는 장치.",
    "added": "2026-11-02",
    "related": [
+    "human-in-the-loop",
+    "langgraph-durable-execution",
+    "langgraph-state-snapshot",
     "langgraph-super-step"
-   ]
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "budget-limits",
@@ -4972,11 +4976,15 @@
    "label": "리듀서와 상태 병합",
    "parent": "langgraph-super-step",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "병렬 노드가 같은 키에 쓸 때 값을 합치는 규칙.",
    "added": "2026-11-02",
-   "related": []
+   "related": [
+    "add-messages-reducer",
+    "messages-state"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "langgraph-recursion-limit",
@@ -204465,6 +204473,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "실제로 빈칸 채우기를 돌려 보는 실습.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "overwrite-reducer-bypass",
+   "label": "Overwrite로 리듀서 우회",
+   "parent": "langgraph-reducers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "값을 비우거나 통째로 교체할 때.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "postgres-saver-production",
+   "label": "PostgresSaver 운영 설정",
+   "parent": "checkpointer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "운영용 체크포인터 설정과 정리.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "checkpoint-growth-pruning",
+   "label": "체크포인트 누적과 정리",
+   "parent": "checkpointer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 대화에서 저장소가 커지는 문제.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "thread-vs-store-memory",
+   "label": "스레드 기억 vs 스토어 기억",
+   "parent": "checkpointer",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "단기 체크포인트와 장기 Store의 차이.",
    "related": [],
    "added": "2026-12-12"
   }
