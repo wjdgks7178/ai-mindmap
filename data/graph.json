@@ -28980,11 +28980,14 @@
    "label": "생각 토큰 과금",
    "parent": "chain-of-thought",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "추론에 쓴 토큰이 출력 토큰으로 청구되는 구조.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "prompt-caching"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "few-shot-cot",
@@ -206108,6 +206111,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "증거가 아닌 단서로 쓰기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "thinking-tokens-logging",
+   "label": "thinking_tokens 로그 남기기",
+   "parent": "thinking-tokens-billing",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "작업별 추론 비용 측정.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "thinking-block-input-billing",
+   "label": "이전 생각 블록의 입력 과금",
+   "parent": "thinking-tokens-billing",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이후 턴에서 생각 블록이 입력으로 세어지는 규칙.",
    "related": [],
    "added": "2026-12-12"
   }
