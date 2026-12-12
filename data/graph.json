@@ -28663,11 +28663,15 @@
    "label": "시뮬레이션 사용자 평가",
    "parent": "pass-hat-k-tau-bench",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "LLM이 사용자를 흉내 내 에이전트를 대화로 시험하는 방법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "db-state-grading",
+    "pass-hat-k-tau-bench"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "db-state-grading",
@@ -207703,6 +207707,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "성공 작업의 p95 기준.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "user-simulator-prompt",
+   "label": "사용자 시뮬레이터 지시문",
+   "parent": "simulated-user-eval",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "목표·정보·성격을 정하기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "simulator-realism-check",
+   "label": "시뮬레이터 현실성 점검",
+   "parent": "simulated-user-eval",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "실제 로그와 비교해 보정.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "self-preference-in-simulation",
+   "label": "같은 계열 모델 편향",
+   "parent": "simulated-user-eval",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시뮬레이터와 에이전트가 같은 계열일 때의 문제.",
    "related": [],
    "added": "2026-12-12"
   }
