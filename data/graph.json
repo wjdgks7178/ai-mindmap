@@ -11070,11 +11070,16 @@
    "label": "검색 실패율",
    "parent": "reranking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "정답 청크가 상위 K개에 못 드는 비율, RAG 품질의 1차 지표.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "chunking",
+    "hybrid-search",
+    "reranking"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "rerank-latency-cost",
@@ -207386,6 +207391,17 @@
    "status": "planned",
    "priority": 6,
    "summary": "포화와 길이 정규화의 차이.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "failure-diagnosis-table",
+   "label": "실패 원인 진단표",
+   "parent": "retrieval-failure-rate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "청킹·임베딩·용어 불일치로 분류.",
    "related": [],
    "added": "2026-12-12"
   }
