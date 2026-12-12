@@ -27458,11 +27458,15 @@
    "label": "램프 한도",
    "parent": "rate-limit-retry",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "사용량 급증을 막는 점진 상승 제한.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "batch-api",
+    "llm-api-rate-limits"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "retry-amplification",
@@ -204591,6 +204595,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "호출하는 쪽에서 버킷으로 속도 맞추기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "gradual-traffic-ramp",
+   "label": "트래픽을 점진적으로 올리기",
+   "parent": "ramp-limit",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "배치·신규 서비스를 step씩 올리는 요령.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ramp-limit-error-code",
+   "label": "ramp_limit_exceeded 구분법",
+   "parent": "ramp-limit",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오류 코드로 램프 한도와 분당 한도 구분.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "spread-bulk-jobs",
+   "label": "대량 작업 고르게 퍼뜨리기",
+   "parent": "ramp-limit",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "스케줄 작업을 시간대에 분산.",
    "related": [],
    "added": "2026-12-12"
   }
