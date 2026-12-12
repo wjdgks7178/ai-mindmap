@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-12",
  "nodes": [
   {
    "id": "ai",
@@ -193136,11 +193136,12 @@
    "label": "BEIR 벤치마크",
    "parent": "sparse-vs-dense-retrieval",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "18개 데이터셋으로 검색 시스템의 제로샷 일반화를 재는 벤치마크.",
    "related": [],
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "done": "2026-12-12"
   },
   {
    "id": "rrf-fusion",
@@ -201173,6 +201174,39 @@
    "summary": "밀집과 희소 검색을 합쳐 약점을 보완.",
    "related": [],
    "added": "2026-12-11"
+  },
+  {
+   "id": "beir-zero-shot-eval",
+   "label": "제로샷 평가",
+   "parent": "beir",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처음 보는 도메인에서 학습 없이 성능을 재는 평가 방식.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "retrieval-metric-ndcg",
+   "label": "nDCG@10",
+   "parent": "beir",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "BEIR가 쓰는 순위 품질 지표.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "benchmark-contamination-retrieval",
+   "label": "벤치마크 오염",
+   "parent": "beir",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 데이터에 평가 데이터가 섞여 점수가 부풀려지는 문제.",
+   "related": [],
+   "added": "2026-12-12"
   }
  ]
 }
