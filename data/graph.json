@@ -29637,11 +29637,15 @@
    "label": "연산 밀도",
    "parent": "inference-memory-bound",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "바이트당 FLOP 수로 병목 위치를 가늠하는 지표.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "continuous-batching",
+    "inference-memory-bound"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "memory-bandwidth",
@@ -205623,6 +205627,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "길이를 섞어 처리량·p95 지연 측정.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "roofline-model",
+   "label": "루프라인 모델",
+   "parent": "arithmetic-intensity",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "연산 밀도에 따라 성능 상한을 그리는 그래프.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "gpu-selection-by-bandwidth",
+   "label": "대역폭 기준 GPU 선택",
+   "parent": "arithmetic-intensity",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "디코딩 중심 서비스에서 보는 지표.",
    "related": [],
    "added": "2026-12-12"
   }
