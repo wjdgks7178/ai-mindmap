@@ -10847,11 +10847,16 @@
    "label": "인과 마스크",
    "parent": "self-attention-qkv",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 6,
    "summary": "디코더가 미래 토큰을 못 보게 가리는 삼각 마스크.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "kv-cache",
+    "masked-self-attention",
+    "self-attention"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "attention-complexity",
@@ -206623,6 +206628,17 @@
    "status": "planned",
    "priority": 6,
    "summary": "용도별 선택 방법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "parallel-training-with-mask",
+   "label": "마스크로 병렬 학습",
+   "parent": "causal-mask",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "한 문장을 한 번에 학습하는 방법.",
    "related": [],
    "added": "2026-12-12"
   }
