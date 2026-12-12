@@ -150654,12 +150654,13 @@
    "label": "참조형 마크다운 링크·이미지",
    "parent": "echoleak",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인라인 필터를 우회할 수 있는 마크다운 문법.",
    "aka": [],
    "related": [],
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "done": "2026-12-12"
   },
   {
    "id": "zero-click-ai-attack",
@@ -150679,12 +150680,13 @@
    "label": "LLM 범위 위반 (scope violation)",
    "parent": "echoleak",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "신뢰 낮은 입력이 모델을 통해 신뢰 높은 데이터에 접근하게 되는 문제.",
    "aka": [],
    "related": [],
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "done": "2026-12-12"
   },
   {
    "id": "image-auto-fetch-exfil",
@@ -202827,6 +202829,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "같은 과제를 다양한 형식으로 변형.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "markdown-exfiltration",
+   "label": "마크다운 유출 기법",
+   "parent": "reference-style-markdown",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "렌더링되는 링크·이미지로 데이터를 빼내는 공격.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "link-redaction-filter",
+   "label": "링크 가림 필터",
+   "parent": "reference-style-markdown",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "출력의 외부 링크를 지우는 방어와 우회.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "trust-boundary-llm",
+   "label": "LLM 신뢰 경계",
+   "parent": "llm-scope-violation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력별 신뢰 수준을 나누는 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "prompt-partitioning",
+   "label": "프롬프트 분할",
+   "parent": "llm-scope-violation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비신뢰 입력을 지시와 분리하는 방어.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "provenance-access-control",
+   "label": "출처 기반 접근 통제",
+   "parent": "llm-scope-violation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "콘텐츠 출처에 따라 권한을 제한.",
    "related": [],
    "added": "2026-12-12"
   }
