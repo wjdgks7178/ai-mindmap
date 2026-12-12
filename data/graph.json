@@ -29255,11 +29255,15 @@
    "label": "RRF의 k 상수",
    "parent": "rrf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "k=60이 순위 차이의 영향력을 어떻게 완화하는지.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "hybrid-search",
+    "reciprocal-rank-fusion"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "weighted-rrf",
@@ -205749,6 +205753,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "HBM 접근을 줄여 속도를 얻는 원리.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rrf-tuning-k",
+   "label": "k 값 비교해 보기",
+   "parent": "rrf-k-constant",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "20·60·100을 평가 세트로 비교.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rrf-score-not-comparable",
+   "label": "RRF 점수는 순서만 의미",
+   "parent": "rrf-k-constant",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "절댓값을 임계값으로 쓰면 안 되는 이유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rank-based-vs-score-based",
+   "label": "순위 기반 vs 점수 기반 결합",
+   "parent": "rrf-k-constant",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "순위만 쓰는 결합과 점수 크기를 쓰는 결합.",
    "related": [],
    "added": "2026-12-12"
   }
