@@ -29703,11 +29703,15 @@
    "label": "정적 배칭의 낭비",
    "parent": "batching-serving",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "가장 긴 응답을 기다리며 GPU가 노는 문제.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "batch-api",
+    "continuous-batching"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "throughput-vs-latency",
@@ -205549,6 +205553,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "같은 프롬프트의 KV를 공유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "padding-waste",
+   "label": "패딩 낭비",
+   "parent": "static-batching-waste",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "먼저 끝난 요청 슬롯이 빈 채 연산되는 문제.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "request-level-scheduling",
+   "label": "요청 단위 스케줄링",
+   "parent": "static-batching-waste",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요청 한 건을 끝까지 맡는 방식.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "when-static-batching-ok",
+   "label": "정적 배칭이 괜찮은 경우",
+   "parent": "static-batching-waste",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "길이가 비슷한 오프라인 대량 작업.",
    "related": [],
    "added": "2026-12-12"
   }
