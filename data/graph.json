@@ -13035,22 +13035,24 @@
    "label": "조절(modulation) 조건 주입",
    "parent": "adaln-zero",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스케일·시프트로 조건을 모델 내부에 넣는 일반 기법.",
    "added": "2026-11-10",
-   "related": []
+   "related": [],
+   "done": "2026-12-12"
   },
   {
    "id": "zero-initialization",
    "label": "제로 초기화",
    "parent": "adaln-zero",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "새 경로를 0에서 시작해 안정적으로 학습하는 기법.",
    "added": "2026-11-10",
-   "related": []
+   "related": [],
+   "done": "2026-12-12"
   },
   {
    "id": "patchify",
@@ -203345,6 +203347,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "패치가 작을수록 정밀하나 토큰이 늘어난다.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "cross-attention-conditioning",
+   "label": "교차 어텐션 조건 주입",
+   "parent": "modulation-conditioning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조건 토큰에 어텐션으로 정보를 전달.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "identity-at-init",
+   "label": "초기 항등 함수",
+   "parent": "zero-initialization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 시작 시 블록이 입력을 그대로 통과.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "residual-scaling",
+   "label": "잔차 스케일링",
+   "parent": "zero-initialization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "잔차 가지에 곱하는 스케일 α.",
    "related": [],
    "added": "2026-12-12"
   }
