@@ -150732,12 +150732,13 @@
    "label": "오픈 리다이렉트",
    "parent": "csp-allowlist-hygiene",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "임의 URL로 보내 주는 엔드포인트가 우회로가 되는 문제.",
    "aka": [],
    "related": [],
-   "added": "2026-12-05"
+   "added": "2026-12-05",
+   "done": "2026-12-12"
   },
   {
    "id": "expired-domain-takeover",
@@ -202919,6 +202920,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "외부 호스팅 스크립트가 변조될 위험.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "redirect-allowlist-parsing",
+   "label": "URL 파싱 후 허용 목록 비교",
+   "parent": "open-redirect",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자열 비교 대신 호스트·스킴을 파싱해 검증.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "userinfo-url-trick",
+   "label": "userinfo URL 속임수",
+   "parent": "open-redirect",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "good.com@evil.com 형태로 호스트를 위장.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "id-to-url-mapping",
+   "label": "ID→URL 매핑",
+   "parent": "open-redirect",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용자 입력 대신 서버가 목적지를 정하는 방식.",
    "related": [],
    "added": "2026-12-12"
   }
