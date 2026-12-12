@@ -27443,11 +27443,15 @@
    "label": "토큰 버킷",
    "parent": "rate-limit-retry",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "용량이 일정 속도로 채워지는 속도 제한 알고리즘.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-api-rate-limits",
+    "ramp-limit"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "ramp-limit",
@@ -204554,6 +204558,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "디버깅을 위한 로그 항목 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "fixed-window-boundary-burst",
+   "label": "고정 창의 경계 몰림 문제",
+   "parent": "token-bucket",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정각 초기화 방식이 경계에서 두 배 허용하는 이유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "cache-aware-itpm",
+   "label": "캐시 인식 ITPM",
+   "parent": "token-bucket",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "캐시 읽기 토큰이 한도에 안 세어지는 규칙.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "client-side-throttle",
+   "label": "클라이언트 측 스로틀",
+   "parent": "token-bucket",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "호출하는 쪽에서 버킷으로 속도 맞추기.",
    "related": [],
    "added": "2026-12-12"
   }
