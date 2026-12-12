@@ -29663,11 +29663,15 @@
    "label": "프리필 vs 디코드",
    "parent": "inference-memory-bound",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "입력을 한꺼번에 처리하는 단계와 토큰별 생성 단계.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "continuous-batching",
+    "kv-cache"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "batch-size-crossover",
@@ -205649,6 +205653,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "디코딩 중심 서비스에서 보는 지표.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ttft-tpot",
+   "label": "TTFT와 TPOT",
+   "parent": "prefill-vs-decode",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "첫 토큰 시간과 토큰당 시간.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "prefill-decode-disaggregation",
+   "label": "프리필·디코드 분리 서빙",
+   "parent": "prefill-vs-decode",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "두 단계를 다른 장비에서 처리하는 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "prompt-caching-prefill",
+   "label": "프롬프트 캐시와 프리필",
+   "parent": "prefill-vs-decode",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "반복 프롬프트의 프리필을 건너뛰는 법.",
    "related": [],
    "added": "2026-12-12"
   }
