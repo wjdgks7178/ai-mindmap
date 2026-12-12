@@ -201062,22 +201062,24 @@
    "label": "ROUGE-L 중복 필터",
    "parent": "self-instruct",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "유사도 0.7 미만만 채택하는 지시 중복 제거.",
    "related": [],
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "done": "2026-12-12"
   },
   {
    "id": "output-first-generation",
    "label": "출력 먼저 생성",
    "parent": "self-instruct",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류 과제에서 라벨 쏠림을 줄이는 생성 순서.",
    "related": [],
-   "added": "2026-12-11"
+   "added": "2026-12-11",
+   "done": "2026-12-12"
   },
   {
    "id": "alpaca-style-data",
@@ -202596,6 +202598,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "샘플 검수에서 드러나는 문제 비율.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rouge-metric",
+   "label": "ROUGE 지표",
+   "parent": "rouge-l-dedup-filter",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요약·생성 평가에 쓰는 겹침 기반 점수.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "semantic-dedup",
+   "label": "의미 기반 중복 제거",
+   "parent": "rouge-l-dedup-filter",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "임베딩 유사도로 중복을 거르는 법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "label-balance",
+   "label": "라벨 균형",
+   "parent": "output-first-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "분류 데이터에서 클래스 비율을 맞추는 일.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "input-first-generation",
+   "label": "입력 우선 생성",
+   "parent": "output-first-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력을 먼저 쓰고 출력을 만드는 방식.",
    "related": [],
    "added": "2026-12-12"
   }
