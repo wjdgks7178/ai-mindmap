@@ -29270,11 +29270,15 @@
    "label": "가중 RRF",
    "parent": "rrf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "검색기별 가중치를 곱해 결합하는 방법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "hybrid-search",
+    "rrf"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "score-normalization-fusion",
@@ -205823,6 +205827,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "키워드 격차를 반영해야 하는 경우.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "query-type-routing-weights",
+   "label": "질의 유형별 가중치",
+   "parent": "weighted-rrf",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "질문 성격에 따라 가중치를 달리하는 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "debug-subscores",
+   "label": "하위 점수 확인",
+   "parent": "weighted-rrf",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "검색 점수를 분해해 보는 디버그 옵션.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "weight-tuning-with-eval",
+   "label": "평가 세트로 가중치 정하기",
+   "parent": "weighted-rrf",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "감 대신 측정으로.",
    "related": [],
    "added": "2026-12-12"
   }
