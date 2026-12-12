@@ -10836,11 +10836,15 @@
    "label": "스케일드 닷프로덕트",
    "parent": "self-attention-qkv",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 6,
    "summary": "QKᵀ를 √d_k로 나누는 이유와 효과.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "additive-vs-dot-product-attention",
+    "softmax-saturation"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "causal-mask",
@@ -206677,6 +206681,39 @@
    "status": "planned",
    "priority": 7,
    "summary": "헤드 수·바이트·길이로 계산.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "dot-product-variance",
+   "label": "내적의 분산은 d_k",
+   "parent": "scaled-dot-product",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "독립 성분이면 분산이 차원 수가 되는 이유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "additive-vs-dot-attention",
+   "label": "가법 어텐션과 내적 어텐션",
+   "parent": "scaled-dot-product",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "Bahdanau 방식과의 비교.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "scaling-simulation",
+   "label": "스케일링 시뮬레이션 실습",
+   "parent": "scaled-dot-product",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 7,
+   "summary": "난수로 포화 현상을 확인하는 실습.",
    "related": [],
    "added": "2026-12-12"
   }
