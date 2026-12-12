@@ -6362,11 +6362,14 @@
    "label": "시점 복구(PITR)",
    "parent": "db-backup",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "WAL로 원하는 시각까지 되돌리기.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "db-backup"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "restore-drill",
@@ -207440,6 +207443,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "더 많이 재정렬할수록 느려지는 균형.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "wal-archiving",
+   "label": "WAL 아카이빙",
+   "parent": "pitr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "변경 기록을 계속 보관하는 방식.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "restore-to-new-project",
+   "label": "새 프로젝트로 복원",
+   "parent": "pitr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "현재 데이터를 지키며 복원 확인.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "storage-files-backup",
+   "label": "Storage 파일 백업",
+   "parent": "pitr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "DB 백업에 포함되지 않는 파일.",
    "related": [],
    "added": "2026-12-12"
   }
