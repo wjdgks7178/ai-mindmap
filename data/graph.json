@@ -28434,11 +28434,15 @@
    "label": "루프 속 컨텍스트 증가",
    "parent": "agent-cost-latency",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "반복마다 입력이 불어나 비용이 늘어나는 구조.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "context-engineering",
+    "kv-cache"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "subagent-delegation-cost",
@@ -204974,6 +204978,17 @@
    "status": "planned",
    "priority": 5,
    "summary": "성능 차이의 80%가 토큰이라는 관찰.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "tool-result-clearing",
+   "label": "도구 결과 비우기",
+   "parent": "context-growth-in-loops",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "쓴 원본 출력을 컨텍스트에서 지우기.",
    "related": [],
    "added": "2026-12-12"
   }
