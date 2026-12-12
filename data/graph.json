@@ -29986,11 +29986,15 @@
    "label": "한국어 개인정보 패턴",
    "parent": "data-masking",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "주민번호·전화·주소 등 한국형 패턴과 탐지 난점.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "data-masking",
+    "pii-detection"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "creation-diligence",
@@ -206751,6 +206755,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "자동 탐지의 한계를 메우는 단계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pii-regex-variants",
+   "label": "형식 변형을 포괄하는 정규식",
+   "parent": "korean-pii-patterns",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "하이픈·공백·전각 숫자 변형.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "pii-false-positives",
+   "label": "개인정보 오탐 줄이기",
+   "parent": "korean-pii-patterns",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 숫자열과 문맥 확인.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "korean-name-address-ner",
+   "label": "한국어 이름·주소 탐지",
+   "parent": "korean-pii-patterns",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문맥형 PII의 어려움.",
    "related": [],
    "added": "2026-12-12"
   }
