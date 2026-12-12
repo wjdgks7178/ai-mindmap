@@ -134994,36 +134994,39 @@
    "label": "자기 일관성 성질",
    "parent": "consistency-model",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 궤적의 모든 점이 같은 출력으로 가야 한다는 조건.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-12"
   },
   {
    "id": "consistency-distillation",
    "label": "일관성 증류",
    "parent": "consistency-model",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사전학습 확산 모델로부터 일관성 모델을 학습.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-12"
   },
   {
    "id": "consistency-training",
    "label": "일관성 단독 학습",
    "parent": "consistency-model",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확산 모델 없이 일관성 모델을 직접 학습.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-12"
   },
   {
    "id": "latent-consistency-model",
@@ -203181,6 +203184,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "적은 단계에서도 안정적인 예측 대상.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ema-target-network",
+   "label": "EMA 타깃 네트워크",
+   "parent": "consistency-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습 안정화를 위한 이동 평균 타깃.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "ode-solver-neighbor-points",
+   "label": "ODE 이웃 점 생성",
+   "parent": "consistency-distillation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "솔버로 궤적상 인접 점을 만드는 단계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "non-adversarial-generators",
+   "label": "비적대적 생성기",
+   "parent": "consistency-training",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "GAN 없이 한 단계 생성하는 모델 계열.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "boundary-condition-consistency",
+   "label": "경계 조건",
+   "parent": "self-consistency-property",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "t가 0일 때 f(x)=x가 되는 조건.",
    "related": [],
    "added": "2026-12-12"
   }
