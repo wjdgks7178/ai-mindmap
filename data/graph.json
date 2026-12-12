@@ -27456,11 +27456,15 @@
    "label": "반복 횟수 제한",
    "parent": "agentic-rag",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "에이전트 루프의 무한 재시도를 막는 상한 설정.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "agent-loop",
+    "stop-conditions"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "current-date-injection",
@@ -207666,6 +207670,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "상관이 인과를 뜻하지 않는 이유.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "repeat-action-detection",
+   "label": "같은 행동 반복 감지",
+   "parent": "agent-loop-limit",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "동일 도구·인자 반복을 루프 신호로.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "escalate-on-limit",
+   "label": "상한 도달 시 에스컬레이션",
+   "parent": "agent-loop-limit",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요약 보고 후 사람에게 넘기기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "iteration-distribution",
+   "label": "반복 횟수 분포로 상한 정하기",
+   "parent": "agent-loop-limit",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "성공 작업의 p95 기준.",
    "related": [],
    "added": "2026-12-12"
   }
