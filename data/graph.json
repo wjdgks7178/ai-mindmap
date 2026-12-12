@@ -134974,24 +134974,26 @@
    "label": "NaFlex 가변 해상도",
    "parent": "siglip",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "종횡비와 해상도를 유지해 입력하는 인코더 변형.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-12"
   },
   {
    "id": "vision-encoder-in-vlm",
    "label": "VLM의 비전 인코더",
    "parent": "siglip",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미지를 LLM 입력으로 바꾸는 앞단으로 쓰이는 SigLIP.",
    "aka": [],
    "related": [],
-   "added": "2026-12-03"
+   "added": "2026-12-03",
+   "done": "2026-12-12"
   },
   {
    "id": "self-consistency-property",
@@ -203380,6 +203382,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "잔차 가지에 곱하는 스케일 α.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "flexivit",
+   "label": "FlexiViT",
+   "parent": "naflex-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "패치 크기를 바꿔도 쓰는 ViT.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "navit",
+   "label": "NaViT",
+   "parent": "naflex-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "원본 종횡비로 패킹해 처리하는 ViT.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "vlm-projector",
+   "label": "VLM 프로젝터",
+   "parent": "vision-encoder-in-vlm",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비전 인코더 출력을 LLM 공간으로 변환.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "paligemma",
+   "label": "PaliGemma",
+   "parent": "vision-encoder-in-vlm",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "SigLIP과 Gemma를 결합한 VLM.",
    "related": [],
    "added": "2026-12-12"
   }
