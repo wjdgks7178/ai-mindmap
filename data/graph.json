@@ -193208,22 +193208,24 @@
    "label": "필드별 유사도 설정",
    "parent": "bm25-parameters-tuning",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제목·본문에 다른 BM25 설정을 적용하는 방법.",
    "related": [],
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "done": "2026-12-12"
   },
   {
    "id": "discount-overlaps",
    "label": "discount_overlaps",
    "parent": "bm25-parameters-tuning",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "중복 토큰을 길이 정규화에서 제외하는 옵션.",
    "related": [],
-   "added": "2026-12-10"
+   "added": "2026-12-10",
+   "done": "2026-12-12"
   },
   {
    "id": "follow-the-regularized-leader",
@@ -201364,6 +201366,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "nDCG 분모가 되는 최선의 순서 점수.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "multi-match-boost",
+   "label": "multi_match 필드 가중치",
+   "parent": "similarity-per-field",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필드별 boost로 제목을 더 중요하게 만드는 법.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "bm25f",
+   "label": "BM25F",
+   "parent": "similarity-per-field",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 필드를 하나의 문서로 합쳐 점수 내는 변형.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "es-index-close-open",
+   "label": "색인 닫기·열기",
+   "parent": "similarity-per-field",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "유사도 같은 정적 설정을 바꿀 때의 절차.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "field-length-norm",
+   "label": "필드 길이 정규화",
+   "parent": "similarity-per-field",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "norm이 저장되는 방식.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "synonym-filter",
+   "label": "동의어 필터",
+   "parent": "discount-overlaps",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 위치에 동의어 토큰을 추가하는 분석기 단계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "position-increment",
+   "label": "position increment",
+   "parent": "discount-overlaps",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 위치 증가분의 의미.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "analyzer-pipeline",
+   "label": "분석기 파이프라인",
+   "parent": "discount-overlaps",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문자 필터→토크나이저→토큰 필터 순서.",
    "related": [],
    "added": "2026-12-12"
   }
