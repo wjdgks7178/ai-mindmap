@@ -29238,11 +29238,15 @@
    "label": "직접 RLAIF",
    "parent": "rlaif",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "보상 모델 없이 LLM에서 보상을 바로 받는 변형.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "rlaif",
+    "rlhf"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "principle-writing",
@@ -206818,6 +206822,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "검증 세트에 합성 데이터가 새는 실수.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "llm-as-reward",
+   "label": "LLM을 보상으로 쓰기",
+   "parent": "direct-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "판정 LLM의 점수를 RL 보상으로.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "self-improvement-rlaif",
+   "label": "같은 크기 모델의 자기 개선",
+   "parent": "direct-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "판정자와 정책이 같아도 개선되는 결과.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "judge-call-cost-rl",
+   "label": "RL에서의 판정 호출 비용",
+   "parent": "direct-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "매 스텝 LLM 호출의 비용.",
    "related": [],
    "added": "2026-12-12"
   }
