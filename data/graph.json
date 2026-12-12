@@ -11059,11 +11059,16 @@
    "label": "top-K 검색 개수 정하기",
    "parent": "reranking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "몇 개를 가져와 몇 개를 LLM에 넘길지 정하는 트레이드오프.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "lost-in-the-middle",
+    "reranking",
+    "retrieval-failure-rate"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "retrieval-failure-rate",
@@ -207402,6 +207407,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "청킹·임베딩·용어 불일치로 분류.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "candidate-vs-final-k",
+   "label": "후보 수와 전달 수",
+   "parent": "top-k-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "두 숫자를 따로 정하기.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "k-diminishing-returns",
+   "label": "K의 수확 체감",
+   "parent": "top-k-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "실패율이 평평해지는 지점.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "rerank-latency-tradeoff",
+   "label": "재정렬 개수와 지연",
+   "parent": "top-k-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "더 많이 재정렬할수록 느려지는 균형.",
    "related": [],
    "added": "2026-12-12"
   }
