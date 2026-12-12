@@ -27473,11 +27473,14 @@
    "label": "재시도 증폭",
    "parent": "rate-limit-retry",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "층마다 재시도하면 부하가 곱해지는 문제.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-api-rate-limits"
+   ],
+   "done": "2026-12-12"
   },
   {
    "id": "circuit-breaker",
@@ -204628,6 +204631,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "스케줄 작업을 시간대에 분산.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "single-layer-retry",
+   "label": "한 층에서만 재시도하기",
+   "parent": "retry-amplification",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "재시도 책임을 한 층에 모으는 설계.",
+   "related": [],
+   "added": "2026-12-12"
+  },
+  {
+   "id": "dont-retry-signal",
+   "label": "재시도 금지 신호",
+   "parent": "retry-amplification",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "과부하 시 백엔드가 알리는 방법.",
    "related": [],
    "added": "2026-12-12"
   }
