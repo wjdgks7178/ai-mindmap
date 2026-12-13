@@ -125288,11 +125288,15 @@
    "label": "라우터 곡선 읽기",
    "parent": "call-performance-threshold",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "호출 예산에서 PGR을 읽어 라우터를 고르기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "pgr-metric",
+    "apgr-metric"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "router-benchmark-variance",
@@ -209658,6 +209662,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "평가 질문 수가 적을 때 라우터 우열을 말하기 어려운 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "router-curve-crossing",
+   "label": "라우터 곡선의 교차",
+   "parent": "router-budget-reading",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예산 구간에 따라 최선의 라우터가 바뀌는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "budget-to-call-ratio",
+   "label": "비용 예산을 호출 비율로 환산",
+   "parent": "router-budget-reading",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월 예산에서 강한 모델 호출 가능 비율을 계산하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "in-house-curve-redraw",
+   "label": "자사 데이터로 곡선 다시 그리기",
+   "parent": "router-budget-reading",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도입 전 자사 질문 샘플로 라우터 곡선을 재는 절차.",
    "related": [],
    "added": "2026-12-13"
   }
