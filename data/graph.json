@@ -156631,11 +156631,17 @@
    "label": "죽은 ReLU",
    "parent": "relu",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기울기가 안 흘러 멈춘 뉴런",
+   "summary": "음수 영역에서 기울기가 0이라 한 번 꺼진 ReLU 뉴런이 갱신되지 못하는 현상과 완화책(CS231n 근거).",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "relu",
+    "leaky-relu",
+    "gelu",
+    "swish-silu"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "leaky-relu",
@@ -213383,6 +213389,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "비전·LLM FFN에서의 사용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dead-neuron-monitoring",
+   "label": "죽은 뉴런 비율 모니터링",
+   "parent": "dying-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층별로 한 번도 켜지지 않는 뉴런을 세는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "he-initialization",
+   "label": "He 초기화",
+   "parent": "dying-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ReLU 계열에 맞는 가중치 초기화.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "learning-rate-too-high-dead",
+   "label": "학습률이 높으면 죽는다",
+   "parent": "dying-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 업데이트가 뉴런을 꺼뜨리는 과정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "maxout-unit",
+   "label": "Maxout 유닛",
+   "parent": "dying-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "죽지 않지만 파라미터가 2배.",
    "related": [],
    "added": "2026-12-13"
   }
