@@ -70130,11 +70130,14 @@
    "label": "메타데이터 스키마 검증",
    "parent": "card-field-lint",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "필드 값의 형식·허용 값까지 검사.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "card-yaml-front-matter"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "hf-gated-datasets",
@@ -208165,6 +208168,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "평가 점수를 구조화해 Hub에 표시하는 메타데이터.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "json-schema-for-cards",
+   "label": "카드용 JSON Schema",
+   "parent": "metadata-schema-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조직 고유 규칙을 JSON Schema로 정의해 검사하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "conditional-required-fields",
+   "label": "조건부 필수 필드",
+   "parent": "metadata-schema-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "license가 other일 때만 license_name이 필수인 식의 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "format-valid-but-wrong",
+   "label": "형식은 맞지만 틀린 값",
+   "parent": "metadata-schema-validation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마 검증이 못 잡는 사실 오류와 사람 감사의 역할.",
    "related": [],
    "added": "2026-12-13"
   }
