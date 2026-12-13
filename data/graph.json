@@ -14622,11 +14622,17 @@
    "label": "top-p 핵 샘플링",
    "parent": "min-p-sampling",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "누적 확률 p까지의 후보만 남기는 방식",
+   "summary": "누적확률이 p에 닿는 최소 후보 묶음에서만 뽑는 디코딩(Holtzman 외 2019). 후보 수가 상황에 따라 변한다.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "min-p-sampling",
+    "top-k-sampling",
+    "sampling-temperature-topp",
+    "greedy-beam-search"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "sampling-truncation-comparison",
@@ -212907,6 +212913,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "판정 모델·프롬프트·날짜를 데이터와 함께 저장.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "top-p-numeric-walkthrough",
+   "label": "top-p 숫자로 따라가기",
+   "parent": "top-p-nucleus",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 5개로 누적합을 계산해 핵을 고르는 예.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "top-p-vs-temperature-order",
+   "label": "온도와 top-p 적용 순서",
+   "parent": "top-p-nucleus",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "둘을 동시에 크게 바꾸지 말아야 하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "likelihood-decoding-degeneration",
+   "label": "우도 최대화 디코딩의 반복 문제",
+   "parent": "top-p-nucleus",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "밋밋하고 반복되는 텍스트가 나오는 현상.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "api-fixed-sampling-params",
+   "label": "샘플링 파라미터 고정 모델",
+   "parent": "top-p-nucleus",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부 모델이 온도·top-p를 무시·고정하는 경우.",
    "related": [],
    "added": "2026-12-13"
   }
