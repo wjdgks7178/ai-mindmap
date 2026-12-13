@@ -125313,11 +125313,15 @@
    "label": "LLMRouterBench",
    "parent": "routing-eval-by-query-type",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "통일 조건으로 라우팅 기법을 재평가한 벤치마크.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "routerarena",
+    "model-recall-failure"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "high-risk-pin-to-strong",
@@ -209203,6 +209207,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "정확도·비용 등을 묶어 하나의 점수로 내는 방식의 장단점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "router-simple-baselines",
+   "label": "라우터의 단순 기준선",
+   "parent": "llmrouterbench",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최강 단일 모델·최저가 단일 모델 등 비교용 기준선.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "oracle-router",
+   "label": "오라클 라우터",
+   "parent": "llmrouterbench",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 모델을 아는 이상적 라우터와 성능 상한.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "model-pool-curation",
+   "label": "모델 풀 큐레이션",
+   "parent": "llmrouterbench",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앙상블을 키우기보다 소수 모델을 잘 고르는 것의 효과.",
    "related": [],
    "added": "2026-12-13"
   }
