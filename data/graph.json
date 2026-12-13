@@ -69520,11 +69520,15 @@
    "label": "Parquet 페이지 min/max",
    "parent": "data-skipping-statistics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "컬럼형 파일 메타데이터의 페이지별 범위.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "parquet-columnar-format",
+    "parquet-data-page-size"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "morton-code",
@@ -207983,6 +207987,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "시간·파일 수로 설정 효과를 비교하는 실험.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parquet-column-index-offset-index",
+   "label": "ColumnIndex와 OffsetIndex",
+   "parent": "parquet-page-min-max",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "페이지 min/max와 행 위치 매핑을 담는 두 구조.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parquet-truncated-bounds",
+   "label": "Parquet 잘린 경계값",
+   "parent": "parquet-page-min-max",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인덱스를 작게 하려고 저장하는 느슨한 min/max.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sorted-vs-unsorted-page-skip",
+   "label": "정렬 여부와 페이지 스킵",
+   "parent": "parquet-page-min-max",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정렬된 컬럼은 이진 탐색, 아니면 순차 탐색.",
    "related": [],
    "added": "2026-12-13"
   }
