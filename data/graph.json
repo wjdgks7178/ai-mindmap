@@ -15523,11 +15523,16 @@
    "label": "Zod로 입력 검증",
    "parent": "mongoose-schema-validation",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "타입 스키마로 요청 본문을 파싱·거부.",
+   "summary": "TypeScript 우선 검증 라이브러리 Zod로 요청 본문을 스키마에 맞게 파싱·거부하기(Zod 4 기준).",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "input-validation",
+    "syntactic-vs-semantic-validation",
+    "server-side-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "dependency-security-updates",
@@ -211902,6 +211907,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "이름 목록을 돌려 병렬 갈래를 만드는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zod-safeparse-error-response",
+   "label": "safeParse로 오류 응답 만들기",
+   "parent": "zod-input-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "issues를 400 응답으로 변환하는 패턴.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zod-coercion-pitfalls",
+   "label": "문자열을 숫자로 바꾸기(coerce)",
+   "parent": "zod-input-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쿼리스트링처럼 문자열로 오는 값 다루기와 함정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zod-refine-semantic-checks",
+   "label": "refine으로 규칙 추가",
+   "parent": "zod-input-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마에 비즈니스 규칙을 얹는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zod-strict-unknown-keys",
+   "label": "알 수 없는 키 처리",
+   "parent": "zod-input-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마에 없는 필드를 버릴지 거부할지.",
    "related": [],
    "added": "2026-12-13"
   }
