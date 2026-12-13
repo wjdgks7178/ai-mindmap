@@ -71121,11 +71121,14 @@
    "label": "특징 수명주기 단계",
    "parent": "tfx-schema-proto",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "BETA·PRODUCTION·DISABLED 등 단계별 검증 여부.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-missing-column"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "semantic-domains",
@@ -208478,6 +208481,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "상류 변경·파싱 오류·낡은 스키마를 가리는 순서.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "derived-feature-source",
+   "label": "파생 특징 출처(validation_derived_source)",
+   "parent": "feature-lifecycle-stage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증용으로 파생된 특징이 따라야 하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "lifecycle-promotion-policy",
+   "label": "특징 단계 승급 기준",
+   "parent": "feature-lifecycle-stage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ALPHA에서 PRODUCTION까지 올리는 조건을 정하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "deprecated-struct-children",
+   "label": "폐기된 구조체와 자식 특징",
+   "parent": "feature-lifecycle-stage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부모가 DEPRECATED이면 자손도 폐기로 보는 규칙.",
    "related": [],
    "added": "2026-12-13"
   }
