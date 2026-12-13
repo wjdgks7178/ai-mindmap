@@ -71175,11 +71175,14 @@
    "label": "NO_DATA_IN_SPAN 이상",
    "parent": "span-based-validation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스팬에 예제가 없을 때 보고되는 이상.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "anomalies-proto-type-list"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "same-weekday-comparison",
@@ -208816,6 +208819,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "직전 스팬에는 엄격하게, 고정 기준에는 느슨하게 두는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "late-arriving-data",
+   "label": "지연 도착 데이터",
+   "parent": "no-data-in-span",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "늦게 오는 데이터 때문에 빈 스팬이 생기는 경우의 대응.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "empty-span-pipeline-branch",
+   "label": "빈 스팬 분기 처리",
+   "parent": "no-data-in-span",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 스팬이면 이후 비교를 건너뛰고 별도 경보를 내는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dataset-num-examples-constraints",
+   "label": "데이터셋 예제 수 제약",
+   "parent": "no-data-in-span",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마에 최소·최대 예제 수를 두는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
