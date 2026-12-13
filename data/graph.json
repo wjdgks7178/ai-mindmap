@@ -15378,11 +15378,15 @@
    "label": "블라인드 SQL 인젝션",
    "parent": "order-by-injection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결과가 안 보여도 참·거짓 반응으로 정보를 빼내는 공격.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "sort-parameter-mapping",
+    "sql-injection-code-review"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "sort-parameter-mapping",
@@ -210844,6 +210848,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI에게 바인딩·허용 목록을 쓰라고 시키고 결과를 검사하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "response-difference-channels",
+   "label": "응답 차이라는 통로",
+   "parent": "blind-sql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서·개수·시간 등 응답이 달라지는 모든 신호가 정보 통로가 되는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "db-least-privilege-account",
+   "label": "DB 계정 최소 권한",
+   "parent": "blind-sql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "읽기 전용·필요 테이블만 허용해 피해 범위를 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "injection-attempt-logging",
+   "label": "인젝션 시도 로그와 경보",
+   "parent": "blind-sql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용 목록 거부 로그로 시도를 탐지하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
