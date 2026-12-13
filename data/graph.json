@@ -69797,11 +69797,14 @@
    "label": "OPTIMIZE repartition 옵션",
    "parent": "delta-optimize-compaction",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "repartition(1)을 써 작은 파일 압축 성능을 높이는 설정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "auto-compaction"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "autocompact-min-num-files",
@@ -207947,6 +207950,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "이 작업들에서는 최적화 기능이 항상 켜진다는 Databricks 문서 내용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "coalesce-vs-repartition",
+   "label": "coalesce와 repartition",
+   "parent": "optimize-repartition-option",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "셔플 없는 병합과 셔플 있는 재분배의 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "bin-packing-idempotence",
+   "label": "bin-packing의 멱등성",
+   "parent": "optimize-repartition-option",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OPTIMIZE를 두 번 돌려도 두 번째는 효과가 없는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "optimize-benchmark-design",
+   "label": "OPTIMIZE 전후 측정 설계",
+   "parent": "optimize-repartition-option",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간·파일 수로 설정 효과를 비교하는 실험.",
    "related": [],
    "added": "2026-12-13"
   }
