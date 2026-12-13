@@ -30038,11 +30038,17 @@
    "label": "배치 크기 교차점",
    "parent": "inference-memory-bound",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "메모리 병목이 연산 병목으로 바뀌는 배치 크기.",
+   "summary": "배치가 작으면 메모리 병목, 연산 성능÷메모리 대역폭(A100 약 208) 이상이면 연산 병목이 되는 경계 크기(Kipply 글 근거).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "inference-memory-bound",
+    "continuous-batching",
+    "kv-cache",
+    "arithmetic-intensity"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "latency-estimation",
@@ -213779,6 +213785,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "지연 목표를 넘는 부하 지점을 용량으로.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "flops-to-bandwidth-ratio",
+   "label": "연산-대역폭 비율 계산",
+   "parent": "batch-size-crossover",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 사양으로 교차점을 어림하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "multi-gpu-latency-split",
+   "label": "여러 GPU로 지연 줄이기",
+   "parent": "batch-size-crossover",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 나눠 읽는 효과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "idealized-vs-real-latency",
+   "label": "이상화 지연과 실제 차이",
+   "parent": "batch-size-crossover",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소프트맥스·통신 오버헤드.",
    "related": [],
    "added": "2026-12-13"
   }
