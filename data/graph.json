@@ -69883,11 +69883,14 @@
    "label": "설정 우선순위(테이블·세션·옵션)",
    "parent": "optimized-write",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테이블 속성<SQL 설정<DataFrameWriter 옵션.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "auto-compaction"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "write-time-vs-post-write-compaction",
@@ -207911,6 +207914,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "Optimized Write가 쓰기 시간을 늘릴 수 있는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "session-false-override",
+   "label": "세션 false의 전체 덮어쓰기",
+   "parent": "config-precedence-table-session-writer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션 설정을 false로 두면 워크로드의 모든 테이블에서 꺼질 수 있다.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "setting-layer-debugging",
+   "label": "설정 층별 디버깅 순서",
+   "parent": "config-precedence-table-session-writer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테이블 속성→세션→writer 옵션 순으로 확인하는 절차.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "merge-update-delete-always-on",
+   "label": "MERGE·UPDATE·DELETE의 기본 활성",
+   "parent": "config-precedence-table-session-writer",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이 작업들에서는 최적화 기능이 항상 켜진다는 Databricks 문서 내용.",
    "related": [],
    "added": "2026-12-13"
   }
