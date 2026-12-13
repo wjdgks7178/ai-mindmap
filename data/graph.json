@@ -201485,11 +201485,17 @@
    "label": "MinHash 중복 탐지",
    "parent": "dedup-semantic-lexical",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "어휘적 근접 중복을 찾는 해시 기반 방법.",
-   "related": [],
-   "added": "2026-12-11"
+   "summary": "문서를 shingle 집합으로 바꿔 짧은 해시 스케치끼리 비교해 자카드 유사도를 추정, 근접 중복을 빠르게 찾는 방법(datasketch 근거).",
+   "related": [
+    "dedup-semantic-lexical",
+    "minhash-lsh",
+    "jaccard-similarity",
+    "shingling"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-13"
   },
   {
    "id": "upsampling-data",
@@ -214153,6 +214159,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델·설정·세트 버전을 함께 저장.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "num-perm-tradeoff",
+   "label": "num_perm 선택",
+   "parent": "minhash-dedup",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순열 수와 정확도·메모리 절충.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dedup-threshold-choice",
+   "label": "중복 임계값 정하기",
+   "parent": "minhash-dedup",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자카드 몇 이상을 중복으로 볼지.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "corpus-dedup-pipeline",
+   "label": "말뭉치 중복 제거 파이프라인",
+   "parent": "minhash-dedup",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스케치→LSH→묶음→대표 선택.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "embedding-dedup-complement",
+   "label": "임베딩 중복 제거로 보완",
+   "parent": "minhash-dedup",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의미 중복은 MinHash로 못 잡는 한계.",
    "related": [],
    "added": "2026-12-13"
   }
