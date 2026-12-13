@@ -201943,11 +201943,17 @@
    "label": "검증 가능한 합성 데이터",
    "parent": "synthetic-instruction-risk",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "코드 실행·정답 대조로 걸러 쓰는 합성 데이터.",
-   "related": [],
-   "added": "2026-12-11"
+   "summary": "정답을 자동 검증할 수 있는 영역(코드·수학)에서 맞은 합성 데이터만 남겨 학습에 쓰는 방식(STaR 등).",
+   "related": [
+    "synthetic-data",
+    "rl-verifiable-rewards",
+    "distillation",
+    "model-collapse"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-13"
   },
   {
    "id": "synthetic-data-license",
@@ -212127,6 +212133,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "3개 이상 모델로 확장할 때의 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "right-answer-wrong-reasoning",
+   "label": "정답은 맞고 과정은 틀린 경우",
+   "parent": "verifiable-synthetic-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최종 답 검증의 허점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "unit-test-quality-for-synthetic-code",
+   "label": "합성 코드 테스트의 품질",
+   "parent": "verifiable-synthetic-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부실한 테스트가 틀린 코드를 통과시키는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hard-problem-sampling-bias",
+   "label": "어려운 문제의 표본 쏠림",
+   "parent": "verifiable-synthetic-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 샘플이 적어 쉬운 문제로 쏠리는 현상.",
    "related": [],
    "added": "2026-12-13"
   }
