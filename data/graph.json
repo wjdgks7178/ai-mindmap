@@ -211324,11 +211324,15 @@
    "label": "개수 0일 때의 평균",
    "parent": "average-reducer-sum-count",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "개수가 0인 경우 평균을 정의하지 않는 처리.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "fanout-empty-input",
+    "average-reducer-sum-count"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "numerically-stable-merge",
@@ -211385,6 +211389,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균 차이가 커질수록 집단 간 분산 비중이 커지는 관계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "nan-vs-none-state",
+   "label": "NaN과 None 중 무엇을 상태에 둘까",
+   "parent": "zero-count-guard",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 평균을 NaN으로 둘 때의 전파·직렬화 문제와 None의 장점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "empty-case-contract",
+   "label": "빈 경우의 계약",
+   "parent": "zero-count-guard",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 입력일 때 호출자에게 무엇을 돌려줄지 문서화하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "follow-up-bug-after-fix",
+   "label": "고치면 드러나는 후속 오류",
+   "parent": "zero-count-guard",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 문제를 고치자 다음 문제가 드러나는 현상과 테스트 습관.",
    "related": [],
    "added": "2026-12-13"
   }
