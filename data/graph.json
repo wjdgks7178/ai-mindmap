@@ -99527,11 +99527,17 @@
    "label": "상대 궤적 행동 표현",
    "parent": "umi-gripper",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "로봇별 좌표 차이를 줄이는 행동 표현.",
+   "summary": "행동을 로봇 좌표 기준 절대 위치가 아닌 손 기준 상대 궤적으로 표현해 여러 로봇에 정책을 옮기기 쉽게 하는 방식(UMI 초록 근거).",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "umi-gripper",
+    "latency-matching",
+    "cross-embodiment-transfer",
+    "action-chunking"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "data-collection-throughput",
@@ -213906,6 +213912,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "접촉 직전을 가까이서 보는 시점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "absolute-vs-relative-action",
+   "label": "절대 행동 vs 상대 행동",
+   "parent": "relative-trajectory-action",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좌표계 의존성의 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "inverse-kinematics-conversion",
+   "label": "역기구학 변환",
+   "parent": "relative-trajectory-action",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상대 행동을 관절 명령으로 바꾸는 단계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hand-pose-estimation-error",
+   "label": "손 위치 추정 오차",
+   "parent": "relative-trajectory-action",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "카메라 기반 추정의 한계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "robot-free-data-collection",
+   "label": "로봇 없이 시연 수집",
+   "parent": "relative-trajectory-action",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손 그리퍼로 현장 데이터를 모으는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
