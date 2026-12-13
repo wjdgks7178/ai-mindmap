@@ -15129,11 +15129,14 @@
    "label": "멱등 키 설계",
    "parent": "langgraph-side-effects-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "중복 요청을 서버가 무시하게 만드는 키.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "replay-side-effects"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "dry-run-mode",
@@ -210452,6 +210455,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "as_node로 건너뛴 단계의 부수 효과를 따로 기록하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "deterministic-key-inputs",
+   "label": "결정적인 값으로 키 만들기",
+   "parent": "idempotency-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM이 만든 본문을 빼고 스레드·단계·대상 ID로 키를 만드는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "key-store-atomicity",
+   "label": "키 저장과 실행의 원자성",
+   "parent": "idempotency-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키는 저장됐는데 실행이 실패하는 경우를 막는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "idempotency-key-ttl",
+   "label": "멱등 키 보관 기간",
+   "parent": "idempotency-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키를 얼마나 오래 보관할지 정하는 기준.",
    "related": [],
    "added": "2026-12-13"
   }
