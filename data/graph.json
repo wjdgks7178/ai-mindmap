@@ -71335,11 +71335,14 @@
    "label": "표본 크기별 임계값",
    "parent": "comparator-threshold-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "하루 표본 수가 다르면 임계값도 다르게.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "sampling-noise-distance"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "percentile-based-threshold",
@@ -208888,6 +208891,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본 크기에서 구별할 수 있는 변화의 하한.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "threshold-equal-to-change-size",
+   "label": "임계값을 변화 크기와 같게 두면",
+   "parent": "threshold-per-sample-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계에 걸려 탐지율이 절반 정도에 머무는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "threshold-as-function-of-n",
+   "label": "임계값을 n의 함수로 두기",
+   "parent": "threshold-per-sample-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 수에 따라 임계값이 자동으로 변하게 하는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "acceptable-change-definition",
+   "label": "허용할 진짜 변화 정하기",
+   "parent": "threshold-per-sample-size",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값 설정 전에 놓쳐도 되는 변화 크기를 정하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
