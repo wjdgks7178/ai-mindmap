@@ -156426,11 +156426,16 @@
    "label": "GELU",
    "parent": "activation-function",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "BERT 이후 쓰이는 매끄러운 ReLU",
+   "summary": "입력에 정규분포 누적확률을 곱하는 매끄러운 활성화 함수 x·Φ(x). 트랜스포머에서 널리 쓰임.",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "relu",
+    "swish-silu",
+    "activation-function"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "existence-vs-learnability",
@@ -213284,6 +213289,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "정지점 대부분이 안장점이라는 관점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "gelu-vs-relu-values",
+   "label": "GELU와 ReLU 값 비교표",
+   "parent": "gelu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0 근처와 작은 음수에서의 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "gelu-tanh-approximation",
+   "label": "GELU tanh 근사",
+   "parent": "gelu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계산을 단순화한 근사식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "swiglu-gated-ffn",
+   "label": "SwiGLU 게이트형 FFN",
+   "parent": "gelu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 대형 모델의 피드포워드 변형.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "smooth-activation-gradient",
+   "label": "매끄러운 활성화와 기울기",
+   "parent": "gelu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0에서 꺾이지 않는 미분의 효과.",
    "related": [],
    "added": "2026-12-13"
   }
