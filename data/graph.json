@@ -30407,11 +30407,16 @@
    "label": "인프라 잡음",
    "parent": "agent-harness-variance",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "자원·시간 설정이 점수를 흔드는 현상.",
+   "summary": "자원·시간 제한 같은 실행 환경 설정이 에이전트 평가 점수를 최대 6%p까지 바꾸는 현상(Anthropic 엔지니어링 글).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "eval-reproducibility",
+    "agent-harness-variance",
+    "leaderboard-reading"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "resource-multiplier-reporting",
@@ -214055,6 +214060,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "좋은 문항까지 버릴 수 있는 점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "resource-floor-and-ceiling",
+   "label": "자원 하한과 상한 두 값",
+   "parent": "infrastructure-noise",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보장 할당과 강제 종료 임계값을 분리하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "infra-error-vs-model-failure",
+   "label": "인프라 오류와 모델 실패 분리",
+   "parent": "infrastructure-noise",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OOM·타임아웃을 따로 집계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "three-point-skepticism",
+   "label": "3%p 미만 차이는 의심",
+   "parent": "infrastructure-noise",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서화되지 않은 설정에서의 해석 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "eval-config-report-template",
+   "label": "평가 설정 보고 양식",
+   "parent": "infrastructure-noise",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자원·시간·재시도 기록 칸.",
    "related": [],
    "added": "2026-12-13"
   }
