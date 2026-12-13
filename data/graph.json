@@ -14004,11 +14004,16 @@
    "label": "커서 안정성",
    "parent": "mcp-pagination",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "데이터가 바뀌는 중에도 목록이 빠지거나 중복되지 않게 하는 설계.",
+   "summary": "목록 순회 중 데이터가 바뀌어도 누락·중복이 없도록 마지막 키를 담은 안정적 커서를 설계하는 일(MCP 사양 근거).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "keyset-pagination",
+    "mcp-pagination",
+    "cursor-vs-offset-pagination"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "keyset-pagination",
@@ -213681,6 +213686,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "마지막 키를 불투명 토큰으로 포장하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "invalid-cursor-error-32602",
+   "label": "잘못된 커서는 −32602",
+   "parent": "mcp-cursor-stability",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 코드와 우아한 처리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "signed-cursor",
+   "label": "커서 서명·암호화",
+   "parent": "mcp-cursor-stability",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변조를 막는 불투명 토큰.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "snapshot-vs-cursor",
+   "label": "스냅샷과 커서의 차이",
+   "parent": "mcp-cursor-stability",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 순회 일관성의 한계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "client-must-not-parse-cursor",
+   "label": "클라이언트는 커서를 해석하지 않는다",
+   "parent": "mcp-cursor-stability",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불투명 토큰 규칙.",
    "related": [],
    "added": "2026-12-13"
   }
