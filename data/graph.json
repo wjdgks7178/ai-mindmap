@@ -70329,11 +70329,14 @@
    "label": "Parquet gzip 쓰기 비용",
    "parent": "csv-vs-parquet-experiment",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "gzip 압축 쓰기가 느린 이유와 수준 설정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "parquet-compression-codecs"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "lz4-raw-vs-lz4",
@@ -210086,6 +210089,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "어떤 문제를 경고로, 어떤 문제를 오류로 둘지 정하는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "compression-level-meaning",
+   "label": "압축 수준의 의미",
+   "parent": "parquet-gzip-write-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코덱마다 수준 숫자의 의미와 속도-크기 관계가 다르다.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "write-once-read-many-codec",
+   "label": "한 번 쓰고 많이 읽는 데이터의 코덱 선택",
+   "parent": "parquet-gzip-write-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기 비용과 읽기 비용·저장 크기를 함께 따져 코덱을 고르는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "codec-benchmark-on-own-data",
+   "label": "자기 데이터로 코덱 벤치마크",
+   "parent": "parquet-gzip-write-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기·크기·읽기를 함께 재는 실험 설계.",
    "related": [],
    "added": "2026-12-13"
   }
