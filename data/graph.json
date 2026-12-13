@@ -70091,11 +70091,15 @@
    "label": "카드와 실제 데이터의 일치 점검",
    "parent": "card-quarterly-audit",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "카드에 적힌 스키마·분포가 실제와 맞는지 확인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "metadata-schema-validation",
+    "card-field-lint"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "card-yaml-front-matter",
@@ -209952,6 +209956,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "분류 결과에서 아무도 안 쓰는 주제를 템플릿에 반영하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "unit-mismatch-rows-vs-tokens",
+   "label": "행 수와 토큰 수의 단위 혼동",
+   "parent": "card-vs-data-consistency-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "카드의 크기 범주가 행 수인지 토큰 수인지 달라 생기는 불일치.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "config-aggregation-mismatch",
+   "label": "구성(config)별 값과 합계의 차이",
+   "parent": "card-vs-data-consistency-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 구성이 있는 데이터셋에서 비교 기준을 맞추는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "suspect-list-human-confirm",
+   "label": "의심 목록과 사람의 확정",
+   "parent": "card-vs-data-consistency-check",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 불일치를 후보로만 다루고 사람이 확정하는 절차.",
    "related": [],
    "added": "2026-12-13"
   }
