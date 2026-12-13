@@ -14275,11 +14275,16 @@
    "label": "Sampling 속도 제한",
    "parent": "mcp-sampling-hitl",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "서버의 과도한 LLM 호출 요청을 막는 장치.",
+   "summary": "MCP에서 서버의 LLM 생성 요청(sampling) 남발을 막으려 클라이언트가 호출 횟수·토큰을 제한하는 장치(MCP 사양 보안 고려 근거).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "mcp-sampling-hitl",
+    "approval-fatigue",
+    "confused-deputy"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "sampling-approval-ui",
@@ -214649,6 +214654,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "completion으로 허용 값을 안내.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sampling-quota-per-server",
+   "label": "서버별 sampling 한도",
+   "parent": "sampling-rate-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분당 건수·세션당 토큰 상한.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "batched-approval-on-limit",
+   "label": "한도 초과 시 묶음 승인",
+   "parent": "sampling-rate-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 사용자 확인을 받는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "model-preferences-hints",
+   "label": "모델 선호와 힌트",
+   "parent": "sampling-rate-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비용·속도·지능 우선순위와 힌트.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sampling-usage-dashboard",
+   "label": "sampling 사용 대시보드",
+   "parent": "sampling-rate-limit",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버별 호출·토큰·비용 표시.",
    "related": [],
    "added": "2026-12-13"
   }
