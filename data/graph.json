@@ -211654,9 +211654,46 @@
    "label": "시간 순 분할",
    "parent": "eval-set-staleness",
    "domain": "ai-applications",
+   "status": "done",
+   "priority": 3,
+   "summary": "과거로 학습하고 이후 데이터로 평가해 미래 정보 누수를 막는 분할(TimeSeriesSplit).",
+   "related": [
+    "eval-set-staleness",
+    "data-leakage"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
+  },
+  {
+   "id": "time-split-gap-for-late-labels",
+   "label": "라벨 확정 지연과 gap",
+   "parent": "time-ordered-split",
+   "domain": "ai-applications",
    "status": "planned",
    "priority": 3,
-   "summary": "학습은 과거, 평가는 이후 데이터로(Rules of ML 33).",
+   "summary": "라벨이 늦게 확정될 때 gap으로 누수 줄이기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "group-plus-time-split",
+   "label": "그룹+시간 분할",
+   "parent": "time-ordered-split",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 사용자 행이 양쪽에 섞이지 않게 하는 분할.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "seasonality-in-time-split",
+   "label": "계절성과 분할 길이",
+   "parent": "time-ordered-split",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 1주기를 학습에 포함하기.",
    "related": [],
    "added": "2026-12-13"
   }
