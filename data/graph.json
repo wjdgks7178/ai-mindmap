@@ -10077,8 +10077,11 @@
    "priority": 3,
    "summary": "병렬 가지가 같은 단계에서 갱신할 때 나는 오류.",
    "added": "2026-11-07",
-   "done": "2026-11-12",
-   "related": []
+   "done": "2026-12-13",
+   "related": [
+    "state-reducer-choice",
+    "parallel-nodes-same-state"
+   ]
   },
   {
    "id": "state-forking",
@@ -211140,6 +211143,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "리플레이 결과가 달라도 원인을 추적하도록 실행 ID를 남기는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "concurrent-update-conflict",
+   "label": "동시 업데이트 충돌",
+   "parent": "invalid-update-error",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬 노드가 같은 키에 쓸 때 충돌이 일어나는 구조.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "key-separation-vs-reducer",
+   "label": "키 분리 vs 리듀서",
+   "parent": "invalid-update-error",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌을 없앨지 합칠지 고르는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "error-code-reading",
+   "label": "오류 코드 이름 읽기",
+   "parent": "invalid-update-error",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "INVALID_CONCURRENT_GRAPH_UPDATE처럼 코드 이름에서 원인 읽기.",
    "related": [],
    "added": "2026-12-13"
   }

@@ -1,43 +1,51 @@
-# InvalidUpdateError
+# InvalidUpdateError 읽기
 
-> LangGraph에서 병렬로 도는 노드 여러 개가 같은 단계에 리듀서 없는 같은 상태 키를 갱신하려 할 때 나는 오류다.
+> `InvalidUpdateError: At key 'n': Can receive only one value per step.`는 **한 super-step에서 병렬 노드 둘 이상이 같은 상태 키에 쓰는데 합치는 규칙(리듀서)이 없을 때** 나는 LangGraph 오류다. 해결은 **리듀서를 달거나 서로 다른 키에 쓰게** 하는 것이다.
 
 ## 쉽게 말하면
-공용 화이트보드의 한 칸에 두 사람이 동시에 다른 글씨를 쓰면 어느 것이 맞는지 알 수 없다. "두 사람 글을 모두 이어 적는다"는 규칙을 미리 정해 두면(리듀서) 문제가 사라진다.
+두 사람이 같은 칸에 동시에 다른 값을 적으면 접수 창구는 "어느 값을 받아야 하나요?"라며 거부한다. 합산할지 한쪽을 고를지 규칙을 주거나, 두 사람이 다른 칸에 적게 하면 된다.
 
 ## 자세히
-공식 문서(INVALID_CONCURRENT_GRAPH_UPDATE) 기준:
-- 원인: 한 단계(superstep) 안에서 병렬 노드(팬아웃)가 같은 키를 반환하는데, 그 키에 **리듀서가 없으면** 기본은 "덮어쓰기"라 어느 값이 이길지 정할 수 없다. 그래서 오류.
-- 해결 1: 키에 리듀서를 붙인다. `Annotated[list[str], operator.add]`처럼 하면 값이 합쳐진다. 반환도 리스트(`["from A"]`)로 맞춘다.
-- 해결 2: 병렬이 꼭 필요하지 않으면 노드를 직렬로 잇는다.
-- [update_state](#langgraph-update-state)에서 병렬 가지 뒤에 갱신할 때는 `as_node`를 명시하라고 타임 트래블 문서가 안내한다.
-- 관련 오류 이름은 버전에 따라 다를 수 있다. 메시지를 읽어 해당 키를 찾는 것이 빠르다.
+(LangGraph 1.3.3으로 이 루틴이 직접 실행했다. super-step 정의는 공식 문서 "Graph API"를 직접 읽은 내용을 따랐다.)
+- **재현(직접 실행)**: `x`(n=1) 다음에 `y1`(n=10)과 `y2`(n=20)가 **병렬**로 같은 키 `n`에 쓰는 그래프를 리듀서 없이 실행했다. 오류 전문:
+  `InvalidUpdateError — At key 'n': Can receive only one value per step. Use an Annotated key to handle multiple values.` 그리고 문제 해결 안내 링크(`.../errors/INVALID_CONCURRENT_GRAPH_UPDATE`)가 함께 나왔다.
+- **읽는 법**: ① **어느 키**(`n`)가 문제인지 ② "한 step에 한 값만"이라는 규칙 ③ 해결 힌트("Annotated 키 사용"). 오류 코드 이름 `INVALID_CONCURRENT_GRAPH_UPDATE`는 **동시(concurrent) 업데이트**가 원인이라는 뜻이다.
+- **해결 ① 리듀서(직접 실행)**: `n: Annotated[int, operator.add]`로 바꾸면 같은 그래프가 `n = 0 + 1 + 10 + 20 = 31`로 성공했다.
+- **해결 ② 키 분리(직접 실행)**: `y1`은 `a`에, `y2`는 `b`에 쓰도록 바꾸면 `{'n': 1, 'a': 10, 'b': 20}`로 성공했다. 합칠 필요가 없을 때는 이 방법이 가장 단순하다.
+- **고르는 법(일반 원칙)**: 값을 **합쳐야** 하면 리듀서([리듀서 고르기](#state-reducer-choice)), 각자 독립 결과면 **키를 분리**하고 수집 노드에서 합친다. 병렬이 아니라 **순차**로 둬도 되는지도 확인한다(순차면 이 오류는 나지 않는다).
 
 ## 그림으로 보기
 ```mermaid
-flowchart TB
-  S["START"] --> A["노드 A: results"]
-  S --> B["노드 B: results"]
-  A --> X{"리듀서?"}
-  B --> X
-  X -- 없음 --> E["오류"]
-  X -- operator.add --> OK["합쳐서 저장"]
+flowchart TD
+  X["x"] --> Y1["y1: n=10"]
+  X --> Y2["y2: n=20"]
+  Y1 --> E{"키 n에 리듀서?"}
+  Y2 --> E
+  E -- 없음 --> ERR["InvalidUpdateError"]
+  E -- 있음 --> OK["합쳐서 반영"]
+```
+```mermaid
+flowchart LR
+  F1["해결 1: 리듀서 add → n=31"]
+  F2["해결 2: 키 분리 → a=10, b=20"]
 ```
 
 ## 예시
 ```python
-class State(TypedDict):
-    results: Annotated[list[str], operator.add]
+class S(TypedDict):
+    n: Annotated[int, operator.add]   # 해결 1
+# 또는
+class S(TypedDict):
+    a: int; b: int                    # 해결 2
 ```
-업무 장면: 문서 3개를 병렬로 요약하는 그래프에서 각 노드가 `summaries`에 쓰는 경우, 리듀서가 있어야 3개가 모두 남는다. 참고: [병렬화 패턴](#parallelization-pattern).
 
 ## 헷갈리는 것과 비교
 | 개념 | 차이 |
 |---|---|
-| 리듀서 없는 키 | 마지막 값으로 덮어씀(병렬이면 충돌) |
-| `operator.add` 리듀서 | 리스트를 이어 붙임 |
-| `as_node` | 갱신을 어느 노드 결과로 볼지 지정 |
+| InvalidUpdateError | 병렬 동시 쓰기에 규칙이 없어 거부 |
+| 리듀서 | 합치는 규칙을 제공해 해결 |
+| 키 분리 | 충돌 자체를 없앰 |
+| [병렬 노드 상태](#parallel-nodes-same-state) | 이 오류를 처음 보여 준 글 |
 
 ## 더 읽을거리
-- [INVALID_CONCURRENT_GRAPH_UPDATE](https://docs.langchain.com/oss/python/langgraph/errors/INVALID_CONCURRENT_GRAPH_UPDATE) — 원인과 코드 수정 예
-- [LangGraph Time travel](https://docs.langchain.com/oss/python/langgraph/use-time-travel) — as_node와 포크
+- [Graph API — LangGraph 문서](https://docs.langchain.com/oss/python/langgraph/graph-api) — super-step과 병렬 노드(직접 읽음)
