@@ -211015,11 +211015,15 @@
    "label": "팬아웃 입력이 0개일 때",
    "parent": "send-fanout-pattern",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "빈 목록일 때 다음 노드 실행 여부를 확인하는 점검.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "send-fanout-pattern",
+    "pregel-super-step"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "send-payload-vs-state",
@@ -211029,6 +211033,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "각 작업이 부모 상태가 아니라 넘겨받은 값만 본다는 점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "silent-termination",
+   "label": "조용한 종료",
+   "parent": "fanout-empty-input",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 없이 그래프가 끝나 호출자가 빈 결과를 놓치는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "empty-case-test",
+   "label": "빈 입력 시나리오 테스트",
+   "parent": "fanout-empty-input",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "팬아웃 앞에서 빈 목록을 반드시 시험하는 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zero-result-semantics",
+   "label": "0건 결과의 의미 정하기",
+   "parent": "fanout-empty-input",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0건을 오류로 볼지 정상 결과로 볼지 정하는 기준.",
    "related": [],
    "added": "2026-12-13"
   }
