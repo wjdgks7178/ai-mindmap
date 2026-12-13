@@ -14083,11 +14083,17 @@
    "label": "구분자 격리",
    "parent": "mcp-prompt-security",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "데이터를 구분자로 감싸 지시와 분리하는 기법.",
+   "summary": "외부 데이터를 JSON·태그·tool_result로 감싸 지시와 분리하는 간접 프롬프트 주입 방어 기본층(Anthropic 문서·Spotlighting 논문).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "indirect-prompt-injection",
+    "xml-tags-for-documents",
+    "mcp-prompts",
+    "minimal-context-principle"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "langgraph-fanout",
@@ -212779,6 +212785,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "소수 단계 모델을 미리보기에 쓰는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "spotlighting-techniques",
+   "label": "스포트라이팅 변형",
+   "parent": "delimiter-isolation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출처를 신호하도록 입력을 변환하는 기법 군.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "own-instructions-after-tool-result",
+   "label": "내 지시는 tool_result 뒤에",
+   "parent": "delimiter-isolation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 결과 안에 지시를 넣지 않는 규칙.",
    "related": [],
    "added": "2026-12-13"
   }
