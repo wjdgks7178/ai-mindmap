@@ -175798,12 +175798,18 @@
    "label": "일관성 모델",
    "parent": "distillation-diffusion",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 번에 노이즈를 데이터로 매핑",
+   "summary": "확산 모델의 반복 샘플링을 1~몇 단계로 줄이도록 학습한 생성 모델(Consistency Models·LCM 논문 초록 근거).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "diffusion-model",
+    "distillation-diffusion",
+    "lcm-lora",
+    "adversarial-diffusion-distillation"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-13"
   },
   {
    "id": "teacher-student-distillation",
@@ -212729,6 +212735,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "bitsandbytes로 옵티마이저 상태를 2바이트로 줄이기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "one-step-vs-multistep-sampling",
+   "label": "1단계 vs 다단계 샘플링",
+   "parent": "consistency-models",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연산을 더 쓰면 품질이 오르는 조절 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "latent-consistency-fine-tuning",
+   "label": "잠재 일관성 미세 조정",
+   "parent": "consistency-models",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LCF로 맞춤 데이터에 LCM 조정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fid-metric-reading",
+   "label": "FID 읽는 법",
+   "parent": "consistency-models",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮을수록 좋은 생성 품질 지표와 한계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "few-step-image-preview-ux",
+   "label": "실시간 미리보기 UX",
+   "parent": "consistency-models",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소수 단계 모델을 미리보기에 쓰는 설계.",
    "related": [],
    "added": "2026-12-13"
   }
