@@ -138839,12 +138839,18 @@
    "label": "LLM 출력 필터",
    "parent": "output-screening",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "미묘한 유출을 프롬프트된 LLM으로 검사.",
+   "summary": "다른 경량 LLM에게 응답 속 유출·위반을 구조화 값으로 판정시키는 출력 검사(Anthropic 가드레일 문서 근거).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "regex-output-filter",
+    "guardrails",
+    "llm-as-judge",
+    "block-mask-regenerate"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-13"
   },
   {
    "id": "leak-resistant-prompt-cost",
@@ -212304,6 +212310,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "패턴을 바꿀 때 미탐·오탐을 점검하는 테스트 세트.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "filter-llm-structured-verdict",
+   "label": "필터 LLM의 구조화 판정",
+   "parent": "llm-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불리언 스키마로 판정을 받아 코드가 분기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "refusal-as-harmful-verdict",
+   "label": "거부 응답을 유해로 간주",
+   "parent": "llm-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선별 모델이 거부하면 유해 판정으로 처리하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "two-stage-regex-then-llm",
+   "label": "정규식 후 LLM 2단계",
+   "parent": "llm-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "싼 필터로 대부분 거르고 애매한 것만 LLM에.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "filter-llm-injection-risk",
+   "label": "필터 LLM도 주입당한다",
+   "parent": "llm-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답을 데이터로 감싸고 출력 형태를 좁히기.",
    "related": [],
    "added": "2026-12-13"
   }
