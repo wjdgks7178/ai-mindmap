@@ -125209,11 +125209,15 @@
    "label": "APGR",
    "parent": "golden-label-augmentation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "평균 성능 격차 회복률, 라우터 평가 지표.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "pgr-metric",
+    "call-performance-threshold"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "distribution-shift-routing",
@@ -209584,6 +209588,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "실패한 요청을 추적할 수 있게 ID와 맥락을 남기는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "oracle-pgr-above-one",
+   "label": "오라클 PGR이 1을 넘는 이유",
+   "parent": "apgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질문마다 최선을 고르면 강한 모델 단독보다 나을 수 있다.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "apgr-vs-budget-point",
+   "label": "APGR 평균 vs 예산 지점 값",
+   "parent": "apgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전 구간 평균과 운영 예산 지점 성능의 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "model-pair-dependence",
+   "label": "약·강 모델 쌍 의존성",
+   "parent": "apgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 쌍이 바뀌면 PGR 값이 달라지는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
