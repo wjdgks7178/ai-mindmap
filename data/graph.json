@@ -85676,11 +85676,17 @@
    "label": "학습 메모리 배수",
    "parent": "gpu-cloud-vs-local",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "Adam 학습이 추론보다 메모리를 더 쓰는 이유.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "혼합 정밀도+Adam 학습은 가중치 6·옵티마이저 8·그래디언트 4바이트에 활성값이 더해져 추론보다 훨씬 많은 메모리를 쓴다.",
+   "related": [
+    "gradient-checkpointing",
+    "lora",
+    "quantization",
+    "kv-cache"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-13"
   },
   {
    "id": "human-contribution-record",
@@ -212690,6 +212696,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "실시간 대화와 오프라인 배치의 목표를 나누기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "eighteen-byte-rule",
+   "label": "파라미터당 18바이트 어림",
+   "parent": "training-memory-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 크기로 파인튜닝 가능한 모델 크기를 어림하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "activation-memory-scaling",
+   "label": "활성값 메모리 증가",
+   "parent": "training-memory-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치·시퀀스 길이에 따라 커지는 이유와 제곱 증가.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "quantized-optimizer",
+   "label": "양자화 옵티마이저",
+   "parent": "training-memory-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "bitsandbytes로 옵티마이저 상태를 2바이트로 줄이기.",
    "related": [],
    "added": "2026-12-13"
   }
