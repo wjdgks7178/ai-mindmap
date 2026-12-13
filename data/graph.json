@@ -125612,11 +125612,14 @@
    "label": "단언 vs 테스트",
    "parent": "assertion-at-seams",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "경계 가정은 단언, 내부 동작은 테스트.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "schema-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "pipeline-seam-points",
@@ -209512,6 +209515,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "LLM 검증기가 애매할 때 통과 대신 검토로 보내는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "assert-removed-with-optimize",
+   "label": "python -O에서 assert가 사라진다",
+   "parent": "assertion-vs-test",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영에서 유지해야 하는 검사에 assert를 쓰면 안 되는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "raise-instead-of-assert",
+   "label": "assert 대신 raise",
+   "parent": "assertion-vs-test",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 입력·모델 출력 검증에 명시적 예외를 쓰는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "runtime-failure-to-test-case",
+   "label": "운영 실패를 테스트로 환류",
+   "parent": "assertion-vs-test",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영에서 잡힌 실패 사례를 회귀 테스트로 추가하는 순환.",
    "related": [],
    "added": "2026-12-13"
   }
