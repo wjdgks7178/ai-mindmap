@@ -69497,11 +69497,15 @@
    "label": "min/max 범위 겹침",
    "parent": "data-skipping-statistics",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "범위가 겹칠수록 스킵이 줄어드는 이유.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "liquid-clustering",
+    "parquet-page-min-max"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "long-string-stats-truncation",
@@ -208020,6 +208024,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "정렬된 컬럼은 이진 탐색, 아니면 순차 탐색.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "random-column-skip-limit",
+   "label": "무작위 열의 스킵 한계",
+   "parent": "min-max-range-overlap",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "UUID 같은 열은 min/max 스킵이 거의 안 되는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
