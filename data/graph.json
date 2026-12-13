@@ -70438,11 +70438,15 @@
    "label": "컬럼 청크 저장 구조",
    "parent": "column-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "열별로 따로 저장되는 Parquet 구조.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "parquet-row-group-size",
+    "parquet-page-min-max"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "view-column-exposure",
@@ -210231,6 +210235,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "열 수에 따른 읽기 시간을 비교하는 실험 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parquet-footer-metadata",
+   "label": "Parquet 푸터 메타데이터",
+   "parent": "column-chunk-layout",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일 끝에 있는 행 그룹·컬럼 청크 위치·통계 정보.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "compressibility-by-column",
+   "label": "열별 압축률 차이",
+   "parent": "column-chunk-layout",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정렬·반복 값 열은 잘 줄고 무작위 열은 거의 안 줄어드는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "inspect-parquet-metadata",
+   "label": "Parquet 메타데이터 들여다보기",
+   "parent": "column-chunk-layout",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "pyarrow로 행 그룹·컬럼 청크 정보를 출력하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
