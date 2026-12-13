@@ -71149,11 +71149,14 @@
    "label": "공유 문자열 도메인",
    "parent": "tfx-schema-proto",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 특징이 이름으로 참조하는 최상위 문자열 도메인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "semantic-domains"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "no-data-in-span",
@@ -208561,6 +208564,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "의미 도메인 통계를 켜는 StatsOptions 설정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "inline-vs-shared-domain",
+   "label": "인라인 도메인 vs 공유 도메인",
+   "parent": "shared-string-domain",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 특징용 도메인과 여러 특징이 쓰는 도메인의 선택 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "domain-value-update-workflow",
+   "label": "도메인 값 추가 절차",
+   "parent": "shared-string-domain",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 값이 나왔을 때 의도 여부를 판단해 도메인을 고치는 과정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "high-cardinality-domain-limit",
+   "label": "값이 너무 많은 도메인의 한계",
+   "parent": "shared-string-domain",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ID처럼 값이 폭증하는 열에 도메인을 쓰기 어려운 이유.",
    "related": [],
    "added": "2026-12-13"
   }
