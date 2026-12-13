@@ -14788,11 +14788,15 @@
    "label": "interrupt의 중첩 전파",
    "parent": "subgraph-in-tool-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "하위 그래프의 interrupt가 최상위로 올라가는 방식.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "replay-side-effects",
+    "subgraph-checkpointer-modes"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "kl-annealing",
@@ -210562,6 +210566,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "checkpointer=True의 안쪽 갈래 동작을 인터럽트로 확인하는 실험 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "interrupt-node-rerun",
+   "label": "재개 시 인터럽트 노드의 재실행",
+   "parent": "interrupt-propagation",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "interrupt() 앞의 코드가 재개 때 다시 실행되는 동작과 대처.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "interrupt-payload-reading",
+   "label": "__interrupt__ 값 읽기",
+   "parent": "interrupt-propagation",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출 결과의 __interrupt__에서 질문을 꺼내 사람에게 보여 주는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "interrupt-first-node-pattern",
+   "label": "인터럽트를 노드 맨 앞에 두기",
+   "parent": "interrupt-propagation",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재실행 부작용을 줄이는 노드 설계.",
    "related": [],
    "added": "2026-12-13"
   }
