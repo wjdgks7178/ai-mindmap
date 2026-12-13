@@ -156653,11 +156653,17 @@
    "label": "SiLU/Swish",
    "parent": "relu",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "x·sigmoid(x)",
+   "summary": "x·sigmoid(x) 형태의 자기 게이트 활성화 함수. 자동 탐색으로 발견되어 ReLU 대비 ImageNet 정확도를 올렸다는 보고.",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "relu",
+    "gelu",
+    "leaky-relu",
+    "activation-function"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "auxiliary-construction",
@@ -213333,6 +213339,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "0에서 꺾이지 않는 미분의 효과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "swish-beta-learnable",
+   "label": "Swish의 β 매개변수",
+   "parent": "swish-silu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "β를 고정하거나 학습하는 선택.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "non-monotonic-activation",
+   "label": "비단조 활성화",
+   "parent": "swish-silu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "살짝 내려갔다 올라가는 곡선의 의미.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "activation-search-nas",
+   "label": "활성화 함수 자동 탐색",
+   "parent": "swish-silu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐색으로 함수를 발견하는 접근.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "efficientnet-silu-use",
+   "label": "SiLU가 쓰이는 모델",
+   "parent": "swish-silu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비전·LLM FFN에서의 사용.",
    "related": [],
    "added": "2026-12-13"
   }
