@@ -138877,12 +138877,18 @@
    "label": "최소 컨텍스트 원칙",
    "parent": "secrets-out-of-prompt",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이번 요청에 필요한 정보만 프롬프트에.",
+   "summary": "이번 요청에 필요한 정보만 프롬프트·검색·도구 결과에 넣어 유출·주입 피해를 줄이는 원칙(OWASP LLM02 권고의 적용).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "data-minimization",
+    "least-privilege",
+    "prompt-leakage",
+    "pii-masking"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-13"
   },
   {
    "id": "env-paste-risk",
@@ -212028,6 +212034,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "true·false·throw의 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "per-user-retrieval-filter",
+   "label": "사용자별 검색 필터",
+   "parent": "minimal-context-principle",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RAG 검색 단계에서 질문자 권한으로 문서를 거르기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tool-result-field-trimming",
+   "label": "도구 결과 필드 줄이기",
+   "parent": "minimal-context-principle",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 레코드 대신 필요한 필드만 돌려주기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sufficient-minimum-eval",
+   "label": "충분한 최소 찾기",
+   "parent": "minimal-context-principle",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨텍스트를 줄여 가며 품질 저하를 평가하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "prompt-diet-exercise",
+   "label": "프롬프트 다이어트 실습",
+   "parent": "minimal-context-principle",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지워도 답이 같은 정보를 찾는 연습.",
    "related": [],
    "added": "2026-12-13"
   }
