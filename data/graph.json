@@ -125403,11 +125403,16 @@
    "label": "라우터 분포 이동",
    "parent": "golden-label-augmentation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "학습과 다른 유형 질문에서 성능이 무너지는 문제.",
+   "summary": "학습과 다른 유형 질문에서 라우터가 무작위 수준으로 떨어지는 문제(RouteLLM 논문 근거)와 도메인 데이터 증강 처방.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "routing-pattern",
+    "classifier-router",
+    "routing-eval-by-query-type"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "position-bias-swap",
@@ -212078,6 +212083,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "지워도 답이 같은 정보를 찾는 연습.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "benchmark-dataset-similarity",
+   "label": "벤치마크-데이터 유사도",
+   "parent": "distribution-shift-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 데이터와 평가 분포의 유사도가 라우터 성능과 상관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "router-domain-augmentation",
+   "label": "라우터 도메인 증강",
+   "parent": "distribution-shift-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소량 정답 라벨 데이터로 라우터를 개선하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "call-performance-threshold-cpt",
+   "label": "CPT 읽는 법",
+   "parent": "distribution-shift-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "강한 모델 호출 비율로 라우터를 비교하는 지표.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "routing-two-model-limit",
+   "label": "두 모델 라우팅의 한계",
+   "parent": "distribution-shift-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "3개 이상 모델로 확장할 때의 문제.",
    "related": [],
    "added": "2026-12-13"
   }
