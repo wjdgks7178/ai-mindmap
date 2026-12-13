@@ -15404,11 +15404,14 @@
    "label": "식별자 인용 처리",
    "parent": "order-by-injection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "컬럼·테이블명을 안전하게 쓰는 DB별 방법과 한계.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "sort-parameter-mapping"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "sql-injection-code-review",
@@ -210771,6 +210774,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "쿼리 빌더에서도 정렬 열을 허용 목록으로 제한하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sqlite-quoted-identifier-as-string",
+   "label": "SQLite의 인용 식별자 문자열 취급",
+   "parent": "dynamic-identifier-quoting",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "없는 큰따옴표 식별자가 문자열로 처리되는 동작과 오탈자 은폐.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "driver-quote-functions",
+   "label": "드라이버의 식별자 인용 함수",
+   "parent": "dynamic-identifier-quoting",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "직접 만들지 않고 드라이버·쿼리 빌더 기능을 쓰는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hidden-column-exposure",
+   "label": "숨겨야 할 열의 노출",
+   "parent": "dynamic-identifier-quoting",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용만으로는 허용되지 않은 열 선택을 못 막는 문제.",
    "related": [],
    "added": "2026-12-13"
   }
