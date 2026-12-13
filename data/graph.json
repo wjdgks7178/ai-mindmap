@@ -159588,11 +159588,16 @@
    "label": "최대 마진 초평면",
    "parent": "linear-separability",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가장 넓게 가르는 경계",
+   "summary": "두 부류 사이 가장 가까운 점까지 거리(마진)를 최대로 하는 경계. SVM의 핵심 아이디어(scikit-learn 가이드 근거).",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "linear-separability",
+    "convex-hull-separation",
+    "perceptron-capacity"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "convex-hull-separation",
@@ -213483,6 +213488,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 구조에서 ReLU·Leaky·GELU 비교.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "support-vectors",
+   "label": "서포트 벡터",
+   "parent": "maximum-margin-hyperplane",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결정 경계를 정하는 마진 위·안쪽 점들.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "soft-margin-c-parameter",
+   "label": "소프트 마진과 C",
+   "parent": "maximum-margin-hyperplane",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오분류에 주는 벌점과 정규화 방향.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "svm-needs-scaling",
+   "label": "SVM은 스케일링 필수",
+   "parent": "maximum-margin-hyperplane",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표준화와 파이프라인으로 같은 변환 적용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "kernel-trick-intro",
+   "label": "커널 트릭 입문",
+   "parent": "maximum-margin-hyperplane",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내적만으로 고차원 경계를 만드는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
