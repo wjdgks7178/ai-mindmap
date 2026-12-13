@@ -53,4 +53,4 @@ def route(category):
 | [스키마 검증](#schema-validation) | 구조화 출력 검증 방식 |
 
 ## 더 읽을거리
-- [Python 문서 — assert 문](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement) — -O 최적화에서 assert가 제거된다는 설명(동작은 직접 실행해 확인)
+- [Python 문서 — assert 문](https://docs.python.org/3/reference/simple_stmts.html#the-assert-statement) — -O 최적화에서는 assert용 코드가 생성되지 않는다(직접 읽음, 동작은 직접 실행해 확인)

@@ -54,4 +54,4 @@ def check(self):
 
 ## 더 읽을거리
 - [Reask validation — Instructor 문서](https://python.useinstructor.com/concepts/reask_validation/) — 재시도·오류 되먹임(직접 읽음)
-- [Pydantic 문서 — Validators](https://docs.pydantic.dev/latest/concepts/validators/) — model_validator(2.13.5로 동작 확인)
+- [Pydantic 문서 — Validators](https://pydantic.dev/docs/validation/latest/concepts/validators/) — model_validator after 모드는 전체 검증 뒤 실행되며 인스턴스를 반환해야 한다(직접 읽음, 2.13.5로 동작 확인)

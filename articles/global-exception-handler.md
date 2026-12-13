@@ -45,4 +45,4 @@ sys.excepthook = hook
 | [단언 vs 테스트](#assertion-vs-test) | 사전·사후 검증의 역할 |
 
 ## 더 읽을거리
-- [Python 문서 — sys.excepthook](https://docs.python.org/3/library/sys.html#sys.excepthook) — 처리되지 않은 예외 훅(동작은 직접 실행해 확인)
+- [Python 문서 — sys.excepthook](https://docs.python.org/3/library/sys.html#sys.excepthook) — 처리되지 않은 예외(SystemExit 제외)가 났을 때 호출되는 훅(직접 읽음, 동작은 직접 실행해 확인)
