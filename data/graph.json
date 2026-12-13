@@ -14078,11 +14078,18 @@
    "label": "프롬프트 인자 검증",
    "parent": "mcp-prompt-security",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "prompts/get 인자를 스키마와 허용 목록으로 검사하기.",
+   "summary": "MCP prompts/get 인자를 스키마·허용 목록으로 검증하고 오류 −32602로 응답하는 방법(MCP 사양 근거).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "mcp-prompts",
+    "delimiter-isolation",
+    "input-validation",
+    "zod-input-validation",
+    "allowlist-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "mcp-server-trust",
@@ -214598,6 +214605,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "색인을 쓸 수 없는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mcp-invalid-params-32602",
+   "label": "오류 −32602 응답",
+   "parent": "prompt-argument-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 이름·필수 인자 오류 처리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "argument-length-limit",
+   "label": "인자 길이 상한",
+   "parent": "prompt-argument-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "너무 긴 입력을 거부하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "prompt-output-validation",
+   "label": "프롬프트 출력 검증",
+   "parent": "prompt-argument-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완성된 메시지에 민감 정보가 없는지 확인.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "completion-api-arguments",
+   "label": "인자 자동 완성 API",
+   "parent": "prompt-argument-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "completion으로 허용 값을 안내.",
    "related": [],
    "added": "2026-12-13"
   }
