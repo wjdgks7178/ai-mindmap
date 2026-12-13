@@ -70151,11 +70151,14 @@
    "label": "CI 종료 코드 게이트",
    "parent": "card-field-lint",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "0이 아닌 종료 코드로 파이프라인을 막기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "card-field-lint"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "metadata-schema-validation",
@@ -210050,6 +210053,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "점검의 오탐을 모아 규칙을 고치는 절차.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pipefail-option",
+   "label": "pipefail 옵션",
+   "parent": "ci-exit-code-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이프 중간 명령의 실패를 전체 종료 코드에 반영하는 옵션.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "exit-code-scheme-defect-vs-internal",
+   "label": "결함과 내부 오류의 종료 코드 구분",
+   "parent": "ci-exit-code-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "카드 결함은 1, 점검 도구 오류는 2처럼 나누는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "warning-vs-error-policy",
+   "label": "경고와 오류 정책",
+   "parent": "ci-exit-code-gate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 문제를 경고로, 어떤 문제를 오류로 둘지 정하는 기준.",
    "related": [],
    "added": "2026-12-13"
   }
