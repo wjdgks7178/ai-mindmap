@@ -70884,11 +70884,14 @@
    "label": "스키마 침식",
    "parent": "schema-vs-data-fix-decision",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "경보가 귀찮아 스키마를 계속 넓혀 검증이 무의미해지는 현상.",
-   "related": [],
-   "added": "2026-11-23"
+   "summary": "경보를 피하려 스키마를 계속 넓혀 검증이 무의미해지는 현상(이 지도의 설명용 용어).",
+   "related": [
+    "schema-version-control"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "new-category-model-encoding",
@@ -211469,6 +211472,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "항상 최신인 증분 뷰와 전체 재계산·max_staleness 필수인 비증분 뷰.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "schema-loosening-log",
+   "label": "완화 이력 장부",
+   "parent": "schema-erosion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "넓힘/임계값 상향을 구분해 기록하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "schema-change-rate-metric",
+   "label": "스키마 변경 건수 지표",
+   "parent": "schema-erosion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월별 완화 건수 급증을 침식 신호로 보는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "threshold-creep",
+   "label": "임계값 크리프",
+   "parent": "schema-erosion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스큐·드리프트 임계값을 조금씩 올려 경보를 없애는 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "use-environments-not-loosening",
+   "label": "환경으로 풀기",
+   "parent": "schema-erosion",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "레이블처럼 환경 차이는 스키마 완화 대신 TFDV 환경으로 표현.",
    "related": [],
    "added": "2026-12-13"
   }
