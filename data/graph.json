@@ -30346,11 +30346,17 @@
    "label": "불충분한 이슈 설명",
    "parent": "swe-bench-verified",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "정보가 부족해 풀 수 없는 문제가 점수를 왜곡하는 문제.",
+   "summary": "설명만으로는 정답 동작을 알 수 없는 문항이 점수를 낮추는 문제(OpenAI SWE-bench Verified 라벨링: 38.3%).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "swe-bench-verified",
+    "fail-to-pass-tests",
+    "leaderboard-reading",
+    "data-contamination"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "leaderboard-reading",
@@ -214005,6 +214011,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "컨테이너에서 패치를 적용하고 테스트 실행.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "three-developer-agreement-check",
+   "label": "개발자 3명 일치 점검",
+   "parent": "underspecified-issue",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 해석이 나오는지 표본으로 확인.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ambiguous-label-separate-report",
+   "label": "모호 문항 분리 집계",
+   "parent": "underspecified-issue",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제외 대신 별도 라벨로 집계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "internal-eval-answerability",
+   "label": "내부 평가의 정답 가능성 점검",
+   "parent": "underspecified-issue",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질문에 정보가 다 있는지 확인.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "annotation-overzealous-filtering",
+   "label": "과도한 필터링의 위험",
+   "parent": "underspecified-issue",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좋은 문항까지 버릴 수 있는 점.",
    "related": [],
    "added": "2026-12-13"
   }
