@@ -125339,11 +125339,15 @@
    "label": "모델 회상 실패",
    "parent": "routing-eval-by-query-type",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오라클이 고르는 모델을 라우터가 못 떠올리는 문제.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "oracle-router",
+    "llmrouterbench"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "refusal-handling",
@@ -209240,6 +209244,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "앙상블을 키우기보다 소수 모델을 잘 고르는 것의 효과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "recall-rate-measurement",
+   "label": "라우터 회상률 재기",
+   "parent": "model-recall-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오라클 선택과 라우터 선택을 비교해 회상률을 계산하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "routing-label-noise",
+   "label": "라우팅 라벨 노이즈",
+   "parent": "model-recall-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 강점 차이가 미세할 때 정답 모델 라벨이 흔들리는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "router-new-model-cold-start",
+   "label": "새 모델 추가와 라우터 콜드스타트",
+   "parent": "model-recall-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "풀에 새 모델이 들어왔을 때 라우터가 모를 때의 문제.",
    "related": [],
    "added": "2026-12-13"
   }
