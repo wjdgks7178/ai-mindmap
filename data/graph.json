@@ -125480,11 +125480,15 @@
    "label": "쌍대 비교 vs 직접 점수",
    "parent": "checklist-style-judging",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "두 판정 방식의 안정성 차이.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "position-bias-judge",
+    "llm-as-judge"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "loop-stop-criteria",
@@ -209277,6 +209281,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "풀에 새 모델이 들어왔을 때 라우터가 모를 때의 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "swap-and-agree-rule",
+   "label": "위치 교환 합의 규칙",
+   "parent": "pairwise-vs-direct-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서를 바꿔 두 번 판정해 둘 다 이긴 경우만 승으로 치는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "few-shot-judge-cost",
+   "label": "퓨샷 판정자의 비용",
+   "parent": "pairwise-vs-direct-scoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예시를 넣으면 일관성은 오르지만 호출 비용이 늘어나는 거래.",
    "related": [],
    "added": "2026-12-13"
   }
