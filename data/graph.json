@@ -14478,11 +14478,14 @@
    "label": "Pregel super-step 모델",
    "parent": "pregel-task",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "병렬 노드를 한 단계로 묶어 실행하는 LangGraph 실행 모델",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "langgraph-checkpoint"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "langgraph-subgraph-snapshot",
@@ -210599,6 +210602,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "재실행 부작용을 줄이는 노드 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parallel-nodes-same-state",
+   "label": "같은 super-step의 병렬 노드는 같은 입력을 본다",
+   "parent": "pregel-super-step",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬 노드가 서로의 결과를 보지 못하는 이유와 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "recursion-limit-super-steps",
+   "label": "재귀 한도와 super-step",
+   "parent": "pregel-super-step",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "recursion_limit이 super-step 수의 상한인 이유와 설정 위치.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "stream-updates-vs-steps",
+   "label": "스트림 updates와 super-step 경계",
+   "parent": "pregel-super-step",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "updates가 노드별로 나뉘어도 super-step은 묶여 있는 점.",
    "related": [],
    "added": "2026-12-13"
   }
