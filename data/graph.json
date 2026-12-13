@@ -29210,11 +29210,16 @@
    "label": "인용 먼저 프롬프팅",
    "parent": "lost-in-the-middle",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "관련 부분을 먼저 인용시킨 뒤 답하게 하는 기법.",
+   "summary": "긴 문서에서 관련 문장을 먼저 인용하게 한 뒤 그 인용에 근거해 답하게 하는 프롬프트 기법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "prompt-engineering",
+    "rag",
+    "hallucination"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "xml-document-structure",
@@ -211743,6 +211748,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "원본 추론을 숨기고 요약만 보여 주는 설계와 그 논쟁.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "long-context-order",
+   "label": "긴 자료는 위에 질문은 끝에",
+   "parent": "quote-first-prompting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 안 배치 순서와 최대 30% 개선 주장.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "xml-tags-for-documents",
+   "label": "문서 XML 태그 구조화",
+   "parent": "quote-first-prompting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "document·source 태그로 여러 문서 구분하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "quote-verification-string-match",
+   "label": "인용 문자열 일치 검증",
+   "parent": "quote-first-prompting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용이 원문에 실제로 있는지 코드로 확인.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "two-step-extract-then-answer",
+   "label": "추출 후 답변 2단계 호출",
+   "parent": "quote-first-prompting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용 추출과 답변을 호출로 나누는 설계.",
    "related": [],
    "added": "2026-12-13"
   }
