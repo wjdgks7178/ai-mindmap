@@ -15173,11 +15173,15 @@
    "label": "아웃박스 패턴",
    "parent": "langgraph-side-effects-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "부수효과를 기록 후 별도 실행해 중복을 막는 설계.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "idempotency-key",
+    "replay-side-effects"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "llm-nondeterminism-replay",
@@ -210697,6 +210701,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "prune 같은 기능을 저장소가 구현하는지 실행해 확인하는 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "at-least-once-delivery",
+   "label": "최소 한 번 전달",
+   "parent": "outbox-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유실은 막지만 중복이 생길 수 있는 전달 보장.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "outbox-relay-worker",
+   "label": "아웃박스 릴레이 워커",
+   "parent": "outbox-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아웃박스를 읽어 발송하고 표시하는 별도 프로세스의 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "outbox-cleanup",
+   "label": "아웃박스 정리",
+   "parent": "outbox-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보낸 행을 삭제·보관하는 방법과 용량 관리.",
    "related": [],
    "added": "2026-12-13"
   }
