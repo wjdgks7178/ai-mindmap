@@ -14520,11 +14520,17 @@
    "label": "상태 갈래(분기)",
    "parent": "checkpoint-parent-chain",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "과거 체크포인트에서 편집해 체인이 갈라지는 구조",
+   "summary": "한 노드에서 병렬 갈래로 나뉘어 실행되고 결과가 리듀서로 같은 상태에 합쳐지는 LangGraph 구조.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "langgraph-reducer",
+    "langgraph-super-step",
+    "langgraph-send-map-reduce",
+    "langgraph-conditional-edges"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "tokenization-leading-space",
@@ -211852,6 +211858,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터는 고정하고 파라미터만 키우는 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "static-vs-dynamic-edge-mixing",
+   "label": "정적 엣지와 동적 라우팅 섞기 금지",
+   "parent": "state-branching",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "둘을 섞으면 두 경로가 모두 실행될 수 있는 함정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parallel-branch-failure-policy",
+   "label": "병렬 갈래 실패 정책",
+   "parent": "state-branching",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 갈래가 실패할 때 재시도·부분 성공을 정하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "branch-key-collision",
+   "label": "갈래 간 상태 키 충돌",
+   "parent": "state-branching",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 키에 쓸 때 리듀서가 없으면 덮어쓰는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fan-out-via-routing-list",
+   "label": "라우팅 함수의 목록 반환",
+   "parent": "state-branching",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름 목록을 돌려 병렬 갈래를 만드는 법.",
    "related": [],
    "added": "2026-12-13"
   }
