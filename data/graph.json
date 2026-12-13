@@ -28973,11 +28973,16 @@
    "label": "평가 재현성",
    "parent": "sampling-temperature-eval",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "온도·시드·설정을 기록해 같은 결과를 다시 얻는 법.",
+   "summary": "시드·온도·모델 버전·환경을 기록하고 여러 번 돌려 평균과 변동을 보고해 LLM 평가의 재현성을 높이는 방법(OpenAI seed·fingerprint, Anthropic 인프라 글).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "sampling-temperature-eval",
+    "infrastructure-noise",
+    "leaderboard-reading"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "bpe-tokenizer",
@@ -214104,6 +214109,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "자원·시간·재시도 기록 칸.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "system-fingerprint",
+   "label": "system_fingerprint",
+   "parent": "eval-reproducibility",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백엔드 구성 식별자로 변화를 감지.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "run-multiple-times-report-range",
+   "label": "여러 번 돌려 범위 보고",
+   "parent": "eval-reproducibility",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균과 최솟값·최댓값으로 차이의 의미 판단.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "same-day-paired-comparison",
+   "label": "같은 날 짝지은 비교",
+   "parent": "eval-reproducibility",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조용한 모델 업데이트를 피하는 비교 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "eval-run-metadata-log",
+   "label": "평가 실행 메타데이터 기록",
+   "parent": "eval-reproducibility",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·설정·세트 버전을 함께 저장.",
    "related": [],
    "added": "2026-12-13"
   }
