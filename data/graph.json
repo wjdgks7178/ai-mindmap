@@ -156648,11 +156648,17 @@
    "label": "Leaky ReLU",
    "parent": "relu",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "음수에 작은 기울기를 주는 변형",
+   "summary": "음수 입력에 작은 기울기(약 0.01)를 줘 죽은 ReLU를 줄이는 ReLU 변형.",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "relu",
+    "dying-relu",
+    "gelu",
+    "swish-silu"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "swish-silu",
@@ -213433,6 +213439,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "죽지 않지만 파라미터가 2배.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "prelu",
+   "label": "PReLU",
+   "parent": "leaky-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "음수 기울기를 뉴런마다 학습하는 변형.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "leaky-relu-alpha-choice",
+   "label": "α 값 고르기",
+   "parent": "leaky-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.01 외에 0.1·0.2를 시도하는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "leaky-relu-in-gans",
+   "label": "GAN에서의 Leaky ReLU",
+   "parent": "leaky-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판별기에서 자주 쓰이는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "activation-ablation",
+   "label": "활성화 함수 비교 실험",
+   "parent": "leaky-relu",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 구조에서 ReLU·Leaky·GELU 비교.",
    "related": [],
    "added": "2026-12-13"
   }
