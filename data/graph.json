@@ -211309,11 +211309,15 @@
    "label": "분산을 합계로 합치기",
    "parent": "average-reducer-sum-count",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합계·제곱합·개수로 분산을 병렬로 계산하는 방법.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "average-reducer-sum-count",
+    "commutative-reducers"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "zero-count-guard",
@@ -211323,6 +211327,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "개수가 0인 경우 평균을 정의하지 않는 처리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "numerically-stable-merge",
+   "label": "수치적으로 안정한 병합",
+   "parent": "variance-merge-sums",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 수끼리 빼서 생기는 오차를 피하는 분산 병합 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "between-group-variance",
+   "label": "집단 간 분산",
+   "parent": "variance-merge-sums",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단 평균 차이가 전체 분산에 더하는 몫.",
    "related": [],
    "added": "2026-12-13"
   }
