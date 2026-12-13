@@ -70912,11 +70912,14 @@
    "label": "원천에서 고치기",
    "parent": "schema-vs-data-fix-decision",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "수신 측 땜질 대신 생산자에서 수정.",
-   "related": [],
-   "added": "2026-11-23"
+   "summary": "소비 쪽 땜질 대신 생산자가 고치게 하는 원칙. 데이터 계약(ODCS)과 contract test로 뒷받침.",
+   "related": [
+    "schema-erosion"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "schema-version-log",
@@ -211563,6 +211566,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "딥러닝에서 모르는 범주를 처리하는 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "odcs-sections",
+   "label": "ODCS 15개 절 훑기",
+   "parent": "fix-at-source",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Open Data Contract Standard의 절 구성과 각 절의 역할.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "datacontract-breaking-check",
+   "label": "계약 breaking 변경 검사",
+   "parent": "fix-at-source",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소비자 보장을 깨는 변경을 CI에서 막는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "temporary-buffer-expiry",
+   "label": "임시 완충과 만료일",
+   "parent": "fix-at-source",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소비 쪽 땜질에 사유·만료일·원천 수정 링크를 붙이는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "producer-issue-template",
+   "label": "생산자 이슈 템플릿",
+   "parent": "fix-at-source",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재현 예제와 영향 범위를 담은 요청서 양식.",
    "related": [],
    "added": "2026-12-13"
   }
