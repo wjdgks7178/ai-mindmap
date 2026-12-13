@@ -211272,11 +211272,15 @@
    "label": "평균을 합계와 개수로 합치기",
    "parent": "commutative-reducers",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "평균을 안전하게 병렬로 합치기 위해 합계·개수를 따로 두는 방법.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "state-reducer-choice",
+    "commutative-reducers"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "sorted-collect-after-merge",
@@ -211286,6 +211290,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "목록 리듀서의 순서 의존을 정렬로 없애는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "weighted-average-pitfall",
+   "label": "평균의 평균이 틀리는 이유",
+   "parent": "average-reducer-sum-count",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단 크기가 다를 때 가중치를 무시하면 생기는 오차.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "variance-merge-sums",
+   "label": "분산을 합계로 합치기",
+   "parent": "average-reducer-sum-count",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합계·제곱합·개수로 분산을 병렬로 계산하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "zero-count-guard",
+   "label": "개수 0일 때의 평균",
+   "parent": "average-reducer-sum-count",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개수가 0인 경우 평균을 정의하지 않는 처리.",
    "related": [],
    "added": "2026-12-13"
   }
