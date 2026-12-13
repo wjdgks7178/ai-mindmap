@@ -189656,11 +189656,17 @@
    "label": "음의 내적",
    "parent": "inner-product-similarity",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오름차순 인덱스 때문.",
-   "related": [],
-   "added": "2026-12-10"
+   "summary": "pgvector의 <#> 연산자가 내적에 −1을 곱해 돌려주는 이유(ASC 인덱스 스캔)와 읽는 법.",
+   "related": [
+    "inner-product-similarity",
+    "l2-distance",
+    "cosine-similarity",
+    "pgvector"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-13"
   },
   {
    "id": "manhattan-vs-euclid",
@@ -213046,6 +213052,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "근사 검색 누락이 답변 품질에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "normalized-vectors-equivalence",
+   "label": "정규화하면 거리들이 같은 순서",
+   "parent": "negated-inner-product",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내적·코사인·L2의 순서 관계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "threshold-with-negated-ip",
+   "label": "음수 값으로 임계값 쓰기",
+   "parent": "negated-inner-product",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내적 0.8 이상을 쿼리로 쓰는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pgvector-operator-cheatsheet",
+   "label": "pgvector 연산자 치트시트",
+   "parent": "negated-inner-product",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "<->, <#>, <=>, <+> 구분표.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "wrong-sign-bug",
+   "label": "부호 실수 버그",
+   "parent": "negated-inner-product",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "음수 내적을 유사도로 착각하는 사고.",
    "related": [],
    "added": "2026-12-13"
   }
