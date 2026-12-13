@@ -15143,11 +15143,15 @@
    "label": "드라이런 모드",
    "parent": "langgraph-side-effects-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "외부 쓰기를 막고 로그만 남기는 실행 방식.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "idempotency-key",
+    "langgraph-fork-state"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "outbox-pattern",
@@ -210488,6 +210492,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "키를 얼마나 오래 보관할지 정하는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "plan-pinned-in-state",
+   "label": "계획을 상태에 고정하기",
+   "parent": "dry-run-mode",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "드라이런과 실제 실행이 같은 계획을 쓰게 하는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dry-run-report-design",
+   "label": "드라이런 결과 보고서 설계",
+   "parent": "dry-run-mode",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람이 확인하기 좋게 대상 수·영향 범위·샘플을 요약하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dry-run-vs-real-gap",
+   "label": "드라이런과 실제 환경의 차이",
+   "parent": "dry-run-mode",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "권한·외부 응답·동시 변경이 드라이런에 안 보이는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
