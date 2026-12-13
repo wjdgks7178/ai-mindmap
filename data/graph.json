@@ -15518,11 +15518,16 @@
    "label": "Mongoose sanitizeFilter",
    "parent": "mongoose-schema-validation",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "쿼리 연산자를 $eq로 감싸는 옵션과 우회 CVE.",
+   "summary": "Mongoose 전역 옵션 sanitizeFilter가 쿼리 필터의 연산자 객체를 $eq로 감싸 NoSQL 인젝션을 막는 방식.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "nosql-injection",
+    "mongoose-schema-validation",
+    "zod-input-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "zod-input-validation",
@@ -211979,6 +211984,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "Node에서 최신 jsdom을 써야 하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mongoose-trusted-operator",
+   "label": "trusted()로 예외 허용",
+   "parent": "mongoose-sanitize-filter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의도한 연산자만 sanitizeFilter에서 제외하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "login-bypass-ne-null",
+   "label": "ne null 로그인 우회",
+   "parent": "mongoose-sanitize-filter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비밀번호 필드에 연산자 객체를 보내는 대표 공격.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "type-check-before-query",
+   "label": "쿼리 전 문자열 타입 확인",
+   "parent": "mongoose-sanitize-filter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 값이 문자열인지 먼저 검사하는 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mongoose-strictquery-modes",
+   "label": "strictQuery 세 가지 모드",
+   "parent": "mongoose-sanitize-filter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "true·false·throw의 차이.",
    "related": [],
    "added": "2026-12-13"
   }
