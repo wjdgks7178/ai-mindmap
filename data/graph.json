@@ -69400,11 +69400,14 @@
    "label": "효과 없는 조건 제거",
    "parent": "explain-analyze-scan-files",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "EXPLAIN으로 불필요한 WHERE 조건을 찾기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "explain-analyze-scan-files"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "cluster-by-auto",
@@ -209768,6 +209771,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "리더보드 투표자의 언어·관심 분포가 순위에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "contradictory-predicates",
+   "label": "모순되는 조건",
+   "parent": "ineffective-predicate-removal",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동시에 참일 수 없는 조건이 결과를 비게 만드는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "function-wrapped-predicate",
+   "label": "함수로 감싼 조건 다시 쓰기",
+   "parent": "ineffective-predicate-removal",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컬럼에 함수를 씌운 조건을 범위 조건으로 바꾸는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "optimizer-simplification-differences",
+   "label": "엔진별 옵티마이저 단순화 차이",
+   "parent": "ineffective-predicate-removal",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "엔진마다 중복 조건을 정리하는 정도가 다른 이유.",
    "related": [],
    "added": "2026-12-13"
   }
