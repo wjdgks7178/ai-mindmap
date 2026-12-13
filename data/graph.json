@@ -69855,11 +69855,14 @@
    "label": "스트리밍의 작은 파일 누적",
    "parent": "auto-compaction",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "잦은 소량 쓰기가 만드는 파일 폭증.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "optimized-write"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "optimize-write-bin-size",
@@ -208071,6 +208074,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "열 수를 바꿔 가며 읽기 시간을 재는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "trigger-interval-latency-tradeoff",
+   "label": "트리거 간격과 지연의 맞교환",
+   "parent": "streaming-small-file-accumulation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "간격이 짧을수록 지연은 줄고 작은 파일은 늘어난다.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "available-now-trigger",
+   "label": "availableNow 트리거",
+   "parent": "streaming-small-file-accumulation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쌓인 입력을 한 번에 처리하고 멈추는 예약형 스트리밍.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "streaming-checkpoint-rules",
+   "label": "스트리밍 체크포인트 규칙",
+   "parent": "streaming-small-file-accumulation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쿼리마다 별도 체크포인트, 내구성 있는 경로 사용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "streaming-quarantine-table",
+   "label": "격리 테이블(불량 레코드 분리)",
+   "parent": "streaming-small-file-accumulation",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못된 레코드를 별도 테이블로 빼 파이프라인을 지키는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
