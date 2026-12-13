@@ -14015,11 +14015,16 @@
    "label": "키셋 페이지네이션",
    "parent": "mcp-pagination",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오프셋 대신 마지막 키로 이어 받는 DB 방식.",
+   "summary": "OFFSET 대신 마지막으로 본 키 뒤만 조회해 깊은 페이지도 빠르고 중복·밀림이 없는 페이지 나누기.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "mcp-pagination",
+    "cursor-vs-offset-pagination",
+    "mcp-cursor-stability"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "levenshtein-distance",
@@ -213632,6 +213637,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 시나리오 안에서 상태를 이어 주는 객체.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "offset-drift-duplicates",
+   "label": "OFFSET의 밀림과 중복",
+   "parent": "keyset-pagination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삽입이 끼어들 때 같은 행이 두 번 나오는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "keyset-tiebreaker-column",
+   "label": "정렬 동률 해소 열",
+   "parent": "keyset-pagination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고유 열을 마지막 정렬 키로 넣는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "keyset-no-random-page-jump",
+   "label": "임의 페이지 이동 불가",
+   "parent": "keyset-pagination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무한 스크롤에는 적합하지만 번호 이동은 불가.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "opaque-cursor-encoding",
+   "label": "커서에 키를 인코딩",
+   "parent": "keyset-pagination",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 키를 불투명 토큰으로 포장하기.",
    "related": [],
    "added": "2026-12-13"
   }
