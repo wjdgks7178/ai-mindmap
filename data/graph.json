@@ -15418,11 +15418,15 @@
    "label": "AI 생성 코드의 인젝션 점검",
    "parent": "order-by-injection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문자열 결합 쿼리를 찾는 리뷰 체크리스트.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "sort-parameter-mapping",
+    "dynamic-identifier-quoting"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "syntactic-vs-semantic-validation",
@@ -210807,6 +210811,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "인용만으로는 허용되지 않은 열 선택을 못 막는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "static-analysis-candidates",
+   "label": "정적 분석은 후보를 모은다",
+   "parent": "sql-injection-code-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 지적을 확정으로 보지 않고 사람이 출처를 확인하는 흐름.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "regex-scanner-false-results",
+   "label": "정규식 검사의 오탐과 미탐",
+   "parent": "sql-injection-code-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단순 정규식이 놓치고 잘못 지적하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "prompt-constraints-for-sql",
+   "label": "SQL 작성 프롬프트 제약",
+   "parent": "sql-injection-code-review",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AI에게 바인딩·허용 목록을 쓰라고 시키고 결과를 검사하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
