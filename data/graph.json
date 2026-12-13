@@ -14672,11 +14672,16 @@
    "label": "혼합 정밀도 학습",
    "parent": "numerical-precision-fp16-bf16",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "fp32 마스터 가중치와 16비트 연산을 섞는 학습.",
+   "summary": "FP16 연산에 FP32 주 가중치 사본과 손실 스케일링을 더해 메모리를 거의 절반으로 줄이는 학습 방식(Micikevicius 외 2017).",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "numerical-precision-fp16-bf16",
+    "training-memory-multiplier",
+    "loss-scaling"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "fp8-training",
@@ -213096,6 +213101,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "음수 내적을 유사도로 착각하는 사고.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "bf16-no-loss-scaling",
+   "label": "bf16은 스케일링이 필요 없나",
+   "parent": "mixed-precision-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지수 범위 차이와 손실 스케일링.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "autocast-gradscaler",
+   "label": "autocast와 GradScaler",
+   "parent": "mixed-precision-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PyTorch에서 혼합 정밀도 적용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mixed-precision-speed-gain",
+   "label": "혼합 정밀도 속도 이득",
+   "parent": "mixed-precision-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텐서 코어와 메모리 대역폭.",
    "related": [],
    "added": "2026-12-13"
   }
