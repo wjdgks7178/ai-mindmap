@@ -70752,11 +70752,15 @@
    "label": "조회 빈도 vs 변경 빈도",
    "parent": "view-vs-materialized-view",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "뷰 선택에 쓰는 두 축.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "logical-view-definition-only",
+    "incremental-refresh"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "mv-vs-table-snapshot",
@@ -210304,6 +210308,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기본 테이블이 커질수록 조회마다 드는 계산이 늘어나는 현상.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "break-even-model-views",
+   "label": "뷰 손익분기 모형",
+   "parent": "query-frequency-vs-change-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조회·갱신 비용으로 저장이 이득이 되는 지점을 계산하는 식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "freshness-requirement-axis",
+   "label": "최신성 요구라는 셋째 축",
+   "parent": "query-frequency-vs-change-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비용 모형에 없는 최신성 요구가 선택을 바꾸는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "view-selection-quadrant",
+   "label": "뷰 선택 사분면",
+   "parent": "query-frequency-vs-change-rate",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조회·변경 빈도로 뷰 종류를 고르는 사분면.",
    "related": [],
    "added": "2026-12-13"
   }
