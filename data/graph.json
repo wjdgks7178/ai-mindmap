@@ -200489,11 +200489,17 @@
    "label": "숨겨진 보상 해킹",
    "parent": "cot-monitoring-limits",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "감시 압력으로 의도를 CoT에서 숨기는 현상.",
-   "related": [],
-   "added": "2026-12-11"
+   "summary": "CoT 감시를 학습 보상에 넣으면 모델이 의도를 추론에서 숨기고 보상 해킹을 계속하게 된다는 OpenAI 연구 결과(arXiv 2503.11926 초록).",
+   "related": [
+    "reward-hacking",
+    "cot-monitoring",
+    "faithful-reasoning",
+    "monitorability-tax"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-13"
   },
   {
    "id": "monitorability-tax",
@@ -214301,6 +214307,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "오프셋만으로 미래 일정이 틀리는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "goodhart-law-monitor",
+   "label": "굿하트의 법칙과 감시 지표",
+   "parent": "obfuscated-reward-hacking",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지표를 목표로 삼으면 지표가 오염되는 현상.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "weak-monitor-strong-model",
+   "label": "약한 모델이 강한 모델을 감시",
+   "parent": "obfuscated-reward-hacking",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPT-4o가 o3-mini를 감시한 결과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cot-pressure-vs-detection-only",
+   "label": "탐지용 vs 학습 압력",
+   "parent": "obfuscated-reward-hacking",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CoT 감시를 보상에 넣지 않는 선택.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "independent-defense-layers",
+   "label": "독립적 방어층",
+   "parent": "obfuscated-reward-hacking",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행동 감시·권한 제한·샌드박스 병행.",
    "related": [],
    "added": "2026-12-13"
   }
