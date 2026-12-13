@@ -70898,11 +70898,14 @@
    "label": "새 범주와 모델 인코딩",
    "parent": "schema-vs-data-fix-decision",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스키마에 새 값을 추가할 때 모델 입력 처리도 점검.",
-   "related": [],
-   "added": "2026-11-23"
+   "summary": "새 범주를 스키마에 추가한 뒤 인코더(OneHotEncoder handle_unknown 등)와 재학습 필요를 점검.",
+   "related": [
+    "schema-erosion"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "fix-at-source",
@@ -211516,6 +211519,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "레이블처럼 환경 차이는 스키마 완화 대신 TFDV 환경으로 표현.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "onehot-handle-unknown-policy",
+   "label": "handle_unknown 정책 고르기",
+   "parent": "new-category-model-encoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "error·ignore·infrequent 중 무엇을 쓸지 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "infrequent-category-grouping",
+   "label": "희소 범주 묶기",
+   "parent": "new-category-model-encoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "min_frequency·max_categories로 드문 값을 한 열로 합치기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "unknown-category-rate-monitor",
+   "label": "미지 범주 비율 모니터링",
+   "parent": "new-category-model-encoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영에서 처음 보는 값의 비율을 재학습 신호로.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "embedding-oov-token",
+   "label": "임베딩의 OOV 토큰",
+   "parent": "new-category-model-encoding",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "딥러닝에서 모르는 범주를 처리하는 방식.",
    "related": [],
    "added": "2026-12-13"
   }
