@@ -211188,11 +211188,14 @@
    "label": "상태 최소화",
    "parent": "checkpoint-growth-per-turn",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "긴 본문은 외부에 두고 ID만 상태에 담아 체크포인트를 줄이는 설계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "checkpoint-growth-per-turn"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "message-summarization-state",
@@ -211213,6 +211216,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "스레드별 체크포인트 수·바이트를 집계해 정리 대상을 찾는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "immutable-body-ids",
+   "label": "불변 본문 ID",
+   "parent": "state-minimization",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 여행 재현을 위해 본문을 바뀌지 않는 ID로 저장하는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "external-body-store",
+   "label": "외부 본문 저장소 운영",
+   "parent": "state-minimization",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "본문 저장소의 백업·보존·삭제를 체크포인트와 맞추는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "state-field-selection",
+   "label": "상태에 둘 필드 고르기",
+   "parent": "state-minimization",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라우팅용 짧은 필드·요약·ID만 상태에 두는 기준.",
    "related": [],
    "added": "2026-12-13"
   }
