@@ -138822,12 +138822,17 @@
    "label": "정규식 출력 필터",
    "parent": "output-screening",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "키·개인정보 패턴을 응답에서 걸러내기.",
+   "summary": "키·개인정보처럼 모양이 정해진 문자열을 정규식으로 찾아 응답에서 차단·마스킹(gitleaks 규칙 구성 참고).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "llm-output-filter",
+    "pii-masking",
+    "block-mask-regenerate"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-13"
   },
   {
    "id": "llm-output-filter",
@@ -212255,6 +212260,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "임의 셸 대신 좁은 기능 도구를 쓰는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "keyword-regex-entropy-pipeline",
+   "label": "키워드·정규식·엔트로피 파이프라인",
+   "parent": "regex-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계별로 거르며 오탐을 줄이는 구조.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "output-filter-allowlist",
+   "label": "출력 필터 허용 목록",
+   "parent": "regex-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 문자열이 막히지 않게 하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "obfuscated-output-bypass",
+   "label": "쪼개기·인코딩 우회",
+   "parent": "regex-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 값을 변형해 출력해 필터를 피하는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "filter-regression-tests",
+   "label": "필터 회귀 테스트",
+   "parent": "regex-output-filter",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패턴을 바꿀 때 미탐·오탐을 점검하는 테스트 세트.",
    "related": [],
    "added": "2026-12-13"
   }
