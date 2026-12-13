@@ -14582,11 +14582,15 @@
    "label": "서브그래프 병렬 호출과 네임스페이스",
    "parent": "langgraph-subgraph-checkpointer-modes",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "per-thread 서브그래프 병렬 호출 충돌과 우회",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "pregel-super-step",
+    "parallel-nodes-same-state"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "top-p-nucleus",
@@ -210918,6 +210922,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "부모와 서브그래프 스냅샷이 같은 시점인지 확인하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "send-fanout-pattern",
+   "label": "Send 팬아웃 패턴",
+   "parent": "subgraph-parallel-namespace",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력마다 같은 노드를 병렬 호출하는 구조와 결과 합치기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fanout-concurrency-limit",
+   "label": "팬아웃 동시성 한도",
+   "parent": "subgraph-parallel-namespace",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬 작업이 많을 때 외부 호출이 몰리는 문제와 제한 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parallel-task-failure-retry",
+   "label": "병렬 작업 실패와 재시도 단위",
+   "parent": "subgraph-parallel-namespace",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 작업이 실패했을 때 어디까지 다시 실행되는지 확인하기.",
    "related": [],
    "added": "2026-12-13"
   }
