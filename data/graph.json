@@ -70318,11 +70318,14 @@
    "label": "pyarrow 다중 스레드 CSV 리더",
    "parent": "csv-vs-parquet-experiment",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "CSV 전체 읽기가 빠른 이유.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "csv-single-column-read-cost"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "parquet-gzip-write-cost",
@@ -210122,6 +210125,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "쓰기·크기·읽기를 함께 재는 실험 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "core-count-in-benchmarks",
+   "label": "벤치마크에서 코어 수의 영향",
+   "parent": "pyarrow-multithreaded-csv-reader",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코어 수가 읽기 시간 비교를 뒤집을 수 있는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fair-format-benchmark-checklist",
+   "label": "포맷 비교의 공정성 점검표",
+   "parent": "pyarrow-multithreaded-csv-reader",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스레드·캐시·열 선택을 맞춰 비교하는 체크리스트.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "serverless-single-core-read",
+   "label": "단일 코어 환경의 읽기 비용",
+   "parent": "pyarrow-multithreaded-csv-reader",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버리스·컨테이너 CPU 제한에서 CSV가 불리해지는 경우.",
    "related": [],
    "added": "2026-12-13"
   }
