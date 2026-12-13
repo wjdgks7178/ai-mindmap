@@ -14048,11 +14048,15 @@
    "label": "n-gram 색인",
    "parent": "fuzzy-matching",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문자열을 n글자 조각으로 나눠 후보를 빠르게 줄이는 방법.",
+   "summary": "문서를 연속 n글자 조각으로 색인해 질의 후보를 크게 줄이는 방법. 트라이그램 색인은 정규식 검색을 약 100배 빠르게 한 사례가 있다(Russ Cox 글).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "fuzzy-matching",
+    "fzf-tool"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "fzf-tool",
@@ -214550,6 +214554,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "언제 grep을, 언제 퍼지를 쓰나.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "trigram-regex-to-query",
+   "label": "정규식을 트라이그램 질의로",
+   "parent": "n-gram-index",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AND·OR로 필요한 조각을 도출.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "posting-list-intersection",
+   "label": "포스팅 리스트 교집합",
+   "parent": "n-gram-index",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조각별 문서 목록을 겹쳐 후보 얻기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pg-trgm-extension",
+   "label": "PostgreSQL pg_trgm",
+   "parent": "n-gram-index",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB에서 트라이그램 인덱스로 LIKE 가속.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ngram-too-short-query",
+   "label": "3글자 미만 질의의 한계",
+   "parent": "n-gram-index",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인을 쓸 수 없는 경우.",
    "related": [],
    "added": "2026-12-13"
   }
