@@ -210710,11 +210710,15 @@
    "label": "턴마다 쌓이는 체크포인트",
    "parent": "langgraph-history-pruning",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "노드 수에 비례해 이력이 선형으로 늘어나는 모습.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "langgraph-history-pruning",
+    "pregel-super-step"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "retention-policy-vs-time-travel",
@@ -211176,6 +211180,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "INVALID_CONCURRENT_GRAPH_UPDATE처럼 코드 이름에서 원인 읽기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "state-minimization",
+   "label": "상태 최소화",
+   "parent": "checkpoint-growth-per-turn",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 본문은 외부에 두고 ID만 상태에 담아 체크포인트를 줄이는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "message-summarization-state",
+   "label": "오래된 메시지 요약으로 상태 줄이기",
+   "parent": "checkpoint-growth-per-turn",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대화 이력을 요약해 상태 크기 증가를 억제하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "checkpoint-bytes-monitoring",
+   "label": "체크포인트 용량 모니터링",
+   "parent": "checkpoint-growth-per-turn",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스레드별 체크포인트 수·바이트를 집계해 정리 대상을 찾는 법.",
    "related": [],
    "added": "2026-12-13"
   }
