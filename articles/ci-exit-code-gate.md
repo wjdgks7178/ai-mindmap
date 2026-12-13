@@ -52,4 +52,4 @@ python lint.py card.md | tee lint.log   # 로그도 남기고 실패도 전달
 | [카드 필수 칸 점검](#card-field-lint) | 이 게이트에 연결되는 점검 |
 
 ## 더 읽을거리
-- [Bash 매뉴얼 — pipefail](https://www.gnu.org/software/bash/manual/html_node/Pipelines.html) — 파이프라인 종료 상태와 pipefail 옵션(이 루틴이 직접 실행해 동작 확인)
+- Bash 내장 도움말 `help set`의 `pipefail` 항목 — "파이프라인의 반환값은 0이 아닌 상태로 끝난 마지막 명령의 상태"라는 설명(이 환경에서 직접 실행해 읽음, 웹 문서는 접속 제한으로 열지 못함)
