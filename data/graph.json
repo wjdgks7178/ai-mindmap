@@ -210677,11 +210677,15 @@
    "label": "리듀서 고르기",
    "parent": "parallel-nodes-same-state",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "더하기·최댓값·목록 이어붙이기 등 합치는 방식의 선택.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "parallel-nodes-same-state",
+    "send-fanout-pattern"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "fan-in-collect-node",
@@ -211066,6 +211070,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "0건을 오류로 볼지 정상 결과로 볼지 정하는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "commutative-reducers",
+   "label": "교환 법칙이 성립하는 리듀서",
+   "parent": "state-reducer-choice",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더하기·최댓값처럼 순서와 무관한 리듀서의 장점.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "order-dependent-reducers",
+   "label": "순서에 의존하는 리듀서의 위험",
+   "parent": "state-reducer-choice",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목록·마지막 값 우선 리듀서가 도착 순서에 민감한 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sort-key-in-data",
+   "label": "정렬 키를 데이터에 담기",
+   "parent": "state-reducer-choice",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬 결과의 순서를 수집 노드에서 정렬로 복원하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
