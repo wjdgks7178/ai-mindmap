@@ -30307,11 +30307,17 @@
    "label": "리더보드 읽는 법",
    "parent": "swe-bench-verified",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "부분집합·하네스·날짜·재현 여부를 함께 보는 법.",
+   "summary": "리더보드 점수를 데이터셋 판·스캐폴드·측정 시점·오염 가능성과 함께 읽는 법(SWE-bench Verified 사례).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "swe-bench-verified",
+    "data-contamination",
+    "eval-reproducibility",
+    "chatbot-arena"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "swe-bench-multilingual",
@@ -212551,6 +212557,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델로 회의 준비용 질문 목록을 만드는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "same-model-different-leaderboard",
+   "label": "같은 모델 다른 리더보드",
+   "parent": "leaderboard-reading",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본 16% vs Verified 33.2%처럼 판에 따라 달라지는 점수.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "scaffold-comparability",
+   "label": "스캐폴드가 다르면 비교 불가",
+   "parent": "leaderboard-reading",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트 틀 차이를 점수 비교에서 고려하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "score-noise-margin",
+   "label": "몇 %p 차이는 잡음일 수 있다",
+   "parent": "leaderboard-reading",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플 수에 따른 오차 범위.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "own-task-eval-over-leaderboard",
+   "label": "내 업무 평가가 우선",
+   "parent": "leaderboard-reading",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "리더보드보다 자체 소규모 평가를 쓰는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
