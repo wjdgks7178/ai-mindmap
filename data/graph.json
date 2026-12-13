@@ -170310,11 +170310,17 @@
    "label": "안장점",
    "parent": "local-minimum-caveat",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오르고 내리는 방향이 섞인 지점",
+   "summary": "기울기가 0이지만 최솟값이 아닌 정지점(고윳값 부호가 섞임). 고차원 손실 지형에서 학습 정체의 원인이 될 수 있다.",
    "added": "2026-12-07",
-   "related": []
+   "related": [
+    "convex-function",
+    "local-minimum-caveat",
+    "momentum",
+    "loss-landscape"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "multiple-seeds-reporting",
@@ -213234,6 +213240,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "이차 미분 정보를 담은 행렬.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hessian-eigenvalue-classification",
+   "label": "헤세 고윳값으로 분류",
+   "parent": "saddle-point",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정지점이 최솟값·최댓값·안장점인지 판별.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "gradient-noise-escape",
+   "label": "기울기 잡음으로 탈출",
+   "parent": "saddle-point",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미니배치 잡음이 정체에서 밀어내는 효과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "loss-plateau-reading",
+   "label": "손실 고원 읽기",
+   "parent": "saddle-point",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실 곡선의 평평한 구간을 해석하는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "saddle-in-high-dimension",
+   "label": "고차원에서 안장점이 많은 이유",
+   "parent": "saddle-point",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정지점 대부분이 안장점이라는 관점.",
    "related": [],
    "added": "2026-12-13"
   }
