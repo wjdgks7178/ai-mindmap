@@ -200595,11 +200595,18 @@
    "label": "실행 기반 검증",
    "parent": "independent-verification",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "테스트·코드 실행 결과로 설명이 아닌 사실을 확인.",
-   "related": [],
-   "added": "2026-12-11"
+   "summary": "코드 실행·테스트 결과로 정답을 가리는 가장 믿을 만한 독립 검증(Codex 논문의 기능적 정확성, pass@k).",
+   "related": [
+    "independent-verification",
+    "intrinsic-self-correction",
+    "best-of-n",
+    "fail-to-pass-tests",
+    "verifiable-synthetic-data"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-13"
   },
   {
    "id": "content-block-iteration",
@@ -214451,6 +214458,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "다른 모델·프롬프트로 검증하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pass-at-k-estimator",
+   "label": "pass@k 계산",
+   "parent": "execution-based-verification",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n개 중 c개가 맞을 때 k번 시도 성공 확률.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sandboxed-execution",
+   "label": "샌드박스 실행",
+   "parent": "execution-based-verification",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성 코드를 안전하게 돌리는 환경.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "weak-tests-pass-wrong-code",
+   "label": "부실한 테스트의 함정",
+   "parent": "execution-based-verification",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "틀린 코드가 통과하는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "execute-fix-loop",
+   "label": "실행-오류-수정 루프",
+   "parent": "execution-based-verification",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 메시지를 신호로 반복 개선.",
    "related": [],
    "added": "2026-12-13"
   }
