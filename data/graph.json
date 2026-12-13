@@ -11345,11 +11345,16 @@
    "label": "데이터 고갈 문제",
    "parent": "scaling-laws",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "고품질 학습 데이터가 부족해지는 한계.",
+   "summary": "공개 인간 텍스트가 2026~2032년 사이 학습 규모에 따라잡힐 수 있다는 추정과 돌파구 후보.",
    "added": "2026-11-09",
-   "related": []
+   "related": [
+    "scaling-laws",
+    "synthetic-data",
+    "model-collapse"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "inference-time-compute",
@@ -211792,6 +211797,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "인용 추출과 답변을 호출로 나누는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "overtraining",
+   "label": "과잉 학습",
+   "parent": "data-wall",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 모델을 더 많은 토큰으로 학습해 추론 비용을 줄이는 전략.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "text-stock-estimate",
+   "label": "공개 텍스트 재고 추정",
+   "parent": "data-wall",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "300조 토큰 추정의 방법과 불확실성.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "data-multi-epoch",
+   "label": "같은 데이터 여러 번 학습",
+   "parent": "data-wall",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 학습의 한계와 효과.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "private-data-question",
+   "label": "비공개 데이터는 쓸 수 있나",
+   "parent": "data-wall",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메시지·사내 데이터의 법적·윤리적 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "undertraining-scaling",
+   "label": "언더트레이닝",
+   "parent": "data-wall",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터는 고정하고 파라미터만 키우는 방식.",
    "related": [],
    "added": "2026-12-13"
   }
