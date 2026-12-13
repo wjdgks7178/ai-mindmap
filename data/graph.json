@@ -69869,11 +69869,14 @@
    "label": "optimizeWrite 셔플 한도",
    "parent": "optimized-write",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최대 셔플 블록·reducer 수 설정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "small-files-problem"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "config-precedence-table-session-writer",
@@ -207875,6 +207878,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "binSize 변경 전후 파일 수·평균 크기를 비교하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "shuffle-failure-large-partition-count",
+   "label": "파티션 많은 쓰기의 셔플 문제",
+   "parent": "optimize-write-shuffle-limits",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파티션이 수천 개일 때 셔플이 느려지거나 실패하는 상황.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "setting-name-verification",
+   "label": "설정 이름 교차 확인",
+   "parent": "optimize-write-shuffle-limits",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "블로그와 공식 문서의 설정 이름이 다를 때 대조하는 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "shuffle-cost-write-latency",
+   "label": "셔플 비용과 쓰기 지연",
+   "parent": "optimize-write-shuffle-limits",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Optimized Write가 쓰기 시간을 늘릴 수 있는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
