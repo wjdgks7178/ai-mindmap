@@ -151337,12 +151337,18 @@
    "label": "정확 검색 vs 근사 검색",
    "parent": "ivfflat-index",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "인덱스 없이 전부 비교하는 방식과의 비용 차이.",
+   "summary": "벡터 검색의 정확 검색(재현율 100%)과 근사 인덱스(HNSW·IVFFlat)의 속도·재현율 절충(pgvector 문서 근거).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "hnsw",
+    "ivfflat-index",
+    "ann-recall-tradeoff",
+    "pgvector"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-13"
   },
   {
    "id": "parallel-index-build",
@@ -212996,6 +213002,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "맥락을 다시 만들어야 하는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "measure-ann-recall",
+   "label": "근사 검색 재현율 재기",
+   "parent": "exact-vs-approximate-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확 검색 결과와 비교해 겹침 비율 측정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "index-after-data-ivfflat",
+   "label": "IVFFlat은 데이터 후에",
+   "parent": "exact-vs-approximate-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 있을 때 인덱스를 만들어야 하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "small-data-exact-is-enough",
+   "label": "작은 데이터는 정확 검색으로 충분",
+   "parent": "exact-vs-approximate-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근사 인덱스가 필요 없는 규모.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rag-recall-target",
+   "label": "RAG 재현율 목표 정하기",
+   "parent": "exact-vs-approximate-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근사 검색 누락이 답변 품질에 미치는 영향.",
    "related": [],
    "added": "2026-12-13"
   }
