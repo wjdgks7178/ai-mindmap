@@ -14426,11 +14426,15 @@
    "label": "상태 편집 후 갈래 만들기",
    "parent": "langgraph-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "update_state로 새 체크포인트 갈래를 만들어 실행",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "langgraph-time-travel",
+    "langgraph-fork-vs-replay"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "mcp-cost-speed-intelligence",
@@ -210341,6 +210345,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "조회·변경 빈도로 뷰 종류를 고르는 사분면.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "latest-branch-is-current",
+   "label": "가장 최근 가지가 현재가 된다",
+   "parent": "langgraph-fork-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 스레드에서 갈래를 만들면 최신 상태가 갈래의 결과로 바뀌는 동작.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "partial-state-update-fields",
+   "label": "바꾼 필드만 새 값이 된다",
+   "parent": "langgraph-fork-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "update_state가 지정한 필드만 바꾸고 나머지는 체크포인트 값에서 이어지는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fork-test-scenario",
+   "label": "갈래로 만드는 재현 시나리오",
+   "parent": "langgraph-fork-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못된 입력을 바꿔 이후 단계를 다시 돌려 보는 디버깅.",
    "related": [],
    "added": "2026-12-13"
   }
