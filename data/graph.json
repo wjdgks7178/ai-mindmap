@@ -125273,11 +125273,15 @@
    "label": "PGR 성능 격차 회복률",
    "parent": "call-performance-threshold",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "약·강 모델 격차 중 되찾은 비율.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "apgr-metric",
+    "routellm"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "router-budget-reading",
@@ -209621,6 +209625,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 쌍이 바뀌면 PGR 값이 달라지는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pgr-small-gap-instability",
+   "label": "격차가 작을 때 PGR의 불안정",
+   "parent": "pgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약·강 모델 차이가 작으면 PGR 분모가 작아 출렁이는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "pgr-out-of-range",
+   "label": "PGR이 0 미만·1 초과인 경우",
+   "parent": "pgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라우터가 약한 모델보다 나쁘거나 강한 모델보다 나은 경우의 해석.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "router-eval-sample-size",
+   "label": "라우터 평가 표본 크기",
+   "parent": "pgr-metric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 질문 수가 적을 때 라우터 우열을 말하기 어려운 이유.",
    "related": [],
    "added": "2026-12-13"
   }
