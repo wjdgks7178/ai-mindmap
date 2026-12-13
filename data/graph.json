@@ -30127,11 +30127,16 @@
    "label": "서빙 부하 시험",
    "parent": "batching-serving",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "동시 요청 수를 올려 처리량·지연을 재는 법.",
+   "summary": "동시 요청·요청 속도를 단계적으로 올리며 TTFT·ITL·처리량을 재 서버 용량을 정하는 시험(vLLM bench serve 근거).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "throughput-vs-latency",
+    "continuous-batching",
+    "batch-api"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "base-url-swap",
@@ -213730,6 +213735,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "불투명 토큰 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tpot-metric",
+   "label": "TPOT 읽기",
+   "parent": "serving-load-test",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출력 토큰당 시간의 계산.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "poisson-arrival-burstiness",
+   "label": "푸아송 도착과 burstiness",
+   "parent": "serving-load-test",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 트래픽을 흉내 내는 요청 도착 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "prefix-cache-inflation",
+   "label": "프리픽스 캐시로 부풀려진 처리량",
+   "parent": "serving-load-test",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 시험의 함정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "capacity-from-p95",
+   "label": "p95 지연으로 용량 정하기",
+   "parent": "serving-load-test",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연 목표를 넘는 부하 지점을 용량으로.",
    "related": [],
    "added": "2026-12-13"
   }
