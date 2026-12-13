@@ -14059,11 +14059,15 @@
    "label": "fzf",
    "parent": "fuzzy-matching",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "터미널용 퍼지 검색 도구.",
+   "summary": "목록을 입력받아 퍼지 검색으로 대화식 필터링하고 선택 결과를 출력하는 터미널 도구(fzf README 근거).",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "fuzzy-matching",
+    "n-gram-index"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "prompt-argument-validation",
@@ -214502,6 +214506,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "오류 메시지를 신호로 반복 개선.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fzf-search-syntax",
+   "label": "fzf 검색 문법",
+   "parent": "fzf-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "퍼지·정확·접두·접미·제외·OR 문법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fzf-ripgrep-reload",
+   "label": "fzf와 ripgrep 연동",
+   "parent": "fzf-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력할 때마다 ripgrep을 다시 실행하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fzf-preview-window",
+   "label": "미리보기 창",
+   "parent": "fzf-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선택 중인 줄에 명령을 실행해 보여 주기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fuzzy-vs-exact-for-agents",
+   "label": "에이전트의 정확 검색 vs 퍼지 검색",
+   "parent": "fzf-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언제 grep을, 언제 퍼지를 쓰나.",
    "related": [],
    "added": "2026-12-13"
   }
