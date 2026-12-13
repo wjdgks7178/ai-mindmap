@@ -52,4 +52,4 @@ WHERE ts = 1500 AND ts BETWEEN 1000 AND 2000;
 | 모순 조건 | 동시에 참일 수 없어 결과가 항상 비는 조건 |
 
 ## 더 읽을거리
-- [DuckDB 문서 — EXPLAIN](https://duckdb.org/docs/stable/guides/meta/explain) — 실행 계획 보기(직접 실행으로 동작 확인)
+- [DuckDB 문서 — EXPLAIN](https://duckdb.org/docs/2.0/guides/meta/explain.html) — EXPLAIN은 질의를 실행하지 않고 물리 계획과 추정 행 수를 보여 준다(직접 읽음)
