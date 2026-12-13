@@ -71352,11 +71352,14 @@
    "label": "백분위 기반 임계값",
    "parent": "comparator-threshold-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정상 기간 거리의 95번째 백분위 등으로 정하기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "sampling-noise-distance"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "exception-reason-owner-record",
@@ -208949,6 +208952,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "도메인별로 어느 오류가 더 비싼지 따지는 틀.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "clean-history-selection",
+   "label": "정상 기간 고르기",
+   "parent": "percentile-based-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백분위 계산에 쓸 과거 기간에서 이상 구간을 제외하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "threshold-recalculation-schedule",
+   "label": "임계값 재계산 주기",
+   "parent": "percentile-based-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값을 정기적으로 다시 계산하고 이력을 남기는 운영.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "alerts-per-day-target",
+   "label": "하루 경보 수 목표",
+   "parent": "percentile-based-threshold",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 목표(하루 평균 경보 수)에서 백분위를 역산하는 법.",
    "related": [],
    "added": "2026-12-13"
   }
