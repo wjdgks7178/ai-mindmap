@@ -99488,11 +99488,17 @@
    "label": "교차 로봇 전이",
    "parent": "open-x-embodiment",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "한 로봇 데이터가 다른 로봇 성능을 돕는 현상.",
+   "summary": "몸 구조가 다른 로봇들의 데이터를 합쳐 학습하면 각 로봇 성능이 오르는 긍정적 전이(Open X-Embodiment 주장).",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "open-x-embodiment",
+    "transfer-learning",
+    "vla",
+    "imitation-learning"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "rt-1-x-rt-2-x",
@@ -212601,6 +212607,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "리더보드보다 자체 소규모 평가를 쓰는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "embodiment-definition",
+   "label": "embodiment란",
+   "parent": "cross-embodiment-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로봇 몸 종류(팔·양팔·4족)와 데이터 형식 차이.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "negative-transfer-robots",
+   "label": "로봇 데이터의 음의 전이",
+   "parent": "cross-embodiment-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합쳐서 오히려 나빠지는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "action-space-alignment",
+   "label": "행동 표현 맞추기",
+   "parent": "cross-embodiment-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로봇마다 다른 행동 공간을 공통 형식으로 맞추는 문제.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "rt-x-small-data-gain",
+   "label": "소규모 데이터에서의 이득",
+   "parent": "cross-embodiment-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RT-1-X가 데이터 적은 영역에서 보인 50% 향상 주장.",
    "related": [],
    "added": "2026-12-13"
   }
