@@ -15196,11 +15196,15 @@
    "label": "재생 시 LLM 비결정성",
    "parent": "langgraph-side-effects-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 입력에도 출력이 달라지는 문제와 완화.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "replay-side-effects",
+    "idempotency-key"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "ece-binning-sensitivity",
@@ -211103,6 +211107,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "병렬 결과의 순서를 수집 노드에서 정렬로 복원하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "replay-after-nondeterministic-node",
+   "label": "비결정 노드 이후 체크포인트로 리플레이",
+   "parent": "llm-nondeterminism-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장된 출력을 재사용해 재현성을 높이는 리플레이 지점 선택.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "repeat-runs-as-distribution",
+   "label": "여러 번 실행해 분포로 보기",
+   "parent": "llm-nondeterminism-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비결정 출력의 A/B 비교를 반복 실행으로 하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "run-id-logging",
+   "label": "실행 ID 로그",
+   "parent": "llm-nondeterminism-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "리플레이 결과가 달라도 원인을 추적하도록 실행 ID를 남기는 법.",
    "related": [],
    "added": "2026-12-13"
   }
