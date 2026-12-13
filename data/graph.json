@@ -70423,11 +70423,15 @@
    "label": "넓은 테이블의 가지치기 효과",
    "parent": "column-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "열이 많을수록 열 가지치기의 이득이 커짐.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "select-star-cost",
+    "csv-single-column-read-cost"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "column-chunk-layout",
@@ -210194,6 +210198,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "실제 분포를 맞춘 합성 데이터로 벤치마크하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "feature-table-wide-storage",
+   "label": "특징 수백 개 표의 저장 방식",
+   "parent": "wide-table-pruning-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습용 넓은 특징 표를 컬럼형으로 저장해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "read-columns-habit",
+   "label": "필요한 열만 지정해 읽는 습관",
+   "parent": "wide-table-pruning-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "read_table의 columns 인자 같은 열 지정 습관.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "column-count-benchmark-design",
+   "label": "열 수를 바꿔 재는 벤치마크",
+   "parent": "wide-table-pruning-effect",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "열 수에 따른 읽기 시간을 비교하는 실험 설계.",
    "related": [],
    "added": "2026-12-13"
   }
