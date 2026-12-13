@@ -71135,11 +71135,14 @@
    "label": "의미 도메인",
    "parent": "tfx-schema-proto",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자연어·이미지·URL 같은 의미 정보를 가진 도메인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "tfx-schema-proto"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "shared-string-domain",
@@ -208514,6 +208517,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "부모가 DEPRECATED이면 자손도 폐기로 보는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "natural-language-domain",
+   "label": "NaturalLanguageDomain",
+   "parent": "semantic-domains",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어휘 파일·토큰·길이 제약을 쓰는 텍스트 도메인.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "image-domain-constraints",
+   "label": "ImageDomain 제약",
+   "parent": "semantic-domains",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지원 이미지 비율·바이트 크기 한도 검증.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "time-domain-formats",
+   "label": "TimeDomain 형식",
+   "parent": "semantic-domains",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문자열·정수 시간 형식을 지정하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "semantic-domain-stats-option",
+   "label": "enable_semantic_domain_stats 옵션",
+   "parent": "semantic-domains",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의미 도메인 통계를 켜는 StatsOptions 설정.",
    "related": [],
    "added": "2026-12-13"
   }
