@@ -70598,11 +70598,14 @@
    "label": "집계 스케치 저장",
    "parent": "incremental-refresh",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "AVG 등이 내부 BYTES 스케치로 저장되는 이유.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "mv-supported-sql-limits"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "mv-base-table-change-invalidation",
@@ -208381,6 +208384,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "온디맨드·슬롯·에디션별 갱신 과금 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hyperloglog-sketch",
+   "label": "HyperLogLog 스케치",
+   "parent": "mv-aggregate-sketch-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고유 값 수를 작은 구조로 근사하고 합칠 수 있게 하는 알고리즘.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "avg-incremental-sum-count",
+   "label": "평균의 증분 계산",
+   "parent": "mv-aggregate-sketch-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합과 개수로 평균을 이어서 갱신하는 원리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "mv-storage-size-check",
+   "label": "구체화 뷰 저장량 확인",
+   "parent": "mv-aggregate-sketch-storage",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뷰가 실제로 차지하는 바이트를 메타데이터로 보는 법.",
    "related": [],
    "added": "2026-12-13"
   }
