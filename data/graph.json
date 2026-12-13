@@ -70547,11 +70547,14 @@
    "label": "CDC 기본 테이블의 두 배 규칙",
    "parent": "max-staleness",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "max_staleness를 기본 테이블 값의 두 배 이상으로.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "incremental-refresh"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "staleness-cost-latency-tradeoff",
@@ -208309,6 +208312,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "집계 값을 다시 계산에 쓰지 못하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cdc-table-runtime-merge",
+   "label": "CDC 테이블의 런타임 병합",
+   "parent": "cdc-staleness-twice-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의 시점에 변경분을 합치는 CDC 테이블의 동작.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "biglake-staleness-condition",
+   "label": "BigLake 기본 테이블의 staleness 조건",
+   "parent": "cdc-staleness-twice-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뷰 값이 BigLake 테이블 값보다 커야 하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "staleness-chain-design",
+   "label": "신선도 약속의 연쇄",
+   "parent": "cdc-staleness-twice-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상류 지연이 하류 약속에 미치는 영향.",
    "related": [],
    "added": "2026-12-13"
   }
