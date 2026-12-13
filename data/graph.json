@@ -170282,11 +170282,17 @@
    "label": "Adam 옵티마이저",
    "parent": "stochastic-gradient-descent",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모멘텀과 적응형 학습률",
+   "summary": "Adam의 m·v 이동 평균과 편향 보정을 숫자로 한 스텝씩 따라가 보폭이 기울기 크기에 둔감한 이유를 이해(논문 초록+직접 계산).",
    "added": "2026-12-07",
-   "related": []
+   "related": [
+    "optimizer-adam",
+    "adamw",
+    "momentum",
+    "training-memory-multiplier"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "gradient-noise",
@@ -213134,6 +213140,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "텐서 코어와 메모리 대역폭.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "adam-bias-correction",
+   "label": "편향 보정",
+   "parent": "adam-optimizer",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기에 m·v가 0으로 치우치는 문제를 보정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "adam-scale-invariance",
+   "label": "기울기 스케일 불변",
+   "parent": "adam-optimizer",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기를 100배 해도 이동량이 같은 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "adam-state-memory",
+   "label": "Adam 상태 메모리",
+   "parent": "adam-optimizer",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파라미터당 m,v 두 값이 필요한 비용.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "adam-hyperparameter-defaults",
+   "label": "Adam 기본값 읽기",
+   "parent": "adam-optimizer",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "lr·β1·β2·ε 기본값의 의미.",
    "related": [],
    "added": "2026-12-13"
   }
