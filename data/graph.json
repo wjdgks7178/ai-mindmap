@@ -30067,11 +30067,17 @@
    "label": "처리량 대 지연",
    "parent": "batching-serving",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "배치를 키울 때 생기는 개별 요청 지연의 증가.",
+   "summary": "배치를 키우면 처리량은 늘지만 개별 지연이 늘 수 있는 트레이드오프와 vLLM 튜닝 다이얼.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "continuous-batching",
+    "kv-cache",
+    "paged-attention",
+    "vllm"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "kv-cache-fragmentation",
@@ -212651,6 +212657,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "RT-1-X가 데이터 적은 영역에서 보인 50% 향상 주장.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "ttft-itl-metrics",
+   "label": "TTFT와 ITL 읽기",
+   "parent": "throughput-vs-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 토큰 시간과 토큰 간 지연의 의미.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "preemption-recompute-cost",
+   "label": "선점과 재계산 비용",
+   "parent": "throughput-vs-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KV 캐시 부족 시 지연이 악화되는 이유와 완화.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "serving-sla-split",
+   "label": "용도별 SLA 분리",
+   "parent": "throughput-vs-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실시간 대화와 오프라인 배치의 목표를 나누기.",
    "related": [],
    "added": "2026-12-13"
   }
