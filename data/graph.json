@@ -15389,11 +15389,15 @@
    "label": "정렬 파라미터 매핑 패턴",
    "parent": "order-by-injection",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사용자 선택값을 서버 목록 리터럴로 변환.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "blind-sql-injection",
+    "sql-injection-code-review"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "dynamic-identifier-quoting",
@@ -210734,6 +210738,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "보낸 행을 삭제·보관하는 방법과 용량 관리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "allowlist-in-code",
+   "label": "허용 목록은 코드에 둔다",
+   "parent": "sort-parameter-mapping",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용 값 목록을 DB·사용자 입력이 아닌 코드에서 정의하는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "reject-unknown-sort",
+   "label": "모르는 정렬 값은 거부",
+   "parent": "sort-parameter-mapping",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본값으로 폴백하지 않고 거부·로그를 남기는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "orm-sort-field-restriction",
+   "label": "ORM에서의 정렬 열 제한",
+   "parent": "sort-parameter-mapping",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쿼리 빌더에서도 정렬 열을 허용 목록으로 제한하는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
