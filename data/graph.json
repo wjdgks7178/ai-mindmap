@@ -125396,11 +125396,17 @@
    "label": "LLM 판정 라벨링",
    "parent": "model-tier-grouping",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "GPT급 판정자로 대량 라벨을 싸게 만들기.",
+   "summary": "강한 LLM을 판정자로 써 선호·품질 라벨을 대량 생성하는 방법과 편향 완화·사람 검수 절차(MT-Bench 논문 근거).",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "llm-as-judge",
+    "position-bias",
+    "inter-annotator-agreement",
+    "weak-supervision"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "dynamic-programming-clustering",
@@ -212857,6 +212863,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "미리보기를 끈 채널 전용으로 AI 게시물 격리.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "swap-order-double-judging",
+   "label": "순서 바꿔 두 번 판정",
+   "parent": "llm-judge-labeling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치 편향을 줄이는 판정 방식.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "judge-human-agreement-sample",
+   "label": "사람 검수 표본 일치도",
+   "parent": "llm-judge-labeling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM 판정과 사람 라벨의 일치율을 재는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "judge-self-enhancement-bias",
+   "label": "판정자 자기 강화 편향",
+   "parent": "llm-judge-labeling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 계열 모델 답을 선호하는 경향.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "judge-label-provenance",
+   "label": "판정 라벨 출처 기록",
+   "parent": "llm-judge-labeling",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판정 모델·프롬프트·날짜를 데이터와 함께 저장.",
    "related": [],
    "added": "2026-12-13"
   }
