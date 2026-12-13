@@ -139827,12 +139827,18 @@
    "label": "청크 맥락 생성",
    "parent": "contextual-embeddings",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "전체 문서를 보고 청크별 설명 문장을 만드는 단계.",
+   "summary": "청크 앞에 문서 내 위치를 설명하는 50~100토큰 맥락을 LLM으로 붙여 검색 실패율을 줄이는 단계(Anthropic Contextual Retrieval).",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "contextual-embeddings",
+    "chunking",
+    "reranking",
+    "prompt-caching"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-13"
   },
   {
    "id": "reranking-top-150",
@@ -212957,6 +212963,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "일부 모델이 온도·top-p를 무시·고정하는 경우.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "contextual-retrieval-numbers",
+   "label": "검색 실패율 35·49·67% 읽기",
+   "parent": "chunk-context-generation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 5.7%에서 단계별로 줄어든 수치의 의미.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "context-sentence-qa",
+   "label": "맥락 문장 품질 점검",
+   "parent": "chunk-context-generation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "틀린 맥락이 검색을 해치지 않게 표본 검수.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "reindex-on-doc-change",
+   "label": "문서 변경 시 재색인",
+   "parent": "chunk-context-generation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맥락을 다시 만들어야 하는 경우.",
    "related": [],
    "added": "2026-12-13"
   }
