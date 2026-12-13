@@ -125397,11 +125397,14 @@
    "label": "인용 근거 확인",
    "parent": "semantic-validation-rules",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델이 낸 인용문이 원문에 있는지 검증.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "cross-field-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "llm-validator",
@@ -209439,6 +209442,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 검증이 계속 실패하면 프롬프트·스키마를 손보는 판단.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "quote-normalization-rules",
+   "label": "인용 비교의 정규화 규칙",
+   "parent": "citation-grounding-check",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공백·따옴표·대소문자를 어떻게 맞춰 비교할지 정하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "quote-vs-summary-fields",
+   "label": "원문 인용과 요약 필드 분리",
+   "parent": "citation-grounding-check",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용은 원문과 일치, 요약은 별도 검증으로 나누는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "out-of-context-quote",
+   "label": "문맥 왜곡 인용",
+   "parent": "citation-grounding-check",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원문에 있는 문장을 틀린 결론에 붙이는 문제와 대응.",
    "related": [],
    "added": "2026-12-13"
   }
