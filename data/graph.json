@@ -211089,11 +211089,15 @@
    "label": "교환 법칙이 성립하는 리듀서",
    "parent": "state-reducer-choice",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "더하기·최댓값처럼 순서와 무관한 리듀서의 장점.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "state-reducer-choice",
+    "invalid-update-error"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-13"
   },
   {
    "id": "order-dependent-reducers",
@@ -211249,6 +211253,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "라우팅용 짧은 필드·요약·ID만 상태에 두는 기준.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "associativity-reducers",
+   "label": "결합 법칙과 리듀서",
+   "parent": "commutative-reducers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "묶는 방식을 바꿔도 같은 결과가 나오는지의 성질.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "average-reducer-sum-count",
+   "label": "평균을 합계와 개수로 합치기",
+   "parent": "commutative-reducers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균을 안전하게 병렬로 합치기 위해 합계·개수를 따로 두는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "sorted-collect-after-merge",
+   "label": "이어붙인 뒤 정렬하기",
+   "parent": "commutative-reducers",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목록 리듀서의 순서 의존을 정렬로 없애는 방법.",
    "related": [],
    "added": "2026-12-13"
   }
