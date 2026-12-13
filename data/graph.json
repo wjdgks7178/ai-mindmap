@@ -71378,11 +71378,14 @@
    "label": "in/not_in 서로소 규칙",
    "parent": "environment-exception-hygiene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "두 환경 목록이 겹치면 안 되는 규칙.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "label-column-handling"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "gap-equals-max-lag",
@@ -208719,6 +208722,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본 부족 조각을 합치거나 기간을 늘려 보는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "environment-disjoint-ci-check",
+   "label": "서로소 위반 CI 검사",
+   "parent": "environment-disjoint-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마 변경 때 in/not_in 교집합을 자동으로 검사하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "default-environment-variants",
+   "label": "기본 환경의 변형 설계",
+   "parent": "environment-disjoint-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모바일·서비스·앙상블 등 환경을 나누는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "intent-vs-evaluation-mismatch",
+   "label": "의도와 계산 결과의 어긋남",
+   "parent": "environment-disjoint-rule",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙이 모호하면 작성 의도와 다르게 평가되는 문제.",
    "related": [],
    "added": "2026-12-13"
   }
