@@ -125431,11 +125431,14 @@
    "label": "재시도 토큰 예산",
    "parent": "validation-error-feedback",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "누적 토큰 한도로 재시도 비용을 묶는 법.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "human-review-queue"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "error-message-design",
@@ -209403,6 +209406,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "시작일이 종료일보다 늦지 않은지 확인하는 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "fallback-to-stronger-model",
+   "label": "재시도 실패 시 강한 모델 폴백",
+   "parent": "retry-token-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예산이 끝나면 더 강한 모델로 한 번 처리하는 설계.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "error-message-shortening",
+   "label": "오류 메시지 줄이기",
+   "parent": "retry-token-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰을 아끼며 모델이 고치기 쉽게 오류를 쓰는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "repeat-failure-root-cause",
+   "label": "반복 실패의 원인 고치기",
+   "parent": "retry-token-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 검증이 계속 실패하면 프롬프트·스키마를 손보는 판단.",
    "related": [],
    "added": "2026-12-13"
   }
