@@ -70961,11 +70961,14 @@
    "label": "상위 N개 값과 기타 묶기",
    "parent": "slice-cardinality-cost",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "카디널리티가 높은 특징을 상위 값 + 기타로 줄이기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "min-slice-sample-size"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "min-slice-sample-size",
@@ -208658,6 +208661,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본에 비해 구간이 많을 때 생기는 불안정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cumulative-coverage-cutoff",
+   "label": "누적 비율로 N 정하기",
+   "parent": "top-n-values-other-bucket",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체의 일정 비율을 덮는 값까지만 개별 조각으로 두는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "other-bucket-fairness-risk",
+   "label": "기타 묶기와 소수 집단 가림",
+   "parent": "top-n-values-other-bucket",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기타로 묶을 때 소수 집단의 문제가 가려지는 위험.",
    "related": [],
    "added": "2026-12-13"
   }
