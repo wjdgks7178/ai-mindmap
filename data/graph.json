@@ -125382,11 +125382,15 @@
    "label": "교차 필드 검증",
    "parent": "semantic-validation-rules",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 필드 값의 관계를 model_validator로 검사.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "validation-error-feedback",
+    "llm-validator"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "citation-grounding-check",
@@ -209366,6 +209370,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "중요 항목을 가중치로 줄지 문으로 둘지의 선택.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "collect-all-errors-once",
+   "label": "위반을 한 번에 모아 보고",
+   "parent": "cross-field-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류를 하나씩 말하지 않고 모아서 되먹임해 재시도 횟수를 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "invoice-sum-check",
+   "label": "합계 일치 검사",
+   "parent": "cross-field-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "줄 합과 총액이 맞는지 확인하는 대표적 교차 필드 규칙.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "date-range-order-check",
+   "label": "기간 순서 검사",
+   "parent": "cross-field-validation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시작일이 종료일보다 늦지 않은지 확인하는 규칙.",
    "related": [],
    "added": "2026-12-13"
   }
