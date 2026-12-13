@@ -15490,11 +15490,17 @@
    "label": "HTML 정화 라이브러리",
    "parent": "input-validation-vs-sanitization",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "리치 텍스트를 안전하게 만드는 검증된 도구.",
+   "summary": "DOMPurify 같은 검증된 정화 라이브러리로 사용자 HTML에서 위험 요소를 걸러내기.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "xss",
+    "output-encoding",
+    "denylist-weakness",
+    "allowlist-validation"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "input-normalization",
@@ -211951,6 +211957,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "스키마에 없는 필드를 버릴지 거부할지.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "dompurify-config-allowlist",
+   "label": "DOMPurify 허용 목록 설정",
+   "parent": "html-sanitizer-library",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ALLOWED_TAGS·ATTR·USE_PROFILES 쓰는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "server-side-sanitize-jsdom",
+   "label": "서버에서 정화할 때 jsdom",
+   "parent": "html-sanitizer-library",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Node에서 최신 jsdom을 써야 하는 이유.",
    "related": [],
    "added": "2026-12-13"
   }
