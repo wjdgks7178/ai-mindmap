@@ -71047,11 +71047,14 @@
    "label": "누락 열 이상(SCHEMA_MISSING_COLUMN)",
    "parent": "schema-new-column-anomaly",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마에 있으나 데이터 통계가 없는 열.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "label-column-handling"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "column-rename-pair-signal",
@@ -71069,11 +71072,14 @@
    "label": "anomalies.proto 이상 유형 목록",
    "parent": "schema-new-column-anomaly",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "TFDV가 보고하는 이상 유형 전체 목록.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-missing-column"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-13"
   },
   {
    "id": "exclude-unused-column-from-model-input",
@@ -208417,6 +208423,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "뷰가 실제로 차지하는 바이트를 메타데이터로 보는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "anomaly-severity",
+   "label": "이상 심각도(WARNING·ERROR)",
+   "parent": "anomalies-proto-type-list",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상에 심각도를 달아 파이프라인 중단 여부를 정하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tfdv-comparator-anomalies",
+   "label": "COMPARATOR_ 이상군",
+   "parent": "anomalies-proto-type-list",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 데이터셋을 비교해 나오는 이상 유형들.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "tfdv-sparse-weighted-sequence-anomalies",
+   "label": "희소·가중·시퀀스 특징 이상",
+   "parent": "anomalies-proto-type-list",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구조형 특징에서 나오는 SPARSE_·WEIGHTED_·SEQUENCE_ 이상.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "schema-environment-not-in",
+   "label": "not_in_environment 설정",
+   "parent": "schema-missing-column",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서빙에서 빠지는 특징을 환경으로 표시하는 방법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "missing-column-root-cause",
+   "label": "누락 열의 원인 추적",
+   "parent": "schema-missing-column",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상류 변경·파싱 오류·낡은 스키마를 가리는 순서.",
    "related": [],
    "added": "2026-12-13"
   }
