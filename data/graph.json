@@ -14762,11 +14762,15 @@
    "label": "서브그래프 체크포인트 모드",
    "parent": "subgraph-in-tool-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "무상태·호출 단위·누적 영속성의 차이.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "langgraph-subgraph-checkpointer-modes",
+    "langgraph-fork-state"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "subagent-tool-state-return",
@@ -210525,6 +210529,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "권한·외부 응답·동시 변경이 드라이런에 안 보이는 이유.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "subgraph-state-via-tasks",
+   "label": "tasks로 서브그래프 상태 보기",
+   "parent": "subgraph-checkpointer-modes",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "get_state(subgraphs=True)의 task.state로 서브그래프 상태를 읽는 법.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "subgraph-atomic-step",
+   "label": "서브그래프를 한 단계로 보기",
+   "parent": "subgraph-checkpointer-modes",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 모드에서 서브그래프가 부모의 원자적 단계가 되는 의미.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "subgraph-interrupt-fork-test",
+   "label": "인터럽트 서브그래프 갈래 시험",
+   "parent": "subgraph-checkpointer-modes",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "checkpointer=True의 안쪽 갈래 동작을 인터럽트로 확인하는 실험 설계.",
    "related": [],
    "added": "2026-12-13"
   }
