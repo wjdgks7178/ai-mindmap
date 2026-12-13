@@ -11356,11 +11356,16 @@
    "label": "추론 시간 연산",
    "parent": "scaling-laws",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "답할 때 더 오래 생각해 성능을 올리는 새 축.",
+   "summary": "답할 때 쓰는 연산을 학습 연산과 짝을 이루는 새 성능 조절 축으로 보는 관점과 비용 영향.",
    "added": "2026-11-09",
-   "related": []
+   "related": [
+    "test-time-compute",
+    "reasoning-models",
+    "scaling-laws"
+   ],
+   "done": "2026-12-13"
   },
   {
    "id": "thinking-effort",
@@ -211694,6 +211699,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "최소 1주기를 학습에 포함하기.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "parallel-vs-sequential-compute",
+   "label": "병렬 vs 순차 추론 연산",
+   "parent": "inference-time-compute",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 후보를 뽑을지 길게 생각할지의 구분.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "thinking-budget-setting",
+   "label": "생각 예산 설정",
+   "parent": "inference-time-compute",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "난이도별로 생각 길이를 켜고 끄는 설정.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "cost-latency-of-thinking",
+   "label": "생각의 비용과 지연",
+   "parent": "inference-time-compute",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추론 연산이 토큰 비용·응답 시간에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-13"
+  },
+  {
+   "id": "hidden-chain-of-thought",
+   "label": "숨겨진 사고 과정",
+   "parent": "inference-time-compute",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본 추론을 숨기고 요약만 보여 주는 설계와 그 논쟁.",
    "related": [],
    "added": "2026-12-13"
   }
