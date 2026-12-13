@@ -53,4 +53,4 @@ note = [vocab[i] for i in z]
 | [Parquet 딕셔너리 인코딩](#parquet-dictionary-encoding) | 반복 값에서 압축이 잘 되는 원리 |
 
 ## 더 읽을거리
-- [Apache Parquet — 문서 홈](https://parquet.apache.org/docs/) — 포맷 개요(Page Index 페이지를 이 지도의 다른 글에서 직접 읽음)
+- [Parquet Page Index — parquet.apache.org](https://parquet.apache.org/docs/file-format/pageindex/) — 포맷 구조 설명(직접 읽음)

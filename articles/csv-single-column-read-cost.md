@@ -57,5 +57,5 @@ pq.read_table("d.pq", columns=["amount"])
 | [Parquet 컬럼형 포맷](#parquet-columnar-format) | 열 단위 저장 구조 |
 
 ## 더 읽을거리
-- [Apache Parquet 공식 문서](https://parquet.apache.org/docs/) — 포맷 개요(Page Index 페이지를 직접 읽음)
+- [Parquet Page Index — parquet.apache.org](https://parquet.apache.org/docs/file-format/pageindex/) — 푸터 근처 별도 인덱스 구조(직접 읽음)
 - 이 지도의 [CSV vs Parquet 실험](#csv-vs-parquet-experiment) — 같은 방식의 앞선 측정
