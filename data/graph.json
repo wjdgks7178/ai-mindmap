@@ -127695,11 +127695,15 @@
    "label": "상태 전이 하위 동작",
    "parent": "rpc-style-vs-rest",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "POST /orders/{id}/cancel 같은 명령형 주소.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "rpc-style-vs-rest",
+    "links-by-resource-state"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "grpc-json-rpc",
@@ -218033,6 +218037,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "collection/item/collection 이상으로 깊게 만들지 않는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "state-machine-api-design",
+   "label": "상태 기계로 API 설계",
+   "parent": "state-transition-subresource",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주문 상태와 허용 전이를 먼저 그리고 엔드포인트로 옮기는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "conflict-409-for-invalid-transition",
+   "label": "잘못된 전이에 409",
+   "parent": "state-transition-subresource",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 상태에서 불가능한 전이를 Conflict로 알리는 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "confirm-before-irreversible-transition",
+   "label": "되돌릴 수 없는 전이의 확인",
+   "parent": "state-transition-subresource",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "발송·결제 같은 전이에 승인 단계를 두는 설계.",
    "related": [],
    "added": "2026-12-14"
   }
