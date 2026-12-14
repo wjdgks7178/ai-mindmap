@@ -217289,11 +217289,15 @@
    "label": "재현율-QPS 곡선",
    "parent": "ann-benchmarks",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정확도와 속도의 거래를 프런티어 곡선으로 읽는 법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ann-benchmarks",
+    "hnsw"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "index-build-time-cost",
@@ -218282,6 +218286,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "높은 권한으로 실행되는 프로시저에서 피해가 커지는 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ef-search-tuning",
+   "label": "ef_search 조절",
+   "parent": "recall-qps-curve",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HNSW의 탐색 폭을 바꿔 재현율과 QPS의 균형을 맞추는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "recall-at-k-definition",
+   "label": "recall@k 정의",
+   "parent": "recall-qps-curve",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근사 검색 결과가 정답 상위 k개를 얼마나 포함하는지.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "target-recall-then-latency",
+   "label": "목표 재현율 먼저, 지연은 그다음",
+   "parent": "recall-qps-curve",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RAG에서 재현율 목표를 정하고 그 조건에서 지연을 맞추는 순서.",
    "related": [],
    "added": "2026-12-14"
   }
