@@ -138755,12 +138755,16 @@
    "label": "textContent vs innerHTML",
    "parent": "dompurify",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "텍스트 출력과 HTML 삽입의 안전성 차이.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "xss",
+    "dompurify"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "sanitize-last-step",
@@ -217208,6 +217212,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "10억 규모 벡터 검색을 다루는 별도 벤치마크.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "innerhtml-code-review-checklist",
+   "label": "innerHTML 코드 리뷰 체크",
+   "parent": "textcontent-vs-innerhtml",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "innerHTML·dangerouslySetInnerHTML을 찾아 점검하는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "xss-payload-test",
+   "label": "XSS 테스트 문자열",
+   "parent": "textcontent-vs-innerhtml",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력창에 무해한 테스트 문자열로 XSS 구멍을 확인하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "html-escaping",
+   "label": "HTML 이스케이프",
+   "parent": "textcontent-vs-innerhtml",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "<, >, &를 안전한 문자로 바꿔 출력하는 처리.",
    "related": [],
    "added": "2026-12-14"
   }
