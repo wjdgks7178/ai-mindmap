@@ -87293,33 +87293,42 @@
    "label": "체인 게이트 설계",
    "parent": "prompt-chain-example",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "단계 사이 자동 점검 항목 정하기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "json-schema-validation"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "structured-handoff-between-steps",
    "label": "단계 간 구조화된 인계",
    "parent": "prompt-chain-example",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "JSON·목록으로 넘겨 검사 쉽게.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "structured-output-api"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "chain-latency-cost",
    "label": "체인의 지연과 비용",
    "parent": "prompt-chain-example",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "호출 수 증가의 영향 계산.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "prompt-caching"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "confusion-matrix-routing",
@@ -221780,6 +221789,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "맞는 답을 바꾸게 하는 지시.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "gate-failure-policy",
+   "label": "게이트 실패 정책",
+   "parent": "chain-gate-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재시도·대체 경로·사람 확인.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "gate-metrics-logging",
+   "label": "게이트 통과율 로그",
+   "parent": "chain-gate-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약한 단계를 찾는 지표.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "handoff-required-fields",
+   "label": "인계 필수 필드",
+   "parent": "structured-handoff-between-steps",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거·출처·불확실성 포함.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "intermediate-output-debugging",
+   "label": "중간 산출물 디버깅",
+   "parent": "structured-handoff-between-steps",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구조화 덕에 단계별 오류 찾기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "parallelization-sectioning-voting",
+   "label": "병렬화: 구획화와 투표",
+   "parent": "chain-latency-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "독립 단계 동시 실행과 다수 의견.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "single-call-baseline",
+   "label": "단일 호출 기준선",
+   "parent": "chain-latency-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체인과 비교할 가장 단순한 방법.",
    "related": [],
    "added": "2026-12-14"
   }
