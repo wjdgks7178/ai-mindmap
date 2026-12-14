@@ -214322,11 +214322,14 @@
    "label": "같은 날 짝지은 비교",
    "parent": "eval-reproducibility",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조용한 모델 업데이트를 피하는 비교 설계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "eval-reproducibility"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "eval-run-metadata-log",
@@ -215898,6 +215901,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "K를 늘려도 이득이 줄어드는 지점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "paired-difference-ci",
+   "label": "짝 차이 신뢰구간",
+   "parent": "same-day-paired-comparison",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질문별 차이의 평균과 표준오차로 95% 구간 만들기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "rerun-baseline-today",
+   "label": "기준선 재실행",
+   "parent": "same-day-paired-comparison",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장된 옛 점수 대신 오늘 기준선을 다시 돌리는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "interleaved-eval-runs",
+   "label": "번갈아 실행",
+   "parent": "same-day-paired-comparison",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 조건을 시간 순서로 섞어 시간 변동을 상쇄.",
    "related": [],
    "added": "2026-12-14"
   }
