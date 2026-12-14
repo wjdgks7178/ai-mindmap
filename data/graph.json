@@ -218369,11 +218369,15 @@
    "label": "정답 집합 만들기",
    "parent": "ef-search-tuning",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정확 검색으로 정답 이웃을 만들어 재현율을 계산하는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ann-benchmarks",
+    "recall-at-k-definition"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "hnsw-memory-estimate",
@@ -218522,6 +218526,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "원소 수·차원·M으로 서버 메모리를 사전에 계산하는 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "same-distance-metric",
+   "label": "같은 거리 지표 쓰기",
+   "parent": "ground-truth-brute-force",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 집합과 인덱스가 같은 거리 지표여야 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "gpu-brute-force",
+   "label": "GPU로 정확 검색",
+   "parent": "ground-truth-brute-force",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행렬곱으로 대규모 정답 집합을 빠르게 만드는 방법.",
    "related": [],
    "added": "2026-12-14"
   }
