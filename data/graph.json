@@ -29993,55 +29993,70 @@
    "label": "성공 기준 SMART",
    "parent": "prompt-evaluation",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "구체·측정·달성·관련 네 조건으로 목표 쓰기.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "prompt-evaluation"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "edge-case-design",
    "label": "엣지 케이스 설계",
    "parent": "prompt-evaluation",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "빈·긴·모호·유해 입력을 평가에 넣는 법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "prompt-evaluation"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "exact-match-grading",
    "label": "정확 일치 채점",
    "parent": "prompt-evaluation",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "문자열 비교로 범주형 답을 자동 채점.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "structured-output-api"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "llm-grader-rubric",
    "label": "LLM 채점표 작성",
    "parent": "prompt-evaluation",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "척도 양끝과 용어를 정의한 채점 프롬프트.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-as-judge"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "prompt-regression-test",
    "label": "프롬프트 회귀 테스트",
    "parent": "prompt-evaluation",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "프롬프트 수정 후 기존 정답이 깨지는지 확인.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "effort-sweep"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "arithmetic-intensity",
@@ -221516,6 +221531,116 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 순서 결과를 합쳐 편향 줄이기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "multi-dimension-criteria",
+   "label": "다차원 성공 기준",
+   "parent": "success-criteria-smart",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도·지연·비용·안전을 함께 적기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "criteria-revisit",
+   "label": "기준 재검토",
+   "parent": "success-criteria-smart",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·요구 변화에 맞춰 갱신.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "claude-generated-test-cases",
+   "label": "AI로 테스트 케이스 늘리기",
+   "parent": "edge-case-design",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준 세트를 바탕으로 변형 생성.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "failure-log-to-test",
+   "label": "실패 로그를 테스트로",
+   "parent": "edge-case-design",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 실패를 케이스로 추가.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "string-match-grading",
+   "label": "문자열 포함 채점",
+   "parent": "exact-match-grading",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "핵심 구절 포함 여부로 채점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "output-normalization",
+   "label": "출력 정규화",
+   "parent": "exact-match-grading",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공백·대소문자·형식을 맞춰 비교.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "think-then-score",
+   "label": "생각 후 채점",
+   "parent": "llm-grader-rubric",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추론 후 점수만 사용하기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "auto-fail-rule",
+   "label": "자동 실패 규칙",
+   "parent": "llm-grader-rubric",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 조건이면 오답으로 처리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "eval-score-threshold",
+   "label": "병합 차단 임계값",
+   "parent": "prompt-regression-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 하락 시 병합을 막는 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "eval-runner-script",
+   "label": "평가 실행 스크립트",
+   "parent": "prompt-regression-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 점수표를 만드는 도구.",
    "related": [],
    "added": "2026-12-14"
   }
