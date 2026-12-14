@@ -213948,11 +213948,15 @@
    "label": "p95 지연으로 용량 정하기",
    "parent": "serving-load-test",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "지연 목표를 넘는 부하 지점을 용량으로.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "throughput-vs-latency",
+    "serving-sla-split"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "flops-to-bandwidth-ratio",
@@ -215348,6 +215352,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 조건을 모두 재서 결과를 공개하는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ramp-up-load-test",
+   "label": "부하 점진 증가 시험",
+   "parent": "capacity-from-p95",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청률을 선형·지수로 올리며 한계를 찾는 시험 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "capacity-headroom",
+   "label": "용량 여유 비율",
+   "parent": "capacity-from-p95",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "측정 용량의 일부만 운영 부하로 쓰는 안전 여유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "client-queue-time",
+   "label": "클라이언트 대기 시간",
+   "parent": "capacity-from-p95",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동시성 제한으로 생기는 측정기 쪽 대기와 보고 방법.",
    "related": [],
    "added": "2026-12-14"
   }
