@@ -139961,12 +139961,16 @@
    "label": "재순위화(150→20)",
    "parent": "contextual-embeddings",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "후보 150개를 재순위화해 상위 20개만 모델에 전달.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "reranking",
+    "contextual-retrieval"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "prompt-caching-for-chunks",
@@ -216837,6 +216841,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "어드밴티지 추정에서 편향과 분산을 조절하는 값.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "recall-at-20-metric",
+   "label": "재현율@20",
+   "parent": "reranking-top-150",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 청크가 상위 20개에 들어가는 비율로 검색을 평가하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "multilingual-reranker",
+   "label": "다국어 재순위화 모델",
+   "parent": "reranking-top-150",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한국어 문서에 맞는 재순위화 모델을 고를 때 볼 점.",
    "related": [],
    "added": "2026-12-14"
   }
