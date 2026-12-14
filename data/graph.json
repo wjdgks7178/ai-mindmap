@@ -214021,11 +214021,14 @@
    "label": "만료·실패 요청 재제출",
    "parent": "offline-evaluation-runs",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "24시간 만료와 부분 재시도.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "batch-inference"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "sync-then-batch-workflow",
@@ -215520,6 +215523,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 케이스를 여러 번 돌려 분산을 보는 평가.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-error-classification",
+   "label": "배치 오류 유형별 처리",
+   "parent": "batch-expiry-retry",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식 오류는 고치고 서버 오류는 그대로 다시 보내는 분기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-retry-attempt-cap",
+   "label": "배치 재시도 상한",
+   "parent": "batch-expiry-retry",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "횟수 제한과 최종 실패 목록을 보관하는 규칙.",
    "related": [],
    "added": "2026-12-14"
   }
