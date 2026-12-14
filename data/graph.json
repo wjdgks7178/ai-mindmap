@@ -86889,44 +86889,56 @@
    "label": "HMAC 서명 검증",
    "parent": "webhook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "비밀 키로 요청의 진위·변조를 확인.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "env-secrets"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "idempotent-event-handling",
    "label": "멱등한 이벤트 처리",
    "parent": "webhook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이벤트 ID를 기록해 중복 처리 방지.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "webhook-queue-async"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "webhook-queue-async",
    "label": "웹훅 비동기 큐 처리",
    "parent": "webhook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "빠르게 응답하고 무거운 일은 큐로.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "serverless-functions"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "local-webhook-testing",
    "label": "로컬 웹훅 테스트",
    "parent": "webhook",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "터널링·CLI로 내 PC에서 받아 보기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "signature-verification-hmac"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "dns-records-a-cname-mx-txt",
@@ -219910,6 +219922,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "문제 구간을 좁히는 커밋 단위.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "replay-attack-timestamp",
+   "label": "재전송 공격과 타임스탬프",
+   "parent": "signature-verification-hmac",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래된 서명을 거부하는 허용 오차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "constant-time-compare",
+   "label": "일정 시간 비교",
+   "parent": "signature-verification-hmac",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "타이밍 공격을 막는 문자열 비교.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "processed-events-table",
+   "label": "처리 이벤트 테이블",
+   "parent": "idempotent-event-handling",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이벤트 ID 유일 제약으로 중복 방지.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "event-ordering-no-guarantee",
+   "label": "이벤트 순서 비보장",
+   "parent": "idempotent-event-handling",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서에 의존하지 않는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "webhook-retry-policy",
+   "label": "웹훅 재시도 정책",
+   "parent": "webhook-queue-async",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제공자별 재전송 기간과 백오프.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ngrok-tunnel",
+   "label": "ngrok 터널",
+   "parent": "local-webhook-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임시 공개 URL로 로컬 서버 노출.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "webhook-delivery-debug",
+   "label": "웹훅 전달 디버그",
+   "parent": "local-webhook-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태 코드별 원인 점검표.",
    "related": [],
    "added": "2026-12-14"
   }
