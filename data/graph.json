@@ -214007,11 +214007,14 @@
    "label": "custom_id 설계",
    "parent": "offline-evaluation-runs",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "케이스·모델·프롬프트 버전을 ID에 담기.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "batch-inference"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "batch-expiry-retry",
@@ -215484,6 +215487,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "메모리 병목 연산을 합쳐 줄이는 최적화.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "id-metadata-mapping-file",
+   "label": "ID와 메타데이터 매핑 파일",
+   "parent": "custom-id-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 설정은 별도 파일에 두고 ID에는 짧은 해시를 쓰는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-results-streaming",
+   "label": "배치 결과 스트리밍 처리",
+   "parent": "custom-id-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "jsonl 결과를 한 줄씩 읽어 메모리를 아끼는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "repeat-sampling-eval",
+   "label": "반복 샘플링 평가",
+   "parent": "custom-id-design",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 케이스를 여러 번 돌려 분산을 보는 평가.",
    "related": [],
    "added": "2026-12-14"
   }
