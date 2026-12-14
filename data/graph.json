@@ -191082,11 +191082,15 @@
    "label": "요청별 재시도 재정의",
    "parent": "num-retries-precedence",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "헤더로 한 요청만 재시도를 0으로 끄는 법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "retry-policy",
+    "double-retry-amplification"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-14"
   },
   {
    "id": "idempotency-and-retries",
@@ -217109,6 +217113,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "상위 호출 수 대비 사용자 요청 수로 증폭을 감지.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "retry-by-call-type",
+   "label": "호출 유형별 재시도 설계",
+   "parent": "per-request-retry-override",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실시간·배치·결제 호출의 재시도 정책을 다르게 두는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "disable-retries-for-debugging",
+   "label": "디버깅 때 재시도 끄기",
+   "parent": "per-request-retry-override",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 실패 원인을 그대로 보기 위해 재시도를 0으로 두는 습관.",
    "related": [],
    "added": "2026-12-14"
   }
