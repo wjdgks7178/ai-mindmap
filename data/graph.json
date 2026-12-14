@@ -86975,33 +86975,42 @@
    "label": "외부 유출 경로",
    "parent": "lethal-trifecta",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이미지 로딩·링크·HTTP 요청이 유출 통로가 되는 방식.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "lethal-trifecta"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "camel-design-pattern",
    "label": "CaMeL 설계 패턴",
    "parent": "lethal-trifecta",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "신뢰 경계를 코드로 분리하는 방어 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "lethal-trifecta"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "tool-combination-audit",
    "label": "도구 조합 점검표",
    "parent": "lethal-trifecta",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "연결한 도구가 세 요소를 만족하는지 점검.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "least-privilege-agents"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "granular-tools-vs-open",
@@ -221641,6 +221650,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 번에 점수표를 만드는 도구.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "markdown-image-exfiltration",
+   "label": "마크다운 이미지 유출",
+   "parent": "exfiltration-channels",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미지 URL에 데이터를 싣는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "outbound-allowlist",
+   "label": "외부 통신 허용 목록",
+   "parent": "exfiltration-channels",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "나갈 수 있는 주소를 제한.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dual-llm-pattern",
+   "label": "이중 LLM 패턴",
+   "parent": "camel-design-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특권 LLM과 격리 LLM 분리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "capability-tags",
+   "label": "capability 태그",
+   "parent": "camel-design-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 출처와 열람 권한 표시.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tool-risk-table",
+   "label": "도구 위험 속성 표",
+   "parent": "tool-combination-audit",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세 가지 속성을 표시하는 양식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "session-tool-separation",
+   "label": "세션별 도구 분리",
+   "parent": "tool-combination-audit",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위험 조합을 나눠 담기.",
    "related": [],
    "added": "2026-12-14"
   }
