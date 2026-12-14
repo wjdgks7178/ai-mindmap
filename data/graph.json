@@ -212129,11 +212129,14 @@
    "label": "인용 문자열 일치 검증",
    "parent": "quote-first-prompting",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인용이 원문에 실제로 있는지 코드로 확인.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "hallucination"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "two-step-extract-then-answer",
@@ -214772,6 +214775,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "문서 안 문장을 명령으로 따르지 않게 하는 안내.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "quote-text-normalization",
+   "label": "인용 정규화",
+   "parent": "quote-verification-string-match",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공백·따옴표 차이로 일치 검증이 실패하지 않게 맞추는 처리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "fuzzy-quote-match",
+   "label": "유사 일치(fuzzy)",
+   "parent": "quote-verification-string-match",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "편집 거리로 거의 같은 인용을 분류.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "claims-support-check",
+   "label": "인용이 주장을 뒷받침하는지",
+   "parent": "quote-verification-string-match",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문자열 일치 이후 의미적 근거 검증.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "citations-api",
+   "label": "Citations API",
+   "parent": "quote-verification-string-match",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Anthropic API가 cited_text와 위치 포인터를 돌려주는 기능.",
    "related": [],
    "added": "2026-12-14"
   }
