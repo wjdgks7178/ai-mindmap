@@ -86242,44 +86242,56 @@
    "label": "doc-gardening 에이전트",
    "parent": "drift-detection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "낡은 문서를 찾아 수정 PR을 여는 에이전트.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "drift-detection"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "golden-principles",
    "label": "golden principles",
    "parent": "drift-detection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "저장소에 적는 기계적 품질 원칙 목록.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "layered-architecture-invariant"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "tech-debt-gc",
    "label": "기술 부채 가비지 컬렉션",
    "parent": "drift-detection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "부채를 매일 조금씩 자동 상환하는 방식.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "doc-gardening-agent"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "exec-plans",
    "label": "실행 계획 문서",
    "parent": "progress-files",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "진행·결정 로그가 있는 계획을 저장소에 커밋.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "plan-review-first"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "progress-log-style",
@@ -86297,11 +86309,14 @@
    "label": "저장소가 곧 기억",
    "parent": "progress-files",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "대화가 아닌 파일로 지식을 남기는 원칙.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "memory-types"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "http-methods",
@@ -220671,6 +220686,94 @@
    "status": "planned",
    "priority": 3,
    "summary": "역할을 나눈 3에이전트 하네스.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "docs-ci-lint",
+   "label": "문서 CI 린트",
+   "parent": "doc-gardening-agent",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "링크·구조·최신성 자동 검사.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "semantic-doc-drift",
+   "label": "의미상 문서 낡음",
+   "parent": "doc-gardening-agent",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드와 설명의 불일치를 찾는 일.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "principle-with-examples",
+   "label": "원칙에 좋은/나쁜 예 붙이기",
+   "parent": "golden-principles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙 문서 작성 요령.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "agents-md-as-toc",
+   "label": "AGENTS.md는 목차",
+   "parent": "golden-principles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백과사전이 아닌 목차 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "small-pr-automerge",
+   "label": "작은 PR 자동 병합 기준",
+   "parent": "tech-debt-gc",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 병합 가능한 변경 범위.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "plan-template",
+   "label": "계획 문서 템플릿",
+   "parent": "exec-plans",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표·범위·단계·검증.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "decisions-docs",
+   "label": "결정 문서 docs/decisions",
+   "parent": "repo-as-memory",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합의를 파일로 옮기기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tacit-knowledge-capture",
+   "label": "암묵지 문서화",
+   "parent": "repo-as-memory",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "머릿속 지식을 저장소로.",
    "related": [],
    "added": "2026-12-14"
   }
