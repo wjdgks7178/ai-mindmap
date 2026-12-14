@@ -140309,12 +140309,16 @@
    "label": "저장 프로시저의 동적 SQL",
    "parent": "orm-raw-query",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "프로시저 안 조립 SQL도 바인드 변수가 필요.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "sql-injection",
+    "parameterized-queries"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "server-side-parameterization",
@@ -218245,6 +218249,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "DB가 제공하는 식별자 안전 인용 기능과 한계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "execute-using-binding",
+   "label": "EXECUTE … USING",
+   "parent": "stored-procedure-dynamic-sql",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PostgreSQL에서 동적 SQL의 값을 바인딩하는 구문.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "procedure-body-review",
+   "label": "프로시저 본문 리뷰",
+   "parent": "stored-procedure-dynamic-sql",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출부만 보지 않고 내부 동적 SQL을 점검하는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "definer-rights-risk",
+   "label": "프로시저 권한과 인젝션 피해",
+   "parent": "stored-procedure-dynamic-sql",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "높은 권한으로 실행되는 프로시저에서 피해가 커지는 점.",
    "related": [],
    "added": "2026-12-14"
   }
