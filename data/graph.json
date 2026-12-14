@@ -214035,11 +214035,14 @@
    "label": "동기 소량 후 배치 대량",
    "parent": "offline-evaluation-runs",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "빠른 실험과 대량 평가의 분업.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "batch-inference"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "batch-cache-best-effort",
@@ -215545,6 +215548,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "횟수 제한과 최종 실패 목록을 보관하는 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-dry-run",
+   "label": "배치 전 dry run",
+   "parent": "sync-then-batch-workflow",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치 제출 전에 요청 한 건을 동기 API로 검증하는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-unsupported-features",
+   "label": "배치에서 안 되는 기능",
+   "parent": "sync-then-batch-workflow",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "stream·서버 측 fallback 등 배치에 적용되지 않는 옵션.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pilot-batch-sizing",
+   "label": "파일럿 배치로 비용 추정",
+   "parent": "sync-then-batch-workflow",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수백 건을 먼저 돌려 총비용과 소요 시간을 추정.",
    "related": [],
    "added": "2026-12-14"
   }
