@@ -126194,11 +126194,15 @@
    "label": "AI 변경 diff 검토",
    "parent": "commit-before-ai-edit",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "git diff로 변경을 훑고 테스트하는 절차.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "commit-before-ai-edit",
+    "git-stash"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "tool-checkpoint-limits",
@@ -216241,6 +216245,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "검토 가능한 크기로 AI 작업을 나누는 원칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "diff-stat-first",
+   "label": "diff --stat부터 보기",
+   "parent": "review-ai-diff",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 규모와 범위를 먼저 파악하는 첫 단계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ai-test-weakening",
+   "label": "테스트 약화 감지",
+   "parent": "review-ai-diff",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AI가 테스트를 삭제하거나 느슨하게 만들어 통과시키는 패턴.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "three-dot-diff",
+   "label": "세 점 diff",
+   "parent": "review-ai-diff",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공통 조상 이후 브랜치의 변경만 보는 비교.",
    "related": [],
    "added": "2026-12-14"
   }
