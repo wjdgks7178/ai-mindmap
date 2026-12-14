@@ -86945,44 +86945,56 @@
    "label": "DNS 레코드 종류",
    "parent": "domain-dns",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "A·AAAA·CNAME·MX·TXT 역할.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "subdomain-takeover"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "dns-propagation-ttl",
    "label": "DNS 전파와 TTL",
    "parent": "domain-dns",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "변경이 퍼지는 시간과 캐시.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "dns-records-a-cname-mx-txt"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "https-tls-basics",
    "label": "HTTPS와 인증서",
    "parent": "domain-dns",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "주소 앞 자물쇠가 의미하는 것.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "domain-dns"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "subdomain-takeover",
    "label": "서브도메인 탈취",
    "parent": "domain-dns",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "삭제한 서비스를 가리키는 DNS 레코드 위험.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "domain-dns"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "two-step-column-removal",
@@ -219999,6 +220011,105 @@
    "status": "planned",
    "priority": 3,
    "summary": "상태 코드별 원인 점검표.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dig-nslookup",
+   "label": "dig와 nslookup",
+   "parent": "dns-records-a-cname-mx-txt",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DNS 응답과 TTL을 직접 조회.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "txt-record-verification",
+   "label": "TXT 레코드로 소유 인증",
+   "parent": "dns-records-a-cname-mx-txt",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 소유권 증명에 쓰는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ttl-lowering-before-migration",
+   "label": "이전 전 TTL 낮추기",
+   "parent": "dns-propagation-ttl",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마이그레이션 때 TTL 조절 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "negative-caching",
+   "label": "부정 응답 캐시",
+   "parent": "dns-propagation-ttl",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "없는 이름도 캐시되는 현상.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "acme-protocol",
+   "label": "ACME 프로토콜",
+   "parent": "https-tls-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증서 자동 발급 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "certificate-transparency",
+   "label": "인증서 투명성 로그",
+   "parent": "https-tls-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "발급 사실을 공개 기록하는 장치.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "cert-expiry-monitoring",
+   "label": "인증서 만료 점검",
+   "parent": "https-tls-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "만료 알림과 자동 갱신.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dangling-cname-audit",
+   "label": "떠 있는 CNAME 점검",
+   "parent": "subdomain-takeover",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DNS와 서비스 목록 대조.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dns-decommission-checklist",
+   "label": "서비스 종료 체크리스트",
+   "parent": "subdomain-takeover",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종료 시 DNS를 먼저 지우기.",
    "related": [],
    "added": "2026-12-14"
   }
