@@ -191097,11 +191097,15 @@
    "label": "멱등성과 재시도",
    "parent": "num-retries-precedence",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "중복 실행이 위험한 호출은 재시도를 어떻게 다루나.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "durable-execution",
+    "retry-policy"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-14"
   },
   {
    "id": "langgraph-remaining-steps",
@@ -217135,6 +217139,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "첫 실패 원인을 그대로 보기 위해 재시도를 0으로 두는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "unknown-ack-handling",
+   "label": "응답 없음 처리",
+   "parent": "idempotency-and-retries",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확인 응답이 없을 때 상태를 조회한 뒤 보상하는 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "move-side-effects-out-of-retry",
+   "label": "부작용을 재시도 밖으로",
+   "parent": "idempotency-and-retries",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비멱등 작업을 오류 처리기·워커로 옮기는 설계.",
    "related": [],
    "added": "2026-12-14"
   }
