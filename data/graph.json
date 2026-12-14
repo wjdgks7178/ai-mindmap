@@ -100536,77 +100536,98 @@
    "label": "effort 스윕",
    "parent": "effort-parameter",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "자체 평가로 수준별 품질·비용을 비교하는 절차.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "multi-sample-eval"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "per-message-effort",
    "label": "메시지별 effort",
    "parent": "effort-parameter",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "캐시를 보존하며 턴마다 effort를 바꾸는 베타 기능.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "prompt-caching"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "max-tokens-thinking-budget",
    "label": "max_tokens와 생각 예산",
    "parent": "effort-parameter",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "생각 토큰이 max_tokens에 포함되는 규칙.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "effort-parameter"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "subagent-low-effort",
    "label": "서브에이전트 low effort",
    "parent": "effort-parameter",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "단순 하위 작업에 낮은 effort를 쓰는 패턴.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "worker-context-isolation"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "interleaved-thinking",
    "label": "인터리브 생각",
    "parent": "adaptive-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "도구 호출 사이사이에 생각하는 방식.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "adaptive-thinking"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "between-tools-thinking",
    "label": "between_tools 모드",
    "parent": "adaptive-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "도구 사이에서만 생각하고 처음엔 바로 응답하는 설정.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "interleaved-thinking"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "thinking-block-handling",
    "label": "생각 블록 다루기",
    "parent": "adaptive-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이전 턴 생각 블록을 수정 없이 되돌려 보내기.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "thinking-faithfulness"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "batch-invariance",
@@ -219131,6 +219152,138 @@
    "status": "planned",
    "priority": 3,
    "summary": "왜 이 모델인지 근거를 남기기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "effort-eval-table",
+   "label": "effort 평가 표 만들기",
+   "parent": "effort-sweep",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도·토큰·지연·비용 표 양식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "effort-regression-on-model-upgrade",
+   "label": "모델 교체 시 effort 재보정",
+   "parent": "effort-sweep",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 레벨이 다른 양의 생각을 만든다는 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "cache-miss-diagnosis",
+   "label": "캐시 미스 진단",
+   "parent": "per-message-effort",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "cache_read 토큰이 0이 되는 원인 찾기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "thinking-steering-prompt",
+   "label": "프롬프트로 생각량 유도",
+   "parent": "per-message-effort",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문구로 생각 빈도를 조절하는 방법과 한계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "task-budgets",
+   "label": "작업 예산",
+   "parent": "max-tokens-thinking-budget",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트 루프 전체에 거는 권고 토큰 예산.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "low-effort-skip-risk",
+   "label": "low effort의 확인 생략 위험",
+   "parent": "subagent-low-effort",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 레벨이 검색·확인을 건너뛰는 경향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "subagent-checklist-prompt",
+   "label": "서브에이전트 체크리스트 지시",
+   "parent": "subagent-low-effort",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명확한 단계로 낮은 effort 보완.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "first-request-heavy-reasoning",
+   "label": "첫 요청에 몰리는 추론",
+   "parent": "interleaved-thinking",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 루프의 생각 분포.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tool-result-evaluation",
+   "label": "도구 결과 평가",
+   "parent": "interleaved-thinking",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과를 받고 다음 행동을 정하는 생각.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "thinking-disable-rules-by-model",
+   "label": "모델별 생각 끄기 규칙",
+   "parent": "between-tools-thinking",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "disabled·between_tools 지원 차이.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "latency-first-token",
+   "label": "첫 토큰 지연",
+   "parent": "between-tools-thinking",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선행 생각이 지연에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "thinking-display-modes",
+   "label": "생각 표시 모드",
+   "parent": "thinking-block-handling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "summarized·omitted의 차이.",
    "related": [],
    "added": "2026-12-14"
   }
