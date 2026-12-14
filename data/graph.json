@@ -139977,12 +139977,16 @@
    "label": "청크 생성의 프롬프트 캐싱",
    "parent": "contextual-embeddings",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서를 캐시해 청크 맥락 생성 비용을 낮춤.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "prompt-caching",
+    "contextual-retrieval"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "small-kb-no-rag",
@@ -216863,6 +216867,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "한국어 문서에 맞는 재순위화 모델을 고를 때 볼 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "chunk-context-prompt",
+   "label": "청크 맥락 생성 프롬프트",
+   "parent": "prompt-caching-for-chunks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 전체와 청크를 주고 위치를 설명하게 하는 프롬프트 구성.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "indexing-cost-estimate",
+   "label": "인덱싱 비용 추정",
+   "parent": "prompt-caching-for-chunks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 크기·청크 수·맥락 길이로 맥락 생성 비용을 계산하는 방법.",
    "related": [],
    "added": "2026-12-14"
   }
