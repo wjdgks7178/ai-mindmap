@@ -93966,11 +93966,14 @@
    "label": "RoPE",
    "parent": "positional-encoding",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "회전 위치 임베딩.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "context-window"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "sinusoidal-position",
@@ -218548,6 +218551,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "행렬곱으로 대규모 정답 집합을 빠르게 만드는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "rope-base-theta",
+   "label": "RoPE의 base(θ)",
+   "parent": "rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "base 값이 구분 가능한 거리를 정하는 원리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "rope-relative-property",
+   "label": "RoPE 상대 위치 성질 증명",
+   "parent": "rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "회전 합성으로 내적이 m−n에만 의존하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "alibi-position",
+   "label": "ALiBi",
+   "parent": "rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "회전 대신 거리 벌점을 어텐션에 더하는 대안.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "low-frequency-dims",
+   "label": "저주파 차원의 역할",
+   "parent": "rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RoPE에서 느리게 도는 쌍이 하는 일.",
    "related": [],
    "added": "2026-12-14"
   }
