@@ -127691,11 +127691,14 @@
    "label": "additionalProperties와 allOf 함정",
    "parent": "json-schema-keywords",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합성 스키마에서 정상 데이터가 실패하는 문제.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "json-schema"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "unevaluated-properties",
@@ -217504,6 +217507,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "API마다 지원하는 JSON Schema 키워드가 다른 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "schema-composition-flattening",
+   "label": "합성 스키마 풀어 쓰기",
+   "parent": "additional-properties-allof-trap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "allOf 대신 한 객체에 속성을 모두 선언해 함정을 피하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "llm-extra-field-rejection",
+   "label": "LLM 출력의 정의 외 필드 금지",
+   "parent": "additional-properties-allof-trap",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "additionalProperties:false를 구조화 출력에 쓸 때의 주의점.",
    "related": [],
    "added": "2026-12-14"
   }
