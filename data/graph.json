@@ -214131,11 +214131,14 @@
    "label": "손 위치 추정 오차",
    "parent": "relative-trajectory-action",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "카메라 기반 추정의 한계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "slam"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "robot-free-data-collection",
@@ -215751,6 +215754,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "과거 손 포즈를 상대 궤적으로 주어 속도 정보를 얻는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "kinematic-data-filtering",
+   "label": "운동학 기반 데이터 필터링",
+   "parent": "hand-pose-estimation-error",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로봇이 도달할 수 없는 시연을 걸러 정책이 실행 가능하게 하는 단계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "slam-texture-requirement",
+   "label": "SLAM의 텍스처 요구",
+   "parent": "hand-pose-estimation-error",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "밋밋한 환경에서 시각 추적이 실패하는 이유와 대안.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ate-rpe-metrics",
+   "label": "ATE와 RPE",
+   "parent": "hand-pose-estimation-error",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "궤적 추정 정확도를 재는 두 지표.",
    "related": [],
    "added": "2026-12-14"
   }
