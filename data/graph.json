@@ -212143,11 +212143,14 @@
    "label": "추출 후 답변 2단계 호출",
    "parent": "quote-first-prompting",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인용 추출과 답변을 호출로 나누는 설계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "rag"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "overtraining",
@@ -214819,6 +214822,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "Anthropic API가 cited_text와 위치 포인터를 돌려주는 기능.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "extraction-recall-risk",
+   "label": "추출 단계의 재현율 문제",
+   "parent": "two-step-extract-then-answer",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1단계가 놓친 정보는 2단계 답에서도 빠지는 위험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "cheap-model-for-second-step",
+   "label": "2단계에 작은 모델 쓰기",
+   "parent": "two-step-extract-then-answer",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추출은 큰 모델, 답변 생성은 작은 모델로 비용 절감.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "no-evidence-fallback",
+   "label": "근거 없음 처리",
+   "parent": "two-step-extract-then-answer",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용이 비었을 때 자료에 없음이라고 답하게 하는 설계.",
    "related": [],
    "added": "2026-12-14"
   }
