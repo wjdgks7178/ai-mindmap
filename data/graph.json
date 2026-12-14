@@ -126106,11 +126106,14 @@
    "label": "git fsck로 잃은 객체 찾기",
    "parent": "git-reflog-recovery",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "reflog에도 없을 때 쓰는 마지막 수단.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "git-reflog-recovery"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "stash-include-untracked",
@@ -216129,6 +216132,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "원격·클론으로 공유되지 않아 다른 컴퓨터 실수는 거기서 구조해야 함.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dangling-blob-recovery",
+   "label": "고아 blob에서 파일 되살리기",
+   "parent": "git-fsck-lost-found",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "커밋 전 스테이징만 했던 파일 내용을 찾아 복원.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "git-fsck-integrity-check",
+   "label": "저장소 무결성 검사",
+   "parent": "git-fsck-lost-found",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "fsck의 본래 용도인 손상·누락 객체 점검.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "run-fsck-before-gc",
+   "label": "gc 전에 fsck",
+   "parent": "git-fsck-lost-found",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복구가 필요할 때 정리 작업 전에 먼저 탐색해야 하는 이유.",
    "related": [],
    "added": "2026-12-14"
   }
