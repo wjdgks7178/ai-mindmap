@@ -156734,11 +156734,16 @@
    "label": "층 정규화",
    "parent": "batch-normalization",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샘플 단위로 정규화, 트랜스포머에서 흔함",
    "added": "2026-12-05",
-   "related": []
+   "related": [
+    "layer-norm",
+    "batch-normalization",
+    "rmsnorm"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "internal-covariate-shift",
@@ -216512,6 +216517,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "액터-크리틱 정책 최적화의 기본형.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ln-in-rnn",
+   "label": "RNN에서의 층 정규화",
+   "parent": "layer-normalization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 단계마다 통계를 따로 계산해 은닉 상태를 안정시키는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "gain-and-bias-after-norm",
+   "label": "정규화 뒤 gain과 bias",
+   "parent": "layer-normalization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화로 줄어든 표현력을 학습 가능한 척도·이동으로 되살리기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "train-test-same-computation",
+   "label": "학습과 추론의 같은 계산",
+   "parent": "layer-normalization",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이동 평균 통계가 필요 없는 층 정규화의 장점.",
    "related": [],
    "added": "2026-12-14"
   }
