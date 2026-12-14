@@ -100639,11 +100639,14 @@
    "label": "다중 샘플 평가",
    "parent": "nondeterminism-llm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "한 번이 아니라 여러 번 돌려 분포로 보기.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "test-time-compute"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "argmax-decoding",
@@ -100707,11 +100710,14 @@
    "label": "연산 최적 배분",
    "parent": "test-time-compute",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "프롬프트 난이도에 맞춰 추론 연산을 나누는 전략.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "multi-sample-eval"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "inference-cost-latency-tradeoff",
@@ -218758,6 +218764,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "수치 차이가 off-policy가 되는 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "majority-voting",
+   "label": "다수결 샘플링",
+   "parent": "multi-sample-eval",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 답 중 가장 많은 것 선택.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "eval-variance-reporting",
+   "label": "평가 분산 보고",
+   "parent": "multi-sample-eval",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균과 표준편차를 함께 적는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "difficulty-estimation",
+   "label": "난이도 추정",
+   "parent": "compute-optimal-allocation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 난이도를 예측해 예산을 정하는 일.",
    "related": [],
    "added": "2026-12-14"
   }
