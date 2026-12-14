@@ -87335,33 +87335,42 @@
    "label": "혼동 행렬로 라우터 점검",
    "parent": "classifier-router",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "어떤 카테고리를 어디로 오분류하는지 보기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "classifier-router"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "other-category-design",
    "label": "기타 카테고리 설계",
    "parent": "classifier-router",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "범위 밖 요청을 억지로 분류하지 않기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "classifier-router"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "router-cost-model-selection",
    "label": "난이도별 모델 라우팅",
    "parent": "classifier-router",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "쉬운 질문은 작은 모델로 보내 비용 절감.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "effort-parameter"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "delegation-brief-template",
@@ -87438,11 +87447,14 @@
    "label": "LLM 심사 루브릭",
    "parent": "result-synthesis",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "사실·인용·완전성·출처·효율 기준 채점.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "llm-grader-rubric"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "conflict-resolution-rules",
@@ -221933,6 +221945,94 @@
    "status": "planned",
    "priority": 3,
    "summary": "품질 지표로 활용.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "escalation-on-low-confidence",
+   "label": "자신 없을 때 승격",
+   "parent": "router-cost-model-selection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 모델이 불확실하면 큰 모델로 재시도.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "router-overhead-cost",
+   "label": "라우터 자체 비용",
+   "parent": "router-cost-model-selection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "절감분보다 작아야 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "costly-misroute",
+   "label": "비용 큰 오분류",
+   "parent": "confusion-matrix-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어려운 입력이 쉬운 경로로 가는 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "label-guideline-doc",
+   "label": "라벨 기준 문서",
+   "parent": "confusion-matrix-routing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 라벨을 일관되게 매기는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "other-bucket-clustering",
+   "label": "기타 입력 군집화",
+   "parent": "other-category-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 유형을 발굴하는 분석.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "other-rate-monitoring",
+   "label": "기타 비율 모니터링",
+   "parent": "other-category-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "급증을 새 이슈 신호로 보기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "outcome-vs-process-eval",
+   "label": "결과 평가 vs 과정 평가",
+   "parent": "llm-judge-rubric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경로가 달라도 결과로 평가.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "human-edge-case-testing",
+   "label": "사람의 엣지 케이스 시험",
+   "parent": "llm-judge-rubric",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 채점이 놓치는 문제 찾기.",
    "related": [],
    "added": "2026-12-14"
   }
