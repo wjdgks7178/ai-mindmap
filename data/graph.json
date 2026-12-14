@@ -127780,11 +127780,16 @@
    "label": "스키마 자동 생성",
    "parent": "pydantic-zod",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "model_json_schema·z.toJSONSchema로 스키마 만들기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "json-schema",
+    "pydantic-zod",
+    "zod-infer"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "audit-sample-size",
@@ -217466,6 +217471,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기존 호출자가 깨지는지 검증 실패를 관찰하는 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "schema-descriptions-for-llm",
+   "label": "스키마 설명이 모델 이해에 주는 영향",
+   "parent": "model-json-schema",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필드 description을 충실히 쓰면 모델이 의미를 더 잘 이해하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "unrepresentable-types",
+   "label": "JSON으로 표현 불가한 타입",
+   "parent": "model-json-schema",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "bigint·date 등을 스키마로 바꿀 때의 대체 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "llm-schema-subset",
+   "label": "LLM API의 스키마 부분집합",
+   "parent": "model-json-schema",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "API마다 지원하는 JSON Schema 키워드가 다른 점.",
    "related": [],
    "added": "2026-12-14"
   }
