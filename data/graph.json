@@ -86221,33 +86221,42 @@
    "label": "토큰 처리량",
    "parent": "nvidia-ai-factory",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "초당 몇 토큰을 생성하는가의 인프라 지표.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "nvidia-ai-factory"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "performance-per-watt",
    "label": "와트당 성능",
    "parent": "nvidia-ai-factory",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "전력 제약 하에서의 효율 지표.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "token-throughput"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "data-flywheel",
    "label": "데이터 플라이휠",
    "parent": "nvidia-ai-factory",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "사용 데이터가 모델을 계속 개선하는 순환.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "nvidia-ai-factory"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "doc-gardening-agent",
@@ -220874,6 +220883,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "실서비스와 대조하는 주기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "time-to-first-token",
+   "label": "첫 토큰 시간",
+   "parent": "token-throughput",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체감 응답성의 핵심 지표.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tokens-per-second-per-user",
+   "label": "사용자당 초당 토큰",
+   "parent": "token-throughput",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스트리밍 속도 지표.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "liquid-cooling",
+   "label": "액체 냉각",
+   "parent": "performance-per-watt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고밀도 AI 시스템의 냉각 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tco-ai-infra",
+   "label": "AI 인프라 총소유비용",
+   "parent": "performance-per-watt",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장비·전력·운영 합산.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "feedback-loop-risk",
+   "label": "피드백 루프의 위험",
+   "parent": "data-flywheel",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 출력이 학습 데이터로 되먹임될 때.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "distill-from-production",
+   "label": "운영 트래픽으로 증류",
+   "parent": "data-flywheel",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작고 싼 모델 만들기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "nemo-microservices",
+   "label": "NeMo 마이크로서비스",
+   "parent": "data-flywheel",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "플라이휠을 구성하는 NVIDIA 도구.",
    "related": [],
    "added": "2026-12-14"
   }
