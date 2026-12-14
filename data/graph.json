@@ -218294,11 +218294,15 @@
    "label": "ef_search 조절",
    "parent": "recall-qps-curve",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "HNSW의 탐색 폭을 바꿔 재현율과 QPS의 균형을 맞추는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "hnsw",
+    "recall-qps-curve"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "recall-at-k-definition",
@@ -218319,6 +218323,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "RAG에서 재현율 목표를 정하고 그 조건에서 지연을 맞추는 순서.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "hnsw-m-parameter",
+   "label": "HNSW의 M",
+   "parent": "ef-search-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "링크 수와 메모리·재현율의 관계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ef-construction-quality",
+   "label": "ef_construction과 인덱스 품질",
+   "parent": "ef-search-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구축 시 후보 크기가 품질과 시간에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ground-truth-brute-force",
+   "label": "정답 집합 만들기",
+   "parent": "ef-search-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확 검색으로 정답 이웃을 만들어 재현율을 계산하는 방법.",
    "related": [],
    "added": "2026-12-14"
   }
