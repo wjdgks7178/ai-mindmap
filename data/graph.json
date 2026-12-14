@@ -127515,11 +127515,15 @@
    "label": "N+1 문제",
    "parent": "chatty-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자식 레코드를 하나씩 가져와 쿼리가 폭증하는 문제.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "chatty-api",
+    "chunky-api"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "chunky-api",
@@ -217630,6 +217634,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "3.1이 2020-12와 호환되는 이점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "query-count-assertion",
+   "label": "쿼리 수 단언 테스트",
+   "parent": "n-plus-one-problem",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "화면당 쿼리 수 상한을 테스트로 고정해 재발을 막는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "join-vs-separate-query",
+   "label": "JOIN과 별도 쿼리 선택",
+   "parent": "n-plus-one-problem",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행 폭증을 피하려고 다대다에는 별도 쿼리를 쓰는 판단.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ai-generated-orm-code-check",
+   "label": "AI 생성 ORM 코드 점검",
+   "parent": "n-plus-one-problem",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복문 안의 관계 접근을 찾아 N+1을 막는 리뷰 항목.",
    "related": [],
    "added": "2026-12-14"
   }
