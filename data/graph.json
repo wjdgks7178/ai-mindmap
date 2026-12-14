@@ -214336,11 +214336,15 @@
    "label": "평가 실행 메타데이터 기록",
    "parent": "eval-reproducibility",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델·설정·세트 버전을 함께 저장.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "eval-reproducibility",
+    "system-fingerprint"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "num-perm-tradeoff",
@@ -215934,6 +215938,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 조건을 시간 순서로 섞어 시간 변동을 상쇄.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "prompt-hash-versioning",
+   "label": "프롬프트 해시 버전",
+   "parent": "eval-run-metadata-log",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트 내용을 짧은 해시로 식별해 버전 비교.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "run-diff-debugging",
+   "label": "실행 비교 디버깅",
+   "parent": "eval-run-metadata-log",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 실행의 메타데이터 차이로 점수 변화 원인 찾기.",
    "related": [],
    "added": "2026-12-14"
   }
