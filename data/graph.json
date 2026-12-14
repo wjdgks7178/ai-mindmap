@@ -100610,22 +100610,29 @@
    "label": "부동소수점 비결합성",
    "parent": "nondeterminism-llm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "더하는 순서에 따라 결과가 달라지는 성질.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "nondeterminism-llm"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "deterministic-inference-mode",
    "label": "결정적 추론 모드",
    "parent": "nondeterminism-llm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "속도를 희생해 재현성을 확보하는 설정.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "floating-point-non-associativity",
+    "greedy-decoding"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "multi-sample-eval",
@@ -218718,6 +218725,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "앞부분은 양방향, 뒷부분은 인과로 보는 구조.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "fp16-bf16-precision",
+   "label": "FP16·BF16 정밀도",
+   "parent": "floating-point-non-associativity",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 정밀도가 오차를 키우는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "batch-invariant-kernels",
+   "label": "배치 불변 커널",
+   "parent": "deterministic-inference-mode",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치 크기와 무관한 합산 순서를 보장하는 커널.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "on-policy-rl-numerics",
+   "label": "RL의 샘플러-학습기 수치 일치",
+   "parent": "deterministic-inference-mode",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수치 차이가 off-policy가 되는 문제.",
    "related": [],
    "added": "2026-12-14"
   }
