@@ -87298,33 +87298,42 @@
    "label": "서버리스 함수",
    "parent": "static-vs-server",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "서버 관리 없이 함수 단위로 동적 기능 실행.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "webhook-queue-async"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "github-pages-hosting",
    "label": "GitHub Pages로 정적 배포",
    "parent": "static-vs-server",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "저장소를 그대로 웹사이트로 공개.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "static-vs-server"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "baas-backend-as-a-service",
    "label": "BaaS(백엔드 서비스)",
    "parent": "static-vs-server",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "로그인·DB를 서비스로 빌려 쓰기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "serverless-functions"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "ssg-vs-ssr",
@@ -220382,6 +220391,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI가 알려 준 패키지 검증.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pages-custom-domain",
+   "label": "Pages 사용자 지정 도메인",
+   "parent": "github-pages-hosting",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인을 연결하는 절차.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pages-actions-deploy",
+   "label": "Actions로 Pages 배포",
+   "parent": "github-pages-hosting",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자 정의 워크플로 배포.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "row-level-security",
+   "label": "행 수준 보안(RLS)",
+   "parent": "baas-backend-as-a-service",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행마다 접근 규칙을 거는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "firebase-vs-supabase",
+   "label": "Firebase vs Supabase",
+   "parent": "baas-backend-as-a-service",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대표 BaaS 비교.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "fluid-compute",
+   "label": "Fluid compute",
+   "parent": "serverless-functions",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 인스턴스에서 동시 실행.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "function-region-latency",
+   "label": "함수 지역과 지연",
+   "parent": "serverless-functions",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 가까이에 두기.",
    "related": [],
    "added": "2026-12-14"
   }
