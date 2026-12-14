@@ -86281,44 +86281,56 @@
    "label": "HTTP 메서드(GET·POST…)",
    "parent": "http-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "읽기·생성·수정·삭제 메서드의 의미.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "sdk-vs-api"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "rate-limit-429",
    "label": "속도 제한(429)과 재시도",
    "parent": "http-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "한도 초과 시 기다렸다 다시 요청하는 법.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "retry-backoff"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "curl-basics",
    "label": "curl로 API 호출해 보기",
    "parent": "http-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "터미널에서 요청과 응답 확인.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "rate-limit-429"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "cors-basics",
    "label": "CORS 오류 이해",
    "parent": "http-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "브라우저에서 다른 도메인 호출이 막히는 이유.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "server-vs-client-components"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "json-schema-validation",
@@ -219765,6 +219777,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI Act에서 역할에 따라 달라지는 의무.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "concurrency-limit",
+   "label": "동시 실행 제한",
+   "parent": "rate-limit-429",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬 호출 수 조절.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "same-origin-policy",
+   "label": "동일 출처 정책",
+   "parent": "cors-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출처 정의와 브라우저 통제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "preflight-options",
+   "label": "사전 요청(OPTIONS)",
+   "parent": "cors-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "JSON·커스텀 헤더에서 발생하는 사전 승인.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "api-proxy-backend",
+   "label": "API 프록시 백엔드",
+   "parent": "cors-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브라우저에서 키 노출 없이 외부 API 호출.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "curl-json-post",
+   "label": "curl로 JSON POST",
+   "parent": "curl-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "헤더·본문 지정 연습.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "http-debug-flags",
+   "label": "curl 디버그 옵션",
+   "parent": "curl-basics",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "-v·-i로 요청·응답 보기.",
    "related": [],
    "added": "2026-12-14"
   }
