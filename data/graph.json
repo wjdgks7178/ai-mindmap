@@ -127586,11 +127586,15 @@
    "label": "상태에 따라 바뀌는 링크",
    "parent": "hateoas-links",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자원 상태에 맞춰 가능한 동작 링크만 제공.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "hateoas-links",
+    "state-transition-subresource"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "pagination-links",
@@ -218070,6 +218074,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "발송·결제 같은 전이에 승인 단계를 두는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "hateoas-link-format",
+   "label": "HATEOAS 링크 형식",
+   "parent": "links-by-resource-state",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "rel·href·action·types로 링크를 표현하는 예와 표준 부재.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "link-presence-not-security",
+   "label": "링크 숨김은 보안이 아니다",
+   "parent": "links-by-resource-state",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "권한 없는 동작의 링크를 빼도 서버 검증이 필요한 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "finite-state-machine-api",
+   "label": "유한 상태 기계로서의 API",
+   "parent": "links-by-resource-state",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답이 다음 상태로 가는 정보를 담는 관점.",
    "related": [],
    "added": "2026-12-14"
   }
