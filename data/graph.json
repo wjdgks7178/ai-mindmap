@@ -214292,11 +214292,16 @@
    "label": "system_fingerprint",
    "parent": "eval-reproducibility",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "백엔드 구성 식별자로 변화를 감지.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "eval-reproducibility",
+    "same-day-paired-comparison",
+    "eval-run-metadata-log"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "run-multiple-times-report-range",
@@ -215846,6 +215851,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "수치적으로 관절 변화량을 반복 추정하는 대표 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "model-snapshot-pinning",
+   "label": "모델 스냅샷 고정",
+   "parent": "system-fingerprint",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "날짜가 붙은 모델 이름으로 버전을 고정하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "seed-parameter",
+   "label": "seed 파라미터",
+   "parent": "system-fingerprint",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플링을 대체로 고정하는 정수 파라미터와 한계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "silent-backend-change",
+   "label": "조용한 백엔드 변경",
+   "parent": "system-fingerprint",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 이름은 같은데 구성이 바뀌는 상황을 감지하는 방법.",
    "related": [],
    "added": "2026-12-14"
   }
