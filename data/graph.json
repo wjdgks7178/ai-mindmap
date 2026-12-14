@@ -86337,11 +86337,14 @@
    "label": "JSON 스키마 검증",
    "parent": "json-format",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "AI가 준 JSON이 약속한 모양인지 자동 확인.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "structured-output-api"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "structured-output-api",
@@ -86359,11 +86362,14 @@
    "label": "YAML·TOML vs JSON",
    "parent": "json-format",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "설정 파일 형식 비교.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "json-format"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "git-branching",
@@ -87001,44 +87007,56 @@
    "label": "컬럼 삭제 2단계 전략",
    "parent": "db-migration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "코드에서 먼저 제거한 뒤 DB에서 삭제.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "db-migration"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "migration-tools-flyway",
    "label": "Flyway·Alembic 같은 도구",
    "parent": "db-migration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "마이그레이션 적용을 자동화하는 도구.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "db-migration"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "db-backup-before-change",
    "label": "변경 전 백업",
    "parent": "db-migration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "위험한 변경 전 복구 지점 만들기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "db-migration"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "schema-migrations-table",
    "label": "마이그레이션 장부 테이블",
    "parent": "db-migration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "적용 이력을 기록하는 테이블.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "db-migration"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "retry-backoff",
@@ -220110,6 +220128,127 @@
    "status": "planned",
    "priority": 3,
    "summary": "종료 시 DNS를 먼저 지우기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "alembic-stamp",
+   "label": "alembic stamp",
+   "parent": "schema-migrations-table",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장부를 도구 명령으로 맞추는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "checksum-mismatch",
+   "label": "체크섬 불일치",
+   "parent": "schema-migrations-table",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "적용 후 파일이 바뀌었을 때 오류.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "alembic-autogenerate",
+   "label": "Alembic 자동 생성",
+   "parent": "migration-tools-flyway",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 차이로 리비전 만들기와 검토.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "roll-forward-vs-rollback",
+   "label": "앞으로 고치기 vs 되돌리기",
+   "parent": "migration-tools-flyway",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 변경 정정 전략.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "column-rename-deprecated",
+   "label": "_deprecated로 이름 바꾸기",
+   "parent": "two-step-column-removal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "숨은 사용처를 드러내는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "restore-test",
+   "label": "복원 테스트",
+   "parent": "db-backup-before-change",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백업이 실제로 복원되는지 확인.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "staging-rehearsal",
+   "label": "스테이징 리허설",
+   "parent": "db-backup-before-change",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 전에 같은 마이그레이션을 먼저 실행.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "required-additional-properties",
+   "label": "required와 additionalProperties",
+   "parent": "json-schema-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필수 필드와 추가 필드 제어.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "semantic-validation",
+   "label": "의미 검증 단계",
+   "parent": "json-schema-validation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마로 못 잡는 관계 검증.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "yaml-indentation-pitfalls",
+   "label": "YAML 들여쓰기 함정",
+   "parent": "yaml-toml-vs-json",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식 오류 사례.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "pyproject-toml",
+   "label": "pyproject.toml",
+   "parent": "yaml-toml-vs-json",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이썬 설정 파일.",
    "related": [],
    "added": "2026-12-14"
   }
