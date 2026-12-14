@@ -126081,11 +126081,14 @@
    "label": "reflog 보존 기간",
    "parent": "git-reflog-recovery",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도달 가능 90일·불가 30일 기본값과 gc 정리.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "git-reflog-recovery"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "rescue-branch",
@@ -216093,6 +216096,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "스테이징한 변경은 남기고 나머지만 보관하는 옵션.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "git-gc-basics",
+   "label": "git gc",
+   "parent": "reflog-expiry",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도달 불가 객체와 만료 reflog를 정리하는 가비지 컬렉션.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "reachable-vs-unreachable-commit",
+   "label": "도달 가능·불가 커밋",
+   "parent": "reflog-expiry",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브랜치에서 이어지는 커밋과 고립된 커밋의 차이.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "reflog-local-only",
+   "label": "reflog는 로컬 전용",
+   "parent": "reflog-expiry",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원격·클론으로 공유되지 않아 다른 컴퓨터 실수는 거기서 구조해야 함.",
    "related": [],
    "added": "2026-12-14"
   }
