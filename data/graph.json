@@ -127662,11 +127662,15 @@
    "label": "에이전트 도구 스키마 버전",
    "parent": "api-versioning-uri-query",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도구 입력 스키마도 버전으로 관리.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "api-deprecation-policy",
+    "breaking-vs-compatible-change"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "nonresource-endpoint",
@@ -217887,6 +217891,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "영구히 사라진 리소스를 알리는 상태 코드.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "mcp-protocol-version-negotiation",
+   "label": "MCP 프로토콜 버전 협상",
+   "parent": "tool-schema-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청마다 버전을 밝히고 지원 목록으로 협상하는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tool-description-change-eval",
+   "label": "도구 설명 변경 시 재평가",
+   "parent": "tool-schema-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설명 문구 변경이 에이전트 행동을 바꾸므로 평가를 다시 돌리는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "parallel-tool-versions",
+   "label": "도구 새 버전 병행 제공",
+   "parent": "tool-schema-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깨는 변경은 새 이름으로 병행 제공하고 옛 도구를 폐기 예고.",
    "related": [],
    "added": "2026-12-14"
   }
