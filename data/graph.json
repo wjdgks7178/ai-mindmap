@@ -139993,12 +139993,16 @@
    "label": "작은 지식 베이스는 RAG 없이",
    "parent": "contextual-embeddings",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "20만 토큰 미만은 프롬프트에 통째로 넣기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "rag",
+    "lost-in-the-middle"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "echoleak",
@@ -216889,6 +216893,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "문서 크기·청크 수·맥락 길이로 맥락 생성 비용을 계산하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "count-kb-tokens",
+   "label": "지식 베이스 토큰 수 세기",
+   "parent": "small-kb-no-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 문서가 컨텍스트 창에 들어가는지 먼저 측정하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "rag-vs-long-context-decision",
+   "label": "RAG냐 롱 컨텍스트냐",
+   "parent": "small-kb-no-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규모·갱신 빈도·권한으로 선택하는 판단 기준.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "korean-token-count",
+   "label": "한국어 토큰 수",
+   "parent": "small-kb-no-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어별로 토큰 수가 달라 같은 분량이 다른 비용이 되는 점.",
    "related": [],
    "added": "2026-12-14"
   }
