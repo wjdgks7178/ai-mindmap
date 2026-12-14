@@ -138555,12 +138555,16 @@
    "label": "UserInfo 엔드포인트",
    "parent": "oidc",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "액세스 토큰으로 사용자 클레임을 조회.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "oidc",
+    "public-client-vs-confidential"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "sub-vs-email",
@@ -217318,6 +217322,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "RFC가 나눈 세 가지 클라이언트 프로필.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "sub-claim-as-user-key",
+   "label": "sub를 사용자 키로",
+   "parent": "userinfo-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이메일 대신 변하지 않는 sub로 사용자를 식별하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "token-substitution-attack",
+   "label": "토큰 대체 공격",
+   "parent": "userinfo-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 사용자의 토큰이 섞여 들어오는 공격과 sub 대조.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "claims-omitted-for-privacy",
+   "label": "클레임 생략",
+   "parent": "userinfo-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청한 클레임을 반환하지 않아도 오류가 아닌 이유.",
    "related": [],
    "added": "2026-12-14"
   }
