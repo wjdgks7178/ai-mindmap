@@ -212887,11 +212887,14 @@
    "label": "로봇 데이터의 음의 전이",
    "parent": "cross-embodiment-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합쳐서 오히려 나빠지는 경우.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "catastrophic-forgetting"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "action-space-alignment",
@@ -214892,6 +214895,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "로봇마다 다른 관측 입력이 전이를 어렵게 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "model-capacity-vs-data-mixing",
+   "label": "모델 용량과 데이터 혼합",
+   "parent": "negative-transfer-robots",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터를 섞을 때 모델이 충분히 커야 이득이 나는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "transfer-decision-criterion",
+   "label": "전이 판정 기준 문제",
+   "parent": "negative-transfer-robots",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 로봇 데이터를 합쳐야 이득인지 미리 아는 방법이 없는 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "data-mixture-weighting",
+   "label": "데이터 혼합 비율",
+   "parent": "negative-transfer-robots",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로봇·데이터셋별 샘플링 비율이 결과에 미치는 영향.",
    "related": [],
    "added": "2026-12-14"
   }
