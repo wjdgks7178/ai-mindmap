@@ -87251,33 +87251,42 @@
    "label": "수정 반복의 종료 조건",
    "parent": "self-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "피드백 없음·횟수 상한·점수 기준.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "self-refine"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "external-feedback-refine",
    "label": "외부 피드백 섞기",
    "parent": "self-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "테스트·검색·규칙 검사 결과로 피드백 보강.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "independent-reviewer"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "self-critique-failure",
    "label": "자기 비평의 실패 사례",
    "parent": "self-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "모델이 자기 오류를 못 알아채는 경우.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "self-refine"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "chain-gate-design",
@@ -221716,6 +221725,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "위험 조합을 나눠 담기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "max-iterations-cost",
+   "label": "최대 반복 횟수와 비용",
+   "parent": "stop-condition-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복마다 늘어나는 토큰 관리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "revert-if-worse",
+   "label": "악화 시 복귀",
+   "parent": "stop-condition-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이전 버전과 비교해 나빠지면 되돌리기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "test-driven-refine",
+   "label": "테스트 기반 수정",
+   "parent": "external-feedback-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패 로그로 고치는 루프.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "verifier-in-loop",
+   "label": "루프 속 검증기",
+   "parent": "external-feedback-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마·계산기 같은 검증기 연결.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "recheck-prompt-risk",
+   "label": "재검토 프롬프트의 위험",
+   "parent": "self-critique-failure",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맞는 답을 바꾸게 하는 지시.",
    "related": [],
    "added": "2026-12-14"
   }
