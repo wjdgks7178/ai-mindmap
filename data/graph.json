@@ -212929,11 +212929,15 @@
    "label": "TTFT와 ITL 읽기",
    "parent": "throughput-vs-latency",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "첫 토큰 시간과 토큰 간 지연의 의미.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "prefill-vs-decode",
+    "chunked-prefill"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "preemption-recompute-cost",
@@ -215000,6 +215004,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "현실 로봇 평가가 표본이 작아 해석에 주의해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tail-latency-percentiles",
+   "label": "꼬리 지연(p95·p99)",
+   "parent": "ttft-itl-metrics",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 대신 백분위로 지연을 보는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "max-num-batched-tokens",
+   "label": "max_num_batched_tokens",
+   "parent": "ttft-itl-metrics",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 배치 토큰 예산이 TTFT와 ITL을 가르는 vLLM 설정.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "e2e-latency-formula",
+   "label": "종단 지연 계산",
+   "parent": "ttft-itl-metrics",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TTFT와 출력 토큰 수×ITL로 전체 응답 시간을 어림하기.",
    "related": [],
    "added": "2026-12-14"
   }
