@@ -140293,12 +140293,16 @@
    "label": "동적 식별자 허용 목록",
    "parent": "orm-raw-query",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "테이블·컬럼 이름은 바인딩이 안 되어 허용 목록으로 검증.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "sql-injection",
+    "fstring-sql-smell"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "stored-procedure-dynamic-sql",
@@ -218208,6 +218212,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "안전한 쿼리와 접근 권한 확인은 별개라는 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "sort-parameter-allowlist",
+   "label": "정렬 파라미터 허용 목록",
+   "parent": "dynamic-identifier-allowlist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자가 고르는 정렬 열·방향을 고정 매핑으로 제한.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "column-selection-allowlist",
+   "label": "열 선택 허용 목록",
+   "parent": "dynamic-identifier-allowlist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "fields 파라미터로 조회 열을 고르게 할 때의 안전한 처리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "identifier-quoting-functions",
+   "label": "식별자 인용 함수",
+   "parent": "dynamic-identifier-allowlist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB가 제공하는 식별자 안전 인용 기능과 한계.",
    "related": [],
    "added": "2026-12-14"
   }
