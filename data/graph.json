@@ -218331,11 +218331,15 @@
    "label": "HNSW의 M",
    "parent": "ef-search-tuning",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "링크 수와 메모리·재현율의 관계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "hnsw",
+    "ef-search-tuning"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "ef-construction-quality",
@@ -218356,6 +218360,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "정확 검색으로 정답 이웃을 만들어 재현율을 계산하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "hnsw-memory-estimate",
+   "label": "HNSW 메모리 어림",
+   "parent": "hnsw-m-parameter",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원소당 M×8~10바이트로 링크 메모리를 계산하는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "m-times-ef-construction",
+   "label": "M×ef_construction 일정",
+   "parent": "hnsw-m-parameter",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "M을 바꿀 때 다른 파라미터를 함께 조정하는 어림 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "low-memory-high-ef",
+   "label": "낮은 M과 높은 ef 조합",
+   "parent": "hnsw-m-parameter",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메모리가 빠듯할 때 질의 시 보완하는 방법.",
    "related": [],
    "added": "2026-12-14"
   }
