@@ -192318,11 +192318,15 @@
    "label": "생성 다양성 점검",
    "parent": "mode-collapse",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샘플 분포·클래스 비율로 붕괴를 확인하는 방법.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "mode-collapse",
+    "inception-score"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-14"
   },
   {
    "id": "gan-convergence-failure",
@@ -217047,6 +217051,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 손실을 함께 보고 판별기 우세·붕괴를 진단하는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "class-ratio-check",
+   "label": "클래스 비율 비교",
+   "parent": "gan-diversity-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류기로 생성 샘플의 클래스 분포를 실제 데이터와 비교.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "nearest-neighbor-memorization",
+   "label": "최근접 이웃과 암기 점검",
+   "parent": "gan-diversity-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성 샘플이 학습 데이터를 베끼는지 확인하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "minibatch-discrimination",
+   "label": "미니배치 판별",
+   "parent": "gan-diversity-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판별기가 배치 안 샘플 간 유사도를 보게 해 다양성을 높이는 기법.",
    "related": [],
    "added": "2026-12-14"
   }
