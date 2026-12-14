@@ -127746,11 +127746,15 @@
    "label": "Zod 타입 추론",
    "parent": "pydantic-zod",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "z.infer로 스키마에서 정적 타입 얻기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "safe-parse",
+    "pydantic-zod"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "safe-parse",
@@ -217392,6 +217396,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "어떤 입력에 parse, 어떤 입력에 safeParse를 쓸지 판단.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "single-source-of-truth",
+   "label": "단일 진실 원천",
+   "parent": "zod-infer",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마 하나에서 검증과 타입을 파생해 어긋남을 막는 원칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "typescript-types-erased",
+   "label": "타입은 실행 시 사라진다",
+   "parent": "zod-infer",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컴파일 타입만으로는 외부 입력을 믿을 수 없는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "zod-input-output-types",
+   "label": "z.input과 z.output",
+   "parent": "zod-infer",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "transform으로 입력·출력 타입이 달라지는 경우의 구분.",
    "related": [],
    "added": "2026-12-14"
   }
