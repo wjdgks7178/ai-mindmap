@@ -29311,33 +29311,42 @@
    "label": "XML 태그 문서 구조화",
    "parent": "lost-in-the-middle",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "여러 문서를 태그로 구분해 넣는 방법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "xml-tag-prompting"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "position-bias-test",
    "label": "위치 편향 시험",
    "parent": "lost-in-the-middle",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "정답 위치를 바꿔 모델의 편향을 재는 방법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "position-bias-judge"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "context-reordering",
    "label": "문서 재배치",
    "parent": "lost-in-the-middle",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "중요 문서를 앞·뒤로 옮기는 전처리.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "reranking"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "many-shot-jailbreaking",
@@ -203480,11 +203489,14 @@
    "label": "위치 실험 해 보기",
    "parent": "lost-in-the-middle",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "정답 문서 위치를 바꿔 정확도를 재는 방법.",
-   "related": [],
-   "added": "2026-12-12"
+   "related": [
+    "multi-sample-eval"
+   ],
+   "added": "2026-12-12",
+   "done": "2026-12-14"
   },
   {
    "id": "long-context-eval",
@@ -221427,6 +221439,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "정책을 사례로 체험하는 실습.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "distractor-document-design",
+   "label": "방해 문서 설계",
+   "parent": "context-position-experiment",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 외 문서를 섞는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "context-length-sweep",
+   "label": "컨텍스트 길이 스윕",
+   "parent": "context-position-experiment",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이를 바꿔 가며 정답률 측정.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "queries-at-end",
+   "label": "질의는 끝에",
+   "parent": "xml-document-structure",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 자료는 위, 질의는 아래.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "edge-first-ordering",
+   "label": "양 끝부터 채우기",
+   "parent": "context-reordering",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순위 높은 문서를 앞뒤에 배치.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "top-k-reduction",
+   "label": "상위 k 축소",
+   "parent": "context-reordering",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 수를 줄이는 확실한 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "order-flip-rate",
+   "label": "순서 뒤집힘 비율",
+   "parent": "position-bias-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서를 바꿨을 때 판정이 달라지는 비율.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "two-way-averaging",
+   "label": "양방향 평균",
+   "parent": "position-bias-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 순서 결과를 합쳐 편향 줄이기.",
    "related": [],
    "added": "2026-12-14"
   }
