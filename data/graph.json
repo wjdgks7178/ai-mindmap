@@ -151068,12 +151068,16 @@
    "label": "특징 추출기 vs 전체 미세 조정",
    "parent": "freeze-parameters",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터 양과 유사도에 따른 전이 학습 선택.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "transfer-learning",
+    "lora"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-14"
   },
   {
    "id": "replace-classifier-head",
@@ -216623,6 +216627,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "지형이 매끄러울수록 큰 학습률이 가능한 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "partial-finetuning",
+   "label": "부분 파인튜닝",
+   "parent": "feature-extractor-vs-finetune",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞쪽 층은 얼리고 뒤쪽 층만 푸는 절충.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "layer-wise-learning-rate",
+   "label": "층별 학습률",
+   "parent": "feature-extractor-vs-finetune",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞 층은 작게, 헤드는 크게 학습률을 달리 주는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "small-data-baseline",
+   "label": "작은 데이터의 기준선",
+   "parent": "feature-extractor-vs-finetune",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 적을 때 먼저 특징 추출기로 기준선을 만드는 습관.",
    "related": [],
    "added": "2026-12-14"
   }
