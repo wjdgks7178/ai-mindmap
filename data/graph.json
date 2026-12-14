@@ -85728,44 +85728,56 @@
    "label": "PyRIT",
    "parent": "automated-red-teaming",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Microsoft의 오픈소스 AI 레드팀 자동화 프레임워크.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "automated-red-teaming"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "garak-scanner",
    "label": "garak 취약점 스캐너",
    "parent": "automated-red-teaming",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "NVIDIA의 LLM 취약점 탐지 도구.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "automated-red-teaming"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "attack-converters",
    "label": "프롬프트 변환기",
    "parent": "automated-red-teaming",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "공격 문장을 인코딩·역할극으로 바꾸는 기법.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "automated-red-teaming"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "red-team-scorer-error",
    "label": "채점기 오류와 한계",
    "parent": "automated-red-teaming",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "자동 채점의 오탐·미탐 문제.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "automated-red-teaming"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "gpu-breakeven",
@@ -221138,6 +221150,94 @@
    "status": "planned",
    "priority": 3,
    "summary": "분포를 다르게 나눈 시험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "crescendo-multi-turn",
+   "label": "Crescendo 다중 턴 공격",
+   "parent": "pyrit",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점진적으로 유도하는 다중 턴 전략의 방어 점검.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "red-team-memory-logging",
+   "label": "레드팀 결과 저장",
+   "parent": "pyrit",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대화·점수를 기록해 재현하기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "garak-report-reading",
+   "label": "garak 보고서 읽는 법",
+   "parent": "garak-scanner",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FAIL 비율과 hit log 활용.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "probe-detector-pairing",
+   "label": "프로브-탐지기 짝",
+   "parent": "garak-scanner",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험과 판정을 짝지어 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "input-normalization-defense",
+   "label": "입력 정규화 방어",
+   "parent": "attack-converters",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "디코딩·번역 후 정책 검사.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "authorized-testing-scope",
+   "label": "허가된 시험 범위",
+   "parent": "attack-converters",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "레드팀 윤리와 범위 설정.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "scorer-calibration-set",
+   "label": "채점기 보정용 라벨 셋",
+   "parent": "red-team-scorer-error",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 라벨로 채점기 정확도 재기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "false-negative-false-positive",
+   "label": "미탐과 오탐",
+   "parent": "red-team-scorer-error",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 도구의 두 가지 오류.",
    "related": [],
    "added": "2026-12-14"
   }
