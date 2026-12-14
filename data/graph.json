@@ -212990,11 +212990,17 @@
    "label": "활성값 메모리 증가",
    "parent": "training-memory-multiplier",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치·시퀀스 길이에 따라 커지는 이유와 제곱 증가.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "gradient-checkpointing",
+    "gradient-accumulation",
+    "flash-attention",
+    "self-attention"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "quantized-optimizer",
@@ -215160,6 +215166,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "배치·시퀀스 길이로 활성값 메모리를 대략 가늠하기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "partial-gradient-checkpointing",
+   "label": "부분 체크포인팅",
+   "parent": "activation-memory-scaling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N층마다만 체크포인트해 속도와 메모리를 절충.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "activation-offload",
+   "label": "활성값 오프로드",
+   "parent": "activation-memory-scaling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저장 활성값을 호스트 메모리로 옮기고 느려지는 대가.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "quadratic-attention-memory",
+   "label": "어텐션 제곱 메모리",
+   "parent": "activation-memory-scaling",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 행렬이 시퀀스 길이 제곱으로 커지는 원리.",
    "related": [],
    "added": "2026-12-14"
   }
