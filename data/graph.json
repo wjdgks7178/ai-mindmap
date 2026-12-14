@@ -218380,11 +218380,15 @@
    "label": "HNSW 메모리 어림",
    "parent": "hnsw-m-parameter",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원소당 M×8~10바이트로 링크 메모리를 계산하는 법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "hnsw",
+    "hnsw-m-parameter"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "m-times-ef-construction",
@@ -218485,6 +218489,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "상위 k 안의 위치를 반영하려면 MRR·NDCG를 쓰는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "vector-quantization-for-memory",
+   "label": "벡터 양자화로 메모리 줄이기",
+   "parent": "hnsw-memory-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "float16·int8 저장으로 벡터 메모리를 줄이는 방법과 정확도 영향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "dimension-reduction-for-index",
+   "label": "차원 축소",
+   "parent": "hnsw-memory-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임베딩 차원을 줄여 인덱스 크기를 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "capacity-planning-vector-db",
+   "label": "벡터 DB 용량 산정",
+   "parent": "hnsw-memory-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원소 수·차원·M으로 서버 메모리를 사전에 계산하는 절차.",
    "related": [],
    "added": "2026-12-14"
   }
