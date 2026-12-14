@@ -218309,11 +218309,15 @@
    "label": "recall@k 정의",
    "parent": "recall-qps-curve",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "근사 검색 결과가 정답 상위 k개를 얼마나 포함하는지.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ann-benchmarks",
+    "recall-qps-curve"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-14"
   },
   {
    "id": "target-recall-then-latency",
@@ -218408,6 +218412,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "ef_construction을 올릴 때의 수익 체감 곡선.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "mrr-metric",
+   "label": "MRR",
+   "parent": "recall-at-k-definition",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 관련 결과의 순위 역수를 평균한 지표.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "retrieval-stage-recall-vs-final",
+   "label": "후보 단계 recall과 최종 품질",
+   "parent": "recall-at-k-definition",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재순위화 전 후보 recall이 RAG 품질의 상한이 되는 이유.",
    "related": [],
    "added": "2026-12-14"
   }
