@@ -85196,11 +85196,15 @@
    "label": "상위 K 정밀도",
    "parent": "pr-curve-vs-roc-imbalance",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "경보 K건 중 진짜 양성 비율.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "recall-at-k-definition",
+    "mrr-metric"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "roc-vs-pr-debate",
@@ -218459,6 +218463,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "정답 하나가 중요한 검색·질의응답에 맞는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "k-choice-for-rag",
+   "label": "RAG에서 k 고르기",
+   "parent": "precision-at-k",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k를 키울 때 recall과 프롬프트 길이·잡음의 균형.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "precision-ignores-order",
+   "label": "precision은 순서를 보지 않는다",
+   "parent": "precision-at-k",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상위 k 안의 위치를 반영하려면 MRR·NDCG를 쓰는 이유.",
    "related": [],
    "added": "2026-12-14"
   }
