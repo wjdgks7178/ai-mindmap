@@ -127680,11 +127680,15 @@
    "label": "비자원 엔드포인트",
    "parent": "rpc-style-vs-rest",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "계산·명령처럼 자원에 안 맞는 동작의 주소.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "rpc-style-vs-rest",
+    "richardson-maturity-model"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "state-transition-subresource",
@@ -217996,6 +218000,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "자원 중심 설계와 함수 호출 중심 설계의 차이.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "side-effect-free-get",
+   "label": "부작용 없는 GET",
+   "parent": "nonresource-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조회·계산만 GET으로 하고 변경은 다른 동사로 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "nouns-not-verbs-in-uri",
+   "label": "URI에는 명사",
+   "parent": "nonresource-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "create-order 대신 POST /orders를 쓰는 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "keep-uri-hierarchy-simple",
+   "label": "URI 계층을 단순하게",
+   "parent": "nonresource-endpoint",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "collection/item/collection 이상으로 깊게 만들지 않는 이유.",
    "related": [],
    "added": "2026-12-14"
   }
