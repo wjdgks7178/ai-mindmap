@@ -213993,11 +213993,14 @@
    "label": "이상화 지연과 실제 차이",
    "parent": "batch-size-crossover",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "소프트맥스·통신 오버헤드.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "serving-load-test"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "custom-id-design",
@@ -215448,6 +215451,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "52B 모델 104GB를 40GB GPU 3장에 얹는 계산.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "achieved-bandwidth-fraction",
+   "label": "실제 대역폭 달성률",
+   "parent": "idealized-vs-real-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대 대역폭의 약 87~90%만 쓰는 현실.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "kernel-launch-overhead",
+   "label": "커널 실행 오버헤드",
+   "parent": "idealized-vs-real-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 연산과 커널 호출이 쌓이는 비용.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "fused-kernels-softmax",
+   "label": "융합 커널과 소프트맥스",
+   "parent": "idealized-vs-real-latency",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메모리 병목 연산을 합쳐 줄이는 최적화.",
    "related": [],
    "added": "2026-12-14"
   }
