@@ -151355,12 +151355,16 @@
    "label": "리플레이 버퍼",
    "parent": "on-policy-vs-off-policy",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "과거 전이를 저장해 무작위로 다시 학습하는 저장소.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "on-policy-vs-off-policy",
+    "dqn"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-14"
   },
   {
    "id": "q-learning",
@@ -216315,6 +216319,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "max를 쓰면 Q를 과대평가하는 경향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "prioritized-experience-replay",
+   "label": "우선순위 리플레이",
+   "parent": "replay-buffer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습할 것이 많은 전이를 더 자주 뽑는 샘플링.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "replay-buffer-size",
+   "label": "버퍼 크기와 덮어쓰기",
+   "parent": "replay-buffer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크기 N이 작으면 오래된 경험이 사라지는 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "rollout-buffer-onpolicy",
+   "label": "온폴리시 롤아웃 버퍼",
+   "parent": "replay-buffer",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PPO처럼 데이터를 한 번 쓰고 비우는 방식.",
    "related": [],
    "added": "2026-12-14"
   }
