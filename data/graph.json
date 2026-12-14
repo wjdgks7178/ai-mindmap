@@ -212975,11 +212975,15 @@
    "label": "파라미터당 18바이트 어림",
    "parent": "training-memory-multiplier",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "GPU 크기로 파인튜닝 가능한 모델 크기를 어림하는 규칙.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "lora",
+    "qlora"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "activation-memory-scaling",
@@ -215112,6 +215116,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "남는 GPU 시간에 배치 작업을 채워 비용 절감.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "full-fine-tuning",
+   "label": "전체 파인튜닝",
+   "parent": "eighteen-byte-rule",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 파라미터를 갱신하는 학습과 그 메모리 비용.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "zero-optimizer",
+   "label": "ZeRO와 FSDP",
+   "parent": "eighteen-byte-rule",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치·옵티마이저 상태·그래디언트를 GPU들에 나눠 담는 기법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "inference-memory-rule",
+   "label": "추론 메모리 어림",
+   "parent": "eighteen-byte-rule",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정밀도별 바이트로 추론에 필요한 가중치 메모리 계산.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "activation-memory-estimate",
+   "label": "활성값 메모리 추정",
+   "parent": "eighteen-byte-rule",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치·시퀀스 길이로 활성값 메모리를 대략 가늠하기.",
    "related": [],
    "added": "2026-12-14"
   }
