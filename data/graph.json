@@ -127735,11 +127735,15 @@
    "label": "Pydantic 자동 변환",
    "parent": "pydantic-zod",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문자열 30을 정수 30으로 고치는 기본 동작과 엄격 모드.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "pydantic-zod",
+    "safe-parse"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "zod-infer",
@@ -217429,6 +217433,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "transform으로 입력·출력 타입이 달라지는 경우의 구분.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "strict-types-aliases",
+   "label": "StrictInt 등 strict 별칭",
+   "parent": "pydantic-coercion",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필드 타입 자체를 엄격하게 지정하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "llm-output-strict-validation",
+   "label": "LLM 출력에 strict 적용",
+   "parent": "pydantic-coercion",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의도치 않은 변환을 막고 재시도 신호로 쓰는 전략.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "strict-rollout-monitoring",
+   "label": "strict 도입 시 모니터링",
+   "parent": "pydantic-coercion",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기존 호출자가 깨지는지 검증 실패를 관찰하는 절차.",
    "related": [],
    "added": "2026-12-14"
   }
