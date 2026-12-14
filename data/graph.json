@@ -212944,11 +212944,15 @@
    "label": "선점과 재계산 비용",
    "parent": "throughput-vs-latency",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "KV 캐시 부족 시 지연이 악화되는 이유와 완화.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "kv-cache",
+    "prefix-caching"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "serving-sla-split",
@@ -215037,6 +215041,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "TTFT와 출력 토큰 수×ITL로 전체 응답 시간을 어림하기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "swap-vs-recompute",
+   "label": "SWAP과 RECOMPUTE",
+   "parent": "preemption-recompute-cost",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선점된 요청의 KV 캐시를 CPU로 옮길지 버리고 다시 계산할지 선택.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "max-num-seqs",
+   "label": "max_num_seqs",
+   "parent": "preemption-recompute-cost",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동시에 처리할 요청 수 상한과 선점 빈도의 관계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "preemption-metrics",
+   "label": "선점 지표 모니터링",
+   "parent": "preemption-recompute-cost",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 로그·메트릭으로 선점 횟수를 보고 용량을 판단.",
    "related": [],
    "added": "2026-12-14"
   }
