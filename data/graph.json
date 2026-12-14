@@ -213919,11 +213919,14 @@
    "label": "푸아송 도착과 burstiness",
    "parent": "serving-load-test",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실제 트래픽을 흉내 내는 요청 도착 방식.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "throughput-vs-latency"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "prefix-cache-inflation",
@@ -215275,6 +215278,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 TPOT라도 언어별 토큰화로 글자 속도가 달라지는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "request-rate-vs-concurrency",
+   "label": "요청률과 동시성",
+   "parent": "poisson-arrival-burstiness",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초당 요청 수 방식과 동시 요청 수 방식 부하 시험의 차이.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "bursty-traffic-tail-latency",
+   "label": "몰림과 꼬리 지연",
+   "parent": "poisson-arrival-burstiness",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 도착률이 같아도 몰림이 p99를 키우는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "warmup-arrival-pattern",
+   "label": "워밍업 구간",
+   "parent": "poisson-arrival-burstiness",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "본 측정 전에 서버를 데우는 constant 구간.",
    "related": [],
    "added": "2026-12-14"
   }
