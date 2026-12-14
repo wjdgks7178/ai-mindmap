@@ -86024,33 +86024,42 @@
    "label": "컨텍스트 불안",
    "parent": "harness-decay",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "한계 근처에서 모델이 서둘러 마무리하는 경향.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "context-window"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "ablate-harness-component",
    "label": "하네스 부품 제거 시험",
    "parent": "harness-decay",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "한 번에 하나씩 제거해 영향 보기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "effort-sweep"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "context-reset-vs-compaction",
    "label": "컨텍스트 리셋 vs 컴팩션",
    "parent": "harness-decay",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "새 에이전트로 갈아 끼우기와 제자리 요약의 차이.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "context-anxiety"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "plan-review-first",
@@ -220596,6 +220605,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "반복 지적의 자동화.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "premature-wrap-up-detection",
+   "label": "조기 마무리 감지",
+   "parent": "context-anxiety",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후반부 조기 종료를 알아채는 점검.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "handoff-document",
+   "label": "인수인계 문서",
+   "parent": "context-anxiety",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "리셋 때 새 에이전트에게 주는 정보.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "handoff-file-format",
+   "label": "인수인계 파일 형식",
+   "parent": "context-reset-vs-compaction",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표·완료·남은 일·결정·다음 행동.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "server-side-compaction",
+   "label": "서버 측 컴팩션",
+   "parent": "context-reset-vs-compaction",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "API가 제공하는 요약 기능.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "load-bearing-component",
+   "label": "하중을 지탱하는 부품",
+   "parent": "ablate-harness-component",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성능에 실제로 필요한 하네스 요소.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "planner-generator-evaluator",
+   "label": "플래너·생성기·평가자 구조",
+   "parent": "ablate-harness-component",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역할을 나눈 3에이전트 하네스.",
    "related": [],
    "added": "2026-12-14"
   }
