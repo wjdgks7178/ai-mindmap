@@ -212959,11 +212959,16 @@
    "label": "용도별 SLA 분리",
    "parent": "throughput-vs-latency",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실시간 대화와 오프라인 배치의 목표를 나누기.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "prefill-decode-disaggregation",
+    "batch-inference",
+    "serving-sla-design"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "eighteen-byte-rule",
@@ -215074,6 +215079,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "서버 로그·메트릭으로 선점 횟수를 보고 용량을 판단.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "goodput",
+   "label": "goodput",
+   "parent": "serving-sla-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연 목표를 지킨 요청만 센 유효 처리량.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "priority-queue-llm-serving",
+   "label": "우선순위 큐 서빙",
+   "parent": "serving-sla-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 등급별 큐로 실시간 요청을 우선 처리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "offpeak-batch-scheduling",
+   "label": "비수기 배치 스케줄링",
+   "parent": "serving-sla-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "남는 GPU 시간에 배치 작업을 채워 비용 절감.",
    "related": [],
    "added": "2026-12-14"
   }
