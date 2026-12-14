@@ -151084,12 +151084,16 @@
    "label": "분류 헤드 교체",
    "parent": "freeze-parameters",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사전학습 모델의 마지막 층을 새 클래스 수에 맞게 바꾸기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "transfer-learning",
+    "fine-tuning"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-14"
   },
   {
    "id": "step-lr-scheduler",
@@ -216660,6 +216664,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터가 적을 때 먼저 특징 추출기로 기준선을 만드는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "find-model-head-name",
+   "label": "모델별 헤드 이름 찾기",
+   "parent": "replace-classifier-head",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "fc·classifier·head 등 마지막 층의 이름을 확인하는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "binary-vs-multiclass-head",
+   "label": "이진·다중 클래스 헤드",
+   "parent": "replace-classifier-head",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출력 수와 손실 함수를 맞추는 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "new-head-learning-rate",
+   "label": "새 헤드의 학습률",
+   "parent": "replace-classifier-head",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "본체보다 크게 주는 이유와 방법.",
    "related": [],
    "added": "2026-12-14"
   }
