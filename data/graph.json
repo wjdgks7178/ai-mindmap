@@ -213905,11 +213905,14 @@
    "label": "TPOT 읽기",
    "parent": "serving-load-test",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "출력 토큰당 시간의 계산.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "throughput-vs-latency"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "poisson-arrival-burstiness",
@@ -215239,6 +215242,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "불안정한 층만 32비트로 되돌리는 GlobalOptimManager.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tps-per-user-vs-system",
+   "label": "사용자별 TPS와 시스템 TPS",
+   "parent": "tpot-metric",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개인 체감 속도와 서버 전체 처리량을 구분.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "benchmark-tool-metric-differences",
+   "label": "벤치마크 도구별 지표 차이",
+   "parent": "tpot-metric",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GenAI-Perf와 LLMPerf가 TTFT를 평균에 넣는 방식이 달라지는 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "korean-token-speed",
+   "label": "한국어 토큰 속도 체감",
+   "parent": "tpot-metric",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 TPOT라도 언어별 토큰화로 글자 속도가 달라지는 이유.",
    "related": [],
    "added": "2026-12-14"
   }
