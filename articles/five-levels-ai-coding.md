@@ -41,7 +41,7 @@ flowchart TD
 | 5단계 모델 | 사람 개입 수준의 사다리 |
 | [다크 팩토리](#dark-factory) | 5단계의 목표 상태 |
 | 바이브코딩 | 코드를 안 읽고 AI에게 맡기는 개인 작업 방식 |
-| [소프트웨어 팩토리](#ai-software-factory) | 이슈→배포를 에이전트가 도는 운영 모델 |
+| [소프트웨어 팩토리](#ai-factory) | 이슈→배포를 에이전트가 도는 운영 모델 |
 
 ## 더 읽을거리
 - [The Five Levels (Simon Willison, 2026-01-28)](https://simonwillison.net/2026/jan/28/the-five-levels) — 단계 정리.
