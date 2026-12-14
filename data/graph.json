@@ -214120,11 +214120,14 @@
    "label": "역기구학 변환",
    "parent": "relative-trajectory-action",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상대 행동을 관절 명령으로 바꾸는 단계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "joint-space-mapping"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "hand-pose-estimation-error",
@@ -215810,6 +215813,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "마커로 그리퍼 개폐 폭을 연속 측정해 파지력을 다루는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "forward-kinematics",
+   "label": "순기구학",
+   "parent": "inverse-kinematics-conversion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관절값에서 손끝 포즈를 계산하는 방향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "kinematic-singularity",
+   "label": "특이점",
+   "parent": "inverse-kinematics-conversion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IK가 불안정해지는 자세와 정밀 조작에서의 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "jacobian-pseudoinverse-ik",
+   "label": "자코비안 유사역행렬 IK",
+   "parent": "inverse-kinematics-conversion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수치적으로 관절 변화량을 반복 추정하는 대표 방법.",
    "related": [],
    "added": "2026-12-14"
   }
