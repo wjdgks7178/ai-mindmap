@@ -191068,11 +191068,14 @@
    "label": "이중 재시도 증폭",
    "parent": "num-retries-precedence",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "SDK·라우터 재시도가 겹쳐 호출이 (1+N)²로 불어나는 현상.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "retry-policy"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-14"
   },
   {
    "id": "per-request-retry-override",
@@ -217084,6 +217087,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "판별기가 배치 안 샘플 간 유사도를 보게 해 다양성을 높이는 기법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "single-retry-owner",
+   "label": "재시도 소유자 한 곳",
+   "parent": "double-retry-amplification",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 층 중 한 곳에서만 재시도하도록 정하는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "retry-amplification-monitoring",
+   "label": "호출/요청 비율 모니터링",
+   "parent": "double-retry-amplification",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상위 호출 수 대비 사용자 요청 수로 증폭을 감지.",
    "related": [],
    "added": "2026-12-14"
   }
