@@ -24,7 +24,7 @@
   | 외부 입력(사용자 입력, LLM 출력, API 응답) | `safeParse`로 실패를 정상 흐름에서 처리 |
   | 내부 불변식, 설정 파일 로드(실패 시 즉시 중단이 맞음) | `parse` |
   | 프레임워크가 오류를 대신 잡아 주는 곳 | `parse`도 가능 |
-- **LLM 출력 처리(해석)**: 모델이 만든 JSON은 형식이 어긋날 수 있다. `safeParse` 결과가 실패면 `result.error.issues`를 모델에게 돌려주고 **다시 생성하게(재시도)** 하는 루프를 만들 수 있다([구조화 출력](#structured-output)).
+- **LLM 출력 처리(해석)**: 모델이 만든 JSON은 형식이 어긋날 수 있다. `safeParse` 결과가 실패면 `result.error.issues`를 모델에게 돌려주고 **다시 생성하게(재시도)** 하는 루프를 만들 수 있다([구조화 출력](#structured-outputs)).
 - **Python의 대응(해석)**: Pydantic은 `model_validate()`가 `ValidationError`를 던진다. 예외 없는 방식이 필요하면 직접 try/except로 감싼다(Pydantic 문서는 이 지도에서 직접 읽지 않았다).
 
 ## 그림으로 보기
