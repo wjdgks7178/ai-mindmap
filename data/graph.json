@@ -213978,11 +213978,15 @@
    "label": "여러 GPU로 지연 줄이기",
    "parent": "batch-size-crossover",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가중치를 나눠 읽는 효과.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "tensor-parallelism",
+    "pipeline-parallelism"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "idealized-vs-real-latency",
@@ -215411,6 +215415,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "FP8·양자화가 가중치 바이트를 줄여 교차점을 바꾸는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "tp-communication-cost",
+   "label": "텐서 병렬 통신 비용",
+   "parent": "multi-gpu-latency-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층마다 4번 통신하는 총량과 작은 배치 지연.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "replicas-vs-sharding",
+   "label": "복제와 분할 선택",
+   "parent": "multi-gpu-latency-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연을 줄일지 처리량을 늘릴지에 따라 GPU 쓰는 방식 정하기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "min-gpus-to-hold-weights",
+   "label": "가중치가 들어갈 최소 GPU",
+   "parent": "multi-gpu-latency-split",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "52B 모델 104GB를 40GB GPU 3장에 얹는 계산.",
    "related": [],
    "added": "2026-12-14"
   }
