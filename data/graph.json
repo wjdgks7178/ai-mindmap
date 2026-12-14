@@ -151626,12 +151626,15 @@
    "label": "ANN-Benchmarks",
    "parent": "ann-recall-tradeoff",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "재현율-QPS 곡선으로 ANN 알고리즘을 비교하는 벤치마크.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "hnsw"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-14"
   },
   {
    "id": "measuring-recall",
@@ -217161,6 +217164,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "비멱등 작업을 오류 처리기·워커로 옮기는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "recall-qps-curve",
+   "label": "재현율-QPS 곡선",
+   "parent": "ann-benchmarks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도와 속도의 거래를 프런티어 곡선으로 읽는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "index-build-time-cost",
+   "label": "인덱스 구축 시간",
+   "parent": "ann-benchmarks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검색 속도만이 아니라 구축 시간·메모리도 비교해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "benchmark-on-own-data",
+   "label": "자체 데이터로 재측정",
+   "parent": "ann-benchmarks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공개 벤치마크 순위를 내 데이터에 그대로 믿지 않는 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "big-ann-benchmarks",
+   "label": "big-ann-benchmarks",
+   "parent": "ann-benchmarks",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "10억 규모 벡터 검색을 다루는 별도 벤치마크.",
    "related": [],
    "added": "2026-12-14"
   }
