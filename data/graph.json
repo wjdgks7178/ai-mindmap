@@ -93983,22 +93983,28 @@
    "label": "사인·코사인 위치 인코딩",
    "parent": "positional-encoding",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "원 논문의 고정 방식.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "rope"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "context-extension-rope",
    "label": "RoPE 기반 컨텍스트 확장",
    "parent": "positional-encoding",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "학습 길이를 넘는 입력.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "lost-in-the-middle"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "decoder-only-llm",
@@ -218609,6 +218615,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "정보량이 평균에 가까운 토큰을 뽑는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "learned-position-embedding",
+   "label": "학습형 위치 임베딩",
+   "parent": "sinusoidal-position",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치별 벡터를 학습하는 방식과 길이 제한.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "wavelength-geometric",
+   "label": "파장의 등비수열",
+   "parent": "sinusoidal-position",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주파수가 등비로 줄어드는 설계 이유.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "needle-in-haystack-test",
+   "label": "바늘 찾기 시험",
+   "parent": "context-extension-rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 컨텍스트 활용을 점검하는 시험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ntk-aware-scaling",
+   "label": "NTK-aware 스케일링",
+   "parent": "context-extension-rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "base를 키워 확장하는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "long-context-finetune-data",
+   "label": "긴 컨텍스트 미세조정 데이터",
+   "parent": "context-extension-rope",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확장에 쓰는 학습 데이터 구성.",
    "related": [],
    "added": "2026-12-14"
   }
