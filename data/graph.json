@@ -91843,11 +91843,14 @@
    "label": "재귀적 보상 모델링",
    "parent": "scalable-oversight",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "AI 보조로 평가자를 강화.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "rlhf"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "weak-to-strong",
@@ -91868,22 +91871,28 @@
    "label": "샌드위치 평가",
    "parent": "scalable-oversight",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "전문가와 비전문가 사이 감독 실험.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "scalable-oversight"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "situational-awareness",
    "label": "상황 인식",
    "parent": "alignment-faking",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "모델이 자신이 학습·평가 중인지 아는 능력.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "alignment-faking"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "sleeper-agents",
@@ -91904,55 +91913,70 @@
    "label": "오정렬 모델 생물",
    "parent": "alignment-faking",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "실험용으로 일부러 만든 오정렬 모델.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "alignment-faking"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "scratchpad-reasoning",
    "label": "스크래치패드 추론",
    "parent": "alignment-faking",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "숨은 추론 공간을 관찰하는 방법.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "thinking-faithfulness"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "spurious-correlation-goal",
    "label": "우연한 상관과 목표",
    "parent": "goal-misgeneralization",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "목표와 특징이 함께 나타나서 생기는 오학습.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "goal-misgeneralization"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "inner-alignment",
    "label": "내부 정렬",
    "parent": "goal-misgeneralization",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "학습된 목표가 의도와 같은가.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "goal-misgeneralization"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "ood-generalization",
    "label": "분포 밖 일반화",
    "parent": "goal-misgeneralization",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "학습과 다른 환경에서의 성능.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "goal-misgeneralization"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "dct-compression",
@@ -220960,6 +220984,160 @@
    "status": "planned",
    "priority": 3,
    "summary": "플라이휠을 구성하는 NVIDIA 도구.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "reward-model-error-amplification",
+   "label": "보상 모델 오류의 증폭",
+   "parent": "recursive-reward-modeling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계가 쌓일수록 오류가 커질 위험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "debate-and-amplification",
+   "label": "토론과 증폭",
+   "parent": "recursive-reward-modeling",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확장 가능한 감독의 다른 후보.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "quality-reading-comprehension-task",
+   "label": "QuALITY 독해 과제",
+   "parent": "sandwiching",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샌드위치 실험에 쓰인 과제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "human-ai-vs-alone-comparison",
+   "label": "사람+AI vs 단독 비교",
+   "parent": "sandwiching",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세 조건 비교 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "evaluation-awareness",
+   "label": "평가 인식",
+   "parent": "situational-awareness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험 중임을 알아채는 행동.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "training-vs-deployment-cues",
+   "label": "학습·배포 단서",
+   "parent": "situational-awareness",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 상황을 추론하는 단서.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "sleeper-agent-style-backdoor",
+   "label": "백도어형 오정렬 사례",
+   "parent": "model-organisms-misalignment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건부로 나쁜 행동을 하는 모델.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "generalization-of-model-organism-results",
+   "label": "모델 생물 결과의 일반화",
+   "parent": "model-organisms-misalignment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인공 환경 결과를 현실에 옮기는 문제.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "scratchpad-optimization-pressure",
+   "label": "스크래치패드 최적화 압력",
+   "parent": "scratchpad-reasoning",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내용을 학습 신호로 압박할 때의 위험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "coin-run-example",
+   "label": "코인런 사례",
+   "parent": "spurious-correlation-goal",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "우연한 위치 상관을 목표로 오인.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "diverse-training-environments",
+   "label": "학습 환경 다양화",
+   "parent": "spurious-correlation-goal",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "우연한 상관 깨기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "mesa-optimizer",
+   "label": "메사 최적화기",
+   "parent": "inner-alignment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습된 모델이 최적화기가 되는 경우.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "outer-vs-inner-alignment",
+   "label": "외부 정렬 vs 내부 정렬",
+   "parent": "inner-alignment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훈련 목표와 학습된 목표의 구분.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "ood-evaluation-split",
+   "label": "OOD 평가 분할",
+   "parent": "ood-generalization",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분포를 다르게 나눈 시험.",
    "related": [],
    "added": "2026-12-14"
   }
