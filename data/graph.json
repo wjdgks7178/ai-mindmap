@@ -213007,11 +213007,18 @@
    "label": "양자화 옵티마이저",
    "parent": "training-memory-multiplier",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "bitsandbytes로 옵티마이저 상태를 2바이트로 줄이기.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "adamw",
+    "paged-optimizer",
+    "qlora",
+    "lora",
+    "quantization"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "one-step-vs-multistep-sampling",
@@ -215199,6 +215206,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "점수 행렬이 시퀀스 길이 제곱으로 커지는 원리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "stable-embedding",
+   "label": "StableEmbedding",
+   "parent": "quantized-optimizer",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "8비트 옵티마이저와 NLP 임베딩을 함께 안정화하는 bitsandbytes 층.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "min-8bit-size",
+   "label": "min_8bit_size",
+   "parent": "quantized-optimizer",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 텐서를 32비트로 남기는 임계값 설정.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "optim-bits-override",
+   "label": "층별 옵티마이저 비트 덮어쓰기",
+   "parent": "quantized-optimizer",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불안정한 층만 32비트로 되돌리는 GlobalOptimManager.",
    "related": [],
    "added": "2026-12-14"
   }
