@@ -212901,11 +212901,14 @@
    "label": "행동 표현 맞추기",
    "parent": "cross-embodiment-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "로봇마다 다른 행동 공간을 공통 형식으로 맞추는 문제.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "end-effector"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "rt-x-small-data-gain",
@@ -214928,6 +214931,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "로봇·데이터셋별 샘플링 비율이 결과에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "action-tokenization-256-bins",
+   "label": "행동 256구간 토큰화",
+   "parent": "action-space-alignment",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연속 행동을 256개 구간 토큰으로 나눠 언어 모델이 출력하게 하는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "action-denormalization",
+   "label": "역정규화",
+   "parent": "action-space-alignment",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공통 출력을 로봇별 실제 값으로 되돌리는 단계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "coordinate-frame-mismatch",
+   "label": "좌표계 불일치",
+   "parent": "action-space-alignment",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "좌표계를 통일하지 않아 같은 행동이 다른 동작이 되는 문제.",
    "related": [],
    "added": "2026-12-14"
   }
