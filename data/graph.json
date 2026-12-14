@@ -127530,11 +127530,15 @@
    "label": "덩어리 API",
    "parent": "chatty-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 요청에 관련 정보를 묶어 왕복을 줄이는 설계.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "chatty-api",
+    "n-plus-one-problem"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "extraneous-fetching",
@@ -217667,6 +217671,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "반복문 안의 관계 접근을 찾아 N+1을 막는 리뷰 항목.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "frequent-vs-rare-data-split",
+   "label": "자주 쓰는 데이터와 드문 데이터 분리",
+   "parent": "chunky-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "객체 정보를 둘로 나눠 자주 쓰는 부분만 기본 반환하는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "field-selection-parameter",
+   "label": "필드 선택 파라미터",
+   "parent": "chunky-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "?fields=로 응답에 담을 속성을 고르게 하는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "io-batching-and-buffering",
+   "label": "I/O 묶기와 버퍼링",
+   "parent": "chunky-api",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 쓰기를 모아 한 번에 처리하는 방법과 손실 위험.",
    "related": [],
    "added": "2026-12-14"
   }
