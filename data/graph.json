@@ -92706,22 +92706,28 @@
    "label": "메모리 쓰기 권한",
    "parent": "memory-injection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "누가 기억을 바꿀 수 있나.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "memory-injection"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "provenance-tagging",
    "label": "출처 태깅",
    "parent": "memory-injection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "기억에 신뢰 수준 표시.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "memory-injection"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "intrinsic-vs-extrinsic-correction",
@@ -93054,33 +93060,42 @@
    "label": "LOCOMO 벤치마크",
    "parent": "memory-staleness",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "장기 대화 메모리 평가.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "rag"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "memory-conflict-resolution",
    "label": "기억 충돌 해결",
    "parent": "memory-staleness",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "모순 감지와 이력 관리.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "memory-injection"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "memory-ttl",
    "label": "메모리 유효기간",
    "parent": "memory-staleness",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "TTL과 망각 정책.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "memory-staleness"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "sentencepiece",
@@ -219359,6 +219374,116 @@
    "status": "planned",
    "priority": 3,
    "summary": "지침 변경 이력을 남기는 법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-benchmark-design",
+   "label": "메모리 벤치마크 설계",
+   "parent": "locomo-benchmark",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내 서비스용 장기 기억 시험 만들기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "multi-hop-temporal-questions",
+   "label": "멀티 홉·시간 질문",
+   "parent": "locomo-benchmark",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 사실을 잇거나 시간 순서를 묻는 질문 유형.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-reconfirmation",
+   "label": "기억 재확인 프롬프트",
+   "parent": "memory-ttl",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낡은 정보를 사용자에게 다시 묻기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-retention-privacy",
+   "label": "기억 보관기간과 개인정보",
+   "parent": "memory-ttl",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최소 보관 원칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-change-history",
+   "label": "기억 변경 이력",
+   "parent": "memory-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신 전후를 남겨 되돌리기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "conflict-flag-ask-user",
+   "label": "충돌 표시 후 질문",
+   "parent": "memory-conflict-resolution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모순을 사용자에게 확인.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-namespace-isolation",
+   "label": "메모리 공간 분리",
+   "parent": "memory-write-permission",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자별 네임스페이스.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "untrusted-input-quarantine",
+   "label": "신뢰 낮은 입력 격리",
+   "parent": "memory-write-permission",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 문서에서 나온 기억을 분리.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "trust-level-prompting",
+   "label": "신뢰 수준 표시 프롬프트",
+   "parent": "provenance-tagging",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미검증 기억을 참고로 표시.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "memory-audit-log",
+   "label": "메모리 감사 로그",
+   "parent": "provenance-tagging",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기·삭제 기록 보관.",
    "related": [],
    "added": "2026-12-14"
   }
