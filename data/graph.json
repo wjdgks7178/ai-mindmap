@@ -85940,66 +85940,84 @@
    "label": "기능 목록 JSON",
    "parent": "initializer-coding-agent",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "passes 필드만 바꾸게 하는 기능 체크리스트.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "initializer-coding-agent"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "session-startup-routine",
    "label": "세션 시작 루틴",
    "parent": "initializer-coding-agent",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "기억 없는 세션이 노트를 읽고 상태를 확인하는 순서.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "progress-files"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "browser-e2e-for-agents",
    "label": "에이전트용 브라우저 E2E 검증",
    "parent": "initializer-coding-agent",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "사람처럼 조작해 완료 판정 신뢰도 높이기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "verification-bottleneck"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "layered-architecture-invariant",
    "label": "레이어 의존 불변식",
    "parent": "mechanical-constraints",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Types→…→UI 앞방향 의존만 허용하는 규칙.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "mechanical-constraints"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "lint-remediation-message",
    "label": "수정 지침이 담긴 린트 메시지",
    "parent": "mechanical-constraints",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "오류 메시지에 해결법을 적어 에이전트에 주입.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "hooks-guardrails"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "taste-invariants",
    "label": "취향 불변식",
    "parent": "mechanical-constraints",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "로깅·이름·파일 크기 같은 스타일 규칙의 자동화.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "mechanical-constraints"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-14"
   },
   {
    "id": "context-anxiety",
@@ -220457,6 +220475,127 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터 가까이에 두기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "passes-field-rule",
+   "label": "passes 필드만 수정 규칙",
+   "parent": "feature-list-json",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완료 판정 필드를 보호하는 프롬프트 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "one-feature-per-session",
+   "label": "세션당 한 기능",
+   "parent": "feature-list-json",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성급한 완료 선언을 막는 범위 제한.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "session-end-handoff",
+   "label": "세션 종료 인수인계",
+   "parent": "session-startup-routine",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "커밋과 노트 갱신 규칙.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "puppeteer-mcp",
+   "label": "Puppeteer MCP",
+   "parent": "browser-e2e-for-agents",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에이전트가 브라우저를 조작하는 도구.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "e2e-evidence-screenshot",
+   "label": "E2E 증거 스크린샷",
+   "parent": "browser-e2e-for-agents",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완료 판정 전 증거 요구.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "providers-interface",
+   "label": "Providers 인터페이스",
+   "parent": "layered-architecture-invariant",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "횡단 관심사를 한 곳으로 모으는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "structural-tests",
+   "label": "구조 테스트",
+   "parent": "layered-architecture-invariant",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의존 규칙을 테스트로 검증.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "good-error-message-template",
+   "label": "좋은 오류 메시지 틀",
+   "parent": "lint-remediation-message",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "규칙·이유·수정법·링크.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "error-message-length",
+   "label": "오류 메시지 길이",
+   "parent": "lint-remediation-message",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컨텍스트 잠식을 막는 간결함.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "structured-logging",
+   "label": "구조화 로깅",
+   "parent": "taste-invariants",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "JSON 로그로 에이전트가 읽기 쉽게.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "lint-rule-from-review",
+   "label": "리뷰 지적을 린트로",
+   "parent": "taste-invariants",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 지적의 자동화.",
    "related": [],
    "added": "2026-12-14"
   }
