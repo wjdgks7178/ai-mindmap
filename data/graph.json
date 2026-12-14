@@ -127545,11 +127545,16 @@
    "label": "과도한 가져오기",
    "parent": "chatty-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "필요 없는 데이터까지 가져오는 반대 안티패턴.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "chatty-api",
+    "chunky-api",
+    "n-plus-one-problem"
+   ],
+   "done": "2026-12-14"
   },
   {
    "id": "agent-tool-granularity",
@@ -217704,6 +217709,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "작은 쓰기를 모아 한 번에 처리하는 방법과 손실 위험.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "select-star-smell",
+   "label": "SELECT * 냄새",
+   "parent": "extraneous-fetching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전 열 조회가 만드는 불필요한 I/O와 점검법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "db-side-aggregation",
+   "label": "DB 쪽 집계",
+   "parent": "extraneous-fetching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합계·평균을 DB에서 계산해 전송량을 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "data-returned-vs-sent-ratio",
+   "label": "가져온 양 대 보낸 양 비율",
+   "parent": "extraneous-fetching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB가 준 데이터와 클라이언트 응답 크기를 비교해 낭비 탐지.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "agent-tool-output-size",
+   "label": "에이전트 도구 출력 크기",
+   "parent": "extraneous-fetching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구가 너무 많은 데이터를 돌려줘 컨텍스트를 낭비하는 문제.",
    "related": [],
    "added": "2026-12-14"
   }
