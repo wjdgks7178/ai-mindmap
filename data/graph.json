@@ -138498,12 +138498,15 @@
    "label": "공개 클라이언트 vs 기밀 클라이언트",
    "parent": "pkce",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비밀을 보관할 수 있는지에 따른 OAuth 앱 분류.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "pkce"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "oauth-state-param",
@@ -217282,6 +217285,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "ID 토큰 재전송을 막는 별도의 값.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "client-secret-in-frontend",
+   "label": "프런트엔드에 박힌 client_secret",
+   "parent": "public-client-vs-confidential",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앱 코드에 비밀을 넣었을 때 노출되는 이유와 점검법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "bff-pattern",
+   "label": "BFF 패턴",
+   "parent": "public-client-vs-confidential",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "백엔드가 토큰·비밀을 대신 보관하고 프런트엔드는 세션만 쓰는 구조.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "oauth-client-profiles",
+   "label": "웹 앱·브라우저 앱·네이티브 앱 프로필",
+   "parent": "public-client-vs-confidential",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RFC가 나눈 세 가지 클라이언트 프로필.",
    "related": [],
    "added": "2026-12-14"
   }
