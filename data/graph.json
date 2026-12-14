@@ -140277,12 +140277,16 @@
    "label": "f-string SQL 냄새",
    "parent": "orm-raw-query",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "SQL을 문자열 포맷팅으로 조립한 코드를 리뷰에서 찾는 법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "sql-injection",
+    "dynamic-identifier-allowlist"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-14"
   },
   {
    "id": "dynamic-identifier-allowlist",
@@ -218171,6 +218175,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "결제·삭제는 따로 두고 승인 단계를 붙이는 설계.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "placeholder-styles-per-driver",
+   "label": "드라이버별 플레이스홀더",
+   "parent": "fstring-sql-smell",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "?, %s, :name 등 DB 드라이버마다 다른 바인딩 표기.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "raw-sql-review-in-orm",
+   "label": "ORM 속 raw SQL 점검",
+   "parent": "fstring-sql-smell",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ORM을 쓰는 프로젝트에서도 직접 쓴 SQL 부분을 검토하는 습관.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "binding-not-authorization",
+   "label": "바인딩은 권한 검사가 아니다",
+   "parent": "fstring-sql-smell",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안전한 쿼리와 접근 권한 확인은 별개라는 점.",
    "related": [],
    "added": "2026-12-14"
   }
