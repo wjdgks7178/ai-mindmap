@@ -213963,11 +213963,15 @@
    "label": "연산-대역폭 비율 계산",
    "parent": "batch-size-crossover",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "GPU 사양으로 교차점을 어림하는 법.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "quantization",
+    "roofline-model"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-14"
   },
   {
    "id": "multi-gpu-latency-split",
@@ -215385,6 +215389,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "동시성 제한으로 생기는 측정기 쪽 대기와 보고 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "sparsity-vs-dense-flops",
+   "label": "희소성 값과 dense 값",
+   "parent": "flops-to-bandwidth-ratio",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사양표의 큰 TFLOPS가 희소성 적용값일 수 있는 점.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "fp8-crossover-shift",
+   "label": "정밀도에 따른 교차점 이동",
+   "parent": "flops-to-bandwidth-ratio",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FP8·양자화가 가중치 바이트를 줄여 교차점을 바꾸는 방식.",
    "related": [],
    "added": "2026-12-14"
   }
