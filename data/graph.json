@@ -151387,12 +151387,16 @@
    "label": "DQN",
    "parent": "on-policy-vs-off-policy",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "신경망으로 Q러닝을 구현해 Atari를 푼 딥 RL의 출발점.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "q-learning",
+    "replay-buffer"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-14"
   },
   {
    "id": "ddpg",
@@ -216352,6 +216356,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "PPO처럼 데이터를 한 번 쓰고 비우는 방식.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "target-network",
+   "label": "목표 네트워크",
+   "parent": "dqn",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Q 목표값을 천천히 갱신되는 복사본에서 계산해 안정화.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "double-dqn",
+   "label": "Double DQN",
+   "parent": "dqn",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행동 선택과 평가를 분리해 Q 과대평가를 줄이는 개선.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "frame-stacking",
+   "label": "프레임 쌓기",
+   "parent": "dqn",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 4프레임을 입력으로 줘 움직임 정보를 주는 방법.",
+   "related": [],
+   "added": "2026-12-14"
+  },
+  {
+   "id": "atari-benchmark",
+   "label": "Atari 벤치마크",
+   "parent": "dqn",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "딥 RL 평가에 쓰이는 Arcade Learning Environment.",
    "related": [],
    "added": "2026-12-14"
   }
