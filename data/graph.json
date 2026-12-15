@@ -220720,11 +220720,15 @@
    "label": "인증서 만료 점검",
    "parent": "https-tls-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "만료 알림과 자동 갱신.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "acme-protocol",
+    "webhook-delivery-debug"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "dangling-cname-audit",
@@ -226025,6 +226029,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "갱신 트래픽 몰림을 피하는 권고.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "external-expiry-check",
+   "label": "외부 만료일 점검",
+   "parent": "cert-expiry-monitoring",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 접속 지점에서 notAfter를 읽는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "renewal-job-alerting",
+   "label": "갱신 작업 알림",
+   "parent": "cert-expiry-monitoring",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 갱신 성공·실패 알림 설계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cert-inventory",
+   "label": "인증서 인벤토리",
+   "parent": "cert-expiry-monitoring",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서브도메인·내부 서비스 인증서 목록화.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "reload-after-renewal",
+   "label": "갱신 후 재로드",
+   "parent": "cert-expiry-monitoring",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 인증서를 서버에 적용하는 단계.",
    "related": [],
    "added": "2026-12-15"
   }
