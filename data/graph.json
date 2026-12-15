@@ -220679,11 +220679,14 @@
    "label": "이전 전 TTL 낮추기",
    "parent": "dns-propagation-ttl",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "마이그레이션 때 TTL 조절 절차.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "dig-nslookup"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "negative-caching",
@@ -226203,6 +226206,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "응답 코드로 원인을 가르는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ttl-restore-after-migration",
+   "label": "전환 후 TTL 원복",
+   "parent": "ttl-lowering-before-migration",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안정되면 TTL을 다시 올리는 이유.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "old-server-keep-alive-window",
+   "label": "옛 서버 유지 기간",
+   "parent": "ttl-lowering-before-migration",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "캐시가 남아 있는 동안 옛 서버를 켜 두기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ns-change-propagation",
+   "label": "네임서버 변경과 DS TTL",
+   "parent": "ttl-lowering-before-migration",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NS·DNSSEC DS는 더 오래 걸리는 이유.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dns-cutover-checklist",
+   "label": "DNS 전환 체크리스트",
+   "parent": "ttl-lowering-before-migration",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전환 전·중·후 순서 정리.",
    "related": [],
    "added": "2026-12-15"
   }
