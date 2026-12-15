@@ -221289,11 +221289,14 @@
    "label": "오류 메시지 길이",
    "parent": "lint-remediation-message",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "컨텍스트 잠식을 막는 간결함.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "good-error-message-template"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "structured-logging",
@@ -227859,6 +227862,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "긴 설명은 링크로.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "output-truncation-top-n",
+   "label": "상위 N개만 보여 주기",
+   "parent": "error-message-length",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위반이 많을 때 요약하는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "stack-trace-trimming",
+   "label": "스택 트레이스 줄이기",
+   "parent": "error-message-length",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "핵심 프레임만 남기기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "fix-rate-measurement",
+   "label": "1회 수정 성공률 측정",
+   "parent": "error-message-length",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메시지 품질을 숫자로 확인.",
    "related": [],
    "added": "2026-12-15"
   }
