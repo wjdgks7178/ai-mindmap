@@ -220621,11 +220621,15 @@
    "label": "웹훅 전달 디버그",
    "parent": "local-webhook-testing",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상태 코드별 원인 점검표.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "webhook-retry-policy",
+    "local-webhook-testing"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "dig-nslookup",
@@ -225794,6 +225798,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "대시보드 15일·CLI 30일.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "redirect-as-failure",
+   "label": "리디렉션은 실패",
+   "parent": "webhook-delivery-debug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "3xx 응답을 실패로 보는 이유와 해결.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "raw-body-signature-failure",
+   "label": "원본 본문 가공으로 인한 서명 실패",
+   "parent": "webhook-delivery-debug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프레임워크가 본문을 바꿀 때.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "tls-12-requirement",
+   "label": "TLS 1.2 이상 요건",
+   "parent": "webhook-delivery-debug",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증서·중간 인증서 문제 점검.",
    "related": [],
    "added": "2026-12-15"
   }
