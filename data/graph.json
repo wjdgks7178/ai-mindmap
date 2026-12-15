@@ -220990,22 +220990,28 @@
    "label": "use client 지시어",
    "parent": "server-vs-client-components",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "경계 선언과 번들 영향.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "server-only-package"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "server-only-package",
    "label": "server-only 패키지",
    "parent": "server-vs-client-components",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버 전용 코드를 보호.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "use-client-directive"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "hydration",
@@ -227032,6 +227038,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "onChange 지연·변환으로 생기는 증상.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "serializable-props",
+   "label": "직렬화 가능한 props",
+   "parent": "use-client-directive",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버→클라이언트로 넘길 수 있는 값.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "context-provider-client",
+   "label": "클라이언트 컨텍스트 제공자 패턴",
+   "parent": "use-client-directive",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 레이아웃에서 제공자 감싸기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "next-public-env",
+   "label": "NEXT_PUBLIC_ 환경 변수",
+   "parent": "server-only-package",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 노출 여부를 정하는 접두사.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "environment-poisoning",
+   "label": "환경 오염",
+   "parent": "server-only-package",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 코드가 클라이언트로 새는 사고.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "third-party-client-wrapper",
+   "label": "서드파티 클라이언트 래퍼",
+   "parent": "server-only-package",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지시어 없는 라이브러리를 감싸기.",
    "related": [],
    "added": "2026-12-15"
   }
