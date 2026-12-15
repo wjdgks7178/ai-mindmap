@@ -219120,11 +219120,14 @@
    "label": "NTK-aware 스케일링",
    "parent": "context-extension-rope",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "base를 키워 확장하는 방식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "rope-base-theta"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "long-context-finetune-data",
@@ -222280,6 +222283,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "이론과 실제 길이 일반화 차이.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dynamic-ntk",
+   "label": "Dynamic NTK",
+   "parent": "ntk-aware-scaling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력 길이에 따라 배율을 동적으로 바꾸는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "neural-tangent-kernel",
+   "label": "신경망 접선 커널(NTK)",
+   "parent": "ntk-aware-scaling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NTK 이론의 기본 아이디어.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "rope-scaling-config",
+   "label": "rope_scaling 설정 읽기",
+   "parent": "ntk-aware-scaling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추론 엔진·모델 설정에서 확장 인자를 읽는 법.",
    "related": [],
    "added": "2026-12-15"
   }
