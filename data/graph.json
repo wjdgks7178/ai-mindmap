@@ -219134,11 +219134,14 @@
    "label": "긴 컨텍스트 미세조정 데이터",
    "parent": "context-extension-rope",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확장에 쓰는 학습 데이터 구성.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "needle-in-haystack-test"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "kv-cache-decoding",
@@ -222343,6 +222346,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "FP8 등으로 캐시를 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "per-source-upsampling",
+   "label": "출처별 업샘플링",
+   "parent": "long-context-finetune-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도메인 비율을 유지하며 긴 문서를 늘리는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "continual-pretraining",
+   "label": "연속 사전학습",
+   "parent": "long-context-finetune-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습된 모델을 사전학습 목표로 이어서 학습하는 것.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "long-document-concat-pitfall",
+   "label": "문서 이어붙이기의 함정",
+   "parent": "long-context-finetune-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무관한 문서를 붙인 장문 학습 데이터의 문제.",
    "related": [],
    "added": "2026-12-15"
   }
