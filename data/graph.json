@@ -220662,11 +220662,14 @@
    "label": "TXT 레코드로 소유 인증",
    "parent": "dns-records-a-cname-mx-txt",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도메인 소유권 증명에 쓰는 방식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "acme-protocol"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "ttl-lowering-before-migration",
@@ -226073,6 +226076,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 인증서를 서버에 적용하는 단계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dns-api-token-least-privilege",
+   "label": "DNS API 토큰 최소 권한",
+   "parent": "txt-record-verification",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TXT 레코드만 수정할 수 있는 토큰.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "txt-cleanup",
+   "label": "임시 TXT 정리",
+   "parent": "txt-record-verification",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증 후 불필요한 기록 제거.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "spf-dkim-dmarc-txt",
+   "label": "SPF·DKIM·DMARC TXT",
+   "parent": "txt-record-verification",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이메일 인증에 쓰이는 TXT 레코드.",
    "related": [],
    "added": "2026-12-15"
   }
