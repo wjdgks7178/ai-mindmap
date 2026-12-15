@@ -219224,11 +219224,14 @@
    "label": "배치 불변 커널",
    "parent": "deterministic-inference-mode",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치 크기와 무관한 합산 순서를 보장하는 커널.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "deterministic-inference-mode"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "on-policy-rl-numerics",
@@ -222505,6 +222508,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "더 새로운 저정밀 형식과 쓰임.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "split-kv-attention",
+   "label": "split-KV 어텐션",
+   "parent": "batch-invariant-kernels",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 KV를 나눠 처리하는 어텐션의 리덕션 순서.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "nondeterminism-measurement",
+   "label": "비결정성 측정법",
+   "parent": "batch-invariant-kernels",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 프롬프트를 여러 번 돌려 고유 출력 수를 세는 법.",
    "related": [],
    "added": "2026-12-15"
   }
