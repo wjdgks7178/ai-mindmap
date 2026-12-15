@@ -220863,11 +220863,15 @@
    "label": "스테이징 리허설",
    "parent": "db-backup-before-change",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "운영 전에 같은 마이그레이션을 먼저 실행.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "restore-test",
+    "roll-forward-vs-rollback"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "required-additional-properties",
@@ -226843,6 +226847,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "역할 차이와 병행 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "lock-timeout",
+   "label": "lock_timeout",
+   "parent": "staging-rehearsal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잠금 대기 한도를 두어 서비스 정체를 막기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "access-exclusive-lock",
+   "label": "ACCESS EXCLUSIVE 잠금",
+   "parent": "staging-rehearsal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표 전체를 막는 가장 강한 잠금.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "not-valid-constraint",
+   "label": "NOT VALID 제약 추가",
+   "parent": "staging-rehearsal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제약을 먼저 걸고 나중에 검증하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "staging-drift",
+   "label": "스테이징 드리프트",
+   "parent": "staging-rehearsal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스테이징이 운영과 어긋나는 세 가지 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "database-branching",
+   "label": "데이터베이스 브랜칭",
+   "parent": "staging-rehearsal",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "copy-on-write로 운영 복사본을 몇 초에 만들기.",
    "related": [],
    "added": "2026-12-15"
   }
