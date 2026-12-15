@@ -220130,11 +220130,14 @@
    "label": "서브워드 정규화",
    "parent": "unigram-tokenizer",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 분할로 학습해 강건하게 만들기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "byte-level-models"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "token-based-routing",
@@ -224738,6 +224741,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "오타·잡음에 강한 이유와 한계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "bpe-dropout",
+   "label": "BPE-dropout",
+   "parent": "subword-regularization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병합을 무작위로 건너뛰어 분할을 다양화.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "sentencepiece-sampling",
+   "label": "SentencePiece 분할 샘플링",
+   "parent": "subword-regularization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "enable_sampling·alpha 옵션 사용.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "segmentation-robustness",
+   "label": "분할 견고성",
+   "parent": "subword-regularization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오타·희귀어에서 분할 변동에 강해지는 효과.",
    "related": [],
    "added": "2026-12-15"
   }
