@@ -219062,11 +219062,15 @@
    "label": "typical 샘플링",
    "parent": "top-p-vs-top-k",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정보량이 평균에 가까운 토큰을 뽑는 방식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "entropy",
+    "min-p-sampling"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "learned-position-embedding",
@@ -222167,6 +222171,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "차원별 r=L/λ로 보간 정도를 정하는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "mirostat-sampling",
+   "label": "Mirostat 샘플링",
+   "parent": "typical-sampling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표 정보량을 유지하도록 피드백으로 조절하는 디코딩.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "information-content-surprisal",
+   "label": "정보량(surprisal)",
+   "parent": "typical-sampling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "−log p로 재는 토큰의 놀라움.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "decoding-repetition-penalty",
+   "label": "반복 억제 디코딩",
+   "parent": "typical-sampling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 문장을 줄이는 샘플링 기법 비교.",
    "related": [],
    "added": "2026-12-15"
   }
