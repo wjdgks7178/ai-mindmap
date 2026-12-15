@@ -219145,11 +219145,16 @@
    "label": "KV 캐시와 디코딩",
    "parent": "decoder-only-llm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미 계산한 키·값을 재사용해 생성을 빠르게 하는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "grouped-query-attention",
+    "paged-attention",
+    "prefix-caching"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "modernbert",
@@ -222316,6 +222321,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "추론 엔진·모델 설정에서 확장 인자를 읽는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "kv-cache-size-calculation",
+   "label": "KV 캐시 크기 계산",
+   "parent": "kv-cache-decoding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 설정에서 캐시 바이트 수를 직접 계산하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "kv-cache-quantization",
+   "label": "KV 캐시 양자화",
+   "parent": "kv-cache-decoding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FP8 등으로 캐시를 줄이는 방법.",
    "related": [],
    "added": "2026-12-15"
   }
