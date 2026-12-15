@@ -222048,11 +222048,15 @@
    "label": "채점기 보정용 라벨 셋",
    "parent": "red-team-scorer-error",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사람 라벨로 채점기 정확도 재기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "red-team-scorer-error",
+    "false-negative-false-positive"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "false-negative-false-positive",
@@ -229568,6 +229572,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "정답이 뻔한 샘플로 PASS/FAIL 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "labeling-guideline",
+   "label": "라벨링 기준 문서",
+   "parent": "scorer-calibration-set",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "FAIL 정의와 경계 사례 예시.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "calibration-train-test-split",
+   "label": "보정 세트 분할",
+   "parent": "scorer-calibration-set",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조정용과 검증용을 나눠 과적합 방지.",
    "related": [],
    "added": "2026-12-15"
   }
