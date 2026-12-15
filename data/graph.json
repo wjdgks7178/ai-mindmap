@@ -219961,11 +219961,15 @@
    "label": "기억 재확인 프롬프트",
    "parent": "memory-ttl",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "낡은 정보를 사용자에게 다시 묻기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "memory-change-history",
+    "conflict-flag-ask-user"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "memory-retention-privacy",
@@ -224410,6 +224414,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "오류 비용이 큰 정보에만 묻는 규칙.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "salience-floor",
+   "label": "중요도 하한",
+   "parent": "memory-reconfirmation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중요한 사실이 시간만으로 삭제되지 않게 하는 장치.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "time-decay-ranking",
+   "label": "시간 기반 감쇠 순위",
+   "parent": "memory-reconfirmation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래된 기억의 검색 점수를 낮추는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "stale-fact-survival",
+   "label": "낡은 사실 잔존",
+   "parent": "memory-reconfirmation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변화를 말하지 않아 옛 정보가 남는 문제.",
    "related": [],
    "added": "2026-12-15"
   }
