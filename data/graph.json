@@ -220581,11 +220581,14 @@
    "label": "이벤트 순서 비보장",
    "parent": "idempotent-event-handling",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서에 의존하지 않는 설계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "replay-attack-timestamp"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "webhook-retry-policy",
@@ -225732,6 +225735,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "git diff --staged로 담긴 내용을 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "event-as-notification",
+   "label": "이벤트는 알림, 진실은 API",
+   "parent": "event-ordering-no-guarantee",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이벤트 내용 대신 API 조회로 상태를 확정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "state-based-processing",
+   "label": "상태 기반 처리",
+   "parent": "event-ordering-no-guarantee",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서 대신 객체의 현재 상태로 전이를 계산.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "async-queue-spike",
+   "label": "비동기 큐와 급증 대응",
+   "parent": "event-ordering-no-guarantee",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월초 갱신 같은 급증을 큐로 흡수.",
    "related": [],
    "added": "2026-12-15"
   }
