@@ -220047,11 +220047,14 @@
    "label": "신뢰 수준 표시 프롬프트",
    "parent": "provenance-tagging",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "미검증 기억을 참고로 표시.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "untrusted-input-quarantine"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "memory-audit-log",
@@ -224520,6 +224523,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "조직 공통 지식을 읽기 전용으로 두는 설계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "memory-metadata-fields",
+   "label": "기억 메타데이터 필드",
+   "parent": "trust-level-prompting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "source·trust·verified·date를 시스템이 붙이는 설계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "code-level-action-guard",
+   "label": "코드 수준 행동 차단",
+   "parent": "trust-level-prompting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프롬프트가 아닌 권한 검사로 위험 행동 막기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "poisoned-memory-test-set",
+   "label": "오염 기억 시험 세트",
+   "parent": "trust-level-prompting",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오염 기억을 섞어 지시 추종률을 재는 시험.",
    "related": [],
    "added": "2026-12-15"
   }
