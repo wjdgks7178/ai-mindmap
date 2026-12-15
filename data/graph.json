@@ -220019,11 +220019,14 @@
    "label": "신뢰 낮은 입력 격리",
    "parent": "memory-write-permission",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "외부 문서에서 나온 기억을 분리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "memory-retention-privacy"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "trust-level-prompting",
@@ -224301,6 +224304,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "무엇을 기억으로 남길지 명시적 정책으로 정하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "memory-poisoning-minja",
+   "label": "메모리 오염 공격 MINJA",
+   "parent": "untrusted-input-quarantine",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의만으로 에이전트가 오염 기록을 쓰게 하는 공격.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "candidate-to-trusted-promotion",
+   "label": "후보 → 신뢰 기억 승격",
+   "parent": "untrusted-input-quarantine",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증을 거쳐 승격하는 절차.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "external-content-tagging",
+   "label": "외부 콘텐츠 태깅",
+   "parent": "untrusted-input-quarantine",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출처 유형을 기억에 붙이는 방법.",
    "related": [],
    "added": "2026-12-15"
   }
