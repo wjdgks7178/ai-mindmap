@@ -220545,11 +220545,15 @@
    "label": "일정 시간 비교",
    "parent": "signature-verification-hmac",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "타이밍 공격을 막는 문자열 비교.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "replay-attack-timestamp",
+    "signature-verification-hmac"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "processed-events-table",
@@ -225586,6 +225590,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "0이면 최신성 검사가 꺼지는 문제.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "timing-attack-basics",
+   "label": "타이밍 공격 기초",
+   "parent": "constant-time-compare",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실행 시간 차이로 비밀을 추정하는 공격.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "language-compare-functions",
+   "label": "언어별 일정 시간 비교 함수",
+   "parent": "constant-time-compare",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Python·Node·Go·Java·PHP의 함수 이름과 주의점.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "code-review-secret-compare",
+   "label": "코드 리뷰: 비밀 비교 점검",
+   "parent": "constant-time-compare",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AI 생성 코드의 == 비교를 찾아 교체.",
    "related": [],
    "added": "2026-12-15"
   }
