@@ -220142,11 +220142,14 @@
    "label": "토큰 카운팅의 제한",
    "parent": "count-tokens-before-call",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버 도구·URL 소스 등 미지원 항목.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "task-budgets"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "token-budget-table",
@@ -224556,6 +224559,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "오염 기억을 섞어 지시 추종률을 재는 시험.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "base64-for-counting",
+   "label": "카운팅용 base64 전송",
+   "parent": "count-tokens-limits",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미지·PDF를 base64로 보내야 세어짐.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "usage-based-budgeting",
+   "label": "usage 누적 예산 관리",
+   "parent": "count-tokens-limits",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버 도구 요청은 응답 usage로 예산 추적.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "count-tokens-rate-limit",
+   "label": "카운팅 분당 한도",
+   "parent": "count-tokens-limits",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용 등급별 RPM과 독립 한도.",
    "related": [],
    "added": "2026-12-15"
   }
