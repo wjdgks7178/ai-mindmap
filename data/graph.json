@@ -220134,11 +220134,15 @@
    "label": "토큰 수 기반 모델 라우팅",
    "parent": "count-tokens-before-call",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "입력 길이로 모델을 고르기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "difficulty-estimation",
+    "count-tokens-limits"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "count-tokens-limits",
@@ -224628,6 +224632,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "한국어 등 언어마다 증가폭이 다를 수 있음.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "routing-safety-margin",
+   "label": "라우팅 안전 여유",
+   "parent": "token-based-routing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도 경계에서 추정 오차를 고려한 여유.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "chunk-and-merge",
+   "label": "분할 후 병합",
+   "parent": "token-based-routing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도를 넘는 입력을 나눠 처리하고 합치기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "length-plus-difficulty-routing",
+   "label": "길이+난이도 라우팅",
+   "parent": "token-based-routing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 신호를 함께 쓰는 라우팅 규칙.",
    "related": [],
    "added": "2026-12-15"
   }
