@@ -220687,11 +220687,14 @@
    "label": "부정 응답 캐시",
    "parent": "dns-propagation-ttl",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "없는 이름도 캐시되는 현상.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "txt-record-verification"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "acme-protocol",
@@ -226109,6 +226112,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "이메일 인증에 쓰이는 TXT 레코드.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "nxdomain-vs-nodata",
+   "label": "NXDOMAIN vs NODATA",
+   "parent": "negative-caching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름이 없는 경우와 유형이 없는 경우.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "soa-minimum-field",
+   "label": "SOA MINIMUM 필드",
+   "parent": "negative-caching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부정 TTL을 정하는 SOA의 필드.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "create-record-before-testing",
+   "label": "레코드 먼저 만들고 확인",
+   "parent": "negative-caching",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부정 캐시를 피하는 작업 순서.",
    "related": [],
    "added": "2026-12-15"
   }
