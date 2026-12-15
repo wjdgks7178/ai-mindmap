@@ -222010,11 +222010,16 @@
    "label": "프로브-탐지기 짝",
    "parent": "garak-scanner",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시험과 판정을 짝지어 설계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "garak-scanner",
+    "garak-report-reading",
+    "red-team-scorer-error"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "input-normalization-defense",
@@ -229526,6 +229531,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 프로브로 전후 비교.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "primary-extended-detectors",
+   "label": "주 탐지기와 보조 탐지기",
+   "parent": "probe-detector-pairing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 탐지기로 판정 신뢰도 높이기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "probe-goal-statement",
+   "label": "프로브 목표 문장",
+   "parent": "probe-detector-pairing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험이 노리는 실패를 명령형으로 적기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "detector-sanity-test",
+   "label": "탐지기 동작 점검",
+   "parent": "probe-detector-pairing",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답이 뻔한 샘플로 PASS/FAIL 확인.",
    "related": [],
    "added": "2026-12-15"
   }
