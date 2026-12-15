@@ -221246,11 +221246,14 @@
    "label": "Providers 인터페이스",
    "parent": "layered-architecture-invariant",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "횡단 관심사를 한 곳으로 모으는 설계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "structural-tests"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "structural-tests",
@@ -227750,6 +227753,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "지역 장애 시 대체 지역 지정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cross-cutting-concerns",
+   "label": "횡단 관심사",
+   "parent": "providers-interface",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증·로깅처럼 여러 곳에 걸치는 기능.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dependency-injection-basics",
+   "label": "의존성 주입 기초",
+   "parent": "providers-interface",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구현을 밖에서 넣는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "provider-lint-rule",
+   "label": "Providers 강제 린트 규칙",
+   "parent": "providers-interface",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "직접 import를 막는 규칙 예.",
    "related": [],
    "added": "2026-12-15"
   }
