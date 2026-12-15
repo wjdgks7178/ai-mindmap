@@ -221593,11 +221593,15 @@
    "label": "만족도 임계값",
    "parent": "satisfaction-score",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "병합·배포 결정을 위한 기준 점수.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "satisfaction-score",
+    "private-test-repo"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "token-spend-benchmark",
@@ -228559,6 +228563,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "시험 저장소 접근 설계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "critical-scenarios",
+   "label": "치명 시나리오 별도 조건",
+   "parent": "satisfaction-threshold",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균과 별개로 반드시 통과할 시나리오.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "llm-judge-agreement",
+   "label": "LLM 판정자 일치도",
+   "parent": "satisfaction-threshold",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 판단과 비교해 신뢰도 확인.",
    "related": [],
    "added": "2026-12-15"
   }
