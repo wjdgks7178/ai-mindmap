@@ -219209,11 +219209,15 @@
    "label": "FP16·BF16 정밀도",
    "parent": "floating-point-non-associativity",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "낮은 정밀도가 오차를 키우는 이유.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "mixed-precision-training",
+    "quantization"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "batch-invariant-kernels",
@@ -222490,6 +222494,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "PyTorch에서 마스크 패턴을 코드로 정의하는 어텐션.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "tf32-fp8-formats",
+   "label": "TF32와 FP8 형식",
+   "parent": "fp16-bf16-precision",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더 새로운 저정밀 형식과 쓰임.",
    "related": [],
    "added": "2026-12-15"
   }
