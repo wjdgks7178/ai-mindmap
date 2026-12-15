@@ -220695,11 +220695,14 @@
    "label": "ACME 프로토콜",
    "parent": "https-tls-basics",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인증서 자동 발급 절차.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "txt-record-verification"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "certificate-transparency",
@@ -225978,6 +225981,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "테스트 명령과 결과를 적는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "http-01-challenge",
+   "label": "HTTP-01 챌린지",
+   "parent": "acme-protocol",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "80 포트 파일로 소유를 증명하는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dns-01-challenge",
+   "label": "DNS-01 챌린지",
+   "parent": "acme-protocol",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TXT 레코드로 증명하고 와일드카드를 지원.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "short-lived-certs",
+   "label": "단기(6일) 인증서",
+   "parent": "acme-protocol",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수명이 짧은 인증서의 갱신 주기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "random-renewal-time",
+   "label": "무작위 시각 갱신",
+   "parent": "acme-protocol",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신 트래픽 몰림을 피하는 권고.",
    "related": [],
    "added": "2026-12-15"
   }
