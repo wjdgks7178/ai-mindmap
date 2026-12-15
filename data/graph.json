@@ -219801,11 +219801,14 @@
    "label": "모델별 생각 끄기 규칙",
    "parent": "between-tools-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "disabled·between_tools 지원 차이.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "thinking-steering-prompt"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "latency-first-token",
@@ -223797,6 +223800,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "요청마다 thinking_tokens를 기록해 분포 보기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "models-api-capabilities",
+   "label": "Models API 능력 조회",
+   "parent": "thinking-disable-rules-by-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "capabilities.thinking 필드로 허용 값을 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "thinking-off-side-effects",
+   "label": "thinking 끈 뒤의 부작용",
+   "parent": "thinking-disable-rules-by-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 호출이 텍스트로 나오는 등 모델별 경고.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "progress-updates",
+   "label": "진행 업데이트(progress updates)",
+   "parent": "thinking-disable-rules-by-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 호출 사이에 모델이 쓰는 짧은 안내.",
    "related": [],
    "added": "2026-12-15"
   }
