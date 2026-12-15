@@ -220076,11 +220076,14 @@
    "label": "토크나이저 변경의 영향",
    "parent": "token-count-by-language",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 교체 시 토큰 수가 달라지는 문제.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "count-tokens-limits"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "korean-token-efficiency",
@@ -224592,6 +224595,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "사용 등급별 RPM과 독립 한도.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "token-ratio-measurement",
+   "label": "토큰 증가율 측정",
+   "parent": "tokenizer-change-impact",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 모델로 count_tokens를 비교해 증가율 구하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cost-forecast-after-migration",
+   "label": "이전 후 비용 예측",
+   "parent": "tokenizer-change-impact",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰 증가율을 월 비용에 반영.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "language-specific-token-ratio",
+   "label": "언어별 토큰 증가율",
+   "parent": "tokenizer-change-impact",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한국어 등 언어마다 증가폭이 다를 수 있음.",
    "related": [],
    "added": "2026-12-15"
   }
