@@ -220595,11 +220595,15 @@
    "label": "웹훅 재시도 정책",
    "parent": "webhook-queue-async",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제공자별 재전송 기간과 백오프.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "webhook-queue-async",
+    "event-ordering-no-guarantee"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "ngrok-tunnel",
@@ -225768,6 +225772,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "월초 갱신 같은 급증을 큐로 흡수.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "webhook-failure-status-table",
+   "label": "웹훅 실패 상태 표",
+   "parent": "webhook-retry-policy",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연결 불가·3xx·4xx·5xx·TLS·시간 초과 원인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "manual-resend-window",
+   "label": "수동 재전송 가능 기간",
+   "parent": "webhook-retry-policy",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대시보드 15일·CLI 30일.",
    "related": [],
    "added": "2026-12-15"
   }
