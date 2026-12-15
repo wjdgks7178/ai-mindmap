@@ -51,4 +51,3 @@ ALTER TABLE users DROP COLUMN nickname_deprecated;
 
 ## 더 읽을거리
 - [Prisma: Expand and contract](https://www.prisma.io/docs/orm/prisma-migrate/workflows/expand-and-contract) — 단계별 예시.
-- [Liquibase: Expand-contract pattern](https://www.liquibase.com/technical-glossary/expand-contract-pattern) — 패턴 개요(검색 결과로 확인, 본문은 열지 않음).

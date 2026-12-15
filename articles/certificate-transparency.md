@@ -48,4 +48,3 @@ flowchart LR
 
 ## 더 읽을거리
 - [How CT works](https://certificate.transparency.dev/howctworks/) — 로그·SCT·모니터 설명.
-- [crt.sh](https://crt.sh/) — CT 로그 검색 서비스(이 실행에서는 접속 실패, 존재만 언급).

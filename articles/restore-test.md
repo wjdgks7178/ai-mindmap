@@ -57,4 +57,3 @@ dropdb restore_test
 
 ## 더 읽을거리
 - [PostgreSQL Backup Verification (DEV Community)](https://dev.to/piteradyson/postgresql-backup-verification-how-to-test-and-validate-your-postgresql-backups-b2f) — 검증 단계·주기.
-- [PostgreSQL pg_restore 문서](https://www.postgresql.org/docs/current/app-pgrestore.html) — 옵션 확인용(이번 실행에선 열지 않음).
