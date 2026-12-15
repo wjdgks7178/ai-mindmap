@@ -219775,11 +219775,15 @@
    "label": "첫 요청에 몰리는 추론",
    "parent": "interleaved-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도구 루프의 생각 분포.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "thinking-steering-prompt",
+    "task-budgets"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "tool-result-evaluation",
@@ -223771,6 +223775,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "지시·반환 형식·증거를 정하는 약속.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "forced-tool-use-thinking",
+   "label": "강제 도구 사용과 thinking",
+   "parent": "first-request-heavy-reasoning",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델별 forced tool use 허용 여부와 thinking 생략.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "per-request-thinking-logging",
+   "label": "요청별 thinking 로깅",
+   "parent": "first-request-heavy-reasoning",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청마다 thinking_tokens를 기록해 분포 보기.",
    "related": [],
    "added": "2026-12-15"
   }
