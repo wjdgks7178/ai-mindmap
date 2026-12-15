@@ -221666,11 +221666,14 @@
    "label": "사용자당 초당 토큰",
    "parent": "token-throughput",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스트리밍 속도 지표.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "time-to-first-token"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "liquid-cooling",
@@ -228709,6 +228712,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "첫 글자를 빨리 보여 체감 지연 줄이기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "concurrency-tradeoff",
+   "label": "동시성 트레이드오프",
+   "parent": "tokens-per-second-per-user",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "처리량과 개별 속도의 맞교환.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "slo-for-llm-serving",
+   "label": "LLM 서빙 SLO",
+   "parent": "tokens-per-second-per-user",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TTFT와 TPS를 함께 목표로 정하기.",
    "related": [],
    "added": "2026-12-15"
   }
