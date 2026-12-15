@@ -219180,11 +219180,14 @@
    "label": "패딩 마스크",
    "parent": "causal-vs-bidirectional",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치에서 빈 칸을 가리는 마스크.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "attention-mask"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "prefix-lm",
@@ -222428,6 +222431,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "분류·검색엔 인코더, 생성엔 디코더를 고르는 기준.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "left-padding-generation",
+   "label": "왼쪽 패딩과 생성",
+   "parent": "attention-mask-padding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "디코더 생성에서 왼쪽 패딩을 쓰는 이유.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pad-token-setting",
+   "label": "pad 토큰 설정",
+   "parent": "attention-mask-padding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "pad 토큰이 없는 모델에서 eos를 쓰는 처방과 주의.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "position-ids-with-padding",
+   "label": "패딩과 position_ids",
+   "parent": "attention-mask-padding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "왼쪽 패딩 시 위치 번호 보정.",
    "related": [],
    "added": "2026-12-15"
   }
