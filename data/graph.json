@@ -220803,11 +220803,14 @@
    "label": "Alembic 자동 생성",
    "parent": "migration-tools-flyway",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 차이로 리비전 만들기와 검토.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "alembic-stamp"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "roll-forward-vs-rollback",
@@ -226416,6 +226419,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "현재 스키마를 기준선으로 삼기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alembic-rename-column-manual",
+   "label": "이름 변경을 손으로 고치기",
+   "parent": "alembic-autogenerate",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "drop+add를 alter_column 이름 변경으로 바꾸기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alembic-compare-type-server-default",
+   "label": "compare_type과 server_default",
+   "parent": "alembic-autogenerate",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옵션별 감지 범위.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alembic-check-ci",
+   "label": "alembic check와 CI",
+   "parent": "alembic-autogenerate",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·DB 불일치를 자동 검출.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "naming-convention-constraints",
+   "label": "제약 이름 규칙",
+   "parent": "alembic-autogenerate",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름 없는 제약이 감지 안 되는 이유.",
    "related": [],
    "added": "2026-12-15"
   }
