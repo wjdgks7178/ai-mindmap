@@ -220055,11 +220055,15 @@
    "label": "메모리 감사 로그",
    "parent": "provenance-tagging",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "쓰기·삭제 기록 보관.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "untrusted-input-quarantine",
+    "memory-change-history"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "tokenizer-change-impact",
@@ -224447,6 +224451,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "변화를 말하지 않아 옛 정보가 남는 문제.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "causal-attribution-audit",
+   "label": "인과 귀속 감사",
+   "parent": "memory-audit-log",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기억이 해로운 출력에 기여한 정도를 추정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "memory-log-schema",
+   "label": "기억 로그 스키마",
+   "parent": "memory-audit-log",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기·읽기·수정·승격 로그 항목 정의.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "audit-log-access-control",
+   "label": "감사 로그 접근 통제",
+   "parent": "memory-audit-log",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그 접근 권한과 보관기간 관리.",
    "related": [],
    "added": "2026-12-15"
   }
