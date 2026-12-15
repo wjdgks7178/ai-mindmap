@@ -221680,11 +221680,14 @@
    "label": "액체 냉각",
    "parent": "performance-per-watt",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "고밀도 AI 시스템의 냉각 방식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tco-ai-infra"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "tco-ai-infra",
@@ -228734,6 +228737,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "TTFT와 TPS를 함께 목표로 정하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "direct-to-chip-cooling",
+   "label": "직접 칩 냉각",
+   "parent": "liquid-cooling",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "냉각판으로 GPU 열을 바로 제거.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "immersion-cooling",
+   "label": "침지 냉각",
+   "parent": "liquid-cooling",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버를 유전 액체에 담그는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "rack-power-density",
+   "label": "랙 전력 밀도",
+   "parent": "liquid-cooling",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "kW/랙과 냉각 방식의 관계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pue",
+   "label": "PUE 전력 사용 효율",
+   "parent": "liquid-cooling",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터센터 전체 전력 대비 IT 전력 비.",
    "related": [],
    "added": "2026-12-15"
   }
