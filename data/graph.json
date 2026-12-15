@@ -220115,11 +220115,15 @@
    "label": "바이트 수준 모델",
    "parent": "multilingual-tokenizer-fairness",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "토크나이저 없이 바이트를 직접 다루는 모델.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "korean-token-efficiency",
+    "sentencepiece"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "subword-regularization",
@@ -224701,6 +224705,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "시스템 프롬프트만 영어로 쓸 때 토큰·품질 점검.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "entropy-patching",
+   "label": "엔트로피 기반 패치",
+   "parent": "byte-level-models",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 난이도에 따라 바이트 묶음 크기를 바꾸는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "utf8-byte-cost",
+   "label": "UTF-8 바이트 비용",
+   "parent": "byte-level-models",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어별 문자당 바이트 수와 시퀀스 길이.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "token-free-robustness",
+   "label": "토큰 없는 모델의 견고성",
+   "parent": "byte-level-models",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오타·잡음에 강한 이유와 한계.",
    "related": [],
    "added": "2026-12-15"
   }
