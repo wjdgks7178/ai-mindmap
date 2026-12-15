@@ -220792,11 +220792,14 @@
    "label": "체크섬 불일치",
    "parent": "schema-migrations-table",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "적용 후 파일이 바뀌었을 때 오류.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "roll-forward-vs-rollback"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "alembic-autogenerate",
@@ -220817,11 +220820,15 @@
    "label": "앞으로 고치기 vs 되돌리기",
    "parent": "migration-tools-flyway",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "운영 변경 정정 전략.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "checksum-mismatch",
+    "restore-test"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "column-rename-deprecated",
@@ -226463,6 +226470,72 @@
    "status": "planned",
    "priority": 3,
    "summary": "이름 없는 제약이 감지 안 되는 이유.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "flyway-repair",
+   "label": "flyway repair",
+   "parent": "checksum-mismatch",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이력의 체크섬을 정정하는 명령.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "immutable-migrations",
+   "label": "적용된 마이그레이션은 불변",
+   "parent": "checksum-mismatch",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정정은 새 파일로 하는 원칙.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "flyway-validate-on-migrate",
+   "label": "validateOnMigrate",
+   "parent": "checksum-mismatch",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실행 전 자동 검증 설정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "transactional-ddl",
+   "label": "트랜잭션 DDL",
+   "parent": "roll-forward-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DB별 DDL 롤백 가능 여부.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "feature-toggle-db-change",
+   "label": "기능 토글로 우회",
+   "parent": "roll-forward-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마를 건드리지 않고 문제 기능 끄기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "flyway-undo-migrations",
+   "label": "Flyway undo 마이그레이션",
+   "parent": "roll-forward-vs-rollback",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "U 파일의 요건과 한계.",
    "related": [],
    "added": "2026-12-15"
   }
