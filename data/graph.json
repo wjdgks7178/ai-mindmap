@@ -220778,11 +220778,14 @@
    "label": "alembic stamp",
    "parent": "schema-migrations-table",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "장부를 도구 명령으로 맞추는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "alembic-autogenerate"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "checksum-mismatch",
@@ -226369,6 +226372,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "코드·OAuth 리디렉션의 옛 서브도메인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alembic-current-history",
+   "label": "alembic current와 history",
+   "parent": "alembic-stamp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장부 상태와 리비전 체인을 읽는 명령.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "create-all-vs-migrations",
+   "label": "create_all vs 마이그레이션",
+   "parent": "alembic-stamp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번에 만들기와 변경 이력 관리의 차이.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alembic-stamp-purge",
+   "label": "stamp --purge 주의점",
+   "parent": "alembic-stamp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장부를 비우는 복구용 옵션.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "adopting-alembic-existing-db",
+   "label": "기존 DB에 Alembic 도입",
+   "parent": "alembic-stamp",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 스키마를 기준선으로 삼기.",
    "related": [],
    "added": "2026-12-15"
   }
