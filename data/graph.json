@@ -219164,11 +219164,16 @@
    "label": "ModernBERT",
    "parent": "decoder-only-llm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최신 인코더 전용 모델.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "bert",
+    "rope-base-theta",
+    "text-embedding"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "attention-mask-padding",
@@ -222379,6 +222384,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "무관한 문서를 붙인 장문 학습 데이터의 문제.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alternating-local-global-attention",
+   "label": "교차 지역·전역 어텐션",
+   "parent": "modernbert",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 층마다 전역 어텐션을 끼우는 구조.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "geglu-activation",
+   "label": "GeGLU 활성화",
+   "parent": "modernbert",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "게이트가 있는 GELU 변형 활성화 함수.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "unpadding-sequence-packing",
+   "label": "언패딩과 시퀀스 패킹",
+   "parent": "modernbert",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패딩 낭비 없이 배치를 처리하는 기법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "encoder-vs-decoder-use-cases",
+   "label": "인코더 vs 디코더 용도 선택",
+   "parent": "modernbert",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류·검색엔 인코더, 생성엔 디코더를 고르는 기준.",
    "related": [],
    "added": "2026-12-15"
   }
