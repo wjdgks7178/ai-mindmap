@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14",
+ "updated": "2026-12-15",
  "nodes": [
   {
    "id": "ai",
@@ -219005,11 +219005,14 @@
    "label": "RoPE의 base(θ)",
    "parent": "rope",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "base 값이 구분 가능한 거리를 정하는 원리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "context-window"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "rope-relative-property",
@@ -222035,6 +222038,39 @@
    "summary": "자동 채점이 놓치는 문제 찾기.",
    "related": [],
    "added": "2026-12-14"
+  },
+  {
+   "id": "position-interpolation",
+   "label": "위치 보간(Position Interpolation)",
+   "parent": "rope-base-theta",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치 번호를 줄여 학습 범위 안에 맞추는 확장법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "rope-wavelength",
+   "label": "RoPE 파장 계산",
+   "parent": "rope-base-theta",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주파수·파장 식과 차원별 값을 직접 계산하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "yarn-extension",
+   "label": "YaRN",
+   "parent": "rope-base-theta",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원별로 보간 정도를 달리하는 컨텍스트 확장.",
+   "related": [],
+   "added": "2026-12-15"
   }
  ]
 }
