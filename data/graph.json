@@ -220835,22 +220835,28 @@
    "label": "_deprecated로 이름 바꾸기",
    "parent": "two-step-column-removal",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "숨은 사용처를 드러내는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "restore-test"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "restore-test",
    "label": "복원 테스트",
    "parent": "db-backup-before-change",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "백업이 실제로 복원되는지 확인.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "column-rename-deprecated"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "staging-rehearsal",
@@ -226536,6 +226542,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "U 파일의 요건과 한계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "expand-migrate-contract",
+   "label": "expand-migrate-contract 패턴",
+   "parent": "column-rename-deprecated",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추가→이전→삭제 3단계.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "find-hidden-column-usage",
+   "label": "컬럼 숨은 사용처 찾기",
+   "parent": "column-rename-deprecated",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뷰·트리거·BI 쿼리까지 검색.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dual-write-period",
+   "label": "이중 기록 기간",
+   "parent": "column-rename-deprecated",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛·새 컬럼에 동시에 쓰는 전환기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pitr-wal-archive",
+   "label": "PITR과 WAL 아카이브",
+   "parent": "restore-test",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특정 시점으로 되돌리는 복구.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "backup-checksum-verify",
+   "label": "백업 체크섬 검증",
+   "parent": "restore-test",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일이 변조·손상되지 않았는지 확인.",
    "related": [],
    "added": "2026-12-15"
   }
