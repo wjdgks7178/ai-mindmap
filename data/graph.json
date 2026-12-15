@@ -220392,11 +220392,14 @@
    "label": "동시 실행 제한",
    "parent": "rate-limit-429",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "병렬 호출 수 조절.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "rate-limit-429"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "same-origin-policy",
@@ -225367,6 +225370,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "규모·업종 차이를 고려한 적용.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "aimd-concurrency",
+   "label": "AIMD 동시 수 조절",
+   "parent": "concurrency-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성공 시 증가·429 시 절반으로 줄이는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ratelimit-headers",
+   "label": "속도 제한 응답 헤더",
+   "parent": "concurrency-limit",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "anthropic-ratelimit-* 헤더 읽기.",
    "related": [],
    "added": "2026-12-15"
   }
