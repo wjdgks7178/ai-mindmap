@@ -220570,11 +220570,15 @@
    "label": "처리 이벤트 테이블",
    "parent": "idempotent-event-handling",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이벤트 ID 유일 제약으로 중복 방지.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "event-ordering-no-guarantee",
+    "webhook-retry-policy"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "event-ordering-no-guarantee",
@@ -225831,6 +225835,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "인증서·중간 인증서 문제 점검.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "unique-constraint-insert",
+   "label": "유일 제약 삽입으로 중복 판정",
+   "parent": "processed-events-table",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조회 후 삽입의 경쟁 상태를 피하는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "event-status-column",
+   "label": "이벤트 상태 열",
+   "parent": "processed-events-table",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "received·done·failed로 재처리 규칙 정하기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "processed-events-retention",
+   "label": "처리 이벤트 보관·정리",
+   "parent": "processed-events-table",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재시도 기간 이후 행을 삭제.",
    "related": [],
    "added": "2026-12-15"
   }
