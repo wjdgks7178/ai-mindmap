@@ -219077,11 +219077,14 @@
    "label": "학습형 위치 임베딩",
    "parent": "sinusoidal-position",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "위치별 벡터를 학습하는 방식과 길이 제한.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "rope"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "wavelength-geometric",
@@ -222204,6 +222207,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "반복 문장을 줄이는 샘플링 기법 비교.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "max-position-embeddings",
+   "label": "max_position_embeddings 설정",
+   "parent": "learned-position-embedding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 설정 파일에서 위치 표 크기를 읽는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "position-embedding-probing",
+   "label": "위치 임베딩 탐침 연구",
+   "parent": "learned-position-embedding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습된 위치 벡터가 위치를 얼마나 담는지 보는 실험.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "bert-512-limit",
+   "label": "BERT 512 토큰 한계와 슬라이딩 윈도우",
+   "parent": "learned-position-embedding",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 문서를 잘라 처리하는 실무 방법.",
    "related": [],
    "added": "2026-12-15"
   }
