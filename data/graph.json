@@ -219413,11 +219413,15 @@
    "label": "선호 모델 평가 쌍",
    "parent": "preference-model-bias",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정답 vs 듣기 좋은 오답으로 PM 점검.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "rlhf",
+    "sycophancy"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "optimization-strength-limit",
@@ -222925,6 +222929,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "내 글과 타인 글을 섞어 출처를 가리고 비교.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "length-bias-control",
+   "label": "길이 편향 통제",
+   "parent": "pm-eval-pairs",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쌍의 답 길이를 맞춰 길이 효과를 제거.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "position-swap-test",
+   "label": "순서 교환 시험",
+   "parent": "pm-eval-pairs",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "A/B 순서를 바꿔 위치 편향 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "rewardbench",
+   "label": "RewardBench",
+   "parent": "pm-eval-pairs",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보상 모델을 쌍별로 비교하는 공개 벤치마크.",
    "related": [],
    "added": "2026-12-15"
   }
