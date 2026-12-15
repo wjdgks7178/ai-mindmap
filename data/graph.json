@@ -219704,11 +219704,14 @@
    "label": "캐시 미스 진단",
    "parent": "per-message-effort",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "cache_read 토큰이 0이 되는 원인 찾기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "prefix-caching"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "thinking-steering-prompt",
@@ -223579,6 +223582,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "기본값 변경에 휘둘리지 않도록 명시.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "prefix-diff-method",
+   "label": "접두부 diff 방법",
+   "parent": "cache-miss-diagnosis",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "직전·현재 요청의 앞부분을 비교해 변경점 찾기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cache-usage-fields",
+   "label": "캐시 사용량 필드",
+   "parent": "cache-miss-diagnosis",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "cache_creation_input_tokens와 cache_read_input_tokens 읽기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "cache-ttl-expiry",
+   "label": "캐시 TTL과 만료",
+   "parent": "cache-miss-diagnosis",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "설정 변경이 아닌 시간 경과로 캐시가 사라지는 경우.",
    "related": [],
    "added": "2026-12-15"
   }
