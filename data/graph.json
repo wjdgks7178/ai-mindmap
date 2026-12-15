@@ -219194,11 +219194,15 @@
    "label": "프리픽스 LM",
    "parent": "causal-vs-bidirectional",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "앞부분은 양방향, 뒷부분은 인과로 보는 구조.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "t5",
+    "decoder-only-llm"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "fp16-bf16-precision",
@@ -222464,6 +222468,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "왼쪽 패딩 시 위치 번호 보정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ul2-objective",
+   "label": "UL2 혼합 목적",
+   "parent": "prefix-lm",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인과·프리픽스·디노이징을 섞어 학습하는 방식.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "flex-attention",
+   "label": "FlexAttention",
+   "parent": "prefix-lm",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PyTorch에서 마스크 패턴을 코드로 정의하는 어텐션.",
    "related": [],
    "added": "2026-12-15"
   }
