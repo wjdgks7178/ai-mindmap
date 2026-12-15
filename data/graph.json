@@ -219253,11 +219253,16 @@
    "label": "다수결 샘플링",
    "parent": "multi-sample-eval",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 답 중 가장 많은 것 선택.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "self-consistency",
+    "best-of-n",
+    "pass-at-k"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "eval-variance-reporting",
@@ -222567,6 +222572,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "샘플러·학습기 로그확률 KL로 불일치를 재는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "universal-self-consistency",
+   "label": "Universal Self-Consistency",
+   "parent": "majority-voting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자유 서술 답에서 모델이 가장 일관된 답을 고르는 변형.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "answer-extraction",
+   "label": "최종 답 추출",
+   "parent": "majority-voting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "풀이에서 비교 가능한 최종 답을 뽑는 방법.",
    "related": [],
    "added": "2026-12-15"
   }
