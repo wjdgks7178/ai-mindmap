@@ -220651,11 +220651,14 @@
    "label": "dig와 nslookup",
    "parent": "dns-records-a-cname-mx-txt",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "DNS 응답과 TTL을 직접 조회.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "dns-propagation-ttl"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "txt-record-verification",
@@ -226145,6 +226148,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "부정 캐시를 피하는 작업 순서.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dig-trace",
+   "label": "dig +trace로 위임 추적",
+   "parent": "dig-nslookup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "루트→TLD→권한 서버 순서를 눈으로 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dig-short-answer-options",
+   "label": "dig 출력 줄이기 옵션",
+   "parent": "dig-nslookup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "+short·+noall +answer 등 읽기 좋은 출력.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "nslookup-interactive-mode",
+   "label": "nslookup 대화형 모드",
+   "parent": "dig-nslookup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "set type·server로 여러 질의를 이어서.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "public-dns-resolvers-compare",
+   "label": "공개 DNS 리졸버 비교",
+   "parent": "dig-nslookup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1.1.1.1·8.8.8.8로 같은 질문을 던져 비교.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "dns-error-nxdomain-servfail",
+   "label": "NXDOMAIN과 SERVFAIL 읽기",
+   "parent": "dig-nslookup",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답 코드로 원인을 가르는 법.",
    "related": [],
    "added": "2026-12-15"
   }
