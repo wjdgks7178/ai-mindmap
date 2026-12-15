@@ -219690,11 +219690,14 @@
    "label": "모델 교체 시 effort 재보정",
    "parent": "effort-sweep",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 레벨이 다른 양의 생각을 만든다는 점.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "effort-eval-table"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "cache-miss-diagnosis",
@@ -223543,6 +223546,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "effort별 비용 효율 비교.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "default-effort-differences",
+   "label": "모델별 기본 effort 차이",
+   "parent": "effort-regression-on-model-upgrade",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Opus 5.5와 Haiku 5.5의 medium 기본값.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "upgrade-regression-test",
+   "label": "모델 업그레이드 회귀 시험",
+   "parent": "effort-regression-on-model-upgrade",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교체 전후 같은 평가셋으로 비교하는 절차.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "explicit-effort-pinning",
+   "label": "effort 명시 고정",
+   "parent": "effort-regression-on-model-upgrade",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본값 변경에 휘둘리지 않도록 명시.",
    "related": [],
    "added": "2026-12-15"
   }
