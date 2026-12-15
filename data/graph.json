@@ -221179,11 +221179,15 @@
    "label": "세션당 한 기능",
    "parent": "feature-list-json",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "성급한 완료 선언을 막는 범위 제한.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "passes-field-rule",
+    "session-end-handoff"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "session-end-handoff",
@@ -227485,6 +227489,17 @@
    "status": "planned",
    "priority": 3,
    "summary": "권한·훅으로 테스트 변경을 자동 차단.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "session-restart-cost",
+   "label": "세션 시작 비용",
+   "parent": "one-feature-per-session",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매 세션 상태를 읽는 오버헤드.",
    "related": [],
    "added": "2026-12-15"
   }
