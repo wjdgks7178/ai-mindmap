@@ -219531,11 +219531,15 @@
    "label": "감시용 모델",
    "parent": "cot-monitoring",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "CoT를 읽는 별도 LLM 설계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "llm-as-judge",
+    "reward-hacking"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "done-means-evidence",
@@ -223164,6 +223168,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "CoT 감시 가능성을 재는 벤치마크.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "monitor-prompt-design",
+   "label": "감시 프롬프트 설계",
+   "parent": "monitor-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기준·출력 형식·근거 인용을 정하는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "monitor-escalation-policy",
+   "label": "감시 결과 에스컬레이션",
+   "parent": "monitor-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 임계값과 사람 검토·중단 규칙.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "monitor-awareness-risk",
+   "label": "감시 인지 위험",
+   "parent": "monitor-model",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 감시를 알아채면 달라질 수 있다는 우려.",
    "related": [],
    "added": "2026-12-15"
   }
