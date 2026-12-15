@@ -220614,11 +220614,15 @@
    "label": "ngrok 터널",
    "parent": "local-webhook-testing",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "임시 공개 URL로 로컬 서버 노출.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "webhook-delivery-debug",
+    "gitignore-secrets"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "webhook-delivery-debug",
@@ -225868,6 +225872,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "재시도 기간 이후 행을 삭제.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "tunnel-security-checklist",
+   "label": "터널 사용 보안 점검표",
+   "parent": "ngrok-tunnel",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "터널 종료·서명 검증·민감 데이터 노출 방지.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "provider-cli-forwarding",
+   "label": "제공자 CLI 포워딩",
+   "parent": "ngrok-tunnel",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "stripe listen처럼 공개 URL 없이 로컬로 전달.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "ngrok-local-agent-api",
+   "label": "ngrok 로컬 에이전트 API",
+   "parent": "ngrok-tunnel",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "127.0.0.1:4040에서 공개 URL 읽기.",
    "related": [],
    "added": "2026-12-15"
   }
