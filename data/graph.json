@@ -219790,11 +219790,15 @@
    "label": "도구 결과 평가",
    "parent": "interleaved-thinking",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결과를 받고 다음 행동을 정하는 생각.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "done-means-evidence",
+    "first-request-heavy-reasoning"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "thinking-disable-rules-by-model",
@@ -224050,6 +224054,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "성공/실패를 잘못 판정해 잘못 학습하는 문제.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "tool-result-sanity-check",
+   "label": "도구 결과 타당성 점검",
+   "parent": "tool-result-evaluation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단위·범위·상식에 맞는지 코드로 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "empty-result-handling",
+   "label": "빈 결과 처리",
+   "parent": "tool-result-evaluation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0건 결과에서 재시도·보고하는 규칙.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "tool-output-as-data",
+   "label": "도구 출력은 데이터",
+   "parent": "tool-result-evaluation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 결과 속 지시를 따르지 않는 원칙.",
    "related": [],
    "added": "2026-12-15"
   }
