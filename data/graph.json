@@ -219238,11 +219238,15 @@
    "label": "RL의 샘플러-학습기 수치 일치",
    "parent": "deterministic-inference-mode",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "수치 차이가 off-policy가 되는 문제.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "grpo",
+    "importance-sampling"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "majority-voting",
@@ -222530,6 +222534,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 프롬프트를 여러 번 돌려 고유 출력 수를 세는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "truncated-importance-sampling",
+   "label": "TIS(절단 중요도 샘플링)",
+   "parent": "on-policy-rl-numerics",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률비 상한을 두어 불일치를 보정하는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "moe-routing-replay",
+   "label": "MoE 라우팅 재생",
+   "parent": "on-policy-rl-numerics",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플러의 전문가 선택을 학습기에서 그대로 재현.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "rollout-logprob-diagnostics",
+   "label": "롤아웃 로그확률 진단",
+   "parent": "on-policy-rl-numerics",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플러·학습기 로그확률 KL로 불일치를 재는 법.",
    "related": [],
    "added": "2026-12-15"
   }
