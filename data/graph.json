@@ -221091,22 +221091,29 @@
    "label": "Pages 사용자 지정 도메인",
    "parent": "github-pages-hosting",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도메인을 연결하는 절차.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "dig-nslookup",
+    "subdomain-takeover"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "pages-actions-deploy",
    "label": "Actions로 Pages 배포",
    "parent": "github-pages-hosting",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사용자 정의 워크플로 배포.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "pages-custom-domain"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "row-level-security",
@@ -227309,6 +227316,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "설치 전 확인할 항목.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "apex-domain-a-records",
+   "label": "apex 도메인과 A 레코드",
+   "parent": "pages-custom-domain",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "루트 도메인에 IP를 직접 연결.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pages-enforce-https",
+   "label": "Pages HTTPS 강제",
+   "parent": "pages-custom-domain",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인증서 발급 후 HTTPS 켜기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pages-domain-verification",
+   "label": "Pages 도메인 인증",
+   "parent": "pages-custom-domain",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탈취를 막는 소유 확인.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "wildcard-dns-risk",
+   "label": "와일드카드 DNS 위험",
+   "parent": "pages-custom-domain",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "*.도메인 레코드가 만드는 탈취 위험.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "github-actions-permissions",
+   "label": "Actions 권한과 토큰",
+   "parent": "pages-actions-deploy",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GITHUB_TOKEN의 permissions 설정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pages-artifact-limits",
+   "label": "Pages 아티팩트 제한",
+   "parent": "pages-actions-deploy",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크기·링크 금지 조건.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "github-environments",
+   "label": "GitHub 환경과 보호 규칙",
+   "parent": "pages-actions-deploy",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "github-pages 환경의 배포 보호.",
    "related": [],
    "added": "2026-12-15"
   }
