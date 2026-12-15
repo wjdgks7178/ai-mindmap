@@ -220001,11 +220001,14 @@
    "label": "충돌 표시 후 질문",
    "parent": "memory-conflict-resolution",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모순을 사용자에게 확인.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "untrusted-input-quarantine"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "memory-namespace-isolation",
@@ -224374,6 +224377,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "잘못된 갱신을 이전 값으로 되돌리기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "conflict-detection",
+   "label": "기억 충돌 탐지",
+   "parent": "conflict-flag-ask-user",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의미 충돌을 유사도·LLM으로 판정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pending-confirmation-state",
+   "label": "확인 대기 상태",
+   "parent": "conflict-flag-ask-user",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확정 전 두 값을 보관하고 행동엔 쓰지 않는 상태.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "question-fatigue-guard",
+   "label": "질문 피로 방지",
+   "parent": "conflict-flag-ask-user",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류 비용이 큰 정보에만 묻는 규칙.",
    "related": [],
    "added": "2026-12-15"
   }
