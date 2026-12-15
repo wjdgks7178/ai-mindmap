@@ -220104,11 +220104,15 @@
    "label": "언어별 예산 책정",
    "parent": "multilingual-tokenizer-fairness",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "언어마다 토큰 한도·단가 보정.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "korean-token-efficiency",
+    "tokenizer-change-impact"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "byte-level-models",
@@ -224774,6 +224778,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "오타·희귀어에서 분할 변동에 강해지는 효과.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "language-coefficient-table",
+   "label": "언어별 계수표",
+   "parent": "per-language-budgeting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영어=1 기준 입력·출력 계수를 표로 관리.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "pricing-fairness-policy",
+   "label": "요금 공정성 정책",
+   "parent": "per-language-budgeting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "언어 간 토큰 격차를 요금제에서 다루는 결정.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "domain-text-token-variance",
+   "label": "도메인 텍스트의 토큰 변동",
+   "parent": "per-language-budgeting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전문 용어·코드가 섞인 데이터의 토큰 비율.",
    "related": [],
    "added": "2026-12-15"
   }
