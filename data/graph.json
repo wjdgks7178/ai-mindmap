@@ -219033,11 +219033,15 @@
    "label": "ALiBi",
    "parent": "rope",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "회전 대신 거리 벌점을 어텐션에 더하는 대안.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "rope",
+    "positional-encoding"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "low-frequency-dims",
@@ -222105,6 +222109,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "cos·sin 곱과 쌍 교환으로 행렬곱 없이 계산.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "alibi-slopes",
+   "label": "ALiBi 기울기(slope) 설정",
+   "parent": "alibi-position",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "헤드마다 다른 등비수열 기울기를 고르는 법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "recency-bias",
+   "label": "근접 편향",
+   "parent": "alibi-position",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가까운 토큰을 더 보게 하는 성질과 장단점.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "length-extrapolation",
+   "label": "길이 외삽",
+   "parent": "alibi-position",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 길이보다 긴 입력을 다루는 능력.",
    "related": [],
    "added": "2026-12-15"
   }
