@@ -221146,22 +221146,28 @@
    "label": "Fluid compute",
    "parent": "serverless-functions",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 인스턴스에서 동시 실행.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "function-region-latency"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "function-region-latency",
    "label": "함수 지역과 지연",
    "parent": "serverless-functions",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터 가까이에 두기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "fluid-compute"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-15"
   },
   {
    "id": "passes-field-rule",
@@ -227667,6 +227673,83 @@
    "status": "planned",
    "priority": 3,
    "summary": "Docker로 직접 운영하는 방법.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "wait-until-background",
+   "label": "waitUntil 백그라운드 작업",
+   "parent": "fluid-compute",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답 후에도 작업 이어가기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "global-state-concurrency",
+   "label": "전역 상태와 동시성 주의",
+   "parent": "fluid-compute",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인스턴스 공유 시 변수 섞임.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "active-cpu-pricing",
+   "label": "Active CPU 과금",
+   "parent": "fluid-compute",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "I/O 대기 중에는 CPU 요금이 줄어드는 구조.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "data-gravity",
+   "label": "데이터 중력",
+   "parent": "function-region-latency",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터 가까이에 연산을 두는 원칙.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "multi-region-consistency",
+   "label": "멀티 리전과 일관성",
+   "parent": "function-region-latency",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 지역 배포 시 데이터 정합성.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "round-trip-count",
+   "label": "DB 왕복 횟수 줄이기",
+   "parent": "function-region-latency",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쿼리를 합쳐 지연 줄이기.",
+   "related": [],
+   "added": "2026-12-15"
+  },
+  {
+   "id": "function-failover-regions",
+   "label": "함수 장애 조치 지역",
+   "parent": "function-region-latency",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지역 장애 시 대체 지역 지정.",
    "related": [],
    "added": "2026-12-15"
   }
