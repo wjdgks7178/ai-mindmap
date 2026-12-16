@@ -216381,11 +216381,15 @@
    "label": "추론 메모리 어림",
    "parent": "eighteen-byte-rule",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정밀도별 바이트로 추론에 필요한 가중치 메모리 계산.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "eighteen-byte-rule",
+    "swap-vs-recompute"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "activation-memory-estimate",
@@ -235930,6 +235934,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "형식을 코드로 검사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quantization-memory",
+   "label": "양자화와 메모리",
+   "parent": "inference-memory-rule",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정밀도를 낮춰 메모리 줄이기.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
