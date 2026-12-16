@@ -71070,11 +71070,14 @@
    "label": "예제 단위 검증의 비용",
    "parent": "anomaly-example-level-validation",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "예제마다 검사하는 만큼 큰 데이터에서 비용이 큼.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-version-log"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "schema-erosion",
@@ -72231,77 +72234,100 @@
    "label": "피처 값 개수(value_count)",
    "parent": "infer-feature-shape",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "예제당 값 개수 min·max 필드.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "variable-length-feature"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "variable-length-feature",
    "label": "가변 길이 피처",
    "parent": "infer-feature-shape",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "값 개수가 예제마다 다른 피처.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "feature-value-count"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "required-feature-presence",
    "label": "필수 피처 존재 비율",
    "parent": "infer-feature-shape",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "presence min_fraction·min_count.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "presence-min-fraction"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "domain-extension",
    "label": "범주 도메인 확장",
    "parent": "schema-false-positive-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정상 신규 값을 스키마에 추가.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "presence-min-fraction"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "presence-min-fraction",
    "label": "존재 비율 완화",
    "parent": "schema-false-positive-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "min_fraction 조정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "alert-fatigue-data"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "alert-fatigue-data",
    "label": "경보 피로",
    "parent": "schema-false-positive-tuning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오탐이 쌓여 경보를 무시하게 되는 현상.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "domain-extension",
+    "presence-min-fraction",
+    "alert-action-rate"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "schema-protobuf-format",
    "label": "스키마 protobuf 형식",
    "parent": "schema-version-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Schema protocol buffer로 저장.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-version-log"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "schema-change-pr-review",
@@ -231926,6 +231952,116 @@
    "status": "planned",
    "priority": 4,
    "summary": "LLM 채점의 비결정성 대응.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "infer-feature-shape-flag",
+   "label": "모양 추론 끄기",
+   "parent": "feature-value-count",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "infer_feature_shape=False로 자동 모양 추론 해제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "list-length-upper-bound",
+   "label": "목록 길이 상한",
+   "parent": "variable-length-feature",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가변 길이 피처의 상한을 정해 버그를 잡기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "padding-truncation",
+   "label": "패딩과 자르기",
+   "parent": "variable-length-feature",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 입력을 고정 길이로 맞추는 전처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "conditional-field-presence",
+   "label": "조건부 필드 존재",
+   "parent": "required-feature-presence",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "특정 조건에서만 채워지는 필드의 기준 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "relaxation-evidence",
+   "label": "완화 근거 기록",
+   "parent": "presence-min-fraction",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "운영 최저 비율 근거와 재검토일.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "new-value-vs-typo",
+   "label": "신규 값 vs 오타",
+   "parent": "domain-extension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정상 신규 범주와 철자 변형 구분.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "encoding-update-on-new-category",
+   "label": "새 범주 인코딩 갱신",
+   "parent": "domain-extension",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "원-핫 크기 등 모델 입력 영향 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "alert-severity-tiers",
+   "label": "경보 심각도 단계",
+   "parent": "alert-fatigue-data",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "치명·경고·정보로 나눠 알림 구분.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "schema-util-helpers",
+   "label": "schema_util 보조 함수",
+   "parent": "schema-protobuf-format",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스키마 수정용 TFDV 유틸리티.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "stats-first-example-on-alert",
+   "label": "통계 먼저, 경보 시 예제 단위",
+   "parent": "example-validation-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비용을 줄이는 2단계 검증 전략.",
    "related": [],
    "added": "2026-12-16"
   }
