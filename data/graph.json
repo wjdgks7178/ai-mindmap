@@ -14348,11 +14348,15 @@
    "label": "중지 시퀀스",
    "parent": "sampling-stop-reason",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특정 문자열에서 생성을 멈추게 하는 설정.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "max-tokens",
+    "sampling-stop-reason"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "symlink-attack",
@@ -235276,6 +235280,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "입력과 출력 한도의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "structured-output-vs-stop",
+   "label": "구조화 출력 vs 중지 시퀀스",
+   "parent": "stop-sequence",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "형식 제어에 무엇을 쓸까.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "role-leakage-prevention",
+   "label": "역할 이어쓰기 방지",
+   "parent": "stop-sequence",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 상대 대사를 쓰지 않게.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
