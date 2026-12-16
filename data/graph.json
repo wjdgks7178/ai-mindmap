@@ -223331,11 +223331,15 @@
    "label": "위치 임베딩 탐침 연구",
    "parent": "learned-position-embedding",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습된 위치 벡터가 위치를 얼마나 담는지 보는 실험.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "learned-position-embedding",
+    "rope-wavelength"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "bert-512-limit",
@@ -233956,6 +233960,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "이미지 방법 합성과 실측의 장단.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "probing-linear-regression",
+   "label": "선형 회귀 탐침",
+   "parent": "position-embedding-probing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "표현에서 위치를 복원할 수 있는지 측정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "position-cosine-similarity-map",
+   "label": "위치별 코사인 유사도 지도",
+   "parent": "position-embedding-probing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "i·j번째 위치 임베딩의 유사도 시각화.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "svd-informativeness",
+   "label": "SVD로 본 정보성",
+   "parent": "position-embedding-probing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누적 고윳값으로 필요한 차원 수 추정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "encoder-decoder-position-difference",
+   "label": "인코더·디코더의 위치 정보 차이",
+   "parent": "position-embedding-probing",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "BERT·RoBERTa와 GPT-2의 위치 임베딩 비교.",
    "related": [],
    "added": "2026-12-16"
   }
