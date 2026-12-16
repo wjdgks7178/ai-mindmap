@@ -217386,11 +217386,15 @@
    "label": "허용되는 학습률 범위",
    "parent": "loss-landscape-smoothness",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "지형이 매끄러울수록 큰 학습률이 가능한 이유.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "loss-landscape-smoothness",
+    "lr-warmup"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "partial-finetuning",
@@ -233505,6 +233509,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "테스트·작은 diff로 검토 시간 줄이기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quadratic-gd-stability",
+   "label": "이차 함수 경사하강 안정성",
+   "parent": "learning-rate-range",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "η<2/λ에서 수렴하고 넘으면 발산하는 계산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "lr-search-log-scale",
+   "label": "학습률 로그 탐색",
+   "parent": "learning-rate-range",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "1e-5~1e-1을 로그 간격으로 시험.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "l-smooth-condition",
+   "label": "L-매끄러움 조건",
+   "parent": "learning-rate-range",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기울기 변화율 상한이 학습률을 제한.",
    "related": [],
    "added": "2026-12-16"
   }
