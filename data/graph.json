@@ -214452,11 +214452,14 @@
    "label": "SiLU가 쓰이는 모델",
    "parent": "swish-silu",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "비전·LLM FFN에서의 사용.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "swish-silu"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "dead-neuron-monitoring",
@@ -233862,6 +233865,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "치우친 데이터를 로그로 완화해 z 적용.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "silu-numeric-values",
+   "label": "SiLU 값 계산",
+   "parent": "efficientnet-silu-use",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "f(-1)=-0.2689처럼 몇 점을 직접 계산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "glu-variants",
+   "label": "GLU 변형",
+   "parent": "efficientnet-silu-use",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "게이트 선형 단위의 활성화 교체 연구.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "check-hidden-act-config",
+   "label": "모델 hidden_act 확인",
+   "parent": "efficientnet-silu-use",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설정 파일에서 활성화 함수 이름 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "nonmonotonic-activation",
+   "label": "비단조 활성화",
+   "parent": "efficientnet-silu-use",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 4,
+   "summary": "음수 영역에서 값이 약간 내려가는 성질.",
    "related": [],
    "added": "2026-12-16"
   }
