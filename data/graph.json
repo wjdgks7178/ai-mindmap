@@ -224428,11 +224428,16 @@
    "label": "모델 업그레이드 회귀 시험",
    "parent": "effort-regression-on-model-upgrade",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "교체 전후 같은 평가셋으로 비교하는 절차.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "effort-regression-on-model-upgrade",
+    "eval-score-threshold",
+    "effort-sweep"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "explicit-effort-pinning",
@@ -232827,6 +232832,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "enum이 늘어날 수 있는지 문서에 적기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "cost-rebaseline",
+   "label": "비용 재기준선",
+   "parent": "upgrade-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 재집계와 단가 변경 반영.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gradual-model-rollout",
+   "label": "점진 모델 전환",
+   "parent": "upgrade-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부 트래픽부터 바꾸고 롤백 경로 유지.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "model-specific-prompt-review",
+   "label": "모델 특화 프롬프트 재검토",
+   "parent": "upgrade-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 모델에 맞춘 지시문을 새 모델에서 다시 점검.",
    "related": [],
    "added": "2026-12-16"
   }
