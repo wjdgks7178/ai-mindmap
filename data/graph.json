@@ -14321,11 +14321,15 @@
    "label": "중첩 호출 비용 통제",
    "parent": "mcp-nested-agent",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "깊이·토큰 상한으로 비용 폭증을 막는 법.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "max-tokens",
+    "mcp-model-preferences"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "max-tokens",
@@ -235304,6 +235308,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델이 상대 대사를 쓰지 않게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "token-budget-counter",
+   "label": "토큰 예산 카운터",
+   "parent": "sampling-cost-control",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누적 사용량으로 중단 결정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tool-loop-iteration-limit",
+   "label": "도구 루프 반복 제한",
+   "parent": "sampling-cost-control",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무한 루프 방지.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
