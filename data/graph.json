@@ -222927,22 +222927,29 @@
    "label": "결과 평가 vs 과정 평가",
    "parent": "llm-judge-rubric",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "경로가 달라도 결과로 평가.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "human-edge-case-testing"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "human-edge-case-testing",
    "label": "사람의 엣지 케이스 시험",
    "parent": "llm-judge-rubric",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자동 채점이 놓치는 문제 찾기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "outcome-vs-process-eval",
+    "eval-saturation"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "position-interpolation",
@@ -231466,6 +231473,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "느슨한 게이트의 착시.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "partial-credit-grading",
+   "label": "부분 점수 채점",
+   "parent": "outcome-vs-process-eval",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다단계 과제에서 일부 성공을 반영하는 방식.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "grader-types-code-model-human",
+   "label": "채점기 3종",
+   "parent": "outcome-vs-process-eval",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드·모델·사람 채점기의 장단점.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "prohibited-action-check",
+   "label": "금지 행동 점검",
+   "parent": "outcome-vs-process-eval",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "결과가 맞아도 위험한 과정을 잡는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "transcript-reading-routine",
+   "label": "트랜스크립트 읽기 루틴",
+   "parent": "human-edge-case-testing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "성공·실패 표본을 사람이 읽는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "near-zero-pass-rate-diagnosis",
+   "label": "합격률 0% 진단",
+   "parent": "human-edge-case-testing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과제·채점기가 깨졌는지 의심하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "judge-unknown-option",
+   "label": "심판 모름 선택지",
+   "parent": "human-edge-case-testing",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM 심판에게 Unknown을 허용해 지어낸 점수 줄이기.",
    "related": [],
    "added": "2026-12-16"
   }
