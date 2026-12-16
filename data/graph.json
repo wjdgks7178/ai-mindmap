@@ -173782,12 +173782,15 @@
    "label": "로그 확률 계산",
    "parent": "underflow-overflow",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확률 곱의 언더플로를 로그 합으로 회피",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "underflow-overflow"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-16"
   },
   {
    "id": "saturating-arithmetic",
@@ -233657,6 +233660,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "큰 어휘는 토큰 수↓, 임베딩 표↑.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "logsumexp-trick",
+   "label": "logsumexp 트릭",
+   "parent": "log-probability-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최댓값을 빼서 지수 계산이 0·무한대가 되지 않게.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "token-logprobs",
+   "label": "토큰 logprobs",
+   "parent": "log-probability-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델이 돌려주는 토큰별 로그 확률.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "perplexity-from-logprob",
+   "label": "퍼플렉서티와 로그 확률",
+   "parent": "log-probability-trick",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로그 확률 평균의 지수로 계산.",
    "related": [],
    "added": "2026-12-16"
   }
