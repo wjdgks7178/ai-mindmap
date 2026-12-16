@@ -172914,24 +172914,32 @@
    "label": "temperature 파라미터",
    "parent": "next-token-sampling",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분포 뾰족함과 창의성 조절",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "top-p-nucleus-sampling"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-16"
   },
   {
    "id": "top-p-nucleus-sampling",
    "label": "top-p(nucleus) 샘플링",
    "parent": "next-token-sampling",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "누적 확률로 후보 자르기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "temperature-parameter",
+    "top-k-sampling",
+    "text-degeneration"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-16"
   },
   {
    "id": "sliding-window-evaluation",
@@ -233578,6 +233586,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "M을 늘리면 더 좋아진다는 이론.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "softmax-with-temperature",
+   "label": "온도 소프트맥스",
+   "parent": "temperature-parameter",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로짓을 T로 나눈 뒤 소프트맥스하는 식.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "temperature-zero-deterministic",
+   "label": "T=0과 결정적 출력",
+   "parent": "temperature-parameter",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0으로 나누기 문제와 API의 처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sampling-params-restrictions",
+   "label": "샘플링 매개변수 제한",
+   "parent": "temperature-parameter",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최신 모델이 일부 설정을 막는 경우.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "top-p-worked-example",
+   "label": "top-p 계산 예",
+   "parent": "top-p-nucleus-sampling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누적 확률을 손으로 따라가 보기.",
    "related": [],
    "added": "2026-12-16"
   }
