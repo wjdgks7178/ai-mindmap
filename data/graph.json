@@ -215995,11 +215995,14 @@
    "label": "역정규화",
    "parent": "action-space-alignment",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공통 출력을 로봇별 실제 값으로 되돌리는 단계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "action-tokenization-256-bins"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "coordinate-frame-mismatch",
@@ -234890,6 +234893,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 버전이 바뀔 때마다 재실행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dataset-statistics-q01-q99",
+   "label": "데이터셋 통계(q01·q99)",
+   "parent": "action-denormalization",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화에 쓰는 백분위 통계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "unnorm-key-mismatch",
+   "label": "unnorm_key 불일치 문제",
+   "parent": "action-denormalization",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못된 키가 일으키는 오동작.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
