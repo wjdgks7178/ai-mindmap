@@ -216007,11 +216007,14 @@
    "label": "꼬리 지연(p95·p99)",
    "parent": "ttft-itl-metrics",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "평균 대신 백분위로 지연을 보는 이유.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "throughput-vs-latency"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "max-num-batched-tokens",
@@ -234406,6 +234409,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "관찰 초기의 행동 변화를 피하는 설계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "histogram-buckets-le",
+   "label": "히스토그램 버킷(le)",
+   "parent": "tail-latency-percentiles",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Prometheus 히스토그램으로 분포를 저장하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tail-amplification",
+   "label": "꼬리 증폭",
+   "parent": "tail-latency-percentiles",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 서비스를 거치면 p99가 중앙값처럼 느껴지는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "latency-slo-design",
+   "label": "지연 SLO 설계",
+   "parent": "tail-latency-percentiles",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p95·p99로 서비스 수준 목표 정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tpot-definition",
+   "label": "TPOT 계산식",
+   "parent": "tail-latency-percentiles",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "(E2E−TTFT)/(출력토큰−1)과 도구별 차이.",
+   "aka": [],
    "related": [],
    "added": "2026-12-16"
   }
