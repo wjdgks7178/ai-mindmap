@@ -222183,22 +222183,29 @@
    "label": "승인 도구 목록",
    "parent": "creation-diligence",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사내에서 쓸 수 있는 AI 도구 지정.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "input-restriction-rules",
+    "shadow-ai"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "input-restriction-rules",
    "label": "입력 금지 정보 규칙",
    "parent": "creation-diligence",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "개인정보·기밀 입력 제한.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tool-approval-list"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "disclosure-audience",
@@ -229963,6 +229970,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "저작권자의 학습 제외 신호를 반영하는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tool-approval-workflow",
+   "label": "AI 도구 승인 절차",
+   "parent": "tool-approval-list",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신청→병행 검토→조건부 승인→재검토 흐름.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "data-classification-tiers",
+   "label": "데이터 등급 4단계",
+   "parent": "tool-approval-list",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공개·내부·기밀·제한에 따라 쓸 수 있는 AI 범위 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "vendor-training-clause-check",
+   "label": "입력 학습 약관 확인",
+   "parent": "tool-approval-list",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구가 입력을 모델 학습에 쓰는지 약관·설정에서 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "prompt-redaction",
+   "label": "프롬프트 가리기",
+   "parent": "input-restriction-rules",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자리표시자로 치환해 식별 정보 없이 AI에 묻는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dlp-for-ai",
+   "label": "AI용 DLP",
+   "parent": "input-restriction-rules",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력 차단·감지 도구로 정보 유출 막기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "self-report-safe-harbor",
+   "label": "자진 신고 면책",
+   "parent": "input-restriction-rules",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실수로 넣은 직원이 신고하면 교육 중심으로 대응.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "credential-leak-in-prompts",
+   "label": "프롬프트 속 키 유출",
+   "parent": "input-restriction-rules",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "API 키·비밀번호를 붙여 넣어 생기는 사고와 예방.",
    "related": [],
    "added": "2026-12-16"
   }
