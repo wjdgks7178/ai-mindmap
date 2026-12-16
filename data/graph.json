@@ -227594,22 +227594,30 @@
    "label": "직렬화 가능한 props",
    "parent": "use-client-directive",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버→클라이언트로 넘길 수 있는 값.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "context-provider-client",
+    "environment-poisoning",
+    "rsc-payload"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "context-provider-client",
    "label": "클라이언트 컨텍스트 제공자 패턴",
    "parent": "use-client-directive",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버 레이아웃에서 제공자 감싸기.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "serializable-props"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "next-public-env",
@@ -227627,11 +227635,15 @@
    "label": "환경 오염",
    "parent": "server-only-package",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서버 코드가 클라이언트로 새는 사고.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "serializable-props",
+    "server-only-package"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "third-party-client-wrapper",
@@ -232459,6 +232471,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "정규화와 정화·출력 인코딩의 역할 구분.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "pass-only-needed-fields",
+   "label": "필요한 필드만 넘기기",
+   "parent": "serializable-props",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "props로 넘긴 값은 브라우저에 노출·크기 증가.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "use-api-streaming",
+   "label": "use API 스트리밍",
+   "parent": "serializable-props",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서버 약속을 클라이언트로 넘겨 스트리밍.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "provider-placement-depth",
+   "label": "제공자는 깊게",
+   "parent": "context-provider-client",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "html 전체가 아니라 children만 감싸는 이유.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "server-children-in-client-shell",
+   "label": "클라이언트 껍데기 안의 서버 자식",
+   "parent": "context-provider-client",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "children 슬롯으로 서버 컴포넌트를 끼우는 패턴.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "next-public-prefix",
+   "label": "NEXT_PUBLIC_ 접두사",
+   "parent": "environment-poisoning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "클라이언트로 공개되는 환경 변수 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "client-only-package",
+   "label": "client-only 패키지",
+   "parent": "environment-poisoning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "window 접근 코드 등 클라이언트 전용 표시.",
    "related": [],
    "added": "2026-12-16"
   }
