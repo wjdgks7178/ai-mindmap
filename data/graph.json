@@ -222241,22 +222241,28 @@
    "label": "승인 레벨 설계",
    "parent": "deployment-diligence",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "대외 공개물의 승인 단계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "output-verification-checklist"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "output-verification-checklist",
    "label": "출력 검증 체크리스트",
    "parent": "deployment-diligence",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사실·출처·권리·개인정보 점검표.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "approval-levels"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "statement-examples",
@@ -230535,6 +230541,94 @@
    "status": "planned",
    "priority": 4,
    "summary": "100%가 아니라 감수할 실패 수준을 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "autonomous-notify-approve-tiers",
+   "label": "자동·알림·승인 3단계",
+   "parent": "approval-levels",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위험·되돌림 가능성으로 나눈 에이전트 행동 등급.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "approval-timeout-escalation",
+   "label": "승인 시간 초과와 상향",
+   "parent": "approval-levels",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승인자 부재 시 2차 승인자·안전 기본값으로 가는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "structured-approval-request",
+   "label": "구조화된 승인 요청",
+   "parent": "approval-levels",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "행동·근거·영향·이력을 묶어 승인자에게 보여 주기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "oversight-audit-log",
+   "label": "승인 감사 로그",
+   "parent": "approval-levels",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승인자·사유·시각을 남기는 기록.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "citation-actually-supports",
+   "label": "출처가 문장을 뒷받침하는지",
+   "parent": "output-verification-checklist",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "링크가 존재해도 내용이 안 맞는 인용 걸러 내기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "recalculate-outside-model",
+   "label": "모델 밖 재계산",
+   "parent": "output-verification-checklist",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AI가 낸 숫자를 표·코드로 다시 계산해 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "named-accountable-approver",
+   "label": "책임 승인자 지정",
+   "parent": "output-verification-checklist",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "콘텐츠마다 반려 권한을 가진 사람 한 명 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quote-char-compare",
+   "label": "인용문 글자 대조",
+   "parent": "output-verification-checklist",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "원문과 한 글자씩 비교해 변형된 인용 찾기.",
    "related": [],
    "added": "2026-12-16"
   }
