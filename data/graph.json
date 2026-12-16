@@ -174712,12 +174712,15 @@
    "label": "텐서 축약",
    "parent": "einsum-notation",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "합산하는 축을 지정한 일반화된 곱",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "einsum-notation"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-16"
   },
   {
    "id": "batched-matmul",
@@ -233740,6 +233743,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "지수 범위 차이로 스케일링 필요성이 갈림.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "attention-score-einsum",
+   "label": "어텐션 점수 einsum",
+   "parent": "tensor-contraction",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "bqd,bkd->bqk로 Q·K 점수 계산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "einsum-implicit-explicit",
+   "label": "암시 모드와 명시 모드",
+   "parent": "tensor-contraction",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "->의 유무가 출력 축 순서를 바꿈.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "einsum-optimize-path",
+   "label": "einsum 경로 최적화",
+   "parent": "tensor-contraction",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "optimize 옵션과 einsum_path.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "einsum-subscript-typo",
+   "label": "einsum 첨자 오타",
+   "parent": "tensor-contraction",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모양만 맞으면 조용히 틀리는 경우.",
    "related": [],
    "added": "2026-12-16"
   }
