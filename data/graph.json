@@ -225440,11 +225440,14 @@
    "label": "한글 음절 분할",
    "parent": "korean-token-efficiency",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한글이 음절 단위로 쪼개지는 현상.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "korean-token-efficiency"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "char-vs-meaning-basis",
@@ -232660,6 +232663,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "긴 컨텍스트를 위해 base를 키우는 기법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "byte-fallback-tokenizer",
+   "label": "바이트 폴백",
+   "parent": "hangul-syllable-splitting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사전에 없는 글자를 바이트로 쪼개 표현.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "broken-char-streaming",
+   "label": "스트리밍 중 깨진 글자",
+   "parent": "hangul-syllable-splitting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "조각 토큰을 따로 디코딩하면 U+FFFD가 나오는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tokenizer-version-cost-gap",
+   "label": "토크나이저 버전별 비용 차",
+   "parent": "hangul-syllable-splitting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "cl100k vs o200k처럼 같은 한국어 문장의 토큰 수 차이.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "measure-own-tokenizer",
+   "label": "내 토크나이저로 재기",
+   "parent": "hangul-syllable-splitting",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용할 모델의 토큰 수를 직접 측정하는 방법.",
    "related": [],
    "added": "2026-12-16"
   }
