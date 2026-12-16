@@ -152707,12 +152707,16 @@
    "label": "이미지 프록시와 URL 정제",
    "parent": "block-external-markdown-images",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "외부 이미지를 서버가 대신 받아 쿼리·경로를 제거.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "block-external-markdown-images",
+    "trusted-urls-mechanism"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-16"
   },
   {
    "id": "trusted-urls-mechanism",
@@ -236782,6 +236786,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "허용 도메인의 리다이렉트로 유출.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "image-rehosting",
+   "label": "이미지 재호스팅",
+   "parent": "image-proxy-sanitization",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 이미지를 내 서버로 가져와 서빙.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
