@@ -126874,11 +126874,16 @@
    "label": "에이전트 샌드박스",
    "parent": "destructive-command-guard",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "파일·네트워크를 환경 차원에서 제한.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "destructive-command-guard",
+    "container-sandbox",
+    "bash-rule-limits"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "protected-branch",
@@ -236664,6 +236669,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "deny가 allow보다 우선하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sandbox-escape-rerun",
+   "label": "샌드박스 밖 재실행",
+   "parent": "agent-sandboxing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차단된 명령을 밖에서 다시 실행하는 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "credential-read-deny",
+   "label": "자격 증명 읽기 차단",
+   "parent": "agent-sandboxing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샌드박스에서도 읽을 수 있는 비밀 파일 막기.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
