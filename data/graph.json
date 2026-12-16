@@ -226884,11 +226884,14 @@
    "label": "DNS 전환 체크리스트",
    "parent": "ttl-lowering-before-migration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전환 전·중·후 순서 정리.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "ttl-lowering-before-migration"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "sct-signed-certificate-timestamp",
@@ -232901,6 +232904,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "3.41.0부터 CLI는 기본 비활성.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dns-verify-with-dig",
+   "label": "dig로 전환 확인",
+   "parent": "dns-cutover-checklist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 리졸버에서 새 값이 보이는지 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dual-run-during-cutover",
+   "label": "전환 중 이중 운영",
+   "parent": "dns-cutover-checklist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "옛 서버를 바로 끄지 않고 함께 두기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dns-rollback-plan",
+   "label": "DNS 롤백 계획",
+   "parent": "dns-cutover-checklist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "옛 값을 기록해 두고 되돌리는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "resolver-ttl-ignoring",
+   "label": "TTL을 무시하는 리졸버",
+   "parent": "dns-cutover-checklist",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일부 캐시가 TTL보다 오래 보관하는 현상.",
    "related": [],
    "added": "2026-12-16"
   }
