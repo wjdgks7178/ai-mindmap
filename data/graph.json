@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-15",
+ "updated": "2026-12-16",
  "nodes": [
   {
    "id": "ai",
@@ -222026,11 +222026,12 @@
    "label": "입력 정규화 방어",
    "parent": "attack-converters",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "디코딩·번역 후 정책 검사.",
    "related": [],
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "authorized-testing-scope",
@@ -229718,6 +229719,50 @@
    "summary": "사람의 수정 내용을 보여 주는 자료.",
    "related": [],
    "added": "2026-12-15"
+  },
+  {
+   "id": "unicode-confusables",
+   "label": "유니코드 혼동 문자",
+   "parent": "input-normalization-defense",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모양만 닮은 글자와 보이지 않는 문자로 필터를 피하는 수법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "mismatched-generalization",
+   "label": "불일치 일반화",
+   "parent": "input-normalization-defense",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 능력은 있는데 안전 학습이 그 영역까지 미치지 않는 실패.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "spotlighting-defense",
+   "label": "스포트라이팅 방어",
+   "parent": "input-normalization-defense",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "외부 텍스트를 표시·인코딩해 지시와 구분하는 마이크로소프트 기법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "layered-guardrails",
+   "label": "다층 가드레일",
+   "parent": "input-normalization-defense",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력·모델·출력·권한 여러 겹으로 방어하는 설계.",
+   "related": [],
+   "added": "2026-12-16"
   }
  ]
 }
