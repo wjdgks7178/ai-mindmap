@@ -173734,12 +173734,15 @@
    "label": "동적 손실 스케일링",
    "parent": "mixed-precision-loss-scaling",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Inf/NaN을 보고 S를 자동 조절",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "mixed-precision-loss-scaling"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-16"
   },
   {
    "id": "gradient-underflow",
@@ -233693,6 +233696,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "로그 확률 평균의 지수로 계산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gradscaler-defaults",
+   "label": "GradScaler 기본값",
+   "parent": "dynamic-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "init_scale 65536, growth 2.0, backoff 0.5, interval 2000.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "fp16-range-limits",
+   "label": "fp16 표현 범위",
+   "parent": "dynamic-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최소 6.1e-5, 최대 6.55e4의 한계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "skipped-steps-monitoring",
+   "label": "건너뛴 스텝 모니터링",
+   "parent": "dynamic-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스케일 불안정을 알려 주는 지표.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bf16-vs-fp16-scaling",
+   "label": "bf16 vs fp16 스케일링",
+   "parent": "dynamic-loss-scaling",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지수 범위 차이로 스케일링 필요성이 갈림.",
    "related": [],
    "added": "2026-12-16"
   }
