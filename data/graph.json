@@ -14385,11 +14385,15 @@
    "label": "심볼릭 링크 공격",
    "parent": "path-traversal",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "링크를 이용해 허용 경로 밖으로 나가는 방법.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "path-canonicalization",
+    "path-traversal"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "path-canonicalization",
@@ -236167,6 +236171,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증을 피하는 변형 입력.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "toctou-race",
+   "label": "TOCTOU 경쟁 조건",
+   "parent": "symlink-attack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검사와 사용 사이에 상태가 바뀌는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "least-privilege-fs",
+   "label": "파일 시스템 최소 권한",
+   "parent": "symlink-attack",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기 가능 폴더를 최소로.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
