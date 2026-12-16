@@ -216980,11 +216980,14 @@
    "label": "claude --worktree",
    "parent": "ai-work-branch",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Claude Code의 격리된 병렬 세션 옵션.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ai-work-branch"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "one-purpose-per-branch",
@@ -224655,11 +224658,14 @@
    "label": "thinking 서명(signature)",
    "parent": "thinking-display-modes",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "암호화된 전체 추론으로 다회전 연속성 유지.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "thinking-display-modes"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "streaming-thinking-events",
@@ -232292,6 +232298,94 @@
    "status": "planned",
    "priority": 4,
    "summary": "허용 범주 밖 사유는 별도 승인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "worktreeinclude-file",
+   "label": ".worktreeinclude",
+   "parent": "claude-worktree-flag",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "gitignore 파일(.env)을 새 작업 트리로 복사하는 설정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "worktree-base-ref",
+   "label": "worktree.baseRef",
+   "parent": "claude-worktree-flag",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "fresh와 head 중 어디서 분기할지.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "subagent-isolation-worktree",
+   "label": "서브에이전트 worktree 격리",
+   "parent": "claude-worktree-flag",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "isolation: worktree 프런트매터.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "worktree-cleanup-rules",
+   "label": "worktree 정리 규칙",
+   "parent": "claude-worktree-flag",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "종료 시 자동 삭제와 유지 판단.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "worktree-pr-start",
+   "label": "PR로 worktree 시작",
+   "parent": "claude-worktree-flag",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "claude --worktree '#1234'.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "preserve-thinking-blocks",
+   "label": "thinking 블록 보존",
+   "parent": "thinking-signature",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "멀티턴·도구 사용에서 블록을 변경 없이 되돌려 보내기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "omitted-thinking-latency",
+   "label": "omitted의 첫 토큰 지연 이점",
+   "parent": "thinking-signature",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "추론 토큰 스트리밍을 건너뛰어 답이 빨리 시작.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "adaptive-thinking-migration",
+   "label": "adaptive thinking 이전",
+   "parent": "thinking-signature",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "budget_tokens에서 adaptive+effort로 옮기기.",
    "related": [],
    "added": "2026-12-16"
   }
