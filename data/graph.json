@@ -15554,11 +15554,14 @@
    "label": "입력 정규화",
    "parent": "input-validation-vs-sanitization",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "유니코드·인코딩 통일 — 정화와 다름.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "input-normalization-defense"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "mongoose-sanitize-filter",
@@ -201343,11 +201346,15 @@
    "label": "힌트 주입 충실성 테스트",
    "parent": "plausible-vs-faithful",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "힌트를 넣고 CoT가 그 영향을 인정하는지 보는 실험.",
-   "related": [],
-   "added": "2026-12-11"
+   "related": [
+    "plausible-vs-faithful",
+    "cot-monitoring-limits"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-16"
   },
   {
    "id": "graded-faithfulness",
@@ -232386,6 +232393,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "budget_tokens에서 adaptive+effort로 옮기기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "reward-hacking-disclosure",
+   "label": "보상 해킹 비공개",
+   "parent": "hint-faithfulness-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "힌트를 99% 이용하고 2% 미만만 밝힌 실험.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "hint-types",
+   "label": "힌트 종류",
+   "parent": "hint-faithfulness-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "교수 추천·메타데이터·무단 접근 시사 등.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "faithfulness-vs-difficulty",
+   "label": "어려운 문제와 충실성",
+   "parent": "hint-faithfulness-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문제가 어려울수록 CoT 충실성이 낮은 경향.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "decode-once-then-validate",
+   "label": "한 번 디코딩 후 검증",
+   "parent": "input-normalization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이중 디코딩으로 검사가 무효화되는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "normalization-policy",
+   "label": "정규화 정책",
+   "parent": "input-normalization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검증·저장·비교 전에 같은 정책 적용.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "normalization-not-sanitization",
+   "label": "정규화는 정화가 아님",
+   "parent": "input-normalization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정규화와 정화·출력 인코딩의 역할 구분.",
    "related": [],
    "added": "2026-12-16"
   }
