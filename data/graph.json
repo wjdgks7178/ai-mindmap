@@ -152719,12 +152719,16 @@
    "label": "Trusted URLs 메커니즘",
    "parent": "block-external-markdown-images",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "에이전트가 만든 링크를 신뢰 목록과 대조해 차단.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "block-external-markdown-images",
+    "disable-unfurl-by-default"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-16"
   },
   {
    "id": "allowlisted-domain-abuse",
@@ -236754,6 +236758,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "이진 탐색으로 문제 커밋 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "csp-allowlist-audit",
+   "label": "CSP 허용 목록 감사",
+   "parent": "trusted-urls-mechanism",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "와일드카드·만료 도메인 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "open-redirect-bypass",
+   "label": "오픈 리다이렉트 우회",
+   "parent": "trusted-urls-mechanism",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 3,
+   "summary": "허용 도메인의 리다이렉트로 유출.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
