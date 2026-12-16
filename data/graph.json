@@ -222726,66 +222726,84 @@
    "label": "병렬화: 구획화와 투표",
    "parent": "chain-latency-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "독립 단계 동시 실행과 다수 의견.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "single-call-baseline"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "single-call-baseline",
    "label": "단일 호출 기준선",
    "parent": "chain-latency-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "체인과 비교할 가장 단순한 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "parallelization-sectioning-voting"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "boundary-overlap-prevention",
    "label": "작업 영역 겹침 방지",
    "parent": "delegation-brief-template",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작업자 간 범위를 나누는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "brief-checklist"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "brief-checklist",
    "label": "지시서 점검표",
    "parent": "delegation-brief-template",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "목표·범위·형식·종료 확인.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "boundary-overlap-prevention"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "agent-token-multiplier",
    "label": "에이전트 토큰 배수",
    "parent": "effort-scaling-rules",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "채팅 대비 4배, 멀티 15배의 의미.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "effort-scaling-rules"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "rule-calibration-from-logs",
    "label": "로그로 규칙 보정",
    "parent": "effort-scaling-rules",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청 유형별 호출 수 분석.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "agent-token-multiplier"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "claim-source-matching",
@@ -231067,6 +231085,149 @@
    "status": "planned",
    "priority": 4,
    "summary": "같은 버전을 여러 번 채점해 흔들림 줄이기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "browsecomp-variance-80",
+   "label": "BrowseComp 분산 80%",
+   "parent": "agent-token-multiplier",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 사용량이 성능 분산의 약 80%를 설명한다는 관찰.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "agent-cost-estimation",
+   "label": "에이전트 비용 추정",
+   "parent": "agent-token-multiplier",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질의 수×토큰×배수×단가로 예산 잡기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "worth-the-cost-rule",
+   "label": "가치 대비 비용 규칙",
+   "parent": "agent-token-multiplier",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "멀티에이전트를 쓸 업무를 고르는 기준.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "cap-hit-rate",
+   "label": "상한 도달률",
+   "parent": "rule-calibration-from-logs",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "호출 상한에 걸려 중단된 비율 지표.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quality-cost-curve-by-type",
+   "label": "유형별 품질-비용 곡선",
+   "parent": "rule-calibration-from-logs",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질의 유형마다 비용 대비 품질 보기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "completion-criteria-in-brief",
+   "label": "지시서의 완료 기준",
+   "parent": "brief-checklist",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "언제 끝났다고 볼지 적는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "escalation-in-brief",
+   "label": "막혔을 때 보고 규칙",
+   "parent": "brief-checklist",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작업자가 막히면 어떻게 할지 지시서에 포함.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "division-table",
+   "label": "분담표",
+   "parent": "boundary-overlap-prevention",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하위 에이전트별 범위를 적은 표.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gap-area-ownership",
+   "label": "경계 공백 영역",
+   "parent": "boundary-overlap-prevention",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경계 사이에 낀 주제를 누가 챙길지.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "voting-threshold-tuning",
+   "label": "투표 임계값 조절",
+   "parent": "parallelization-sectioning-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오탐·미탐 균형을 임계값으로 조절.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "correlated-errors-in-voting",
+   "label": "투표의 상관된 오류",
+   "parent": "parallelization-sectioning-voting",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 모델 다중 호출의 오류가 겹치는 한계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "optimize-single-call-first",
+   "label": "단일 호출 먼저 최적화",
+   "parent": "single-call-baseline",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색·예시로 단일 호출을 끝까지 다듬기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "complexity-justified-by-eval",
+   "label": "평가로 정당화된 복잡도",
+   "parent": "single-call-baseline",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개선이 입증될 때만 구조를 늘리는 원칙.",
    "related": [],
    "added": "2026-12-16"
   }
