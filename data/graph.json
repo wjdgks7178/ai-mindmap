@@ -71340,11 +71340,14 @@
    "label": "조각 통계 저장 비용",
    "parent": "slice-cardinality-cost",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조각 수에 비례해 늘어나는 통계 저장량.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "slice-min-sample-floor"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "label-leakage-in-serving",
@@ -71574,22 +71577,29 @@
    "label": "슬라이스 시뮬레이션 실습",
    "parent": "cross-feature-slicing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가상 데이터로 단일·교차 슬라이스 비교.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "slice-min-sample-floor"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "slice-min-sample-floor",
    "label": "슬라이스 최소 표본 하한",
    "parent": "cross-feature-slicing",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작은 칸은 통계가 불안정해 보고하지 않음.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "slice-stats-storage-cost",
+    "merge-small-slices"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "fairness-metric-definitions",
@@ -232062,6 +232072,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "비용을 줄이는 2단계 검증 전략.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "feature-value-slicer",
+   "label": "피처 값 슬라이서",
+   "parent": "slice-simulation-example",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "get_feature_value_slicer로 슬라이스 정의.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dilution-by-averaging",
+   "label": "평균에 희석되는 문제",
+   "parent": "slice-simulation-example",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전체 통계에서 소수 칸 문제가 묻히는 현상.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "multiple-comparison-slices",
+   "label": "슬라이스 다중 비교",
+   "parent": "slice-min-sample-floor",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "칸이 많을수록 우연한 이상이 생기는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "cross-slice-cardinality-explosion",
+   "label": "교차 슬라이스 폭발",
+   "parent": "slice-stats-storage-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고유값 곱으로 늘어나는 칸 수.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "risk-based-slice-selection",
+   "label": "위험 기반 슬라이스 선택",
+   "parent": "slice-stats-storage-cost",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중요 조합만 정의해 비용 줄이기.",
    "related": [],
    "added": "2026-12-16"
   }
