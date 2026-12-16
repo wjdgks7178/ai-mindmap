@@ -222832,22 +222832,30 @@
    "label": "자신 없을 때 승격",
    "parent": "router-cost-model-selection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작은 모델이 불확실하면 큰 모델로 재시도.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "router-overhead-cost",
+    "frugalgpt",
+    "routellm"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "router-overhead-cost",
    "label": "라우터 자체 비용",
    "parent": "router-cost-model-selection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "절감분보다 작아야 하는 이유.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "escalation-on-low-confidence"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "costly-misroute",
@@ -231228,6 +231236,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "개선이 입증될 때만 구조를 늘리는 원칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "escalation-signals",
+   "label": "승격 신호",
+   "parent": "escalation-on-low-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "형식 오류·낮은 점수·불일치로 승격 판단.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "threshold-cost-quality-curve",
+   "label": "임계값별 비용-품질 곡선",
+   "parent": "escalation-on-low-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "승격 임계값을 평가로 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "router-breakeven",
+   "label": "라우터 손익분기",
+   "parent": "router-overhead-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "절감분과 라우터 비용 비교 계산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rule-based-router",
+   "label": "규칙 기반 라우터",
+   "parent": "router-overhead-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "키워드·길이로 싸게 분류.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "misroute-correction-cost",
+   "label": "오분류 보정 비용",
+   "parent": "router-overhead-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "잘못 보낸 요청을 다시 처리하는 비용.",
    "related": [],
    "added": "2026-12-16"
   }
