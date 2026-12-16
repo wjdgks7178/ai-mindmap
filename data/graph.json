@@ -211973,11 +211973,14 @@
    "label": "SQLite의 인용 식별자 문자열 취급",
    "parent": "dynamic-identifier-quoting",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "없는 큰따옴표 식별자가 문자열로 처리되는 동작과 오탈자 은폐.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "dynamic-identifier-quoting"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "driver-quote-functions",
@@ -232865,6 +232868,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "이전 모델에 맞춘 지시문을 새 모델에서 다시 점검.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sqlite-dqs-disable",
+   "label": "DQS 끄기",
+   "parent": "sqlite-quoted-identifier-as-string",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컴파일 옵션과 연결별 설정으로 큰따옴표 문자열 폴백 해제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "silent-wrong-result",
+   "label": "조용한 오결과",
+   "parent": "sqlite-quoted-identifier-as-string",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에러 없이 비거나 틀린 결과가 나오는 버그 유형.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sqlite-cli-dqs-default",
+   "label": "SQLite CLI의 DQS 기본값",
+   "parent": "sqlite-quoted-identifier-as-string",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "3.41.0부터 CLI는 기본 비활성.",
    "related": [],
    "added": "2026-12-16"
   }
