@@ -216076,11 +216076,15 @@
    "label": "goodput",
    "parent": "serving-sla-split",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "지연 목표를 지킨 요청만 센 유효 처리량.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tail-latency-percentiles",
+    "prefill-vs-decode"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "priority-queue-llm-serving",
@@ -234456,6 +234460,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "(E2E−TTFT)/(출력토큰−1)과 도구별 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "disaggregated-serving",
+   "label": "분리 서빙(prefill·decode 분리)",
+   "parent": "goodput",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "prefill과 decode를 서로 다른 GPU에 두는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "slo-attainment",
+   "label": "SLO 충족률",
+   "parent": "goodput",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 중 지연 목표를 지킨 비율.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "cost-per-goodput",
+   "label": "goodput당 비용",
+   "parent": "goodput",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 비용을 지킨 요청 수로 나눈 단가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "kv-cache-transfer",
+   "label": "KV 캐시 전송",
+   "parent": "goodput",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분리 서빙에서 prefill→decode로 KV를 옮기는 비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
