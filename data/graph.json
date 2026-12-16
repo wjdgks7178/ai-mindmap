@@ -71114,11 +71114,14 @@
    "label": "스키마 변경 이력",
    "parent": "schema-vs-data-fix-decision",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마 변경을 버전 관리하고 사유 기록.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "label-leakage-in-serving"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "nan-vs-null",
@@ -71336,11 +71339,15 @@
    "label": "서빙 데이터의 라벨 유입",
    "parent": "label-column-handling",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "서빙 요청에 라벨이 섞이면 누수 신호일 수 있음.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-version-log",
+    "schema-environments"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "not-in-environment",
@@ -231662,6 +231669,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "억지로 끼워 넣는 오분류 점검.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "time-leakage",
+   "label": "시간 누수",
+   "parent": "label-leakage-in-serving",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "라벨 이후 시점 정보가 특징에 섞이는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "label-derived-feature-check",
+   "label": "라벨 파생 특징 점검",
+   "parent": "label-leakage-in-serving",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "라벨에서 계산된 열을 찾는 점검.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "schema-in-git",
+   "label": "스키마를 Git으로",
+   "parent": "schema-version-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스키마 파일을 PR로 리뷰하며 관리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "infer-schema-review",
+   "label": "자동 생성 스키마 검토",
+   "parent": "schema-version-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "infer_schema 결과를 사람이 고치는 과정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "schema-model-version-pairing",
+   "label": "스키마·모델 버전 짝짓기",
+   "parent": "schema-version-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재학습 시점과 스키마 버전을 함께 기록.",
    "related": [],
    "added": "2026-12-16"
   }
