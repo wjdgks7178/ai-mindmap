@@ -140913,12 +140913,16 @@
    "label": "스티키 세션 금지",
    "parent": "stateless-process",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 서버 고정에 의존하지 않기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "stateless-process",
+    "session-store-redis"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-16"
   },
   {
    "id": "session-store-redis",
@@ -233298,6 +233302,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "모델 장애 시 축소 모드로 후퇴.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "serverless-state-externalization",
+   "label": "서버리스 상태 외부화",
+   "parent": "sticky-sessions-violation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "함수 인스턴스가 바뀌어도 상태가 유지되게.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "websocket-state-handling",
+   "label": "웹소켓 상태 처리",
+   "parent": "sticky-sessions-violation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "연결 상태가 있는 경우 외부 저장 설계.",
    "related": [],
    "added": "2026-12-16"
   }
