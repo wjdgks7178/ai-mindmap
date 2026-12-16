@@ -70718,11 +70718,14 @@
    "label": "뷰의 열 노출과 가지치기",
    "parent": "column-pruning",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "뷰가 불필요한 열을 포함하면 생기는 낭비.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "column-pruning"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "predicate-pushdown",
@@ -71035,11 +71038,15 @@
    "label": "구체화 뷰 vs 스냅샷 테이블",
    "parent": "view-vs-materialized-view",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자동 갱신 여부로 구분.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "view-vs-materialized-view",
+    "incremental-vs-nonincremental-mv"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "tfdv-stats-options",
@@ -232127,6 +232134,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "중요 조합만 정의해 비용 줄이기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "scheduled-query-table",
+   "label": "예약 쿼리 테이블",
+   "parent": "mv-vs-table-snapshot",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스케줄로 결과를 테이블에 쓰는 방식.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "select-star-in-views",
+   "label": "뷰의 SELECT * 위험",
+   "parent": "view-column-exposure",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "열이 추가돼 자동 노출되는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sensitive-column-view-split",
+   "label": "민감 열 뷰 분리",
+   "parent": "view-column-exposure",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개인정보 열을 별도 뷰로 나누기.",
    "related": [],
    "added": "2026-12-16"
   }
