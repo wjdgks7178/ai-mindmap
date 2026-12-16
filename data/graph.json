@@ -222315,33 +222315,40 @@
    "label": "질의는 끝에",
    "parent": "xml-document-structure",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "긴 자료는 위, 질의는 아래.",
    "related": [],
-   "added": "2026-12-14"
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "edge-first-ordering",
    "label": "양 끝부터 채우기",
    "parent": "context-reordering",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순위 높은 문서를 앞뒤에 배치.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "top-k-reduction"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "top-k-reduction",
    "label": "상위 k 축소",
    "parent": "context-reordering",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "문서 수를 줄이는 확실한 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "edge-first-ordering"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "order-flip-rate",
@@ -230183,6 +230190,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "길이와 정답 위치를 함께 바꾸는 실험 설계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "long-context-prompt-layout",
+   "label": "긴 입력 프롬프트 배치",
+   "parent": "queries-at-end",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서→질문→출력 형식 순서의 표준 배치.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "anthropic-30-percent-claim",
+   "label": "질의 끝 배치 30% 주장",
+   "parent": "queries-at-end",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Anthropic 테스트 주장과 한계, 직접 검증하는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "long-context-reorder",
+   "label": "LongContextReorder",
+   "parent": "edge-first-ordering",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LlamaIndex의 문서 재배치 후처리기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "reranker",
+   "label": "리랭커",
+   "parent": "edge-first-ordering",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색 결과를 관련도로 다시 채점하는 모델.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "retrieve-wide-inject-narrow",
+   "label": "넓게 검색, 좁게 투입",
+   "parent": "top-k-reduction",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "k=20 검색 후 3~5개만 프롬프트에 넣는 2단계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "relevance-cutoff",
+   "label": "관련도 컷오프",
+   "parent": "top-k-reduction",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수 임계값 이하 문서를 제거하는 방법.",
    "related": [],
    "added": "2026-12-16"
   }
