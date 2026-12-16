@@ -176791,12 +176791,17 @@
    "label": "소수 단계의 다양성 저하",
    "parent": "distillation-diffusion",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "증류가 샘플 다양성에 미치는 영향",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "distillation-diffusion",
+    "progressive-distillation",
+    "adversarial-diffusion-distillation"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-16"
   },
   {
    "id": "score-distillation",
@@ -234163,6 +234168,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "규칙을 통과한 샘플을 재검사해 미탐 측정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "diversity-metrics-embedding",
+   "label": "임베딩 기반 다양성 지표",
+   "parent": "few-step-diversity-loss",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쌍별 거리·Recall로 다양성 재기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quality-vs-diversity-tradeoff",
+   "label": "품질·다양성 교환",
+   "parent": "few-step-diversity-loss",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "FID만으로 다양성을 알 수 없는 이유.",
    "related": [],
    "added": "2026-12-16"
   }
