@@ -189305,11 +189305,14 @@
    "label": "거절은 HTTP 200",
    "parent": "refusal-rate-monitoring",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오류 모니터링에 안 잡힘.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "refusal-rate-monitoring"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-16"
   },
   {
    "id": "cost-basis-field",
@@ -223114,11 +223117,14 @@
    "label": "회전 행렬의 직교성",
    "parent": "rope-relative-property",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "R(a)ᵀ=R(−a)와 각도 덧셈 성질.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "rope-relative-property"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "rope-complex-form",
@@ -233020,6 +233026,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "날짜 순서·합계 일치 같은 규칙을 refine으로.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "refusal-stop-details",
+   "label": "stop_details 필드",
+   "parent": "refusal-http-200",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거절 범주·설명이 null일 수 있다는 주의.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "refusal-fallback-model",
+   "label": "거절 시 폴백 모델",
+   "parent": "refusal-http-200",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다른 모델로 재시도하는 서버·SDK·수동 방식.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "refusal-in-batch-results",
+   "label": "배치의 거절 결과",
+   "parent": "refusal-http-200",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거절이 성공 결과로 반환되는 점.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "refusal-context-reset",
+   "label": "거절 후 컨텍스트 초기화",
+   "parent": "refusal-http-200",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 컨텍스트로 이어가면 계속 거절.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rotation-angle-addition",
+   "label": "각도 덧셈 성질",
+   "parent": "rotation-matrix-orthogonal",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "R(a)R(b)=R(a+b).",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "orthogonal-matrix-norm-preserving",
+   "label": "직교 행렬의 길이 보존",
+   "parent": "rotation-matrix-orthogonal",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "회전해도 벡터 크기가 변하지 않음.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "numeric-rope-check",
+   "label": "RoPE 수치 검증",
+   "parent": "rotation-matrix-orthogonal",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "n−m이 같으면 점수가 같음을 코드로 확인.",
    "related": [],
    "added": "2026-12-16"
   }
