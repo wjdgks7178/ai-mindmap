@@ -126858,11 +126858,16 @@
    "label": "Bash 규칙의 한계",
    "parent": "destructive-command-guard",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "명령 글자 매칭이라 경로·sh -c 변형을 놓치는 문제.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "destructive-command-guard",
+    "protected-branch",
+    "container-sandbox"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "agent-sandboxing",
@@ -236647,6 +236652,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "이력을 지우는 것과 되돌리는 커밋.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "deny-precedence",
+   "label": "거부 규칙 우선",
+   "parent": "bash-rule-limits",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "deny가 allow보다 우선하는 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
