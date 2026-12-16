@@ -216082,11 +216082,15 @@
    "label": "종단 지연 계산",
    "parent": "ttft-itl-metrics",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "TTFT와 출력 토큰 수×ITL로 전체 응답 시간을 어림하기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ttft-itl-metrics",
+    "tail-latency-percentiles"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "swap-vs-recompute",
@@ -234989,6 +234993,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "고객·작업별 지연 목표 나누기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "output-length-limit",
+   "label": "출력 길이 제한과 지연",
+   "parent": "e2e-latency-formula",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "max_tokens로 E2E를 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "streaming-ux",
+   "label": "스트리밍 UX",
+   "parent": "e2e-latency-formula",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TTFT가 체감에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
