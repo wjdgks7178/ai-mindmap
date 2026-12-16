@@ -222355,22 +222355,30 @@
    "label": "순서 뒤집힘 비율",
    "parent": "position-bias-test",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서를 바꿨을 때 판정이 달라지는 비율.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "two-way-averaging"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "two-way-averaging",
    "label": "양방향 평균",
    "parent": "position-bias-test",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "두 순서 결과를 합쳐 편향 줄이기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "order-flip-rate",
+    "random-position-assignment",
+    "few-shot-judge"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "multi-dimension-criteria",
@@ -230256,6 +230264,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "점수 임계값 이하 문서를 제거하는 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "name-bias-in-judges",
+   "label": "이름 편향",
+   "parent": "order-flip-rate",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "심판이 'Assistant A' 같은 이름을 선호하는 편향.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "mt-bench-judge-study",
+   "label": "MT-Bench 심판 연구",
+   "parent": "order-flip-rate",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM 심판의 편향과 사람 일치도를 측정한 2023 논문.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "judge-consistency-benchmark",
+   "label": "심판 일관성 벤치마크",
+   "parent": "order-flip-rate",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "순서 교환 일관성으로 심판 모델을 고르는 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tie-on-inconsistency",
+   "label": "불일치는 무승부",
+   "parent": "two-way-averaging",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "순서를 바꿔 판정이 갈리면 무승부로 처리하는 규칙.",
    "related": [],
    "added": "2026-12-16"
   }
