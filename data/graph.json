@@ -222475,22 +222475,29 @@
    "label": "생각 후 채점",
    "parent": "llm-grader-rubric",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "추론 후 점수만 사용하기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "auto-fail-rule",
+    "g-eval"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "auto-fail-rule",
    "label": "자동 실패 규칙",
    "parent": "llm-grader-rubric",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특정 조건이면 오답으로 처리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "think-then-score"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "eval-score-threshold",
@@ -230629,6 +230636,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "원문과 한 글자씩 비교해 변형된 인용 찾기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "judge-reasoning-field-parse",
+   "label": "이유·점수 필드 파싱",
+   "parent": "think-then-score",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON으로 이유와 점수를 받아 점수만 쓰는 구현.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-evaluator-self-preference",
+   "label": "LLM 평가자의 LLM 글 선호",
+   "parent": "think-then-score",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM이 쓴 글을 후하게 평가하는 편향.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rubric-gates",
+   "label": "루브릭 게이트",
+   "parent": "auto-fail-rule",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수 전에 통과해야 하는 필수 조건 층.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gate-false-positive-check",
+   "label": "게이트 오탐 점검",
+   "parent": "auto-fail-rule",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "멀쩡한 답을 실패 처리하지 않는지 샘플 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "judge-alignment-with-expert",
+   "label": "심판-전문가 일치 검증",
+   "parent": "auto-fail-rule",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "TPR·TNR을 따로 보고 심판 프롬프트를 고치는 과정.",
    "related": [],
    "added": "2026-12-16"
   }
