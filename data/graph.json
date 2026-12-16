@@ -213073,11 +213073,14 @@
    "label": "refine으로 규칙 추가",
    "parent": "zod-input-validation",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마에 비즈니스 규칙을 얹는 방법.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "zod-input-validation"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "zod-strict-unknown-keys",
@@ -218082,11 +218085,14 @@
    "label": "StrictInt 등 strict 별칭",
    "parent": "pydantic-coercion",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "필드 타입 자체를 엄격하게 지정하는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "pydantic-coercion"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "llm-output-strict-validation",
@@ -232948,6 +232954,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "일부 캐시가 TTL보다 오래 보관하는 현상.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bool-is-int-pitfall",
+   "label": "bool은 int의 하위 타입",
+   "parent": "strict-types-aliases",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "lax int가 True를 1로 받는 함정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "strict-mode-rollout",
+   "label": "strict 도입 롤아웃",
+   "parent": "strict-types-aliases",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코어션에 의존한 호출자가 깨지는 것을 모니터링.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-json-number-as-string",
+   "label": "LLM의 숫자 문자열 출력",
+   "parent": "strict-types-aliases",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON에서 숫자를 문자열로 주는 경우의 처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zod-superrefine",
+   "label": "superRefine",
+   "parent": "zod-refine-semantic-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ctx.addIssue로 여러 이슈 추가.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "zod-when-cross-field",
+   "label": "when 조건부 교차 검사",
+   "parent": "zod-refine-semantic-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "의존 필드가 유효할 때만 refine 실행.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-output-semantic-validation",
+   "label": "LLM 출력 의미 검증",
+   "parent": "zod-refine-semantic-checks",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "날짜 순서·합계 일치 같은 규칙을 refine으로.",
    "related": [],
    "added": "2026-12-16"
   }
