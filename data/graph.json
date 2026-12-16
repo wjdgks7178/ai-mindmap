@@ -216107,11 +216107,15 @@
    "label": "max_num_seqs",
    "parent": "preemption-recompute-cost",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "동시에 처리할 요청 수 상한과 선점 빈도의 관계.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "swap-vs-recompute",
+    "max-num-batched-tokens"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "preemption-metrics",
@@ -234945,6 +234949,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "챗봇·배치 요약 등에 맞는 값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "kv-cache-capacity-estimate",
+   "label": "KV 캐시 용량 추정",
+   "parent": "max-num-seqs",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "동시 요청 수와 메모리의 관계.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
