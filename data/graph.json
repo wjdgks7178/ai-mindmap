@@ -222611,55 +222611,71 @@
    "label": "최대 반복 횟수와 비용",
    "parent": "stop-condition-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "반복마다 늘어나는 토큰 관리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "revert-if-worse"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "revert-if-worse",
    "label": "악화 시 복귀",
    "parent": "stop-condition-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이전 버전과 비교해 나빠지면 되돌리기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "max-iterations-cost"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "test-driven-refine",
    "label": "테스트 기반 수정",
    "parent": "external-feedback-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실패 로그로 고치는 루프.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "verifier-in-loop"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "verifier-in-loop",
    "label": "루프 속 검증기",
    "parent": "external-feedback-refine",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마·계산기 같은 검증기 연결.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "test-driven-refine"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "recheck-prompt-risk",
    "label": "재검토 프롬프트의 위험",
    "parent": "self-critique-failure",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "맞는 답을 바꾸게 하는 지시.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "verifier-in-loop",
+    "intrinsic-self-correction"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "gate-failure-policy",
@@ -230919,6 +230935,138 @@
    "status": "planned",
    "priority": 4,
    "summary": "보안에서 가드레일 차단률의 한계에 대한 주장.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "no-change-permission",
+   "label": "변경 없음 허용 문구",
+   "parent": "recheck-prompt-risk",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문제가 없으면 그대로 두라고 허용하는 지시.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "self-correction-eval-design",
+   "label": "자기 교정 평가 설계",
+   "parent": "recheck-prompt-risk",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "효과가 과장되지 않게 비교하는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "schema-validation-loop",
+   "label": "스키마 검증 루프",
+   "parent": "verifier-in-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON 스키마 오류를 되돌려 수정시키는 루프.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "verifier-isolation",
+   "label": "검증기 격리",
+   "parent": "verifier-in-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델이 검증 코드를 고쳐 속이지 못하게 분리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "semantic-vs-format-check",
+   "label": "의미 검증 vs 형식 검증",
+   "parent": "verifier-in-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검증기가 못 보는 사실·어조 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "failure-log-trimming",
+   "label": "실패 로그 다듬기",
+   "parent": "test-driven-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "핵심 에러 줄만 남겨 토큰 아끼기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "test-tampering-guard",
+   "label": "테스트 변조 방지",
+   "parent": "test-driven-refine",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델이 테스트를 고치거나 하드코딩하지 못하게 막기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "iteration-quality-curve",
+   "label": "반복 횟수별 품질 곡선",
+   "parent": "max-iterations-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "몇 번 반복이 적당한지 실험으로 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "context-accumulation-cost",
+   "label": "컨텍스트 누적 비용",
+   "parent": "max-iterations-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복마다 쌓이는 입력 토큰 관리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "early-stop-threshold",
+   "label": "개선폭 조기 종료",
+   "parent": "max-iterations-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수 개선이 임계값 미만이면 멈추는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "best-so-far-tracking",
+   "label": "최고 버전 추적",
+   "parent": "revert-if-worse",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "best 버전과 점수를 항상 보관하는 패턴.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "noisy-judge-rescoring",
+   "label": "노이즈 심판 재채점",
+   "parent": "revert-if-worse",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 버전을 여러 번 채점해 흔들림 줄이기.",
    "related": [],
    "added": "2026-12-16"
   }
