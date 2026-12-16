@@ -189103,11 +189103,15 @@
    "label": "조건부 중재(자동완성)",
    "parent": "webauthn-authentication",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "mediation conditional.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "passkey-always-discoverable",
+    "webauthn-authentication"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-16"
   },
   {
    "id": "user-verification-required",
@@ -234274,6 +234278,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "RPM·TPM 한도의 일부만 일상 사용.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "mediation-values",
+   "label": "mediation 값 4가지",
+   "parent": "conditional-mediation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "silent·optional·required·conditional 차이.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "autocomplete-webauthn-token",
+   "label": "autocomplete webauthn 토큰",
+   "parent": "conditional-mediation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "아이디 칸에 username webauthn을 붙이는 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "conditional-request-abort",
+   "label": "조건부 요청 취소 처리",
+   "parent": "conditional-mediation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대기 중인 get()을 AbortController로 취소.",
    "related": [],
    "added": "2026-12-16"
   }
