@@ -218431,11 +218431,14 @@
    "label": "응답 enum의 증가",
    "parent": "breaking-vs-compatible-change",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "응답 enum에 값을 추가할 때 클라이언트가 견디게 하는 방법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "breaking-vs-compatible-change"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "additive-only-rule",
@@ -232780,6 +232783,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "속성이 해당 요소의 텍스트에만 적용됨.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "enum-unspecified-zero",
+   "label": "_UNSPECIFIED 0번 값",
+   "parent": "response-enum-growth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "enum의 0번 값을 이름_UNSPECIFIED로 두는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "enum-vs-string-choice",
+   "label": "enum vs 문자열 선택",
+   "parent": "response-enum-growth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거의 안 변하는 값은 enum, 자주 바뀌면 문자열.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tolerant-client-default-branch",
+   "label": "관대한 클라이언트 default 분기",
+   "parent": "response-enum-growth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모르는 값을 만나도 깨지지 않는 처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "enum-frozen-or-extensible",
+   "label": "고정 vs 확장 가능 명시",
+   "parent": "response-enum-growth",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "enum이 늘어날 수 있는지 문서에 적기.",
    "related": [],
    "added": "2026-12-16"
   }
