@@ -222413,22 +222413,28 @@
    "label": "AI로 테스트 케이스 늘리기",
    "parent": "edge-case-design",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기준 세트를 바탕으로 변형 생성.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "failure-log-to-test"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "failure-log-to-test",
    "label": "실패 로그를 테스트로",
    "parent": "edge-case-design",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "운영 실패를 케이스로 추가.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "claude-generated-test-cases"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "string-match-grading",
@@ -230452,6 +230458,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "정규화가 오답을 정답으로 바꾸는 경우.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "feature-scenario-matrix",
+   "label": "기능×시나리오 표",
+   "parent": "claude-generated-test-cases",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "테스트를 기능과 시나리오 칸으로 나눠 채우는 틀.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "synthetic-data-review",
+   "label": "합성 입력 검수",
+   "parent": "claude-generated-test-cases",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AI가 만든 입력의 중복·비현실성을 걸러 내는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "same-model-bias-in-test-gen",
+   "label": "같은 모델 생성 편향",
+   "parent": "claude-generated-test-cases",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평가 대상과 같은 모델이 만든 케이스가 쉬워지는 위험.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "data-viewer-for-evals",
+   "label": "평가용 데이터 뷰어",
+   "parent": "failure-log-to-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로그를 맥락과 함께 쉽게 보는 도메인 전용 화면.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "binary-good-bad-labeling",
+   "label": "이진 라벨링",
+   "parent": "failure-log-to-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처음엔 좋다/나쁘다 두 가지로만 표시하는 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "level1-assertions",
+   "label": "유닛 테스트 어서션",
+   "parent": "failure-log-to-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "pytest식 빠르고 싼 검사로 평가 시작하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "pass-rate-as-product-decision",
+   "label": "통과율은 제품 결정",
+   "parent": "failure-log-to-test",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "100%가 아니라 감수할 실패 수준을 정하기.",
    "related": [],
    "added": "2026-12-16"
   }
