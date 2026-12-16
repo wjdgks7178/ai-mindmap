@@ -222583,22 +222583,28 @@
    "label": "도구 위험 속성 표",
    "parent": "tool-combination-audit",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "세 가지 속성을 표시하는 양식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "session-tool-separation"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "session-tool-separation",
    "label": "세션별 도구 분리",
    "parent": "tool-combination-audit",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "위험 조합을 나눠 담기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tool-risk-table"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "max-iterations-cost",
@@ -230847,6 +230853,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "CaMeL 77% vs 무방어 84%가 보여 주는 비용.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "trifecta-incident-cases",
+   "label": "3속성 사고 사례",
+   "parent": "tool-risk-table",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Microsoft 365 Copilot·GitHub MCP·GitLab Duo 사례.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tool-bundle-summing",
+   "label": "도구 묶음 합산",
+   "parent": "tool-risk-table",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구를 하나씩이 아니라 묶음으로 속성을 합산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "indirect-communication-judgment",
+   "label": "간접 통신 판정",
+   "parent": "tool-risk-table",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "읽기 요청도 통신이 될 수 있는 경우 판단.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "read-internal-action-sessions",
+   "label": "읽기·내부·행동 세션",
+   "parent": "session-tool-separation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "세 종류 세션으로 속성 나누기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "human-handoff-between-sessions",
+   "label": "세션 간 사람 확인 전달",
+   "parent": "session-tool-separation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정제된 요약만 넘기는 인수인계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "guardrail-95-percent-failing",
+   "label": "95% 차단은 낙제",
+   "parent": "session-tool-separation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보안에서 가드레일 차단률의 한계에 대한 주장.",
    "related": [],
    "added": "2026-12-16"
   }
