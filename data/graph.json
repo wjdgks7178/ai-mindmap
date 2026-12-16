@@ -173222,12 +173222,17 @@
    "label": "바이트 쌍 인코딩(BPE)",
    "parent": "token-bytes-utf8",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자주 붙는 쌍을 병합해 어휘 만들기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-07"
+   "related": [
+    "hangul-syllable-splitting",
+    "byte-level-bpe",
+    "wordpiece-unigram"
+   ],
+   "added": "2026-12-07",
+   "done": "2026-12-16"
   },
   {
    "id": "utf-8-encoding-basics",
@@ -233630,6 +233635,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "누적 확률을 손으로 따라가 보기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bpe-merge-rules",
+   "label": "BPE 병합 규칙",
+   "parent": "byte-pair-encoding",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병합 순서가 곧 토큰화 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "vocab-size-tradeoff",
+   "label": "어휘 크기 트레이드오프",
+   "parent": "byte-pair-encoding",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 어휘는 토큰 수↓, 임베딩 표↑.",
    "related": [],
    "added": "2026-12-16"
   }
