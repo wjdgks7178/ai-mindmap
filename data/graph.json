@@ -189658,11 +189658,15 @@
    "label": "신원에서 객체 도출",
    "parent": "ownership-check",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "ID 노출 최소화.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "binding-not-authorization",
+    "ownership-check"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-16"
   },
   {
    "id": "least-privilege-horizontal-vertical",
@@ -233409,6 +233413,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "예측 불가 ID가 권한 검사를 대체하지 못함.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "scoped-lookup",
+   "label": "사용자 범위 조회",
+   "parent": "derive-object-from-identity",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "current_user.projects.find처럼 소유 관계로 조회.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "hide-identifiers-in-urls",
+   "label": "URL에서 식별자 숨기기",
+   "parent": "derive-object-from-identity",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가능하면 ID를 URL·본문에 노출하지 않기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "two-account-idor-test",
+   "label": "두 계정 IDOR 시험",
+   "parent": "derive-object-from-identity",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "읽기·수정·삭제·내보내기 전부 거부 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sharing-needs-policy",
+   "label": "공유 기능은 정책 필요",
+   "parent": "derive-object-from-identity",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "남의 객체를 볼 수 있는 경우의 권한 설계.",
    "related": [],
    "added": "2026-12-16"
   }
