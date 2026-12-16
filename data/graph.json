@@ -215375,11 +215375,15 @@
    "label": "인프라 오류와 모델 실패 분리",
    "parent": "infrastructure-noise",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "OOM·타임아웃을 따로 집계.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "infrastructure-noise",
+    "resource-floor-and-ceiling"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "three-point-skepticism",
@@ -236034,6 +236038,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "잡음을 평균으로 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "failure-reason-logging",
+   "label": "실패 사유 로깅",
+   "parent": "infra-error-vs-model-failure",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "종료 원인을 기록해 분류.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "retry-policy-for-infra",
+   "label": "인프라 오류 재시도 정책",
+   "parent": "infra-error-vs-model-failure",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재시도 횟수와 보고.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
