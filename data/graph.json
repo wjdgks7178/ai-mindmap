@@ -216319,11 +216319,14 @@
    "label": "용량 여유 비율",
    "parent": "capacity-from-p95",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "측정 용량의 일부만 운영 부하로 쓰는 안전 여유.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "capacity-from-p95"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "client-queue-time",
@@ -234227,6 +234230,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "반복 호출 벤치마크의 과장을 피하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "littles-law",
+   "label": "Little의 법칙",
+   "parent": "capacity-headroom",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "L=λW로 도착률·체류시간·재고량 연결.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "utilization-latency-curve",
+   "label": "사용률-지연 곡선",
+   "parent": "capacity-headroom",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용률이 100%에 가까울수록 지연이 급증.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "n-plus-one-capacity",
+   "label": "N+1 용량",
+   "parent": "capacity-headroom",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "하나가 빠져도 버티는 여유.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-rate-limit-headroom",
+   "label": "LLM 속도 제한 여유",
+   "parent": "capacity-headroom",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "RPM·TPM 한도의 일부만 일상 사용.",
    "related": [],
    "added": "2026-12-16"
   }
