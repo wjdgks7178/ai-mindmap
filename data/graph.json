@@ -200533,11 +200533,14 @@
    "label": "Debiased 대조 손실",
    "parent": "false-negatives",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "라벨 없이 같은 클래스 음성의 기여를 보정하는 손실.",
-   "related": [],
-   "added": "2026-12-11"
+   "related": [
+    "false-negatives"
+   ],
+   "added": "2026-12-11",
+   "done": "2026-12-16"
   },
   {
    "id": "hard-negatives",
@@ -233542,6 +233545,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "기울기 변화율 상한이 학습률을 제한.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "class-prior-tau-plus",
+   "label": "클래스 사전 확률 τ⁺",
+   "parent": "debiased-contrastive",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무작위 샘플이 앵커와 같은 클래스일 확률.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sampling-bias-contrastive",
+   "label": "대조 학습의 샘플링 편향",
+   "parent": "debiased-contrastive",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무작위 음성에 같은 클래스가 섞이는 편향.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "positive-sample-count-m",
+   "label": "양성 샘플 수 M",
+   "parent": "debiased-contrastive",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "M을 늘리면 더 좋아진다는 이론.",
    "related": [],
    "added": "2026-12-16"
   }
