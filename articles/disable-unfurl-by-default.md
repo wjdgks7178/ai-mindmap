@@ -7,7 +7,7 @@
 
 ## 자세히
 - 공격 원리(Simon Willison 글 2024-08-21, Johann Rehberger 연구 소개): 개인 데이터에 접근하는 챗봇이 프롬프트 인젝션에 걸리면, 공격자 서버의 URL(쿼리에 비밀 데이터를 담음)을 채팅에 붙이게 만들 수 있다. 언퍼링이 그 링크를 가져오면서 **데이터가 URL로 유출**된다.
-- 사용자가 클릭해야 하는 마크다운 링크 공격(Slack AI, 2024-08, PromptArmor)과 달리, 미리보기가 있으면 **클릭이 필요 없다(zero-click)**. The Register(2026-02-10)가 인용한 PromptArmor 설명: 링크 미리보기가 있는 에이전트 시스템에서는 에이전트가 응답하는 즉시 유출이 일어날 수 있다.
+- 사용자가 클릭해야 하는 마크다운 링크 공격(Slack AI, 2024-08, PromptArmor)과 달리, 미리보기가 있으면 **클릭이 필요 없다(zero-click)**. The Register(2026-02-10) 보도가 인용한 PromptArmor 설명(검색 결과 요약으로만 확인, 원문 미열람): 링크 미리보기가 있는 에이전트 시스템에서는 에이전트가 응답하는 즉시 유출이 일어날 수 있다.
 - 기본 완화책: Slack 메시지 API로 올리는 앱은 `"unfurl_links": false`, `"unfurl_media": false`를 보내 언퍼링을 끈다(Willison 글에서 확인). 에이전트가 동작하는 채널은 미리보기를 끄고, 게시 전에 출력 속 URL을 필터링한다.
 - 한계: 메신저 쪽 설정이 필요하며, PromptArmor는 채널별로 "LLM-안전 채널" 같은 미리보기 구성을 요청했다. 현재 Slack 문서를 직접 확인한 것은 아니다.
 - 원칙의 이름: "기본 거부(default deny)" — 필요할 때만 허용한다.
@@ -40,4 +40,3 @@ slack.chat_postMessage(channel=ch, text=reply,
 
 ## 더 읽을거리
 - [Simon Willison — dangers of AI agents unfurling](https://simonwillison.net/2024/Aug/21/dangers-of-ai-agents-unfurling) — 공격과 완화 요약.
-- [The Register (2026-02-10)](https://www.theregister.com/2026/02/10/ai_agents_messaging_apps_data_leak/) — 에이전트 링크 미리보기 유출 보도(검색 결과 제목·인용으로만 확인).
