@@ -70494,11 +70494,14 @@
    "label": "예외 만료와 재승인",
    "parent": "use-exception-approval",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "승인된 예외에 만료일을 두고 재심사.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "conditional-approval"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "exception-log-analysis",
@@ -70516,22 +70519,28 @@
    "label": "조건부 승인",
    "parent": "use-exception-approval",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "가명화·기간 제한 같은 조건을 달고 승인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "exception-expiry-reapproval"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "data-access-committee",
    "label": "데이터 접근 위원회(DAC)",
    "parent": "use-exception-approval",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터 접근 신청을 심사하는 위원회.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "conditional-approval"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "post-approval-use-audit",
@@ -231724,6 +231733,116 @@
    "status": "planned",
    "priority": 4,
    "summary": "재학습 시점과 스키마 버전을 함께 기록.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "data-use-certification",
+   "label": "데이터 사용 인증(DUC)",
+   "parent": "data-access-committee",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "접근 조건과 연구자 책임을 담은 합의.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "data-use-limitations",
+   "label": "데이터 사용 제한",
+   "parent": "data-access-committee",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동의서에서 비롯된 용도 제한.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "signing-official-review",
+   "label": "기관 서명 담당자",
+   "parent": "data-access-committee",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신청서를 기관 차원에서 검토·공동 서명하는 역할.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dac-rejection-reasons",
+   "label": "DAC 거절 사유",
+   "parent": "data-access-committee",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "IRB 서한·용도 충돌·인력 오류 같은 흔한 반려 이유.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "approval-condition-types",
+   "label": "승인 조건의 종류",
+   "parent": "conditional-approval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "범위·가명화·기간·용도·접근자 제한.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "condition-violation-suspension",
+   "label": "조건 위반 시 효력 정지",
+   "parent": "conditional-approval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "위반하면 승인을 멈추는 규정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "technical-enforcement-of-conditions",
+   "label": "조건의 기술적 집행",
+   "parent": "conditional-approval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "로그·열 마스킹으로 조건 뒷받침.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "exception-register",
+   "label": "예외 대장",
+   "parent": "exception-expiry-reapproval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사유·담당·만료일을 적는 목록.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "auto-revoke-on-expiry",
+   "label": "만료 시 자동 회수",
+   "parent": "exception-expiry-reapproval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본값을 닫힘으로 두는 설계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "closeout-confirmation",
+   "label": "종료·폐기 확인",
+   "parent": "exception-expiry-reapproval",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "종료 때 데이터 폐기를 확인하는 절차.",
    "related": [],
    "added": "2026-12-16"
   }
