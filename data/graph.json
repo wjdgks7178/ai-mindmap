@@ -222520,22 +222520,28 @@
    "label": "병합 차단 임계값",
    "parent": "prompt-regression-test",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "점수 하락 시 병합을 막는 규칙.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "eval-runner-script"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "eval-runner-script",
    "label": "평가 실행 스크립트",
    "parent": "prompt-regression-test",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 번에 점수표를 만드는 도구.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "eval-score-threshold"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "markdown-image-exfiltration",
@@ -231843,6 +231849,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "종료 때 데이터 폐기를 확인하는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "promptfoo",
+   "label": "promptfoo",
+   "parent": "eval-runner-script",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "설정 파일로 프롬프트 평가·레드팀을 돌리는 오픈소스 도구.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "assertion-types",
+   "label": "검사 유형",
+   "parent": "eval-runner-script",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "equals·contains·similar·llm-rubric 등 기대 조건 종류.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "eval-output-formats",
+   "label": "평가 결과 형식",
+   "parent": "eval-runner-script",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JSON·HTML·JUnit XML 출력의 용도.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "eval-cache-rate-limit",
+   "label": "평가 캐시와 속도 제한",
+   "parent": "eval-runner-script",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복 비용과 API 제한 대응.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "pr-triggered-eval",
+   "label": "PR 트리거 평가",
+   "parent": "eval-score-threshold",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트 파일 변경 PR에서만 평가 실행.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "baseline-minus-margin",
+   "label": "기준선 빼기 허용 폭",
+   "parent": "eval-score-threshold",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "임계값 정하는 간단한 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "flaky-judge-threshold",
+   "label": "흔들리는 심판과 임계값",
+   "parent": "eval-score-threshold",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM 채점의 비결정성 대응.",
    "related": [],
    "added": "2026-12-16"
   }
