@@ -213498,11 +213498,16 @@
    "label": "정규식 후 LLM 2단계",
    "parent": "llm-output-filter",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "싼 필터로 대부분 거르고 애매한 것만 LLM에.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "escalation-on-low-confidence",
+    "llm-output-filter",
+    "filter-threshold-tuning"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "filter-llm-injection-risk",
@@ -234125,6 +234130,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "오답 패턴을 정책 개선에 반영.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "regex-first-stage",
+   "label": "1단계 정규식",
+   "parent": "two-stage-regex-then-llm",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확실한 위반·안전을 규칙으로 즉시 처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-second-stage",
+   "label": "2단계 LLM 판정",
+   "parent": "two-stage-regex-then-llm",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "애매한 일부만 짧은 이진 질문으로 판정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "missed-detection-audit",
+   "label": "미탐 점검",
+   "parent": "two-stage-regex-then-llm",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "규칙을 통과한 샘플을 재검사해 미탐 측정.",
    "related": [],
    "added": "2026-12-16"
   }
