@@ -222435,22 +222435,28 @@
    "label": "문자열 포함 채점",
    "parent": "exact-match-grading",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "핵심 구절 포함 여부로 채점.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "output-normalization"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "output-normalization",
    "label": "출력 정규화",
    "parent": "exact-match-grading",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "공백·대소문자·형식을 맞춰 비교.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "string-match-grading"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "think-then-score",
@@ -230380,6 +230386,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "기준이 바뀌어도 점수를 비교하게 하는 버전 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "regex-grading",
+   "label": "정규식 채점",
+   "parent": "string-match-grading",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "패턴으로 날짜·금액 형식을 확인하는 채점.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "negation-trap",
+   "label": "부정문 함정",
+   "parent": "string-match-grading",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필수 구절은 있는데 뜻이 반대인 답을 놓치는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "code-based-vs-llm-grading",
+   "label": "코드 채점 vs LLM 채점",
+   "parent": "string-match-grading",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "속도·비용·유연성 비교와 섞어 쓰는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "fixed-output-format-prompt",
+   "label": "출력 형식 고정 프롬프트",
+   "parent": "output-normalization",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 단어·JSON으로만 답하게 해 비교를 쉽게 하는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "korean-unicode-nfc-compare",
+   "label": "한국어 NFC 비교",
+   "parent": "output-normalization",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자모 분리 차이로 비교가 틀어지는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "over-normalization-risk",
+   "label": "과도한 정규화 위험",
+   "parent": "output-normalization",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정규화가 오답을 정답으로 바꾸는 경우.",
    "related": [],
    "added": "2026-12-16"
   }
