@@ -128023,11 +128023,15 @@
    "label": "예산 예약",
    "parent": "budget-warning-threshold",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청 전 최대 비용을 추정해 거절하는 방식.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "budget-warning-threshold",
+    "max-iterations-cost"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "n-plus-one-problem",
@@ -233212,6 +233216,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "모든 진입로에서 PEP가 걸리는지 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "token-count-estimate-caveat",
+   "label": "토큰 카운트는 추정치",
+   "parent": "budget-reservation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실제 입력 토큰과 소량 차이가 날 수 있음.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tokenizer-30-percent-recount",
+   "label": "새 토크나이저 약 30% 증가",
+   "parent": "budget-reservation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 모델 카운트를 재사용하지 말고 다시 세기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "reserve-and-settle",
+   "label": "예약 후 정산",
+   "parent": "budget-reservation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최대 비용을 잡고 실제 usage로 차액 반환.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "agent-loop-total-budget",
+   "label": "에이전트 루프 총예산",
+   "parent": "budget-reservation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "호출 횟수가 불확정일 때 루프 단위 예산.",
    "related": [],
    "added": "2026-12-16"
   }
