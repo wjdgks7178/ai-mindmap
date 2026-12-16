@@ -215067,11 +215067,14 @@
    "label": "PASS_TO_PASS 회귀 검사",
    "parent": "fail-to-pass-tests",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기존 기능이 깨졌는지 확인하는 테스트 묶음.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "overly-narrow-tests"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "overly-narrow-tests",
@@ -234671,6 +234674,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "예산·모드를 바꾸면 프롬프트 캐시가 깨지는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "regression-testing",
+   "label": "회귀 테스트",
+   "parent": "pass-to-pass-regression",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고친 뒤 기존 기능이 유지되는지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "test-suite-flakiness",
+   "label": "불안정한 테스트(flaky)",
+   "parent": "pass-to-pass-regression",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 코드에서 결과가 달라지는 테스트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "swe-bench-resolved-metric",
+   "label": "resolved 지표",
+   "parent": "pass-to-pass-regression",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 테스트 집합 통과로 정의되는 해결률.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
