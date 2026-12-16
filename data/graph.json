@@ -174380,12 +174380,16 @@
    "label": "학습 루프 흔한 버그",
    "parent": "zero-grad-in-training-loop",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "순서 오류·누락으로 생기는 증상",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "dynamic-loss-scaling",
+    "zero-grad-in-training-loop"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-16"
   },
   {
    "id": "total-derivative",
@@ -234004,6 +234008,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "BERT·RoBERTa와 GPT-2의 위치 임베딩 비교.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gradient-accumulation-intended",
+   "label": "의도적 그래디언트 누적",
+   "parent": "common-training-loop-bugs",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 배치를 흉내 내기 위한 누적.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "overfit-tiny-batch-test",
+   "label": "작은 데이터 과적합 점검",
+   "parent": "common-training-loop-bugs",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "8개 샘플에서 손실이 0에 가까워지는지 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "eval-mode-no-grad",
+   "label": "eval 모드와 no_grad",
+   "parent": "common-training-loop-bugs",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평가 때 누락하는 실수.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "loss-nan-checklist",
+   "label": "손실 NaN 점검표",
+   "parent": "common-training-loop-bugs",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 4,
+   "summary": "학습률·스케일링·입력 점검.",
    "related": [],
    "added": "2026-12-16"
   }
