@@ -71426,11 +71426,14 @@
    "label": "열 이름 변경의 쌍 신호",
    "parent": "schema-new-column-anomaly",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "옛 이름 누락과 새 이름 새 열이 동시에 나타남.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-version-log"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "anomalies-proto-type-list",
@@ -71451,11 +71454,14 @@
    "label": "모델이 안 쓸 열 제외",
    "parent": "schema-new-column-anomaly",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "스키마엔 등록하되 모델 입력에서는 뺌.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-new-column-anomaly"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "feature-presence-constraint",
@@ -71729,33 +71735,42 @@
    "label": "예외 사유·담당자 기록",
    "parent": "environment-exception-hygiene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "예외마다 이유와 담당자·승인일을 남기기.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "exception-quarterly-audit"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "exception-quarterly-audit",
    "label": "예외 분기 감사",
    "parent": "environment-exception-hygiene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제외된 특징 목록을 정기 재검토.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "exception-reason-owner-record"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "allowed-exception-categories",
    "label": "허용 예외 범주",
    "parent": "environment-exception-hygiene",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "라벨·학습 전용·디버그 열로 한정.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "exception-quarterly-audit"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-16"
   },
   {
    "id": "environment-disjoint-rule",
@@ -232167,6 +232182,116 @@
    "status": "planned",
    "priority": 4,
    "summary": "개인정보 열을 별도 뷰로 나누기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rename-detection-cues",
+   "label": "이름 변경 판정 단서",
+   "parent": "column-rename-pair-signal",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 날 시작·존재 비율·분포 유사성.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "column-alias-mapping",
+   "label": "열 별칭 매핑",
+   "parent": "column-rename-pair-signal",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "옛 이름을 새 이름으로 연결하는 처리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "feature-whitelist",
+   "label": "피처 화이트리스트",
+   "parent": "exclude-unused-column-from-model-input",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 입력을 허용 목록으로 고정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "new-pii-column-handling",
+   "label": "새 개인정보 열 처리",
+   "parent": "exclude-unused-column-from-model-input",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제외뿐 아니라 접근 통제도 필요.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "exception-record-fields",
+   "label": "예외 기록 항목",
+   "parent": "exception-reason-owner-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대상·이유·담당·승인일·재검토일.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "record-staleness",
+   "label": "기록 낡음 방지",
+   "parent": "exception-reason-owner-record",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변경 때 기록도 함께 갱신하는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "exception-audit-metrics",
+   "label": "예외 감사 지표",
+   "parent": "exception-quarterly-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "총수·신규·삭제·사유 누락·평균 수명.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "post-deletion-alert-tracking",
+   "label": "삭제 후 경보 추적",
+   "parent": "exception-quarterly-audit",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예외를 지운 뒤 검증 경보 변화 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "exception-category-code",
+   "label": "예외 범주 코드",
+   "parent": "allowed-exception-categories",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "등록 시 범주를 선택해 통계 내기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "out-of-category-approval",
+   "label": "범주 밖 승인",
+   "parent": "allowed-exception-categories",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 범주 밖 사유는 별도 승인.",
    "related": [],
    "added": "2026-12-16"
   }
