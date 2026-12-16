@@ -216067,11 +216067,15 @@
    "label": "max_num_batched_tokens",
    "parent": "ttft-itl-metrics",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 배치 토큰 예산이 TTFT와 ITL을 가르는 vLLM 설정.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "ttft-itl-metrics",
+    "swap-vs-recompute"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "e2e-latency-formula",
@@ -234917,6 +234921,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "잘못된 키가 일으키는 오동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "chunked-prefill-budget",
+   "label": "chunked prefill 토큰 예산",
+   "parent": "max-num-batched-tokens",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "prefill을 쪼개 넣는 토큰 예산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "serving-config-by-workload",
+   "label": "워크로드별 서빙 설정",
+   "parent": "max-num-batched-tokens",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "챗봇·배치 요약 등에 맞는 값.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
