@@ -126514,11 +126514,16 @@
    "label": "소프트·하드 의존성",
    "parent": "graceful-degradation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "없어도 핵심이 도는 의존 대상과 아닌 대상.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "graceful-degradation",
+    "circuit-breaker",
+    "dead-letter-queue"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "dead-letter-queue",
@@ -233260,6 +233265,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "호출 횟수가 불확정일 때 루프 단위 예산.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "core-function-identification",
+   "label": "핵심 기능 식별",
+   "parent": "soft-vs-hard-dependency",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "장애 시 반드시 지킬 기능을 사업 관점에서 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "fallback-simplicity",
+   "label": "대체 경로는 단순하게",
+   "parent": "soft-vs-hard-dependency",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "fallback이 주 경로보다 단순하고 시험돼야 하는 이유.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-dependency-degradation",
+   "label": "LLM 의존성 성능 저하 설계",
+   "parent": "soft-vs-hard-dependency",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 장애 시 축소 모드로 후퇴.",
    "related": [],
    "added": "2026-12-16"
   }
