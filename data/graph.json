@@ -216043,11 +216043,14 @@
    "label": "SWAP과 RECOMPUTE",
    "parent": "preemption-recompute-cost",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "선점된 요청의 KV 캐시를 CPU로 옮길지 버리고 다시 계산할지 선택.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tail-latency-percentiles"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "max-num-seqs",
@@ -234508,6 +234511,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "분리 서빙에서 prefill→decode로 KV를 옮기는 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gpu-memory-utilization",
+   "label": "gpu_memory_utilization",
+   "parent": "swap-vs-recompute",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KV 캐시 크기를 정하는 메모리 사용 비율 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "tensor-parallel-for-kv",
+   "label": "텐서 병렬로 KV 공간 확보",
+   "parent": "swap-vs-recompute",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 나눠 KV 캐시 여유를 늘리는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "preemption-warning-log",
+   "label": "선점 경고 로그 읽기",
+   "parent": "swap-vs-recompute",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그·지표로 선점을 감지하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
