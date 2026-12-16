@@ -222526,44 +222526,57 @@
    "label": "마크다운 이미지 유출",
    "parent": "exfiltration-channels",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미지 URL에 데이터를 싣는 방식.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "lethal-trifecta",
+    "outbound-allowlist"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "outbound-allowlist",
    "label": "외부 통신 허용 목록",
    "parent": "exfiltration-channels",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "나갈 수 있는 주소를 제한.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "markdown-image-exfiltration"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "dual-llm-pattern",
    "label": "이중 LLM 패턴",
    "parent": "camel-design-pattern",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특권 LLM과 격리 LLM 분리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "camel-design-pattern"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "capability-tags",
    "label": "capability 태그",
    "parent": "camel-design-pattern",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터 출처와 열람 권한 표시.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "dual-llm-pattern"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "tool-risk-table",
@@ -230691,6 +230704,149 @@
    "status": "planned",
    "priority": 4,
    "summary": "TPR·TNR을 따로 보고 심판 프롬프트를 고치는 과정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "csp-img-src",
+   "label": "CSP img-src",
+   "parent": "markdown-image-exfiltration",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "브라우저가 불러올 이미지 출처를 제한하는 보안 헤더.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "exfiltration-cases-timeline",
+   "label": "유출 사례 연표",
+   "parent": "markdown-image-exfiltration",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ChatGPT·Bard·Amazon Q·NotebookLM 등 반복된 사례.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "render-vs-click-exfil",
+   "label": "렌더링 vs 클릭 유출",
+   "parent": "markdown-image-exfiltration",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자동 요청과 사용자 클릭이 필요한 유출의 차이.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "wildcard-allowlist-risk",
+   "label": "와일드카드 허용 목록 위험",
+   "parent": "outbound-allowlist",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "넓은 도메인 허용이 우회로가 되는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "egress-network-policy",
+   "label": "egress 네트워크 정책",
+   "parent": "outbound-allowlist",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실행 환경에서 나가는 연결을 호스트별로 제한.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "allowlisted-but-attacker-writable",
+   "label": "허용된 곳이 공격자 쓰기 가능",
+   "parent": "outbound-allowlist",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "허용 도메인에 공격자가 글을 올릴 수 있는 경우.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "privileged-llm",
+   "label": "특권 LLM",
+   "parent": "dual-llm-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구를 실행할 수 있고 신뢰된 입력만 받는 모델.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quarantined-llm",
+   "label": "격리 LLM",
+   "parent": "dual-llm-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신뢰 못 할 글만 읽고 도구가 없는 모델.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "controller-variable-tokens",
+   "label": "컨트롤러와 변수 토큰",
+   "parent": "dual-llm-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "$VAR 이름으로 내용을 가리는 중계 소프트웨어.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "dual-llm-limitations",
+   "label": "이중 LLM의 한계",
+   "parent": "dual-llm-pattern",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사회공학·연쇄 주입·복잡성.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "agentdojo-benchmark",
+   "label": "AgentDojo",
+   "parent": "capability-tags",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "에이전트의 프롬프트 주입 방어를 재는 벤치마크.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "control-data-flow-separation",
+   "label": "제어·데이터 흐름 분리",
+   "parent": "capability-tags",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신뢰된 질의와 외부 데이터의 경로를 가르는 설계.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "security-vs-utility-tradeoff",
+   "label": "보안·성능 교환",
+   "parent": "capability-tags",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "CaMeL 77% vs 무방어 84%가 보여 주는 비용.",
    "related": [],
    "added": "2026-12-16"
   }
