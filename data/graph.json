@@ -223077,11 +223077,14 @@
    "label": "RoPE 파장 계산",
    "parent": "rope-base-theta",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "주파수·파장 식과 차원별 값을 직접 계산하기.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "sinusoid-linear-offset"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "yarn-extension",
@@ -223253,11 +223256,14 @@
    "label": "사인 인코딩의 선형 오프셋 성질",
    "parent": "wavelength-geometric",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "PE(pos+k)가 PE(pos)의 선형 변환이 되는 이유.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "rope-wavelength"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "log-scale-resolution",
@@ -232599,6 +232605,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "챌린지·origin·RP ID 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "trig-addition-rotation",
+   "label": "삼각함수 덧셈과 회전",
+   "parent": "sinusoid-linear-offset",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "sin·cos 덧셈 공식이 2×2 회전 행렬이 되는 과정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "relative-position-hypothesis",
+   "label": "상대 위치 가설",
+   "parent": "sinusoid-linear-offset",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "선형 성질이 상대 거리 학습을 돕는다는 저자 가설.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rope-long-term-decay",
+   "label": "RoPE 장기 감쇠",
+   "parent": "rope-wavelength",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거리가 멀수록 내적이 줄어드는 성질.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rope-pair-layout",
+   "label": "차원 쌍 배치",
+   "parent": "rope-wavelength",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인접 짝짓기 vs 반반 짝짓기 구현 차이.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "rope-base-scaling",
+   "label": "base 스케일링",
+   "parent": "rope-wavelength",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "긴 컨텍스트를 위해 base를 키우는 기법.",
    "related": [],
    "added": "2026-12-16"
   }
