@@ -218799,11 +218799,15 @@
    "label": "바인딩은 권한 검사가 아니다",
    "parent": "fstring-sql-smell",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "안전한 쿼리와 접근 권한 확인은 별개라는 점.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "fstring-sql-smell",
+    "policy-decision-point"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "sort-parameter-allowlist",
@@ -233361,6 +233365,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "원글과 2차 자료의 이름·수가 다른 점.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bola",
+   "label": "BOLA(객체 수준 권한 오류)",
+   "parent": "binding-not-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "객체 ID를 바꿔 남의 데이터에 접근하는 결함.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "owner-condition-in-query",
+   "label": "쿼리에 소유 조건 넣기",
+   "parent": "binding-not-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "WHERE id=? AND owner_id=?로 소유권 강제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "authorization-test-two-accounts",
+   "label": "두 계정 권한 테스트",
+   "parent": "binding-not-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "다른 계정으로 같은 id 요청 시 거부되는지 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "guid-not-authorization",
+   "label": "GUID는 권한이 아님",
+   "parent": "binding-not-authorization",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측 불가 ID가 권한 검사를 대체하지 못함.",
    "related": [],
    "added": "2026-12-16"
   }
