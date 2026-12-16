@@ -103053,11 +103053,16 @@
    "label": "KV 캐시 크기 공식",
    "parent": "vram-budgeting",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "층·헤드·차원·토큰으로 계산.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "vram-budgeting",
+    "inference-memory-rule",
+    "swap-vs-recompute"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "gqa-memory-saving",
@@ -236352,6 +236357,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "힌트를 넣어 CoT의 정직성을 재는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gqa-kv-reduction",
+   "label": "GQA로 KV 줄이기",
+   "parent": "kv-cache-size-formula",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KV 헤드를 줄여 캐시를 작게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "paged-attention-block-size",
+   "label": "PagedAttention 블록 크기",
+   "parent": "kv-cache-size-formula",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "16토큰 기본과 조정.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
