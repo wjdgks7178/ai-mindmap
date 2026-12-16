@@ -222883,44 +222883,57 @@
    "label": "비용 큰 오분류",
    "parent": "confusion-matrix-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "어려운 입력이 쉬운 경로로 가는 문제.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "escalation-on-low-confidence"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "label-guideline-doc",
    "label": "라벨 기준 문서",
    "parent": "confusion-matrix-routing",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류 라벨을 일관되게 매기는 법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "other-bucket-clustering",
+    "inter-annotator-agreement"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "other-bucket-clustering",
    "label": "기타 입력 군집화",
    "parent": "other-category-design",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "새 유형을 발굴하는 분석.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "other-rate-monitoring"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "other-rate-monitoring",
    "label": "기타 비율 모니터링",
    "parent": "other-category-design",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "급증을 새 이슈 신호로 보기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "other-bucket-clustering"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "outcome-vs-process-eval",
@@ -231539,6 +231552,116 @@
    "status": "planned",
    "priority": 4,
    "summary": "LLM 심판에게 Unknown을 허용해 지어낸 점수 줄이기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "error-cost-matrix",
+   "label": "오류 비용 행렬",
+   "parent": "costly-misroute",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "혼동행렬 각 칸에 비용을 매기는 표.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "recall-on-hard-class",
+   "label": "어려운 클래스 재현율",
+   "parent": "costly-misroute",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비싼 오류 칸의 재현율을 따로 관리.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "bias-toward-upper-route",
+   "label": "애매하면 상위 경로",
+   "parent": "costly-misroute",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "임계값을 한쪽으로 치우치게 설정.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "label-boundary-cases",
+   "label": "라벨 경계 사례",
+   "parent": "label-guideline-doc",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "애매한 입력의 결정 규칙을 적기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "label-priority-rule",
+   "label": "라벨 우선순위 규칙",
+   "parent": "label-guideline-doc",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 라벨에 해당할 때 무엇을 고르나.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "embedding-clustering",
+   "label": "임베딩 군집화",
+   "parent": "other-bucket-clustering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "벡터로 바꿔 비슷한 입력끼리 묶기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "llm-theme-grouping",
+   "label": "LLM 주제 묶기",
+   "parent": "other-bucket-clustering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM에게 공통 주제와 이름을 제안시키기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "label-promotion",
+   "label": "새 라벨 승격",
+   "parent": "other-bucket-clustering",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "군집을 정식 라벨로 올리는 판단.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "other-rate-baseline-alert",
+   "label": "기타 비율 기준선·알림",
+   "parent": "other-rate-monitoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준선 대비 배수로 알림 정하기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "other-rate-too-low",
+   "label": "기타가 너무 낮을 때",
+   "parent": "other-rate-monitoring",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "억지로 끼워 넣는 오분류 점검.",
    "related": [],
    "added": "2026-12-16"
   }
