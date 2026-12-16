@@ -216148,11 +216148,15 @@
    "label": "우선순위 큐 서빙",
    "parent": "serving-sla-split",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청 등급별 큐로 실시간 요청을 우선 처리.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "tail-latency-percentiles",
+    "goodput"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "offpeak-batch-scheduling",
@@ -234961,6 +234965,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "동시 요청 수와 메모리의 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "request-starvation",
+   "label": "요청 기아(starvation)",
+   "parent": "priority-queue-llm-serving",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮은 우선순위 요청이 계속 밀리는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sla-tiering",
+   "label": "서비스 등급별 SLO",
+   "parent": "priority-queue-llm-serving",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고객·작업별 지연 목표 나누기.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
