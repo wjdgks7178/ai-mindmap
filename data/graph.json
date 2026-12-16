@@ -234786,12 +234786,17 @@
    "label": "분리 서빙(prefill·decode 분리)",
    "parent": "goodput",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "prefill과 decode를 서로 다른 GPU에 두는 구조.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-16"
+   "related": [
+    "goodput",
+    "chunked-prefill",
+    "prefill-vs-decode"
+   ],
+   "added": "2026-12-16",
+   "done": "2026-12-16"
   },
   {
    "id": "slo-attainment",
@@ -236318,6 +236323,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "Chinchilla 이전의 스케일링 연구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "prefill-decode-ratio",
+   "label": "prefill·decode GPU 비율",
+   "parent": "disaggregated-serving",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 대씩 나눌지 정하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"

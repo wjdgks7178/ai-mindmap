@@ -28,7 +28,7 @@ flowchart LR
 |---|---|
 | Chinchilla 최적 | 학습 연산 최적 |
 | 과잉 학습 | 추론 비용까지 보고 더 오래 학습 |
-| Kaplan 이전 법칙 | 모델 크기를 더 키우라는 해석(논문이 수정) |
+| 이전 스케일링 연구 | 이 논문은 이전 대형 모델들이 데이터 대비 너무 컸다고 주장 |
 
 ## 더 읽을거리
 - [Training Compute-Optimal LLMs (arXiv 2203.15556)](https://arxiv.org/abs/2203.15556) — 원 논문.
