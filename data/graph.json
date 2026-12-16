@@ -227688,11 +227688,15 @@
    "label": "suppressHydrationWarning",
    "parent": "hydration",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "불가피한 차이에 쓰는 탈출구.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "hydration",
+    "two-pass-rendering"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "two-pass-rendering",
@@ -228227,11 +228231,14 @@
    "label": "Active CPU 과금",
    "parent": "fluid-compute",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "I/O 대기 중에는 CPU 요금이 줄어드는 구조.",
-   "related": [],
-   "added": "2026-12-15"
+   "related": [
+    "fluid-compute"
+   ],
+   "added": "2026-12-15",
+   "done": "2026-12-16"
   },
   {
    "id": "data-gravity",
@@ -232707,6 +232714,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "사용할 모델의 토큰 수를 직접 측정하는 방법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "provisioned-memory-billing",
+   "label": "Provisioned Memory 과금",
+   "parent": "active-cpu-pricing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인스턴스 수명 동안 GB-시간으로 과금.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "fluid-regional-pricing",
+   "label": "지역별 단가",
+   "parent": "active-cpu-pricing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서울·도쿄·워싱턴 등 지역별 CPU·메모리 단가.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "hobby-allowance-pause",
+   "label": "Hobby 허용량 초과와 일시정지",
+   "parent": "active-cpu-pricing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "포함량 초과 시 배포가 멈추는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "per-invocation-cost-calc",
+   "label": "호출당 비용 계산",
+   "parent": "active-cpu-pricing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "활성 CPU 초와 인스턴스 생존 초로 계산하는 예.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "hydration-mismatch-causes",
+   "label": "하이드레이션 불일치 원인",
+   "parent": "suppress-hydration-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공백·window 검사·브라우저 API·데이터 차이.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "suppress-one-level-limit",
+   "label": "한 단계 깊이 한계",
+   "parent": "suppress-hydration-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "속성이 해당 요소의 텍스트에만 적용됨.",
    "related": [],
    "added": "2026-12-16"
   }
