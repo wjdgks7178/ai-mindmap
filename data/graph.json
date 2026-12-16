@@ -127284,11 +127284,15 @@
    "label": "정책 결정과 집행 분리",
    "parent": "abac",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "결정은 정책 엔진, 집행은 앱이 하는 구조.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "abac",
+    "deny-by-default"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "abac-attribute-quality",
@@ -233175,6 +233179,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "팀이 쓸 라벨을 5~6개로 제한.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "policy-enforcement-point",
+   "label": "정책 집행점(PEP)",
+   "parent": "policy-decision-point",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "결정을 실제로 적용하는 부품.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "policy-information-point",
+   "label": "정책 정보점(PIP)",
+   "parent": "policy-decision-point",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "결정에 필요한 속성 값을 공급.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "enforcement-coverage-check",
+   "label": "집행 누락 점검",
+   "parent": "policy-decision-point",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모든 진입로에서 PEP가 걸리는지 확인.",
    "related": [],
    "added": "2026-12-16"
   }
