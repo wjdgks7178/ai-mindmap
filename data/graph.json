@@ -216400,11 +216400,15 @@
    "label": "활성값 메모리 추정",
    "parent": "eighteen-byte-rule",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치·시퀀스 길이로 활성값 메모리를 대략 가늠하기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "eighteen-byte-rule",
+    "zero-optimizer"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "partial-gradient-checkpointing",
@@ -235974,6 +235978,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "샤딩이 늘리는 통신 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "sequence-length-memory-growth",
+   "label": "시퀀스 길이와 메모리 증가",
+   "parent": "activation-memory-estimate",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "s² 항이 급증하는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
