@@ -213724,11 +213724,15 @@
    "label": "같은 모델 다른 리더보드",
    "parent": "leaderboard-reading",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원본 16% vs Verified 33.2%처럼 판에 따라 달라지는 점수.",
-   "related": [],
-   "added": "2026-12-13"
+   "related": [
+    "scaffold-comparability",
+    "score-noise-margin"
+   ],
+   "added": "2026-12-13",
+   "done": "2026-12-16"
   },
   {
    "id": "scaffold-comparability",
@@ -234831,6 +234835,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "재시도 횟수가 점수에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "vendor-vs-third-party-eval",
+   "label": "벤더 측정 vs 제3자 측정",
+   "parent": "same-model-different-leaderboard",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누가 재었는지에 따른 신뢰도 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "model-snapshot-versioning",
+   "label": "모델 스냅샷 버전",
+   "parent": "same-model-different-leaderboard",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 이름 아래 바뀌는 모델 버전.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "benchmark-variants",
+   "label": "벤치마크 변형(Lite·Verified·Pro)",
+   "parent": "same-model-different-leaderboard",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 이름의 다른 문항 세트.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
