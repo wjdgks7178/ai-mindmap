@@ -14273,11 +14273,15 @@
    "label": "법적 보존 의무",
    "parent": "data-retention-policy",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "삭제 대신 보존해야 하는 예외 상황.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "data-retention-policy",
+    "data-minimization"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "sampling-rate-limit",
@@ -235494,6 +235498,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "상태에 저장할 필드를 화이트리스트로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "hold-flag-in-cleanup-job",
+   "label": "정리 작업의 hold 예외",
+   "parent": "legal-hold",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 작업이 보존 대상은 건너뛰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "spoliation",
+   "label": "증거 인멸(spoliation)",
+   "parent": "legal-hold",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보존 의무 위반의 위험.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
