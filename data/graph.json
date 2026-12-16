@@ -222682,44 +222682,57 @@
    "label": "게이트 실패 정책",
    "parent": "chain-gate-design",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "재시도·대체 경로·사람 확인.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "gate-metrics-logging"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "gate-metrics-logging",
    "label": "게이트 통과율 로그",
    "parent": "chain-gate-design",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "약한 단계를 찾는 지표.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "gate-failure-policy"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "handoff-required-fields",
    "label": "인계 필수 필드",
    "parent": "structured-handoff-between-steps",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "근거·출처·불확실성 포함.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "intermediate-output-debugging",
+    "handoff-schema"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "intermediate-output-debugging",
    "label": "중간 산출물 디버깅",
    "parent": "structured-handoff-between-steps",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "구조화 덕에 단계별 오류 찾기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "handoff-required-fields"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "parallelization-sectioning-voting",
@@ -231354,6 +231367,105 @@
    "status": "planned",
    "priority": 4,
    "summary": "판정자 오류를 사람 샘플로 점검.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "share-full-traces",
+   "label": "전체 흔적 공유 원칙",
+   "parent": "handoff-required-fields",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "개별 메시지 대신 에이전트 흔적을 전달하는 원칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "implicit-decisions",
+   "label": "암묵적 결정",
+   "parent": "handoff-required-fields",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "행동에 담긴 가정이 병렬 작업 간 충돌을 낳는 문제.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "step-trace-storage",
+   "label": "단계별 흔적 저장",
+   "parent": "intermediate-output-debugging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력·출력·버전을 단계마다 남기는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "first-divergence-search",
+   "label": "처음 어긋난 단계 찾기",
+   "parent": "intermediate-output-debugging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞에서부터 정상 여부를 확인하는 절차.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "failure-type-policy-table",
+   "label": "실패 유형별 정책표",
+   "parent": "gate-failure-policy",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "형식·품질·근거·고위험별 대응.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "partial-execution-rollback",
+   "label": "부분 실행 롤백",
+   "parent": "gate-failure-policy",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패 시 상태 일관성 유지.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "safe-default-response",
+   "label": "안전한 기본 응답",
+   "parent": "gate-failure-policy",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "반복 실패 시 처리 못 함을 정직하게 안내.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "first-try-pass-rate",
+   "label": "첫 시도 통과율",
+   "parent": "gate-metrics-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재시도 없이 게이트를 통과하는 비율.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "gate-accuracy-vs-pass-rate",
+   "label": "게이트 정확도 vs 통과율",
+   "parent": "gate-metrics-logging",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "느슨한 게이트의 착시.",
    "related": [],
    "added": "2026-12-16"
   }
