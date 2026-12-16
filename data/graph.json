@@ -14396,11 +14396,16 @@
    "label": "경로 정규화",
    "parent": "path-traversal",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "..와 링크를 풀어 실제 경로를 확인하는 처리.",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "path-traversal",
+    "symlink-attack",
+    "mcp-roots-vs-sandbox"
+   ],
+   "done": "2026-12-16"
   },
   {
    "id": "container-sandbox",
@@ -236138,6 +236143,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "정답을 사람이 먼저 작성해 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "realpath-check",
+   "label": "realpath 검사 패턴",
+   "parent": "path-canonicalization",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화 후 베이스 폴더 포함 여부 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "null-byte-and-encoding-bypass",
+   "label": "인코딩·널 바이트 우회",
+   "parent": "path-canonicalization",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증을 피하는 변형 입력.",
    "aka": [],
    "related": [],
    "added": "2026-12-16"
