@@ -222385,22 +222385,28 @@
    "label": "다차원 성공 기준",
    "parent": "success-criteria-smart",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정확도·지연·비용·안전을 함께 적기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "criteria-revisit"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "criteria-revisit",
    "label": "기준 재검토",
    "parent": "success-criteria-smart",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델·요구 변화에 맞춰 갱신.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "failure-log-to-test"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "claude-generated-test-cases",
@@ -230308,6 +230314,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "순서를 바꿔 판정이 갈리면 무승부로 처리하는 규칙.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "criteria-priority-must-vs-optimize",
+   "label": "필수 조건 vs 최적화 대상",
+   "parent": "multi-dimension-criteria",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "축이 충돌할 때 무엇을 지킬지 정하는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "criterion-eval-method-map",
+   "label": "축별 측정법 표",
+   "parent": "multi-dimension-criteria",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "일관성·관련성·어조·개인정보를 재는 방법 짝짓기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "quantified-safety-criteria",
+   "label": "안전 기준 수치화",
+   "parent": "multi-dimension-criteria",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "독성 0.1% 미만처럼 안전을 숫자로 적는 법.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "criteria-version-log",
+   "label": "기준 변경 이력",
+   "parent": "criteria-revisit",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준 버전·날짜·사유를 남기는 표.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "revisit-triggers",
+   "label": "재검토 트리거",
+   "parent": "criteria-revisit",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 교체·실패 누적 등 기준을 다시 볼 신호.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "testset-versioning",
+   "label": "테스트셋 버전 관리",
+   "parent": "criteria-revisit",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준이 바뀌어도 점수를 비교하게 하는 버전 규칙.",
    "related": [],
    "added": "2026-12-16"
   }
