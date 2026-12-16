@@ -189077,11 +189077,15 @@
    "label": "패스키는 항상 발견형",
    "parent": "discoverable-credential",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "MDN 설명.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "discoverable-credential",
+    "webauthn-origin-binding"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-16"
   },
   {
    "id": "client-capabilities",
@@ -217940,11 +217944,14 @@
    "label": "프런트엔드에 박힌 client_secret",
    "parent": "public-client-vs-confidential",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "앱 코드에 비밀을 넣었을 때 노출되는 이유와 점검법.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "environment-poisoning"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "bff-pattern",
@@ -232537,6 +232544,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "window 접근 코드 등 클라이언트 전용 표시.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "secret-exposure-response",
+   "label": "비밀 노출 시 대응",
+   "parent": "client-secret-in-frontend",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "발견 즉시 폐기·재발급·로그 점검.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "backend-for-frontend-secret",
+   "label": "백엔드로 비밀 옮기기",
+   "parent": "client-secret-in-frontend",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비밀이 필요한 호출을 서버가 대신 수행.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "ai-generated-code-secret-audit",
+   "label": "AI 생성 코드 비밀 점검",
+   "parent": "client-secret-in-frontend",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예제 코드에 박힌 키·secret 찾는 습관.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "conditional-ui-autofill",
+   "label": "조건부 UI 자동 완성",
+   "parent": "passkey-always-discoverable",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "아이디 칸에서 패스키 목록을 띄우는 로그인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "webauthn-server-checks",
+   "label": "WebAuthn 서버 검증",
+   "parent": "passkey-always-discoverable",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "챌린지·origin·RP ID 확인.",
    "related": [],
    "added": "2026-12-16"
   }
