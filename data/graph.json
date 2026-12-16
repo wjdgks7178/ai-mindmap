@@ -222810,22 +222810,30 @@
    "label": "주장-출처 매칭",
    "parent": "citation-agent",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "각 문장의 근거 구절 찾기.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "unsupported-claim-rate",
+    "alce-benchmark",
+    "citation-recall-precision"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "unsupported-claim-rate",
    "label": "근거 없는 주장 비율",
    "parent": "citation-agent",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "품질 지표로 활용.",
-   "related": [],
-   "added": "2026-12-14"
+   "related": [
+    "claim-source-matching"
+   ],
+   "added": "2026-12-14",
+   "done": "2026-12-16"
   },
   {
    "id": "escalation-on-low-confidence",
@@ -231291,6 +231299,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "잘못 보낸 요청을 다시 처리하는 비용.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "support-labels",
+   "label": "지지 판정 라벨",
+   "parent": "claim-source-matching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "완전·부분·무관·모순 4분류.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "nli-based-verification",
+   "label": "NLI 기반 검증",
+   "parent": "claim-source-matching",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "함의 판정 모델로 근거 확인.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "verifiable-claim-extraction",
+   "label": "검증 가능한 주장 추출",
+   "parent": "unsupported-claim-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "의견을 빼고 확인 가능한 문장만 뽑기.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "release-gate-citation-quality",
+   "label": "인용 품질 릴리스 기준",
+   "parent": "unsupported-claim-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "근거 없는 비율을 배포 기준으로.",
+   "related": [],
+   "added": "2026-12-16"
+  },
+  {
+   "id": "judge-error-in-metric",
+   "label": "지표 속 판정자 오류",
+   "parent": "unsupported-claim-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "판정자 오류를 사람 샘플로 점검.",
    "related": [],
    "added": "2026-12-16"
   }
