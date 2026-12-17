@@ -29131,11 +29131,16 @@
    "label": "엄격한 도구 사용",
    "parent": "constrained-decoding",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "도구 이름·입력이 스키마에 맞도록 보장하는 설정.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "structured-outputs",
+    "pipeline-seam-points",
+    "tool-use"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "format-vs-content-correctness",
@@ -241123,6 +241128,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "인용·프리필과 함께 못 쓰는 제약.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "strict-schema-complexity-limits",
+   "label": "strict 스키마 복잡도 한도",
+   "parent": "strict-tool-use",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "strict 도구 20·선택 24·union 16 한도.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "strict-priority-tools",
+   "label": "strict를 붙일 도구 고르기",
+   "parent": "strict-tool-use",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "피해가 큰 도구에만 적용해 한도를 아끼는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "schema-cache-24h",
+   "label": "스키마 캐시 24시간",
+   "parent": "strict-tool-use",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "컴파일된 스키마가 캐시되는 방식과 개인정보 주의.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-use-or-text-handling",
+   "label": "tool_use와 text 둘 다 처리",
+   "parent": "strict-tool-use",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "strict와 JSON 출력 병용 시 응답 분기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "strict-type-coercion-example",
+   "label": "\"2\"와 2 타입 불일치",
+   "parent": "strict-tool-use",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "strict 없이 생기는 타입 오류 사례.",
    "related": [],
    "added": "2026-12-17"
   }
