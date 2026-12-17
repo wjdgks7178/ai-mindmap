@@ -88094,11 +88094,15 @@
    "label": "ReLU·GELU 계열",
    "parent": "activation-functions",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "현대 모델에서 쓰는 활성화 함수 비교.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "ReLU max(0,x), GELU x·Φ(x), Swish x·sigmoid(βx). 직접 계산표 포함. GLU 계열이 트랜스포머 FFN에서 개선 보고.",
+   "related": [
+    "activation-function",
+    "relu"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "softmax-output",
@@ -239882,6 +239886,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "AI 튜터에서 정답 공개 전 학습자의 시도를 요구하는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "swiglu-glu-variants",
+   "label": "SwiGLU·GLU 변형",
+   "parent": "relu-gelu-swish",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "게이트 구조의 FFN 활성화가 트랜스포머에서 쓰이는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dying-relu-problem",
+   "label": "죽은 ReLU 문제",
+   "parent": "relu-gelu-swish",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "음수 영역에서 기울기가 0이라 뉴런이 학습되지 않는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "silu-vs-swish",
+   "label": "SiLU와 Swish",
+   "parent": "relu-gelu-swish",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "β=1일 때 같은 함수의 두 이름.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "activation-plotting-lab",
+   "label": "활성화 함수 그래프 실습",
+   "parent": "relu-gelu-swish",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "코드로 곡선을 그려 비교하는 실습.",
    "related": [],
    "added": "2026-12-17"
   }
