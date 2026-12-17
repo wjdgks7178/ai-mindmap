@@ -15071,11 +15071,15 @@
    "label": "서브에이전트 결과를 상태로 올리기",
    "parent": "subgraph-in-tool-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도구 반환값으로 하위 상태를 부모에 전달.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "subagents",
+    "fork-for-what-if"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "interrupt-propagation",
@@ -242988,6 +242992,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "checkpointer=True로 내부 스텝에서 분기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-tool-exposure-styles",
+   "label": "tool per agent vs 단일 dispatch",
+   "parent": "subagent-tool-state-return",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서브에이전트마다 도구 vs task 도구 하나.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "injected-tool-call-id",
+   "label": "InjectedToolCallId",
+   "parent": "subagent-tool-state-return",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ToolMessage에 필요한 호출 ID를 주입받는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-isolated-vs-forked-input",
+   "label": "서브에이전트 입력: 격리 vs 포크",
+   "parent": "subagent-tool-state-return",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의만 넘길지 이력을 넘길지.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-invisible-state",
+   "label": "서브에이전트 내부 상태가 안 보이는 문제",
+   "parent": "subagent-tool-state-return",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 안에서 돌 때 get_state가 못 보는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "langgraph-supervisor-deprecated",
+   "label": "langgraph-supervisor 중단",
+   "parent": "subagent-tool-state-return",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "더 이상 유지되지 않는 패키지와 이전 방법.",
    "related": [],
    "added": "2026-12-17"
   }
