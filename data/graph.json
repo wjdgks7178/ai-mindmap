@@ -7649,33 +7649,47 @@
    "label": "재실행 안전한 부작용(멱등)",
    "parent": "langgraph-interrupt",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "interrupt 재개 때 중복 실행돼도 안전한 코드.",
+   "summary": "interrupt 재개 시 노드가 처음부터 재실행 → 앞의 부수 효과는 멱등(upsert)하게 하거나 interrupt 뒤로.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "idempotency-key",
+    "retry-backoff",
+    "langgraph-checkpointer"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "interrupt-before-after",
    "label": "정적 중단점",
    "parent": "langgraph-interrupt",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "컴파일 시 지정하는 interrupt_before/after.",
+   "summary": "컴파일/호출 시 노드 전후 정적 중단점. 디버깅용, HITL에는 비권장(공식 문서). 재개는 invoke(None).",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "langgraph-checkpointer",
+    "hitl-approval-patterns"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "hitl-approval-patterns",
    "label": "승인·수정·되묻기 HITL 패턴",
    "parent": "langgraph-interrupt",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "승인, 편집, 정보 요청 세 가지 사람 개입 설계.",
+   "summary": "interrupt()+Command(resume)로 승인/거절·검토 편집·도구 인터럽트·입력 검증 반복.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "gate-placement-criteria",
+    "idempotent-side-effects",
+    "escalation-rules"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "rate-limiting-429",
@@ -239194,6 +239208,83 @@
    "status": "planned",
    "priority": 5,
    "summary": "런타임에 정해지는 항목별로 같은 노드를 병렬 실행하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "upsert-pattern",
+   "label": "upsert 패턴",
+   "parent": "idempotent-side-effects",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "고유 키로 삽입·갱신을 한 번에 처리해 중복을 막는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "split-approval-node",
+   "label": "승인 노드 분리",
+   "parent": "idempotent-side-effects",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "interrupt 노드에 부수 효과를 두지 않는 구조.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "get-state-inspection",
+   "label": "get_state로 상태 확인",
+   "parent": "interrupt-before-after",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "중단된 그래프의 현재 상태를 조회하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "static-vs-dynamic-interrupt",
+   "label": "정적 vs 동적 중단",
+   "parent": "interrupt-before-after",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "디버깅 중단점과 interrupt() 호출의 용도 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "validation-reprompt-loop",
+   "label": "검증 재질문 루프",
+   "parent": "hitl-approval-patterns",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조건부 엣지로 입력 검증을 반복하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-interrupt-resume",
+   "label": "병렬 인터럽트 일괄 재개",
+   "parent": "hitl-approval-patterns",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "인터럽트 ID별 값을 매핑해 한 번에 재개.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "approval-payload-design",
+   "label": "승인 요청 payload 설계",
+   "parent": "hitl-approval-patterns",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사람이 판단할 수 있게 행동·근거·위험을 담는 법.",
    "related": [],
    "added": "2026-12-17"
   }
