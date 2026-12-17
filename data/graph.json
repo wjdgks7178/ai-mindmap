@@ -15266,11 +15266,17 @@
    "label": "비포화 GAN 손실",
    "parent": "gan-js-divergence",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "-log D(G(z)) 로 초반 기울기를 살리는 변형.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "gan",
+    "gan-mode-collapse",
+    "wgan",
+    "gan-training-dilemma"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "gan-training-dilemma",
@@ -242472,6 +242478,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "표본 복잡도 감소 가정의 검증 결과.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gan-saturation-reason",
+   "label": "포화되는 이유",
+   "parent": "non-saturating-gan-loss",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판별자가 확신할 때 기울기가 사라지는 계산.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gan-k-steps-schedule",
+   "label": "k번 D, 1번 G 갱신",
+   "parent": "non-saturating-gan-loss",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판별자를 더 자주 갱신하는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "helvetica-scenario",
+   "label": "Helvetica 시나리오",
+   "parent": "non-saturating-gan-loss",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "G만 과하게 학습해 z가 한 x로 붕괴.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gan-bce-with-logits",
+   "label": "BCE with logits 구현",
+   "parent": "non-saturating-gan-loss",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실무에서 안정적으로 구현하는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
