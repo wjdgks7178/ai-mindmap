@@ -16134,11 +16134,16 @@
    "label": "블라인드·타이밍 NoSQL 인젝션",
    "parent": "mongodb-where-operator",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "응답 차이·지연으로 값을 한 글자씩 추정하는 공격.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "operator-injection",
+    "blind-sql-injection",
+    "mongodb-where-operator"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "operator-injection",
@@ -243156,6 +243161,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "레거시 쿼리를 로 바꾸는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "boolean-oracle",
+   "label": "참/거짓 오라클",
+   "parent": "blind-nosql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답 차이로 조건의 참거짓을 알아내는 원리.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "time-based-inference",
+   "label": "시간 기반 추측",
+   "parent": "blind-nosql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연 시간 차이를 단서로 삼는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "rate-limit-against-guessing",
+   "label": "요청 속도 제한",
+   "parent": "blind-nosql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동화된 추측을 늦추는 방어.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "response-time-anomaly-monitoring",
+   "label": "응답 시간 모니터링",
+   "parent": "blind-nosql-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력에 따른 이상 지연 탐지.",
    "related": [],
    "added": "2026-12-17"
   }
