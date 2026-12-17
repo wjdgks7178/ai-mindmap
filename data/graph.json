@@ -30678,11 +30678,15 @@
    "label": "결과 vs 경로 채점",
    "parent": "eval-transcripts",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "최종 상태를 채점하고 경로는 엄격히 보지 않는 이유.",
+   "summary": "에이전트는 결과를 채점하고 경로는 엄격히 보지 않는다(Anthropic 2026-01-09). 경로는 안전·비용 제약에만.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-as-judge",
+    "pass-at-k"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "grader-types",
@@ -30700,11 +30704,14 @@
    "label": "실패 분류",
    "parent": "eval-transcripts",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "에이전트·채점기·환경·과제 오류를 가르는 법.",
+   "summary": "점수가 낮을 때 에이전트·채점기·환경·과제 중 원인을 트랜스크립트로 가린다. 0% 통과율은 과제 오류 신호.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "eval-harness"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "trace-logging",
@@ -30722,11 +30729,15 @@
    "label": "능력 평가 vs 회귀 평가",
    "parent": "eval-transcripts",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "낮은 통과율로 시작하는 평가와 100% 근처 유지 평가.",
+   "summary": "능력 평가는 낮은 통과율에서 시작, 회귀 평가는 거의 100% 유지. 졸업 개념과 pass^k.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "pass-at-k",
+    "eval-harness"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "clean-trial-environment",
@@ -237596,6 +237607,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "최근 N턴은 원문, 이전은 요약으로 나누는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "constraint-violation-metric",
+   "label": "제약 위반 지표",
+   "parent": "outcome-vs-process-grading",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "결과 점수와 별도로 위험 행동·비용 초과를 세는 지표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "failure-cause-labeling",
+   "label": "실패 원인 라벨링",
+   "parent": "failure-triage",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "실패 로그에 원인 라벨을 달아 집계하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "broken-task-signal",
+   "label": "통과율 0% 신호",
+   "parent": "failure-triage",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모든 시도 실패가 과제 오류를 가리키는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pass-hat-k",
+   "label": "pass^k",
+   "parent": "capability-vs-regression-evals",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "k번 모두 성공할 확률로 일관성을 재는 지표.",
    "related": [],
    "added": "2026-12-17"
   }
