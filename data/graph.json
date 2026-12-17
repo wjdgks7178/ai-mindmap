@@ -74490,11 +74490,17 @@
    "label": "집중 입력 vs 전체 입력",
    "parent": "needle-in-a-haystack",
    "domain": "ai-applications",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "관련 부분만 넣을 때 정확도가 높음.",
-   "related": [],
-   "added": "2026-11-23"
+   "summary": "LongMemEval 306문항: 집중 입력(약 300토큰)이 전체 입력(약 113K)보다 모든 모델에서 훨씬 좋음. Claude는 모호함에 답을 보류(Chroma 2025-07).",
+   "related": [
+    "history-summarization",
+    "agent-memory",
+    "retrieval-topk-limit",
+    "effective-context-length"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-17"
   },
   {
    "id": "reference-free-metrics",
@@ -240648,6 +240654,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "연도·버전 필터로 틀린 시점의 문서를 걸러내는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "abstention-on-ambiguity",
+   "label": "모호할 때 답 보류",
+   "parent": "focused-vs-full-input",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 5,
+   "summary": "틀린 답 대신 불확실하다고 답하는 행동과 평가 영향.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "focused-input-upper-bound",
+   "label": "집중 입력 상한선 측정",
+   "parent": "focused-vs-full-input",
+   "domain": "ai-applications",
+   "status": "planned",
+   "priority": 5,
+   "summary": "평가에서 이상적 입력과 실제 입력의 격차를 재는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
