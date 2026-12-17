@@ -11113,11 +11113,15 @@
    "label": "리랭킹의 지연·비용",
    "parent": "reranking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "정확도 대비 추가 지연과 호출 비용 계산법.",
+   "summary": "리랭킹은 후보 수에 비례해 지연·비용 증가. Cohere 검색 단위=질문+최대 100문서. 평가 세트로 균형점.",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "cross-encoder",
+    "fusion-evaluation"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "sparse-autoencoder",
@@ -29648,11 +29652,16 @@
    "label": "LLM의 과신",
    "parent": "calibration",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "모델이 틀린 답도 확신 있게 말하는 경향과 점검법.",
+   "summary": "말로 표현한 자신감이 실제 정확도보다 높음(ICLR 2024). 일관성·교차 검증으로 점검.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "hallucination",
+    "self-consistency",
+    "sycophancy"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "calibration-curve-by-bin",
@@ -237898,6 +237907,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "서버 단위로 MCP 도구를 부여·제거하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "consistency-based-confidence",
+   "label": "일관성 기반 신뢰도",
+   "parent": "overconfidence-in-llms",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "여러 번 답하게 해 일치율로 확신을 추정하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "reverse-challenge-check",
+   "label": "반대 입장 점검",
+   "parent": "overconfidence-in-llms",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "반대 주장을 시켜 답의 견고함을 시험하는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "self-hosted-vs-api-reranker",
+   "label": "자체 호스팅 vs API 리랭커",
+   "parent": "rerank-latency-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "지연·단가·운영 부담을 비교하는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "rerank-cache",
+   "label": "리랭킹 결과 캐시",
+   "parent": "rerank-latency-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "반복 질의의 재정렬 비용을 줄이는 캐시.",
    "related": [],
    "added": "2026-12-17"
   }
