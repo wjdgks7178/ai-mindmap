@@ -233521,11 +233521,15 @@
    "label": "worktree.baseRef",
    "parent": "claude-worktree-flag",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "fresh와 head 중 어디서 분기할지.",
-   "related": [],
-   "added": "2026-12-16"
+   "related": [
+    "claude-worktree-flag",
+    "subagent-isolation-worktree"
+   ],
+   "added": "2026-12-16",
+   "done": "2026-12-17"
   },
   {
    "id": "subagent-isolation-worktree",
@@ -241408,6 +241412,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "종료 전 비추적 파일을 챙기는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-fresh-fetch-rule",
+   "label": "fresh의 fetch 규칙",
+   "parent": "worktree-base-ref",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "24시간·5초 한도와 실패 시 대체 순서.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-head-base-risk",
+   "label": "head 기준의 위험",
+   "parent": "worktree-base-ref",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기반 커밋 버그가 모든 worktree로 전파되는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-from-existing-branch",
+   "label": "특정 브랜치에서 worktree 만들기",
+   "parent": "worktree-base-ref",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "baseRef로 안 되는 경우 git으로 직접 만들기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-work-base-choice",
+   "label": "병렬 작업의 기준점 고르기",
+   "parent": "worktree-base-ref",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "독립 작업과 조각 작업에서 fresh·head 선택.",
    "related": [],
    "added": "2026-12-17"
   }
