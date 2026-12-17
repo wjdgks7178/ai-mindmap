@@ -15107,11 +15107,16 @@
    "label": "free bits",
    "parent": "posterior-collapse",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "KL에 하한을 두어 잠재 변수를 쓰게 하는 기법.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "posterior-collapse",
+    "kl-annealing",
+    "beta-vae"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "vq-vae",
@@ -242192,6 +242197,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "연속 잠재 공간에서 문장을 생성하는 모델.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "latent-groups-free-bits",
+   "label": "잠재 차원 그룹 나누기",
+   "parent": "free-bits",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그룹 단위로 KL 하한을 거는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "free-bits-lambda-range",
+   "label": "λ 선택 범위",
+   "parent": "free-bits",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.125~2 구간이 효과적이었다는 결과.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "free-bits-limitations",
+   "label": "free bits의 한계",
+   "parent": "free-bits",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그룹 하한이 개별 차원을 보장하지 않는 점.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "annealing-plus-free-bits",
+   "label": "어닐링과 free bits 병용",
+   "parent": "free-bits",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 기법을 함께 쓰는 설계.",
    "related": [],
    "added": "2026-12-17"
   }
