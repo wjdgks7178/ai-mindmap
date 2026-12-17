@@ -30097,11 +30097,15 @@
    "label": "검증 증거 요구",
    "parent": "context-pollution",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "실행 명령과 출력을 증거로 요구하는 습관.",
+   "summary": "\"통과했다\"는 말이 아닌 실행 명령·출력·스크린샷을 증거로 요구(Claude Code best practices).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "tdd",
+    "iteration-cap"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "reviewer-skip-style",
@@ -86013,11 +86017,16 @@
    "label": "병렬 작업 표시",
    "parent": "tasks-breakdown",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "서로 독립인 작업을 동시에 맡기기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "독립 작업에 [P]를 표시해 동시에 맡기는 Spec Kit 관행. 의존·충돌 없을 때만.",
+   "related": [
+    "tasks-breakdown",
+    "spec-kit",
+    "subagent-cost-tradeoff"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "task-size-rule",
@@ -86035,11 +86044,16 @@
    "label": "요구사항 추적성",
    "parent": "spec-convergence",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "명세 항목과 코드·테스트를 연결해 누락 찾기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "요구사항↔코드↔테스트를 연결해 누락을 찾는 방법. Spec Kit·SPEC.md 대비 리뷰 프롬프트.",
+   "related": [
+    "sdd",
+    "tdd",
+    "spec-kit"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "spec-drift",
@@ -86057,11 +86071,16 @@
    "label": "반복 횟수 상한",
    "parent": "spec-convergence",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "수렴 반복이 끝없이 돌지 않게 막기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "수렴 루프의 횟수·시간·비용 상한. Claude Code는 Stop 훅 연속 차단 8회 후 턴 종료.",
+   "related": [
+    "spec-convergence",
+    "escalation-rules",
+    "subagent-maxturns-effort"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "pyrit",
@@ -237951,6 +237970,105 @@
    "status": "planned",
    "priority": 5,
    "summary": "반복 질의의 재정렬 비용을 줄이는 캐시.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "stop-hook-enforcement",
+   "label": "Stop 훅으로 검증 강제",
+   "parent": "verification-evidence",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "끝내려 할 때 검사를 실행하고 실패하면 계속 작업하게 하는 훅.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "goal-condition",
+   "label": "/goal 조건 설정",
+   "parent": "verification-evidence",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "별도 모델이 매 턴 완료 조건을 판정하는 기능.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "claude-md-vs-hook",
+   "label": "CLAUDE.md vs 훅",
+   "parent": "verification-evidence",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "지침(예외 허용)과 강제 장치(예외 없음)의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "no-progress-detection",
+   "label": "진전 없음 감지",
+   "parent": "iteration-cap",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 에러가 반복되면 루프를 중단하는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "loop-budget",
+   "label": "루프 예산(시간·비용)",
+   "parent": "iteration-cap",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "횟수 외에 시간·토큰으로 루프를 제한하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "requirement-ids",
+   "label": "요구사항 ID 붙이기",
+   "parent": "requirements-traceability",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "R-001식 ID를 테스트·코드에 심어 추적하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "independence-criteria",
+   "label": "작업 독립성 기준",
+   "parent": "parallel-task-marking",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "파일·출력·공유 자원으로 병렬 가능 여부를 판단하는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-isolation",
+   "label": "git worktree 격리",
+   "parent": "parallel-task-marking",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬 작업이 서로 파일을 덮어쓰지 않게 하는 격리.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "critical-path",
+   "label": "크리티컬 패스",
+   "parent": "parallel-task-marking",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "병렬이 가능해도 전체 시간을 정하는 가장 긴 의존 경로.",
    "related": [],
    "added": "2026-12-17"
   }
