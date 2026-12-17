@@ -94095,33 +94095,45 @@
    "label": "사전 토큰화",
    "parent": "bpe-algorithm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "병합 전에 단어 경계로 나누기.",
+   "summary": "병합 전 공백·규칙으로 단어 분리해 단어·빈도 집합 생성. SentencePiece는 공백도 ▁로 취급.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "bpe-algorithm",
+    "vocab-size-effect"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "vocab-size-choice",
    "label": "어휘 크기 선택",
    "parent": "bpe-algorithm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "크면 시퀀스 짧고 임베딩 큼.",
+   "summary": "BPE 어휘 = 기본 어휘+병합 횟수. GPT 40,478=478+40,000, GPT-2 50,257=256+50,000+1.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "vocab-size-effect",
+    "glitch-tokens"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "merge-order-matters",
    "label": "병합 순서의 중요성",
    "parent": "bpe-algorithm",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "같은 규칙도 순서에 따라 달라짐.",
+   "summary": "BPE는 학습된 병합 순서대로 결정적으로 적용. 순서가 다르면 abc가 [ab][c] 또는 [a][bc].",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "bpe-algorithm",
+    "pre-tokenization"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "utf8-bytes",
@@ -240286,6 +240298,72 @@
    "status": "planned",
    "priority": 5,
    "summary": "의심 토큰을 그대로 반복하게 해 이상 반응을 확인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sentencepiece-space-symbol",
+   "label": "SentencePiece의 ▁ 기호",
+   "parent": "pre-tokenization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "공백을 문자로 취급해 공백 없는 언어도 다루는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "korean-pretokenization",
+   "label": "한국어 사전 토큰화",
+   "parent": "pre-tokenization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "어절·형태소 경계가 토큰 효율에 미치는 영향.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "embedding-matrix-size",
+   "label": "임베딩 행렬 크기",
+   "parent": "vocab-size-choice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "어휘 크기×차원으로 커지는 파라미터.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "byte-fallback",
+   "label": "바이트 폴백",
+   "parent": "vocab-size-choice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "어휘에 없는 문자를 바이트 토큰으로 처리하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tokenizer-model-pairing",
+   "label": "토크나이저-모델 짝 맞추기",
+   "parent": "merge-order-matters",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "다른 토크나이저로 토큰화하면 생기는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "wordpiece-score",
+   "label": "WordPiece 점수",
+   "parent": "merge-order-matters",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "빈도 대신 우도 기반 점수로 병합 쌍을 고르는 방식.",
    "related": [],
    "added": "2026-12-17"
   }
