@@ -29708,11 +29708,16 @@
    "label": "선호 라벨 비용",
    "parent": "rlaif",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "사람 라벨과 AI 라벨의 비용·품질 비교.",
+   "summary": "AI 선호 라벨은 사람보다 10배 이상 저렴(예시당 약 $0.06 vs $0.67, 2023 추정). 품질은 RLHF와 비슷, 위치 편향 관리 필요.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "rlhf",
+    "position-bias",
+    "llm-as-judge"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "rrf-k-constant",
@@ -86175,11 +86180,17 @@
    "label": "대화 이력 요약",
    "parent": "token-budget",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "오래된 턴을 요약해 토큰 절약.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "오래된 턴을 요약해 컨텍스트 확보(compaction). 결정·버그는 보존, 도구 결과는 삭제(Anthropic 2025-09-29).",
+   "related": [
+    "compaction",
+    "context-engineering",
+    "structured-note-taking",
+    "agent-memory"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "retrieval-topk-limit",
@@ -237519,6 +237530,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "용도별로 임계값을 높게/낮게 잡는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "position-bias-mitigation",
+   "label": "위치 편향 완화(순서 뒤집기)",
+   "parent": "preference-label-cost",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 쌍을 순서를 바꿔 두 번 판정해 평균내는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "length-controlled-win-rate",
+   "label": "길이 보정 승률",
+   "parent": "preference-label-cost",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "응답 길이가 평가를 부풀리는 것을 보정한 승률.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "d-rlaif",
+   "label": "direct-RLAIF",
+   "parent": "preference-label-cost",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보상 모델 없이 LLM이 RL 중 직접 보상을 주는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "compaction-prompt-tuning",
+   "label": "compaction 프롬프트 튜닝",
+   "parent": "history-summarization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재현율 먼저, 정밀도 나중 순서로 요약 프롬프트를 다듬는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "summary-error-propagation",
+   "label": "요약 오류 전파",
+   "parent": "history-summarization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요약 중 빠진·왜곡된 사실이 이후 턴에 누적되는 위험.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "recent-turns-verbatim",
+   "label": "최근 턴 원문 유지 전략",
+   "parent": "history-summarization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "최근 N턴은 원문, 이전은 요약으로 나누는 설계.",
    "related": [],
    "added": "2026-12-17"
   }
