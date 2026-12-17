@@ -130046,11 +130046,16 @@
    "label": "에이전트별 worktree",
    "parent": "git-worktree",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "동시 작업 에이전트마다 폴더를 분리.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "git-worktree",
+    "subagents",
+    "claude-worktree-flag"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "worktree-dependency-folders",
@@ -241242,6 +241247,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "출력 속성 순서 규칙과 대응.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-shared-resources",
+   "label": "worktree 간 DB·포트 충돌",
+   "parent": "worktree-per-agent",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파일은 격리돼도 DB·포트·외부 서비스는 공유된다.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-env-setup",
+   "label": "worktree 환경 초기화",
+   "parent": "worktree-per-agent",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 체크아웃에서 의존성 설치·.env 복사.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-agent-pr-merge",
+   "label": "병렬 에이전트 PR 합치기",
+   "parent": "worktree-per-agent",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 worktree 결과를 PR로 합칠 때의 순서와 충돌.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-isolation-gaps",
+   "label": "격리 강제의 빈틈",
+   "parent": "worktree-per-agent",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "cp·리다이렉션처럼 막히지 않는 경로.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-shared-permissions",
+   "label": "worktree 승인 규칙 공유",
+   "parent": "worktree-per-agent",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 worktree에서 허용한 규칙이 모든 worktree에 적용되는 현상.",
    "related": [],
    "added": "2026-12-17"
   }
