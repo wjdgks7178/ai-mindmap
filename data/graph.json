@@ -7294,55 +7294,75 @@
    "label": "강제 호출의 제약",
    "parent": "tool-choice-strict",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "any/tool 미지원 모델과 사고 생략.",
+   "summary": "any/tool 강제는 수동 확장 사고와 Opus·Sonnet 5.5 등에서 400 오류, 강제 시 생각 건너뜀. 대안은 auto+strict·구조화 출력.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "structured-outputs",
+    "parallel-tool-use"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "prompt-cache-tool-choice",
    "label": "tool_choice와 프롬프트 캐시",
    "parent": "tool-choice-strict",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "옵션 변경이 캐시를 무효화하는 방식.",
+   "summary": "tool_choice 변경은 메시지 캐시를 무효화(도구·시스템은 유지). 강제가 필요한 단계는 분리.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "prompt-caching",
+    "thinking-cache-invalidation"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "tool-result-matching",
    "label": "tool_result 짝 맞추기",
    "parent": "parallel-tool-use",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "tool_use_id로 결과를 대응시키는 규칙.",
+   "summary": "tool_use마다 tool_result 하나, 한 user 메시지에 모아 tool_use_id로 짝, 텍스트는 결과 뒤. 미실행도 is_error로.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "parallel-tool-use"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "tool-call-error-handling",
    "label": "도구 호출 오류 처리",
    "parent": "parallel-tool-use",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "부분 실패·재시도·속도 제한.",
+   "summary": "실패도 is_error tool_result로 전달, 일시 오류는 앱 재시도, 부분 실패는 해당 호출만 재시도.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "retry-backoff",
+    "actionable-error-messages",
+    "iteration-cap"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "async-tool-execution",
    "label": "비동기 도구 실행",
    "parent": "parallel-tool-use",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "asyncio로 도구를 동시 실행하는 패턴.",
+   "summary": "독립 읽기 도구는 asyncio.gather로 동시 실행, 부수 효과·순서 의존은 순차. return_exceptions로 부분 실패 보존.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "parallel-tool-use",
+    "tool-result-matching"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "web-search-tool",
@@ -238376,6 +238396,116 @@
    "status": "planned",
    "priority": 5,
    "summary": "큰 도구 결과를 컨텍스트를 거치지 않고 코드 안에서 가공.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "forced-call-skips-thinking",
+   "label": "강제 호출은 생각을 건너뜀",
+   "parent": "forced-tool-limits",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "tool_choice 강제 시 thinking 블록이 없는 이유와 대처.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "instruction-based-tool-nudge",
+   "label": "프롬프트로 도구 사용 유도",
+   "parent": "forced-tool-limits",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "auto에서 지시문으로 특정 도구를 쓰게 하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "cache-friendly-prompt-layout",
+   "label": "캐시 친화적 프롬프트 배치",
+   "parent": "prompt-cache-tool-choice",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정적 부분을 앞, 변하는 부분을 뒤에 두는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-use-id",
+   "label": "tool_use_id",
+   "parent": "tool-result-matching",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 호출과 결과를 짝짓는 고유 ID.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "skipped-call-result",
+   "label": "미실행 호출의 결과 처리",
+   "parent": "tool-result-matching",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "실행하지 않은 호출에도 is_error 결과를 돌려주는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-runner-sdk",
+   "label": "SDK Tool Runner",
+   "parent": "tool-result-matching",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "포맷·루프를 SDK가 대신 처리하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "partial-failure-retry",
+   "label": "부분 실패 재시도",
+   "parent": "tool-call-error-handling",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "병렬 호출 중 실패한 것만 다시 시도하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "asyncio-gather",
+   "label": "asyncio.gather 패턴",
+   "parent": "async-tool-execution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "여러 코루틴을 동시에 실행하고 결과를 모으는 파이썬 패턴.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "concurrency-limits",
+   "label": "동시 호출 수 제한",
+   "parent": "async-tool-execution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "세마포어 등으로 속도 제한·연결 수를 지키는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-calling-prompt",
+   "label": "병렬 호출 유도 프롬프트",
+   "parent": "async-tool-execution",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "독립 작업을 동시에 호출하라고 지시하는 문구.",
    "related": [],
    "added": "2026-12-17"
   }
