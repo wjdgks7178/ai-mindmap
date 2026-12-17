@@ -86962,11 +86962,16 @@
    "label": "App Router vs Pages Router",
    "parent": "web-frameworks",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "Next.js 두 라우터의 차이.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "Next.js 13의 app/(서버 컴포넌트 기본)과 pages/(옛 방식). 공존 가능, 페이지 단위 점진 이전.",
+   "related": [
+    "server-vs-client-components",
+    "ssg-vs-ssr",
+    "hydration"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "server-vs-client-components",
@@ -87920,11 +87925,15 @@
    "label": "정적 생성 vs 서버 렌더링",
    "parent": "static-vs-server",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "프레임워크에서 둘을 섞는 방식.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "빌드 시 생성(SSG) vs 요청 시 생성(SSR). App Router는 fetch 캐시 옵션(force-cache·no-store·revalidate)으로 표현.",
+   "related": [
+    "hydration",
+    "app-router-vs-pages-router"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "multi-armed-bandit",
@@ -238702,6 +238711,72 @@
    "status": "planned",
    "priority": 5,
    "summary": "제3자 제품이 claude.ai 로그인을 제공할 수 없고 API 키를 써야 하는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "nested-layouts",
+   "label": "중첩 레이아웃(layout.js)",
+   "parent": "app-router-vs-pages-router",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "경로가 공유하는 UI를 폴더 계층으로 표현하는 App Router 기능.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "route-handlers",
+   "label": "Route Handler(route.js)",
+   "parent": "app-router-vs-pages-router",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "API Routes를 대체하는 Web Request/Response 기반 핸들러.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "incremental-migration-pages-to-app",
+   "label": "페이지 단위 점진 이전",
+   "parent": "app-router-vs-pages-router",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "pages와 app을 공존시키며 한 페이지씩 옮기는 절차.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "generate-static-params",
+   "label": "generateStaticParams",
+   "parent": "ssg-vs-ssr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "동적 경로를 빌드 시 미리 생성하는 App Router 함수.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fetch-cache-options",
+   "label": "fetch 캐시 옵션",
+   "parent": "ssg-vs-ssr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "force-cache·no-store·revalidate의 의미와 버전별 기본값 확인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "isr-revalidation",
+   "label": "증분 정적 재생성(ISR)",
+   "parent": "ssg-vs-ssr",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정적 페이지를 주기적으로 갱신하는 방식.",
    "related": [],
    "added": "2026-12-17"
   }
