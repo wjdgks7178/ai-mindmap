@@ -14985,11 +14985,15 @@
    "label": "서브그래프를 노드로 연결하기",
    "parent": "subgraph-in-tool-limit",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "상태 조회가 되는 표준 연결 방식.",
+   "summary": "서브그래프를 add_node로 직접 연결하면 get_state(subgraphs=True)·스트리밍 가능, 도구 안 호출은 상태 조회 불가.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "langgraph-parent-command",
+    "subgraph-checkpointer-modes"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "subgraph-checkpointer-modes",
@@ -239285,6 +239289,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "사람이 판단할 수 있게 행동·근거·위험을 담는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "stream-subgraphs-namespace",
+   "label": "서브그래프 스트리밍의 ns",
+   "parent": "subgraph-as-node-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "stream(subgraphs=True)에서 ns 튜플로 출처 구분.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "state-schema-mapping-wrapper",
+   "label": "상태 스키마 매핑 래퍼",
+   "parent": "subgraph-as-node-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "부모·서브그래프 상태를 변환하는 래퍼 노드 작성법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "checkpoint-pruning",
+   "label": "체크포인트 정리(pruning)",
+   "parent": "subgraph-as-node-pattern",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오래된 체크포인트를 정기적으로 삭제해 비용을 관리.",
    "related": [],
    "added": "2026-12-17"
   }
