@@ -237527,11 +237527,17 @@
    "label": "컨텍스트 예산 운용",
    "parent": "effective-context-length",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "광고 길이의 일부만 쓰고 핵심만 넣는 실무 규칙.",
-   "related": [],
-   "added": "2026-12-17"
+   "summary": "광고 길이를 다 쓰지 않고 실측 상한·칸별 예산으로 운용. 길이별 정확도를 재서 하락 직전을 상한으로.",
+   "related": [
+    "token-budget",
+    "effective-context-length",
+    "history-summarization",
+    "retrieval-topk-limit"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-17"
   },
   {
    "id": "mrcr-benchmark",
@@ -240676,6 +240682,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "평가에서 이상적 입력과 실제 입력의 격차를 재는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "own-length-sweep",
+   "label": "내 과제 길이 스윕",
+   "parent": "context-budgeting-practice",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "8K~64K로 길이를 바꿔 정확도를 재는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "budget-slots",
+   "label": "예산 칸 나누기",
+   "parent": "context-budgeting-practice",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "지시·도구·검색·기록·출력 여유로 컨텍스트를 배분.",
    "related": [],
    "added": "2026-12-17"
   }
