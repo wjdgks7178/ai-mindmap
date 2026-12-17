@@ -85626,22 +85626,30 @@
    "label": "잘린 출력 처리",
    "parent": "output-token-limit",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "max_tokens 도달 시 재시도·이어쓰기 패턴.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "max_tokens 도달 시 감지(stop_reason, incomplete)와 이어쓰기·분할 대응.",
+   "related": [
+    "max-tokens"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "thinking-tokens-budget",
    "label": "생각 토큰 예산",
    "parent": "output-token-limit",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "추론 토큰이 출력 한도를 나눠 쓰는 방식.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "생각 토큰은 출력 한도·요금을 공유. Anthropic budget_tokens(최소 1,024, 4.7 이후 모델은 adaptive+effort), OpenAI 25,000 권장.",
+   "related": [
+    "adaptive-thinking",
+    "test-time-compute",
+    "reasoning-models"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "chunked-generation",
@@ -237183,6 +237191,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "Anthropic 헌법과 OpenAI Model Spec의 구조·철학 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "thinking-billing",
+   "label": "생각 토큰 과금",
+   "parent": "thinking-tokens-budget",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보이지 않는 추론 토큰도 출력 단가로 청구되는 구조.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "continuation-prompting",
+   "label": "이어쓰기 프롬프트",
+   "parent": "truncated-output-handling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "끊긴 글을 어시스턴트 턴으로 넣고 이어 쓰게 하는 기법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "stop-reason",
+   "label": "stop_reason 읽기",
+   "parent": "truncated-output-handling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "end_turn·max_tokens·tool_use 등 종료 사유 해석.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "incomplete-json-recovery",
+   "label": "잘린 JSON 복구",
+   "parent": "truncated-output-handling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "닫히지 않은 JSON의 복구 vs 재생성 판단.",
    "related": [],
    "added": "2026-12-17"
   }
