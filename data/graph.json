@@ -134010,11 +134010,15 @@
    "label": "OAuth client_credentials 흐름",
    "parent": "rsl-license-server-olp",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사람 없이 기계가 자기 자격으로 토큰을 받는 방식.",
-   "related": [],
-   "added": "2026-12-03"
+   "related": [
+    "oauth-basics",
+    "oauth-scope-minimization"
+   ],
+   "added": "2026-12-03",
+   "done": "2026-12-17"
   },
   {
    "id": "token-introspection-rfc7662",
@@ -242891,6 +242895,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "invalid_grant와 invalid_request의 의미.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "confidential-vs-public-client",
+   "label": "기밀 클라이언트와 공개 클라이언트",
+   "parent": "oauth-client-credentials-grant",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비밀을 안전하게 보관할 수 있는지로 나누는 분류.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "agent-service-account-oauth",
+   "label": "서비스 계정으로 에이전트 접근",
+   "parent": "oauth-client-credentials-grant",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 없이 도는 에이전트의 인증 구성.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "client-secret-storage",
+   "label": "클라이언트 비밀 보관",
+   "parent": "oauth-client-credentials-grant",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시크릿 매니저·로테이션.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "no-refresh-token-client-credentials",
+   "label": "리프레시 토큰이 없는 이유",
+   "parent": "oauth-client-credentials-grant",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요하면 같은 방식으로 새 토큰 요청.",
    "related": [],
    "added": "2026-12-17"
   }
