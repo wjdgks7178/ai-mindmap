@@ -15188,11 +15188,16 @@
    "label": "확산 모델의 변분 하한",
    "parent": "elbo",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "확산 학습 목적이 ELBO에서 나오는 과정.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "elbo",
+    "variational-inference",
+    "iwae"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "disentangled-representation",
@@ -242622,6 +242627,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "손실 곡선 대신 샘플·지표를 보는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "forward-process-closed-form",
+   "label": "순방향 과정 닫힌 형식",
+   "parent": "diffusion-elbo",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임의의 t에서 한 번에 노이즈를 입히는 식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ddpm-simple-loss",
+   "label": "L_simple 노이즈 예측 손실",
+   "parent": "diffusion-elbo",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ε을 맞추는 MSE로 단순화한 학습 목표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ddpm-beta-schedule",
+   "label": "베타 스케줄",
+   "parent": "diffusion-elbo",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "10^-4에서 0.02로 선형 증가하는 분산 스케줄.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "elbo-vs-sample-quality",
+   "label": "하한과 표본 품질의 트레이드오프",
+   "parent": "diffusion-elbo",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "우도에 좋은 목적과 보기 좋은 샘플에 좋은 목적의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "q-posterior-given-x0",
+   "label": "x₀ 조건부 사후분포",
+   "parent": "diffusion-elbo",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계별 KL을 닫힌 형식으로 만드는 핵심.",
    "related": [],
    "added": "2026-12-17"
   }
