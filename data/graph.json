@@ -16140,11 +16140,16 @@
    "label": "연산자 주입($ne·$regex)",
    "parent": "mongodb-where-operator",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "입력에 쿼리 연산자 객체를 끼워 인증을 우회하는 공격.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "nosql-injection",
+    "sql-injection",
+    "blind-nosql-injection"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "trust-remote-code",
@@ -243047,6 +243052,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "더 이상 유지되지 않는 패키지와 이전 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "input-type-enforcement",
+   "label": "입력 타입 강제",
+   "parent": "operator-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문자열이 아닌 객체가 쿼리에 들어가지 않게 하는 검증.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "operator-key-blocking",
+   "label": "연산자 키 차단",
+   "parent": "operator-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "$로 시작하는 키를 걸러 내는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ai-login-code-review",
+   "label": "AI가 만든 로그인 코드 점검",
+   "parent": "operator-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성 코드에서 본문이 쿼리에 직접 들어가는지 확인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "odm-schema-validation",
+   "label": "ODM 스키마 검증",
+   "parent": "operator-injection",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Mongoose 같은 스키마로 타입을 강제.",
    "related": [],
    "added": "2026-12-17"
   }
