@@ -14899,11 +14899,16 @@
    "label": "fp8 학습·추론",
    "parent": "numerical-precision-fp16-bf16",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "8비트 부동소수점 형식 E4M3·E5M2.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "numerical-precision-fp16-bf16",
+    "loss-scaling",
+    "quantization"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "nan-debugging",
@@ -241984,6 +241989,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "numpy로 underflow·overflow를 확인하는 실습.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "e4m3-vs-e5m2",
+   "label": "E4M3 vs E5M2 선택",
+   "parent": "fp8-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순전파·역전파에 어느 형식을 쓰는지.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fp8-scaling-recipes",
+   "label": "텐서별 스케일링 레시피",
+   "parent": "fp8-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지연 스케일링·블록 스케일링 등.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "transformer-engine",
+   "label": "Transformer Engine",
+   "parent": "fp8-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NVIDIA의 FP8 학습 라이브러리.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mxfp8-nvfp4",
+   "label": "MXFP8과 NVFP4",
+   "parent": "fp8-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "블록 스케일을 쓰는 새로운 저정밀 형식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fp8-inference-weights",
+   "label": "FP8 추론용 가중치 저장",
+   "parent": "fp8-training",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 FP8로 저장할 때 검증할 점.",
    "related": [],
    "added": "2026-12-17"
   }
