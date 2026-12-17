@@ -127117,11 +127117,15 @@
    "label": "구조화된 오류 로그",
    "parent": "error-context-reporting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "요청 ID·단계·버전을 필드로 남기기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "dead-letter-queue",
+    "gateway-privacy-logging"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "prompt-hash-reference",
@@ -240956,6 +240960,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "상태 코드마다 재시도·중단·사람 호출을 정한 표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "trace-id-propagation",
+   "label": "TraceId 전파",
+   "parent": "structured-error-log",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 하나의 로그를 서비스 경계 너머까지 묶는 ID.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "log-severity-levels",
+   "label": "로그 심각도 단계",
+   "parent": "structured-error-log",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TRACE부터 FATAL까지 어디에 무엇을 쓰나.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "log-field-naming-convention",
+   "label": "로그 키 이름 통일",
+   "parent": "structured-error-log",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서비스 전체에서 같은 키를 쓰는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "log-redaction",
+   "label": "로그 마스킹",
+   "parent": "structured-error-log",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비밀키·개인정보를 기록 전에 가리는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gen-ai-semantic-conventions",
+   "label": "생성형 AI 관측 규약",
+   "parent": "structured-error-log",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OpenTelemetry의 gen_ai 속성 규약.",
    "related": [],
    "added": "2026-12-17"
   }
