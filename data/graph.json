@@ -7058,11 +7058,15 @@
    "label": "MCP 전송: stdio·Streamable HTTP",
    "parent": "mcp",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "로컬과 원격 MCP 서버 연결 방식.",
+   "summary": "stdio(로컬 서브프로세스, 줄바꿈 JSON-RPC)와 Streamable HTTP(POST별, JSON/SSE). 2026-07-28판은 세션·GET 스트림 제거.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "json-rpc",
+    "mcp-security"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "mcp-primitives",
@@ -7098,22 +7102,30 @@
    "label": "JSON-RPC 2.0",
    "parent": "mcp",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 6,
-   "summary": "MCP가 쓰는 요청·응답 메시지 규약.",
+   "summary": "요청(id·method·params), 응답(result/error), 알림(id 없음), 표준 오류 코드 -32700~-32603.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "mcp-transport",
+    "function-calling-schema"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "progressive-tool-discovery",
    "label": "점진적 도구 탐색",
    "parent": "mcp",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "도구가 많을 때 필요한 것만 불러오는 설계.",
+   "summary": "도구 정의를 필요한 만큼만 단계적으로 로드. Anthropic 사례 150,000→2,000토큰(98.7%).",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "tool-selection",
+    "tool-consolidation"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "learning-rate",
@@ -238265,6 +238277,105 @@
    "status": "planned",
    "priority": 5,
    "summary": "큰 응답을 막는 기본 설정과 안내 문구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mcp-stateless-2026",
+   "label": "MCP 2026-07-28: 세션 제거",
+   "parent": "mcp-transport",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "프로토콜 세션과 GET 스트림이 사라지고 요청마다 메타데이터를 싣는 변화.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mcp-origin-validation",
+   "label": "Origin 검증과 DNS 리바인딩",
+   "parent": "mcp-transport",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "로컬 MCP 서버를 웹사이트에서 공격하는 경로와 방어.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mcp-header-mirroring",
+   "label": "MCP 헤더 미러링",
+   "parent": "mcp-transport",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Mcp-Method·Mcp-Name 헤더로 게이트웨이가 본문 없이 라우팅하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mcp-mrtr",
+   "label": "MRTR(다중 왕복 요청)",
+   "parent": "mcp-transport",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버가 입력이 필요할 때 InputRequiredResult로 되묻는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sse-server-sent-events",
+   "label": "SSE(Server-Sent Events)",
+   "parent": "mcp-transport",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버가 HTTP 응답으로 이벤트를 흘려보내는 기술.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "jsonrpc-notification",
+   "label": "JSON-RPC 알림",
+   "parent": "json-rpc",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "id 없는 요청이 응답을 받지 않는 이유와 쓰임.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "search-tools-detail-level",
+   "label": "search_tools 상세도 파라미터",
+   "parent": "progressive-tool-discovery",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이름만·설명·전체 스키마 단계로 도구를 조회하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tools-as-code-files",
+   "label": "도구를 코드 파일로 노출",
+   "parent": "progressive-tool-discovery",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버별 폴더 구조로 도구를 두고 필요한 파일만 읽게 하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "intermediate-result-bypass",
+   "label": "중간 결과 우회 처리",
+   "parent": "progressive-tool-discovery",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "큰 도구 결과를 컨텍스트를 거치지 않고 코드 안에서 가공.",
    "related": [],
    "added": "2026-12-17"
   }
