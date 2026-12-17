@@ -127099,11 +127099,16 @@
    "label": "LLM 파이프라인 이음매",
    "parent": "assertion-at-seams",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "프롬프트·호출·파싱·도구 경계의 점검 지점.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "structured-outputs",
+    "fail-fast",
+    "schema-validation"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "error-message-levels",
@@ -241074,6 +241079,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "사람이 차원을 정하고 불리언 문항을 만드는 프레임워크.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "enum-case-insensitive-compare",
+   "label": "enum 대소문자 무시 비교",
+   "parent": "pipeline-seam-points",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구조화 출력 enum 값의 대소문자 변동 대응.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "semantic-range-assertion",
+   "label": "값 범위·단위 단언",
+   "parent": "pipeline-seam-points",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마가 못 막는 의미 오류를 코드로 검사.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "prompt-assembly-assertions",
+   "label": "프롬프트 조립 단언",
+   "parent": "pipeline-seam-points",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 변수·토큰 한도를 호출 전에 검사.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "structured-output-incompatibilities",
+   "label": "구조화 출력의 비호환 기능",
+   "parent": "pipeline-seam-points",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인용·프리필과 함께 못 쓰는 제약.",
    "related": [],
    "added": "2026-12-17"
   }
