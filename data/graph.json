@@ -92741,33 +92741,46 @@
    "label": "LLaVA 2단계 학습",
    "parent": "vlm-architecture",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "정렬 학습 후 지시 튜닝.",
+   "summary": "1단계 595K 쌍으로 투영층 정렬, 2단계 158K 지시 데이터로 W+LLM 종단 미세조정, 인코더는 고정.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "llava",
+    "clip-encoder"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "image-patch-tokens",
    "label": "이미지 패치 토큰",
    "parent": "vlm-architecture",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "이미지를 토큰열로 바꾸는 법.",
+   "summary": "이미지를 16×16 등 패치로 잘라 토큰열로. 224/16→196개. VLM은 선형 투영으로 LLM에 연결.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "vision-transformer",
+    "media-resolution"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "clip-encoder",
    "label": "CLIP 인코더",
    "parent": "vlm-architecture",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "이미지·글 정렬 학습 인코더.",
+   "summary": "4억 이미지-텍스트 쌍 대조 학습, 제로샷으로 ResNet-50 ImageNet 정확도에 맞먹음(arXiv 2103.00020).",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "contrastive-learning",
+    "vision-transformer",
+    "siglip"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "visual-instruction-data",
@@ -239436,6 +239449,83 @@
    "status": "planned",
    "priority": 5,
    "summary": "효과가 조건화와 혼동될 수 있다는 후속 연구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "clip-zero-shot-classification",
+   "label": "CLIP 제로샷 분류",
+   "parent": "clip-encoder",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "클래스 이름을 문장으로 임베딩해 이미지와 비교하는 분류.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "clip-bias-limits",
+   "label": "CLIP의 편향과 한계",
+   "parent": "clip-encoder",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "웹 캡션 편향·글씨 읽기·공간 정보의 약점.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "patch-count-calculation",
+   "label": "패치 수 계산",
+   "parent": "image-patch-tokens",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "해상도와 패치 크기로 토큰 수를 구하는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "visual-projection-layer",
+   "label": "시각 투영 층",
+   "parent": "image-patch-tokens",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "비전 특징을 LLM 임베딩 공간으로 옮기는 선형 층.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gpt4-generated-instruction-data",
+   "label": "GPT-4가 만든 시각 지시 데이터",
+   "parent": "llava-training-stages",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "언어 전용 GPT-4로 멀티모달 지시 데이터를 합성한 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "frozen-encoder-training",
+   "label": "인코더 고정 학습",
+   "parent": "llava-training-stages",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시각 인코더를 고정하고 연결부·LLM만 학습하는 전략.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "scienceqa-benchmark",
+   "label": "ScienceQA 벤치마크",
+   "parent": "llava-training-stages",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "멀티모달 과학 질문 데이터셋.",
    "related": [],
    "added": "2026-12-17"
   }
