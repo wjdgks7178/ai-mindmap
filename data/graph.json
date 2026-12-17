@@ -85604,22 +85604,30 @@
    "label": "한국어 프롬프트 줄이기",
    "parent": "token-cost-language",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "불필요한 서식·중복을 줄여 토큰 절약.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "측정→서식·중복 제거→평가로 검증. 장식 서식 제거 예시로 32→19토큰(cl100k).",
+   "related": [
+    "prompt-caching",
+    "prompt-engineering",
+    "vocab-size-effect"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "vocab-size-effect",
    "label": "어휘 크기와 언어 효율",
    "parent": "token-cost-language",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "어휘가 커지면 비영어 효율이 좋아지는 이유.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "어휘가 커지면 비영어 토큰 효율이 좋아지나 수확 체감. 직접 측정: 안녕하세요 5→2토큰, Thunder-Tok 한국어 fertility 1.50→1.37.",
+   "related": [
+    "tokenization"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "truncated-output-handling",
@@ -237283,6 +237291,72 @@
    "status": "planned",
    "priority": 4,
    "summary": "초장문 생성 능력을 재는 벤치마크.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fertility-metric",
+   "label": "fertility(다산성) 지표",
+   "parent": "vocab-size-effect",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단어당 평균 토큰 수로 토크나이저 효율을 재는 지표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "multiword-tokens",
+   "label": "다단어 토큰(SuperBPE·Thunder-Tok)",
+   "parent": "vocab-size-effect",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공백을 넘는 토큰으로 fertility를 낮추는 토크나이저 연구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "embedding-table-cost",
+   "label": "임베딩 표 크기 비용",
+   "parent": "vocab-size-effect",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어휘가 클수록 임베딩·출력층 파라미터가 커지는 트레이드오프.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "llmlingua",
+   "label": "LLMLingua 프롬프트 압축",
+   "parent": "prompt-compression-ko",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "소형 모델로 불필요 토큰을 걷어 내는 자동 압축 연구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "token-counter-habit",
+   "label": "토큰 계산기 습관",
+   "parent": "prompt-compression-ko",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트를 바꿀 때마다 토큰 수를 재는 작업 루틴.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "politeness-and-performance",
+   "label": "공손함과 성능",
+   "parent": "prompt-compression-ko",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "높임·완곡 표현이 출력 품질에 미치는 영향 연구.",
    "related": [],
    "added": "2026-12-17"
   }
