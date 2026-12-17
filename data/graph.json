@@ -30755,11 +30755,15 @@
    "label": "공유 상태 누출",
    "parent": "eval-sandbox",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "이전 시도의 흔적이 점수를 부풀리는 문제.",
+   "summary": "이전 시도의 파일·git 기록이 새어 점수를 부풀리거나 상관 실패를 만드는 문제. 시도마다 깨끗한 환경.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "failure-triage",
+    "sandboxing"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "filesystem-isolation",
@@ -30777,11 +30781,16 @@
    "label": "네트워크 격리와 프록시",
    "parent": "eval-sandbox",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "도메인을 제어하는 외부 프록시 구조.",
+   "summary": "인터넷을 샌드박스 밖 프록시로만 통과시켜 도메인 통제. 권한 프롬프트 84% 감소(Anthropic 2025-10-20).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "sandboxing",
+    "data-exfiltration",
+    "prompt-injection"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "mock-services-for-evals",
@@ -237651,6 +237660,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "k번 모두 성공할 확률로 일관성을 재는 지표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "answer-leak-via-git-history",
+   "label": "git 기록으로 정답 엿보기",
+   "parent": "shared-state-leak",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 커밋·로그에서 정답 단서를 얻는 평가 누출.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "correlated-failures",
+   "label": "상관된 실패",
+   "parent": "shared-state-leak",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공유 인프라 불안정이 여러 시도를 동시에 망치는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "domain-allowlist",
+   "label": "도메인 허용 목록",
+   "parent": "network-isolation-proxy",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "접속 가능한 외부 도메인을 최소로 정하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "permission-prompt-fatigue",
+   "label": "권한 확인 피로",
+   "parent": "network-isolation-proxy",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 4,
+   "summary": "잦은 승인 요청이 보안을 약화시키는 문제.",
    "related": [],
    "added": "2026-12-17"
   }
