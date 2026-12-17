@@ -5063,11 +5063,15 @@
    "label": "의미 기반 청킹",
    "parent": "chunking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "임베딩 유사도 변화로 경계를 정하는 청킹.",
+   "summary": "문장 유사도 급락 지점에서 자르는 청킹. 고정 길이를 일관되게 못 이긴다는 연구(arXiv 2410.13070)와 비용 주의.",
    "added": "2026-11-02",
-   "related": []
+   "related": [
+    "fixed-size-chunking",
+    "retrieval-eval-set"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "chunk-expansion",
@@ -6898,11 +6902,14 @@
    "label": "미디어 해상도와 토큰",
    "parent": "video-understanding",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "해상도에 따라 달라지는 이미지·영상 토큰 비용.",
+   "summary": "Claude 이미지는 28px 패치=1토큰, ⌈w/28⌉×⌈h/28⌉. 고해상도 단계 최대 4,784토큰. 미리 줄여 비용 절감.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "token-budget"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "precision-recall",
@@ -237704,6 +237711,94 @@
    "status": "planned",
    "priority": 4,
    "summary": "잦은 승인 요청이 보안을 약화시키는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "breakpoint-percentile",
+   "label": "경계 백분위 임계값",
+   "parent": "semantic-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "유사도 급락을 판정하는 백분위 기준과 조정법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "min-chunk-size-floor",
+   "label": "최소 청크 크기 하한",
+   "parent": "semantic-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조각난 청크를 막기 위한 최소 토큰 수 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "late-chunking",
+   "label": "늦은 청킹(late chunking)",
+   "parent": "semantic-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 문서를 먼저 임베딩한 뒤 청크로 나누는 접근.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "chunking-eval-comparison",
+   "label": "청킹 방식 평가 비교",
+   "parent": "semantic-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자체 데이터로 고정·재귀·의미 기반 청킹을 비교하는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "image-token-formula",
+   "label": "이미지 토큰 계산식",
+   "parent": "media-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "패치 크기로 이미지 토큰 수를 계산하는 공식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "image-downsampling-tradeoff",
+   "label": "이미지 다운샘플링 트레이드오프",
+   "parent": "media-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "미리 줄여 비용을 아낄 때 잃는 세부와 판단 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "many-image-request-limits",
+   "label": "다수 이미지 요청 한도",
+   "parent": "media-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요청당 이미지 수와 20장 초과 시 크기 제한.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ocr-vs-vision-for-documents",
+   "label": "문서: OCR vs 비전 입력",
+   "parent": "media-resolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "스캔 문서를 OCR로 처리할지 이미지로 넣을지의 비교.",
    "related": [],
    "added": "2026-12-17"
   }
