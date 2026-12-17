@@ -15392,11 +15392,16 @@
    "label": "Platt 스케일링",
    "parent": "reliability-diagram",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "로지스틱 함수로 확률을 교정하는 방법.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "reliability-diagram",
+    "isotonic-calibration",
+    "brier-score"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "isotonic-calibration",
@@ -241701,6 +241706,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "항상 같은 값을 찍을 때의 점수 비교.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "calibration-disjoint-data",
+   "label": "보정용 데이터는 학습 데이터와 분리",
+   "parent": "platt-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 데이터 출력이 과신인 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "platt-imbalance-caveat",
+   "label": "Platt 가정과 불균형 문제",
+   "parent": "platt-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분산이 다른 불균형 문제에서 어긋나는 경우.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "calibration-auc-preservation",
+   "label": "보정 후 AUC 보존",
+   "parent": "platt-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단조 변환이 순위를 보존하는 성질.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "svm-score-to-probability",
+   "label": "SVM 점수를 확률로",
+   "parent": "platt-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률을 직접 내지 않는 모델의 보정 사례.",
    "related": [],
    "added": "2026-12-17"
   }
