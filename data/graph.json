@@ -237566,11 +237566,16 @@
    "label": "검색 후 추론 격차",
    "parent": "multi-needle-retrieval",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "찾은 사실로 추론할 때 점수가 검색보다 낮아지는 현상.",
-   "related": [],
-   "added": "2026-12-17"
+   "summary": "찾은 사실로 추론하는 점수가 검색 점수보다 낮음(LangChain 2024-03, GPT-4). 검색이 추론의 상한일 수 있다는 추정.",
+   "related": [
+    "multi-needle-retrieval",
+    "rag-evaluation",
+    "per-item-extraction-pattern"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-17"
   },
   {
    "id": "per-item-extraction-pattern",
@@ -240704,6 +240709,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "지시·도구·검색·기록·출력 여유로 컨텍스트를 배분.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "separate-retrieval-and-reasoning",
+   "label": "검색과 추론 단계 분리",
+   "parent": "retrieve-then-reason-gap",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "먼저 사실을 추출·검증한 뒤 그 목록으로 추론하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "report-retrieval-and-reasoning-scores-separately",
+   "label": "검색·추론 점수 따로 보고",
+   "parent": "retrieve-then-reason-gap",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "평가에서 두 단계의 오류를 구분하는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
