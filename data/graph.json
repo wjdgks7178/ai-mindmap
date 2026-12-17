@@ -87491,22 +87491,32 @@
    "label": "세분화된 도구 vs 개방형 도구",
    "parent": "least-privilege-agents",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "임의 셸·URL 접근 대신 좁은 도구.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "좁은 도구는 통제·감사 쉬움, 개방형은 유연하지만 샌드박스·권한 규칙 필요.",
+   "related": [
+    "least-privilege",
+    "sandboxing",
+    "tool-consolidation"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "agent-permission-policy",
    "label": "에이전트 권한 정책 문서",
    "parent": "least-privilege-agents",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "허용 도구·네트워크·승인 목록 만들기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "allow/ask/deny 규칙, 평가 순서 deny→ask→allow, allow로 deny 예외 불가, Read(./.env) 차단(Claude Code 문서).",
+   "related": [
+    "least-privilege",
+    "sandboxing",
+    "claude-md-vs-hook"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "signature-verification-hmac",
@@ -239652,6 +239662,83 @@
    "status": "planned",
    "priority": 5,
    "summary": "서빙 엔진이 지표를 노출하는 표준 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "permission-rule-evaluation-order",
+   "label": "권한 규칙 평가 순서",
+   "parent": "agent-permission-policy",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "deny→ask→allow, 먼저 맞는 규칙 적용, 구체성은 무관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "permission-rule-syntax",
+   "label": "권한 규칙 문법",
+   "parent": "agent-permission-policy",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Tool(specifier) 형식과 와일드카드 예.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "managed-vs-project-settings",
+   "label": "관리형 vs 프로젝트 설정",
+   "parent": "agent-permission-policy",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조직 정책과 프로젝트·사용자 설정의 범위와 우선순위.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sensitive-file-deny-rules",
+   "label": "민감 파일 deny 규칙",
+   "parent": "agent-permission-policy",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": ".env·secrets 읽기를 막는 규칙과 한계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "purpose-built-tools",
+   "label": "목적 특화 도구",
+   "parent": "granular-tools-vs-open",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "반복되는 위험 작업을 전용 도구로 굳히는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "blast-radius",
+   "label": "피해 반경(blast radius)",
+   "parent": "granular-tools-vs-open",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "실수·악용 시 영향이 미치는 범위를 줄이는 설계 사고.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "open-tool-in-sandbox",
+   "label": "샌드박스 안의 개방형 도구",
+   "parent": "granular-tools-vs-open",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "격리 환경에서 셸 같은 넓은 도구를 쓰는 방식.",
    "related": [],
    "added": "2026-12-17"
   }
