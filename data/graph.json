@@ -29856,11 +29856,16 @@
    "label": "정확 일치 질의 vs 의미 질의",
    "parent": "hybrid-search",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "코드·이름 질의와 개념 질의를 구분하는 법.",
+   "summary": "코드·ID는 BM25, 개념 질문은 벡터. Anthropic TS-999 예시와 하이브리드 기본값.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "bm25",
+    "contextual-retrieval",
+    "rrf"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "vector-normalization",
@@ -29912,11 +29917,15 @@
    "label": "유사도 임계값 정하기",
    "parent": "cosine-similarity",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "모델마다 다른 점수 분포에서 기준값을 정하는 법.",
+   "summary": "코사인 절대값은 모델마다 의미가 달라 라벨 데이터로 보정해야 함(arXiv 2601.16907).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "semantic-cache",
+    "retrieval-eval-set"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "pearson-correlation",
@@ -237455,6 +237464,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "정답 청크가 상위 k에 하나라도 있는 질문의 비율.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "query-type-routing",
+   "label": "질의 유형 라우팅",
+   "parent": "exact-match-vs-semantic-queries",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "질문 유형을 분류해 BM25·벡터 비중을 바꾸는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "metadata-filter-search",
+   "label": "메타데이터 필터 검색",
+   "parent": "exact-match-vs-semantic-queries",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ID·날짜·카테고리를 정확 조건으로 거는 검색.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "identifier-embedding-weakness",
+   "label": "식별자 임베딩의 약점",
+   "parent": "exact-match-vs-semantic-queries",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "코드·SKU가 벡터에서 구분되지 않는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "score-calibration",
+   "label": "유사도 점수 보정",
+   "parent": "similarity-threshold",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델 점수를 사람 평가 척도로 변환하는 단조 보정.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "threshold-for-dedup-vs-retrieval",
+   "label": "중복 제거 vs 검색의 임계값",
+   "parent": "similarity-threshold",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "용도별로 임계값을 높게/낮게 잡는 기준.",
    "related": [],
    "added": "2026-12-17"
   }
