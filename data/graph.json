@@ -14867,11 +14867,16 @@
    "label": "loss scaling",
    "parent": "numerical-precision-fp16-bf16",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "fp16 그래디언트 underflow를 막는 스케일 기법.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "numerical-precision-fp16-bf16",
+    "mixed-precision-training",
+    "fp8-training"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "mixed-precision-training",
@@ -241957,6 +241962,28 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델이 작을수록 손실층이 차지하는 비중.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "unscale-before-clipping",
+   "label": "unscale 후 그래디언트 클리핑",
+   "parent": "loss-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스케일된 그래디언트로 클리핑하면 안 되는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fp16-range-check",
+   "label": "fp16 표현 범위 직접 확인",
+   "parent": "loss-scaling",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "numpy로 underflow·overflow를 확인하는 실습.",
    "related": [],
    "added": "2026-12-17"
   }
