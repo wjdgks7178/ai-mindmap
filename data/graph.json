@@ -7226,33 +7226,45 @@
    "label": "도구 설명 쓰는 법",
    "parent": "function-calling-schema",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "언제 쓰고 쓰지 말지까지 담는 description 작성.",
+   "summary": "도구 설명은 신입에게 설명하듯 숨은 맥락을 명시. user_id처럼 모호하지 않은 매개변수 이름(Anthropic 2025-09-11).",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "tool-response-design",
+    "function-calling-schema"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "tool-response-design",
    "label": "도구 응답 설계",
    "parent": "function-calling-schema",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "고신호 정보·안정 식별자만 돌려주기.",
+   "summary": "고신호 필드, UUID→이름, 토큰 제한(Claude Code 25,000), 실행 가능한 오류 메시지.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "tool-description-writing",
+    "tool-result-clearing"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "tool-consolidation",
    "label": "도구 통합과 네임스페이스",
    "parent": "function-calling-schema",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "action 파라미터와 접두어로 도구 수 줄이기.",
+   "summary": "여러 단계를 schedule_event처럼 한 도구로 묶고 접두어로 네임스페이스. 겹치는 도구는 산만.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "mcp",
+    "tool-selection"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "structured-outputs",
@@ -92844,11 +92856,14 @@
    "label": "응답 형식 파라미터",
    "parent": "tool-selection",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "concise/detailed로 토큰 절약.",
+   "summary": "response_format concise/detailed로 선택. Slack 예시 206→72토큰.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "tool-response-design"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "store-semantic-search",
@@ -238173,6 +238188,83 @@
    "status": "planned",
    "priority": 4,
    "summary": "요구되지 않은 추상화·옵션을 덧붙이는 경향과 억제법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-annotations",
+   "label": "도구 주석(annotations)",
+   "parent": "tool-description-writing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "읽기 전용·파괴적 변경·외부 접근 같은 성질을 도구에 표시.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-boundary-statements",
+   "label": "도구 사용 경계 문장",
+   "parent": "tool-description-writing",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "\"언제 쓰고 언제 쓰지 않는가\"를 적는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "natural-language-ids",
+   "label": "자연어 이름 vs UUID",
+   "parent": "tool-response-design",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "UUID를 이름으로 풀어 환각을 줄이는 응답 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "response-structure-choice",
+   "label": "응답 구조 선택(JSON·XML·Markdown)",
+   "parent": "tool-response-design",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "형식이 성능에 주는 영향을 평가로 고르는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "action-parameter-tools",
+   "label": "action 파라미터 도구",
+   "parent": "tool-consolidation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "한 도구에 동작 인자를 두는 방식의 장단점.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-namespacing-eval",
+   "label": "네임스페이스 접두어 vs 접미어",
+   "parent": "tool-consolidation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이름 체계가 모델별로 결과를 바꾸는 효과.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pagination-truncation-defaults",
+   "label": "페이지·잘라내기 기본값",
+   "parent": "response-format-param",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "큰 응답을 막는 기본 설정과 안내 문구.",
    "related": [],
    "added": "2026-12-17"
   }
