@@ -16118,11 +16118,16 @@
    "label": "$expr 연산자",
    "parent": "mongodb-where-operator",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "JS 없이 필드 간 비교를 하는 집계 식 쿼리.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "mongodb-where-operator",
+    "operator-injection",
+    "nosql-injection"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "blind-nosql-injection",
@@ -243096,6 +243101,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "Mongoose 같은 스키마로 타입을 강제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "expr-cond-logic",
+   "label": "로 조건 로직",
+   "parent": "mongodb-expr-operator",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필터 안에서 조건 계산 쓰기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "expr-field-compare-index",
+   "label": "필드 vs 필드 비교와 인덱스",
+   "parent": "mongodb-expr-operator",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필드끼리 비교하면 인덱스를 못 쓰는 경우.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mongodb-function-operator",
+   "label": "",
+   "parent": "mongodb-expr-operator",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": " 안의 사용자 정의 JS.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "disable-server-side-js",
+   "label": "서버 측 JS 비활성화",
+   "parent": "mongodb-expr-operator",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "javascriptEnabled와 noscripting 설정.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "replace-where-with-expr",
+   "label": " 대체 작업",
+   "parent": "mongodb-expr-operator",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "레거시 쿼리를 로 바꾸는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
