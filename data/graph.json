@@ -191129,11 +191129,16 @@
    "label": "plain 다운그레이드 위험",
    "parent": "code-verifier-challenge",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "S256 실패 시 plain 금지.",
-   "related": [],
-   "added": "2026-12-10"
+   "related": [
+    "pkce",
+    "oauth-basics",
+    "oauth-state-param"
+   ],
+   "added": "2026-12-10",
+   "done": "2026-12-17"
   },
   {
    "id": "custom-uri-scheme-risk",
@@ -242853,6 +242858,39 @@
    "status": "planned",
    "priority": 3,
    "summary": "AI 에이전트·MCP가 OAuth로 외부 서비스에 접근하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pkce-verifier-format",
+   "label": "code_verifier 길이와 문자",
+   "parent": "plain-pkce-downgrade",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "43~128자, 비예약 문자, 권장 32바이트.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "disable-pkce-plain",
+   "label": "서버 설정에서 plain 끄기",
+   "parent": "plain-pkce-downgrade",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인가 서버에서 plain을 비활성화하는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pkce-error-codes",
+   "label": "PKCE 검증 오류 코드",
+   "parent": "plain-pkce-downgrade",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "invalid_grant와 invalid_request의 의미.",
    "related": [],
    "added": "2026-12-17"
   }
