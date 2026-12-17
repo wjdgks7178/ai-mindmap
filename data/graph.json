@@ -85708,33 +85708,45 @@
    "label": "하드 제약",
    "parent": "ai-constitution",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "어떤 지시에도 넘지 않는 절대 한계 목록.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "어떤 지시에도 넘지 않는 절대 한계. Anthropic 헌법 7개 항목, 저울질 전에 거르는 필터.",
+   "related": [
+    "jailbreak",
+    "instruction-hierarchy"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "rules-vs-judgment",
    "label": "규칙 vs 판단",
    "parent": "ai-constitution",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "규칙과 판단력 중심 설계의 장단점.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "명시 규칙과 판단력 기르기의 선택. 헌법은 판단 선호, 치명적 영역만 규칙.",
+   "related": [
+    "hard-constraints",
+    "instruction-hierarchy"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "model-spec",
    "label": "모델 스펙(OpenAI)",
    "parent": "ai-constitution",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "OpenAI가 공개하는 모델 행동 규범 문서.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "OpenAI 모델 행동 규범. 권한 계층·red-line·5가지 가치(2026-10-29판).",
+   "related": [
+    "instruction-hierarchy",
+    "prompt-injection"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "knowledge-graph",
@@ -237072,6 +237084,105 @@
    "status": "planned",
    "priority": 4,
    "summary": "긴 문서를 단위별로 나눠 추출하고 합치는 누락 방지 패턴.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "constraints-as-filters",
+   "label": "필터 vs 가중치 구조",
+   "parent": "hard-constraints",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "절대 한계는 저울에 안 올리고 선택지에서 거르는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "persuasion-resistance",
+   "label": "설득에 대한 저항",
+   "parent": "hard-constraints",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "선을 넘자는 그럴듯한 논증을 오히려 경고 신호로 보는 원칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "restrictions-vs-goals",
+   "label": "행동 제한 vs 목표",
+   "parent": "hard-constraints",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스스로 하지 않음과 항상 막아야 함의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "narrow-rule-generalization",
+   "label": "좁은 규칙의 일반화 부작용",
+   "parent": "rules-vs-judgment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이유 없는 규칙이 모델의 자기 인식을 왜곡할 수 있다는 논점.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "prompt-rules-vs-principles",
+   "label": "프롬프트: 금지 목록 vs 원칙+이유",
+   "parent": "rules-vs-judgment",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시스템 프롬프트를 쓸 때 규칙 나열과 원칙 설명의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "chain-of-command",
+   "label": "권한 계층(chain of command)",
+   "parent": "model-spec",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Root·System·Developer·User·Guideline 층위와 충돌 해결.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "model-spec-core-values",
+   "label": "Model Spec 5가지 가치",
+   "parent": "model-spec",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인간 의도 충실·해악 최소화·정직·주체성·돌봄.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "untrusted-data-rule",
+   "label": "신뢰 불가 데이터 규칙",
+   "parent": "model-spec",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구 출력·웹 콘텐츠 속 지시를 명령이 아닌 정보로 보는 원칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "constitution-vs-model-spec",
+   "label": "헌법 vs Model Spec 비교",
+   "parent": "model-spec",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Anthropic 헌법과 OpenAI Model Spec의 구조·철학 차이.",
    "related": [],
    "added": "2026-12-17"
   }
