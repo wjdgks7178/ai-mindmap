@@ -15150,11 +15150,16 @@
    "label": "IWAE(중요도 가중 하한)",
    "parent": "elbo",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "샘플 여러 개로 ELBO보다 빡빡한 하한.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "vae",
+    "elbo",
+    "variational-inference"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "variational-inference",
@@ -242301,6 +242306,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "코드 번호열을 언어 모델로 학습해 생성.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "importance-weights-iwae",
+   "label": "중요도 가중치 wᵢ",
+   "parent": "iwae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "p(x,h)를 q(h given x)로 나눈 값으로 정의되는 가중치.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "iwae-tighter-bound",
+   "label": "하한이 단단해지는 이유",
+   "parent": "iwae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 수를 늘려도 나빠지지 않는 성질.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "active-latent-units",
+   "label": "활성 잠재 차원",
+   "parent": "iwae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제로 쓰이는 잠재 차원 수를 세는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "iwae-logsumexp-impl",
+   "label": "log-sum-exp 구현",
+   "parent": "iwae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 안정적으로 합산하는 코드.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "iwae-k-choice",
+   "label": "IWAE의 표본 수 선택",
+   "parent": "iwae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k를 늘릴 때 비용과 이득.",
    "related": [],
    "added": "2026-12-17"
   }
