@@ -30671,11 +30671,15 @@
    "label": "사람 검증 벤치마크",
    "parent": "swe-bench-verified",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "문항 품질을 사람이 점검해 만든 평가 세트의 의미.",
+   "summary": "SWE-bench Verified: 개발자 93명이 1,699샘플 주석, 68.3% 제외, 500문항. GPT-4o 16%→33.2%(OpenAI 2024-08).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "swe-bench",
+    "benchmark-contamination"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "underspecified-issue",
@@ -30716,11 +30720,15 @@
    "label": "SWE-bench 다국어판",
    "parent": "swe-bench-verified",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "파이썬 밖 언어로 확장한 변형.",
+   "summary": "42개 저장소·9개 언어·300과제. Claude 3.7 약 43%(Verified 약 63%), 한 모델만 평가.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "swe-bench",
+    "leaderboard-gap-skepticism"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "fail-to-pass-tests",
@@ -240059,6 +240067,72 @@
    "status": "planned",
    "priority": 5,
    "summary": "프롬프트·temperature처럼 통제해야 하는 변수로 취급.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "underspecified-issue-problem",
+   "label": "불충분한 문제 설명",
+   "parent": "human-validated-benchmark",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문제 설명이 모호해 풀 수 없는 문항이 점수를 깎는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "unfair-unit-tests",
+   "label": "불공정한 단위 테스트",
+   "parent": "human-validated-benchmark",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "타당한 해법을 탈락시키는 과도한 테스트.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "multi-annotator-labeling",
+   "label": "다중 주석자 라벨링",
+   "parent": "human-validated-benchmark",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "샘플당 3명이 독립 라벨링해 신뢰도를 높이는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fail-to-pass-pass-to-pass",
+   "label": "fail-to-pass·pass-to-pass 테스트",
+   "parent": "swe-bench-multilingual",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이슈 해결과 기존 동작 유지를 함께 채점하는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "multi-swe-bench",
+   "label": "Multi-SWE-bench",
+   "parent": "swe-bench-multilingual",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "별개의 다국어 이슈 해결 벤치마크.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "benchmark-scope-check",
+   "label": "벤치마크 범위 확인",
+   "parent": "swe-bench-multilingual",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "언어·난이도·모델 수 같은 평가 범위를 읽는 습관.",
    "related": [],
    "added": "2026-12-17"
   }
