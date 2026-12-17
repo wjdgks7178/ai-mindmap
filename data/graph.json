@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-16",
+ "updated": "2026-12-17",
  "nodes": [
   {
    "id": "ai",
@@ -85659,11 +85659,16 @@
    "label": "RULER 벤치마크",
    "parent": "needle-in-haystack",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "다중 바늘·추적·집계로 확장한 장문 평가.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "NVIDIA의 합성 장문 평가(2024-04). 검색·추적·집계·QA로 광고 길이 대비 유효 길이를 잰다.",
+   "related": [
+    "lost-in-the-middle",
+    "context-rot",
+    "context-window"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "effective-context-length",
@@ -236948,6 +236953,50 @@
    "aka": [],
    "related": [],
    "added": "2026-12-16"
+  },
+  {
+   "id": "ruler-variable-tracking",
+   "label": "RULER 변수 추적 과제",
+   "parent": "ruler-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변수 대입 연쇄를 따라가 최종 값을 찾는 다단계 추적 과제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ruler-aggregation-tasks",
+   "label": "RULER 집계 과제",
+   "parent": "ruler-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공통·빈출 단어 추출로 문맥 전체 종합 능력을 재는 과제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "claimed-vs-effective-context",
+   "label": "광고 길이 vs 유효 길이",
+   "parent": "ruler-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제작사가 내세우는 컨텍스트 길이와 실측 유지 길이의 격차.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "synthetic-vs-real-long-context-eval",
+   "label": "합성 vs 실제 장문 평가",
+   "parent": "ruler-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "합성 과제의 장점(통제)과 한계(실제 문서와의 괴리).",
+   "related": [],
+   "added": "2026-12-17"
   }
  ]
 }
