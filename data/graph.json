@@ -30759,22 +30759,30 @@
    "label": "자원 배수 보고",
    "parent": "agent-harness-variance",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "평가에서 사용한 자원 배수를 함께 적는 관행.",
+   "summary": "평가에 쓴 자원 배수·강제 방식·반복·날짜를 점수와 함께 보고해 재현·비교 가능하게.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "agent-harness-variance",
+    "eval-reproducibility"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "guaranteed-vs-kill-threshold",
    "label": "보장 할당과 강제 종료 한도",
    "parent": "agent-harness-variance",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "과제별 두 자원 값을 분리해 지정하는 방법.",
+   "summary": "보장 할당과 강제 종료 한도를 분리. 엄격 적용 시 인프라 오류 5.8%→제한 없음 0.5%, 3배 천장 권고.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "agent-harness-variance",
+    "failure-triage"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "scaffold-parity",
@@ -30792,11 +30800,16 @@
    "label": "리더보드 격차 회의론",
    "parent": "agent-harness-variance",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "3%p 미만 차이를 의심해야 하는 이유.",
+   "summary": "Terminal-Bench 2.0에서 자원 설정만으로 6%p 차이(Anthropic 2026-02-05). 3%p 미만 격차는 회의적으로.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "agent-harness-variance",
+    "swe-bench",
+    "eval-reproducibility"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "outcome-vs-process-grading",
@@ -239980,6 +239993,72 @@
    "status": "planned",
    "priority": 5,
    "summary": "검색 top-k와 샘플링 top-k의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "confidence-interval-for-benchmarks",
+   "label": "벤치마크 신뢰구간",
+   "parent": "leaderboard-gap-skepticism",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "점수에 오차 범위를 붙여 격차를 해석하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "multi-day-repeated-evals",
+   "label": "여러 날 반복 평가",
+   "parent": "leaderboard-gap-skepticism",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시간대·클러스터 변동을 평균내는 평가 운영.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "container-requests-vs-limits",
+   "label": "컨테이너 requests vs limits",
+   "parent": "guaranteed-vs-kill-threshold",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오케스트레이터에서 보장과 상한을 분리하는 설정.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "infra-error-vs-model-error",
+   "label": "인프라 오류 vs 모델 오류",
+   "parent": "guaranteed-vs-kill-threshold",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "OOM 종료와 모델의 진짜 실패를 구분하는 로깅.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "eval-environment-card",
+   "label": "평가 환경 카드",
+   "parent": "resource-multiplier-reporting",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "환경 조건을 한 장으로 기록하는 문서 양식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "resource-as-experimental-variable",
+   "label": "자원 설정을 실험 변수로",
+   "parent": "resource-multiplier-reporting",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "프롬프트·temperature처럼 통제해야 하는 변수로 취급.",
    "related": [],
    "added": "2026-12-17"
   }
