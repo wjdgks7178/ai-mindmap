@@ -86234,11 +86234,15 @@
    "label": "GPU 손익분기 계산",
    "parent": "gpu-cloud-vs-local",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "구매 vs 임대 손익분기 시간 공식.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "구매가÷(월 임대료−월 운영비). 가정 예시 $25,000 vs 월 $1,460 → 약 18개월(설명용 가정값).",
+   "related": [
+    "api-vs-self-host",
+    "hidden-hosting-costs"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "training-memory-multiplier",
@@ -95067,11 +95071,15 @@
    "label": "LLM 서빙 모니터링",
    "parent": "self-hosting-ops",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "지연·토큰/초·GPU 메모리.",
+   "summary": "vLLM 지표: 대기·실행 요청, KV 캐시 사용률, TTFT, TPOT, 토큰 처리량, 종료 사유.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "vllm",
+    "kv-cache"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "question-chaining",
@@ -101082,22 +101090,30 @@
    "label": "손익분기 가동률",
    "parent": "hosting-decision-checklist",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "GPU가 일해야 API보다 싸지는 비율.",
+   "summary": "u*=월 GPU 비용÷(월 최대 처리분×API 단가). 가정 예: API $3/M이면 18.5%, $0.5/M이면 111%.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "api-vs-self-host",
+    "gpu-breakeven"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "hidden-hosting-costs",
    "label": "숨은 호스팅 비용",
    "parent": "hosting-decision-checklist",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "운영 인력·장애 대응·유휴 비용.",
+   "summary": "유휴·인력·장애·모니터링·보안·업그레이드 비용. TCO로 실효 토큰 단가를 계산.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "api-vs-self-host",
+    "gpu-breakeven"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "same-class-comparison",
@@ -239526,6 +239542,116 @@
    "status": "planned",
    "priority": 5,
    "summary": "멀티모달 과학 질문 데이터셋.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gpu-depreciation-resale",
+   "label": "GPU 상각과 중고가",
+   "parent": "gpu-breakeven",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "구매 계산에 상각·잔존가를 반영하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "reserved-vs-ondemand-gpu",
+   "label": "예약 vs 온디맨드 GPU 임대",
+   "parent": "gpu-breakeven",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "약정 할인과 유연성의 교환.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "throughput-measurement",
+   "label": "처리량 직접 측정",
+   "parent": "break-even-utilization",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델·배치·입력 길이별 토큰/초를 재는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "utilization-boosting",
+   "label": "가동률 높이기",
+   "parent": "break-even-utilization",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "배칭·배치 처리·모델 공유로 빈 시간을 채우는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tco-template",
+   "label": "TCO 계산 틀",
+   "parent": "hidden-hosting-costs",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "GPU+인력+도구+여유분으로 월 총비용을 계산하는 틀.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "api-hidden-costs",
+   "label": "API의 숨은 비용",
+   "parent": "hidden-hosting-costs",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "속도 제한·모델 폐기·규정 이슈 비용.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ttft-tpot-metrics",
+   "label": "TTFT·TPOT 지표",
+   "parent": "llm-serving-monitoring",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "첫 토큰 시간과 토큰당 시간의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "kv-cache-pressure",
+   "label": "KV 캐시 압박",
+   "parent": "llm-serving-monitoring",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사용률이 높을 때 요청이 밀리는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "serving-alert-rules",
+   "label": "서빙 경보 규칙",
+   "parent": "llm-serving-monitoring",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "TTFT·대기열·캐시 사용률 기반 경보 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "prometheus-metrics-endpoint",
+   "label": "Prometheus /metrics",
+   "parent": "llm-serving-monitoring",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서빙 엔진이 지표를 노출하는 표준 방식.",
    "related": [],
    "added": "2026-12-17"
   }
