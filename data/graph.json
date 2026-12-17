@@ -127171,11 +127171,18 @@
    "label": "LLM 저하 모드 설계",
    "parent": "graceful-degradation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 장애 때 캐시·템플릿·사람 연결 단계 정하기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "provider-fallback",
+    "circuit-breaker",
+    "llm-response-caching",
+    "dead-letter-queue",
+    "rag"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "denial-of-wallet",
@@ -240845,6 +240852,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "처리할 때마다 실패해 큐를 막는 메시지.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "stage-timeout-budget",
+   "label": "단계별 타임아웃 예산",
+   "parent": "degraded-mode-design-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출마다·요청 전체에 시간 상한을 두는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "docs-only-fallback",
+   "label": "문서만 반환 폴백",
+   "parent": "degraded-mode-design-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성이 모두 실패했을 때 검색 결과만 보여 주는 최후 경로.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "degradation-disclosure",
+   "label": "저하 사실 알리기 기준",
+   "parent": "degraded-mode-design-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어떤 저하를 화면에 표시하고 어떤 건 로그에만 둘지.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "silent-empty-response",
+   "label": "조용한 빈 응답",
+   "parent": "degraded-mode-design-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "200 OK인데 내용이 비거나 엉뚱한 부분 장애.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "shared-embedding-space-fallback",
+   "label": "같은 임베딩 공간 폴백",
+   "parent": "degraded-mode-design-llm",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재임베딩 없이 작은 모델로 바꿔 쓰는 조건.",
    "related": [],
    "added": "2026-12-17"
   }
