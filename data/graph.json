@@ -6653,11 +6653,15 @@
    "label": "append-only 로그",
    "parent": "docs-as-system-of-record",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "충돌 없이 에이전트가 갱신하는 기록.",
+   "summary": "덧붙이기만 하는 기록으로 다중 에이전트 충돌·손실을 줄임. 커지면 요약 파일 병행.",
    "added": "2026-11-04",
-   "related": []
+   "related": [
+    "progress-log-style",
+    "docs-as-system-of-record"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "docs-lint",
@@ -86808,11 +86812,15 @@
    "label": "좋은 진행 로그 쓰기",
    "parent": "progress-files",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "날짜·시도·실패 이유·다음 할 일 형식.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "날짜·한 일·실패 이유·다음 할 일. claude-progress.txt·기능 목록 JSON·세션 시작 루틴(Anthropic).",
+   "related": [
+    "progress-files",
+    "structured-note-taking"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "repo-as-memory",
@@ -92992,33 +93000,46 @@
    "label": "점진적 공개",
    "parent": "just-in-time-retrieval",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "탐색 단계마다 단서를 얻어 가는 방식.",
+   "summary": "단계마다 단서를 얻어 필요한 만큼만 로드(head·tail, 표적 질의). 느리고 도구 설계가 필요(Anthropic 2025-09-29).",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "just-in-time-retrieval",
+    "progressive-tool-discovery"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "structured-note-taking",
    "label": "구조화된 메모",
    "parent": "just-in-time-retrieval",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "NOTES.md로 컨텍스트 밖 기억.",
+   "summary": "NOTES.md 등 컨텍스트 밖 파일에 진행·결정을 기록, 초기화 후 재개(Pokémon 사례).",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "history-summarization",
+    "agent-memory",
+    "progress-files"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "hybrid-context-loading",
    "label": "하이브리드 컨텍스트 적재",
    "parent": "just-in-time-retrieval",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "선적재와 탐색 섞기.",
+   "summary": "일부는 시작 시 선적재(CLAUDE.md), 나머지는 glob·grep 탐색. 변화 적은 영역에 적합.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "just-in-time-retrieval",
+    "effective-context-length"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "speckit-constitution",
@@ -239036,6 +239057,94 @@
    "status": "planned",
    "priority": 5,
    "summary": "단일 에이전트로 시작해 병목 지점만 분리하는 전략.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "metadata-signals",
+   "label": "메타데이터 신호",
+   "parent": "progressive-disclosure-agent",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "폴더·이름·크기·시각으로 파일의 용도를 추정하는 단서.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "head-tail-inspection",
+   "label": "head·tail로 큰 출력 훑기",
+   "parent": "progressive-disclosure-agent",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "전체를 컨텍스트에 싣지 않고 일부만 보는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "preload-vs-explore-worksheet",
+   "label": "선적재 vs 탐색 워크시트",
+   "parent": "hybrid-context-loading",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "무엇을 미리 넣고 무엇을 탐색에 맡길지 정하는 표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "claude-plays-pokemon-notes",
+   "label": "Claude의 Pokémon 노트 사례",
+   "parent": "structured-note-taking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "수천 단계 진행을 메모로 이어 간 사례.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "memory-tool",
+   "label": "파일 기반 메모리 도구",
+   "parent": "structured-note-taking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Developer Platform의 메모리 도구 개념.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "declaring-victory-early",
+   "label": "너무 일찍 완료 선언",
+   "parent": "progress-log-style",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "진행을 보고 작업이 끝났다고 착각하는 실패 모드.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "event-sourcing",
+   "label": "이벤트 소싱",
+   "parent": "append-only-log",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이벤트를 쌓아 현재 상태를 재구성하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "log-compaction-summary",
+   "label": "로그 요약 압축",
+   "parent": "append-only-log",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오래된 항목을 요약 파일로 압축하면서 원본을 보존하는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
