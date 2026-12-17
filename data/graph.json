@@ -29749,33 +29749,48 @@
    "label": "점수 정규화 결합",
    "parent": "rrf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "점수를 정규화해 가중합으로 합치는 대안.",
+   "summary": "점수를 min-max로 0~1 환산해 가중합. RRF보다 점수 차이를 반영하나 튜닝 필요(Elastic linear retriever).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "hybrid-search",
+    "bm25",
+    "reranking"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "multi-query-fusion",
    "label": "다중 쿼리 결합",
    "parent": "rrf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "여러 질문 변형의 결과를 RRF로 합치는 기법.",
+   "summary": "질문 변형 여러 개로 검색해 RRF로 합침(RAG-Fusion). 포괄적이나 변형이 빗나가면 주제 이탈.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "rag-fusion",
+    "query-expansion",
+    "reranking"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "fusion-evaluation",
    "label": "결합 방식 평가",
    "parent": "rrf",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "RRF와 가중합을 자체 데이터로 비교하는 법.",
+   "summary": "RRF·가중합·다중 쿼리를 내 평가 세트로 Recall·MRR·nDCG 비교하는 절차.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "rag-evaluation",
+    "recall-at-k",
+    "mrr"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "alpha-weighting",
@@ -237357,6 +237372,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "높임·완곡 표현이 출력 품질에 미치는 영향 연구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "z-score-normalization",
+   "label": "z-score 정규화",
+   "parent": "score-normalization-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평균·표준편차로 점수 분포를 맞추는 대안.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "linear-retriever",
+   "label": "linear retriever",
+   "parent": "score-normalization-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Elasticsearch의 가중합 결합 retriever.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-retrieval",
+   "label": "병렬 검색으로 지연 줄이기",
+   "parent": "multi-query-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변형 쿼리를 동시에 실행해 지연을 억제하는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tune-validation-split",
+   "label": "튜닝·검증 세트 분리",
+   "parent": "fusion-evaluation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가중치 과적합을 막기 위해 평가 세트를 나누는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
