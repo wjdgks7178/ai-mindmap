@@ -85656,11 +85656,15 @@
    "label": "나눠서 생성하기",
    "parent": "output-token-limit",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "긴 결과를 단계로 쪼개 생성하는 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "긴 결과를 계획→섹션별 생성→병합으로 쪼개는 설계. LongWriter AgentWrite가 2만 단어 이상 생성.",
+   "related": [
+    "plan-and-execute",
+    "output-token-limit"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "ruler-benchmark",
@@ -237235,6 +237239,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "닫히지 않은 JSON의 복구 vs 재생성 판단.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "agentwrite-pipeline",
+   "label": "AgentWrite 파이프라인",
+   "parent": "chunked-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LongWriter의 계획 후 문단별 작성 파이프라인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "running-summary",
+   "label": "러닝 요약",
+   "parent": "chunked-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "앞 내용을 짧게 요약해 다음 호출에 넘기는 일관성 유지 기법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "parallel-vs-sequential-sections",
+   "label": "섹션 병렬 vs 순차 생성",
+   "parent": "chunked-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "독립 섹션은 병렬, 의존 섹션은 순차로 나누는 판단.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "longbench-write",
+   "label": "LongBench-Write",
+   "parent": "chunked-generation",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "초장문 생성 능력을 재는 벤치마크.",
    "related": [],
    "added": "2026-12-17"
   }
