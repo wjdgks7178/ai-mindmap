@@ -15468,11 +15468,16 @@
    "label": "what-if 분석용 분기",
    "parent": "langgraph-fork-vs-replay",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상태를 바꿔 다른 결과를 비교하는 디버깅.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "time-travel",
+    "checkpointer",
+    "langgraph-time-travel"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "brier-score",
@@ -242939,6 +242944,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "필요하면 같은 방식으로 새 토큰 요청.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "update-state-as-node",
+   "label": "as_node 지정",
+   "parent": "fork-for-what-if",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값을 낸 노드를 지정해 재개 위치를 정하는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "replay-reexecution-scope",
+   "label": "재실행되는 노드와 안 되는 노드",
+   "parent": "fork-for-what-if",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체크포인트 앞은 저장 결과, 뒤는 다시 실행.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fork-interrupt-resume",
+   "label": "분기 후 interrupt 재개",
+   "parent": "fork-for-what-if",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이후 interrupt가 다시 멈추는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subgraph-fork-checkpointer-true",
+   "label": "서브그래프 내부로 분기",
+   "parent": "fork-for-what-if",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 3,
+   "summary": "checkpointer=True로 내부 스텝에서 분기.",
    "related": [],
    "added": "2026-12-17"
   }
