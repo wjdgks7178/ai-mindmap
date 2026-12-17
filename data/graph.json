@@ -15483,11 +15483,16 @@
    "label": "ECE의 구간 민감성",
    "parent": "expected-calibration-error",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "구간 수·방식에 따라 값이 달라지는 문제.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "expected-calibration-error",
+    "adaptive-ece",
+    "brier-score"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "adaptive-ece",
@@ -241799,6 +241804,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "클래스별 보정 뒤 재정규화.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ece-bin-count-experiment",
+   "label": "구간 수 변화 실험",
+   "parent": "ece-binning-sensitivity",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 수에 따라 ECE가 변하는 시뮬레이션.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "ece-reporting-checklist",
+   "label": "ECE 보고 시 설정 명시",
+   "parent": "ece-binning-sensitivity",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 수·방식·표본 수를 함께 적는 점검표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "calibration-l1-vs-l2",
+   "label": "L1과 L2 보정 오차",
+   "parent": "ece-binning-sensitivity",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제곱 노름을 쓰는 변형.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "class-conditional-calibration",
+   "label": "클래스 조건부 보정 평가",
+   "parent": "ece-binning-sensitivity",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대 확률만이 아닌 클래스별 평가.",
    "related": [],
    "added": "2026-12-17"
   }
