@@ -233536,11 +233536,16 @@
    "label": "서브에이전트 worktree 격리",
    "parent": "claude-worktree-flag",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "isolation: worktree 프런트매터.",
-   "related": [],
-   "added": "2026-12-16"
+   "related": [
+    "subagents",
+    "worktree-per-agent",
+    "worktree-base-ref"
+   ],
+   "added": "2026-12-16",
+   "done": "2026-12-17"
   },
   {
    "id": "worktree-cleanup-rules",
@@ -241504,6 +241509,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "포크 PR 브랜치에 직접 못 푸시하는 경우.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-worktree-claudemd-gap",
+   "label": "서브에이전트의 CLAUDE.md 로딩 함정",
+   "parent": "subagent-isolation-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "worktree 루트의 CLAUDE.md가 안 읽히는 경우.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "when-to-isolate-subagent",
+   "label": "격리가 필요한 서브에이전트 고르기",
+   "parent": "subagent-isolation-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "편집형엔 켜고 조사형엔 끄는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-worktree-merge",
+   "label": "서브에이전트 결과 합치기",
+   "parent": "subagent-isolation-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 worktree 커밋을 메인으로 가져오는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-frontmatter-fields",
+   "label": "frontmatter 필드 모음",
+   "parent": "subagent-isolation-worktree",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "서브에이전트 파일에 쓸 수 있는 설정 항목.",
    "related": [],
    "added": "2026-12-17"
   }
