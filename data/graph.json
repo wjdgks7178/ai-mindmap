@@ -94161,22 +94161,31 @@
    "label": "글리치 토큰",
    "parent": "tokenizer-quirks",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "SolidGoldMagikarp 같은 학습 부족 토큰.",
+   "summary": "어휘엔 있으나 학습에 거의 없는 토큰(SolidGoldMagikarp). 이상 동작 유발, 다양한 모델에서 발견(arXiv 2405.05417).",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "tokenization",
+    "bpe",
+    "magikarp-detection"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "magikarp-detection",
    "label": "Magikarp 탐지",
    "parent": "tokenizer-quirks",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "토크나이저·가중치·프롬프트 분석.",
+   "summary": "토크나이저 분석·가중치 지표·프롬프팅을 결합한 학습 부족 토큰 자동 탐지(EMNLP 2024).",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "glitch-tokens",
+    "tokenization"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "character-counting-llm",
@@ -240234,6 +240243,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "작업 후 대응표를 폐기하는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tokenizer-model-data-mismatch",
+   "label": "토크나이저·모델 학습 데이터 불일치",
+   "parent": "glitch-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "글리치 토큰이 생기는 일반적 원인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "under-trained-token-safety",
+   "label": "학습 부족 토큰과 안전",
+   "parent": "glitch-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "입력 필터·어휘 정리로 위험을 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "weight-based-indicators",
+   "label": "가중치 기반 지표",
+   "parent": "magikarp-detection",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "임베딩 등 모델 가중치로 학습 부족을 추정하는 접근.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "repeat-token-prompt-test",
+   "label": "토큰 반복 프롬프트 시험",
+   "parent": "magikarp-detection",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "의심 토큰을 그대로 반복하게 해 이상 반응을 확인.",
    "related": [],
    "added": "2026-12-17"
   }
