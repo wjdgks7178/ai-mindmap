@@ -10907,10 +10907,14 @@
    "domain": "llm-basics",
    "status": "done",
    "priority": 5,
-   "summary": "output_config.effort로 응답 전체 노력 조절(low/medium/high/xhigh/max). 기본은 대부분 high, Opus 5.5·Haiku 5.5는 medium. 소프트 신호이며 top-level 변경은 캐시를 깰 수 있음(공식 문서 2026-11-28).",
+   "summary": "output_config.effort(low~max)로 응답 전체 노력 조절. 기본 high, Opus 5.5·Haiku 5.5는 medium. 행동 신호이지 엄격한 예산 아님.",
    "added": "2026-11-08",
-   "related": [],
-   "done": "2026-11-28"
+   "related": [
+    "adaptive-thinking",
+    "thinking-tokens-budget",
+    "test-time-compute"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "rl-verifiable-rewards",
@@ -240507,6 +240511,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "웹·책·코드·다국어 비율을 정하는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "effort-sweep-evaluation",
+   "label": "effort 스윕 평가",
+   "parent": "effort-parameter",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "내 평가 세트로 effort 단계별 품질·비용을 비교하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "effort-vs-response-length",
+   "label": "effort와 응답 길이",
+   "parent": "effort-parameter",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "effort로 길이를 조절하기 어려운 이유와 프롬프트 지시.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "effort-high-max-tokens",
+   "label": "높은 effort와 max_tokens",
+   "parent": "effort-parameter",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "xhigh·max에서 max_tokens를 크게 잡는 이유.",
    "related": [],
    "added": "2026-12-17"
   }
