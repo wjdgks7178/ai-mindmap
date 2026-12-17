@@ -94084,11 +94084,17 @@
    "label": "프롬프트 캐싱과 비용",
    "parent": "token-cost-language",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "반복 입력 비용 절감.",
+   "summary": "5분 캐시 쓰기 1.25배, 1시간 2배, 읽기 0.1배(일부 모델 0.05·0.025). 5분 캐시는 2번째 호출부터 이득.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "prompt-caching",
+    "cache-breakpoint",
+    "cache-hit-monitoring",
+    "prompt-cache-tool-choice"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "pre-tokenization",
@@ -240402,6 +240408,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "tiktoken으로 단어가 어떻게 쪼개지는지 직접 보는 실습.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "cache-ttl-5min-vs-1h",
+   "label": "5분 vs 1시간 TTL",
+   "parent": "prompt-caching-cost",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "쓰기 배수와 호출 간격에 따른 선택.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "cache-breakeven-calculation",
+   "label": "캐시 손익분기 계산",
+   "parent": "prompt-caching-cost",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "쓰기·읽기 배수로 몇 번째 호출부터 이득인지 계산.",
    "related": [],
    "added": "2026-12-17"
   }
