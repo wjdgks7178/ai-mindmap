@@ -87627,22 +87627,30 @@
    "label": "Agent SDK vs 클라이언트 SDK",
    "parent": "sdk-vs-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "에이전트 루프까지 맡기는 상위 도구.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "Agent SDK는 Claude Code와 같은 루프·도구·권한·세션 라이브러리, 클라이언트 SDK는 API 호출만(도구 루프 직접).",
+   "related": [
+    "subagents",
+    "mcp"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "api-versioning",
    "label": "API 버전 관리",
    "parent": "sdk-vs-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "SDK 버전과 API 버전의 관계.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "anthropic-version 헤더(현재 2026-10-21). 이 버전에서 temperature·top_p·top_k 제거(400). 같은 버전 안은 기존 필드 보존.",
+   "related": [
+    "retry-backoff",
+    "streaming-responses"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "stop-condition-refine",
@@ -238595,6 +238603,105 @@
    "status": "planned",
    "priority": 5,
    "summary": "형식 요청과 스키마 보장의 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sampling-params-removed",
+   "label": "샘플링 파라미터 제거(2026-10-21)",
+   "parent": "api-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "temperature·top_p·top_k를 보내면 400 오류가 되는 변경과 대응.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "api-migration-checklist",
+   "label": "API 버전 마이그레이션 체크리스트",
+   "parent": "api-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "버전을 올릴 때 변경 로그·테스트·점진 배포로 확인하는 절차.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "beta-headers",
+   "label": "베타 헤더(anthropic-beta)",
+   "parent": "api-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정식 버전과 별개로 실험 기능을 켜는 헤더의 위험.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "unknown-value-tolerance",
+   "label": "모르는 값 무시하기",
+   "parent": "api-versioning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "새 enum·이벤트 타입이 생겨도 깨지지 않게 만드는 코딩 원칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "claude-agent-sdk-quickstart",
+   "label": "Agent SDK 빠른 시작",
+   "parent": "agent-sdk-vs-client-sdk",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "설치·API 키 설정·첫 에이전트 실행 흐름.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "tool-runner",
+   "label": "Tool Runner(클라이언트 SDK)",
+   "parent": "agent-sdk-vs-client-sdk",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 루프를 SDK가 대신 구동하는 베타 기능.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "managed-agents",
+   "label": "Managed Agents",
+   "parent": "agent-sdk-vs-client-sdk",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Anthropic이 에이전트 하네스를 호스팅하는 서비스.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "headless-cli-print-mode",
+   "label": "CLI -p 모드",
+   "parent": "agent-sdk-vs-client-sdk",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "claude -p로 스크립트·CI에서 에이전트를 실행하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "agent-sdk-auth-policy",
+   "label": "Agent SDK 인증 정책",
+   "parent": "agent-sdk-vs-client-sdk",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "제3자 제품이 claude.ai 로그인을 제공할 수 없고 API 키를 써야 하는 이유.",
    "related": [],
    "added": "2026-12-17"
   }
