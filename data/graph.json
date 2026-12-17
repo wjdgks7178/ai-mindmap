@@ -237505,11 +237505,16 @@
    "label": "방해 문서(distractor)와 장문 성능",
    "parent": "effective-context-length",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "주제는 비슷하나 답이 아닌 문단이 길이 증가 시 정확도를 깎는 효과.",
-   "related": [],
-   "added": "2026-12-17"
+   "summary": "주제는 비슷하나 답이 아닌 방해 문서는 정확도를 낮추고 길이가 늘수록 영향 증가(Chroma 2025-07-14, 18개 모델).",
+   "related": [
+    "context-rot",
+    "retrieval-topk-limit",
+    "nolima-benchmark"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-17"
   },
   {
    "id": "context-budgeting-practice",
@@ -240621,6 +240626,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "실무 문서에서 NoLiMa형 질의가 흔한 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "distractor-aware-evaluation",
+   "label": "방해 문서 포함 평가",
+   "parent": "long-context-distractors",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "내 평가 세트에 비슷하지만 틀린 청크를 넣어 시험하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "metadata-filter-for-distractors",
+   "label": "메타데이터로 방해 청크 제거",
+   "parent": "long-context-distractors",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "연도·버전 필터로 틀린 시점의 문서를 걸러내는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
