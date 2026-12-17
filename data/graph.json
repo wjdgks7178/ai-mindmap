@@ -15210,11 +15210,17 @@
    "label": "capacity annealing(Burgess)",
    "parent": "beta-vae",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "KL 용량 목표를 서서히 키우는 β-VAE 개선.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "beta-vae",
+    "kl-annealing",
+    "free-bits",
+    "disentangled-representation"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "disentanglement-metrics",
@@ -242361,6 +242367,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "k를 늘릴 때 비용과 이득.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "target-kl-c-gamma",
+   "label": "목표 KL C와 γ 벌점",
+   "parent": "capacity-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표 KL에서 벗어나면 절대값 벌점을 주는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "capacity-allocation-order",
+   "label": "정보 용량 배분 순서",
+   "parent": "capacity-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치·크기 같은 요인이 먼저 학습되는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "linear-capacity-schedule",
+   "label": "C 선형 증가 스케줄",
+   "parent": "capacity-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0에서 25 nats까지 10만 반복 설정.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dsprites-dataset",
+   "label": "dSprites 데이터셋",
+   "parent": "capacity-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분리 표현 실험용 합성 도형 데이터.",
    "related": [],
    "added": "2026-12-17"
   }
