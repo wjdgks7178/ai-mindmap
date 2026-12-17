@@ -14978,11 +14978,16 @@
    "label": "Liger Kernel",
    "parent": "logsumexp-cross-entropy-fused",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Triton 융합 커널로 LLM 학습 메모리를 줄이는 라이브러리.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "flash-attention",
+    "mixed-precision-training",
+    "chunked-cross-entropy"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "nll-loss",
@@ -241848,6 +241853,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "최대 확률만이 아닌 클래스별 평가.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "liger-usage-modes",
+   "label": "Liger 적용 방법 3가지",
+   "parent": "liger-kernel",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AutoLiger 로드·패치 함수·모듈 직접 import.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "vocab-logits-memory",
+   "label": "어휘 크기와 로짓 메모리",
+   "parent": "liger-kernel",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어휘 크기×토큰 수가 만드는 메모리 계산.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "liger-post-training-losses",
+   "label": "후속 학습용 Liger 손실",
+   "parent": "liger-kernel",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DPO·ORPO·GRPO 등 손실 커널.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "liger-framework-integrations",
+   "label": "학습 프레임워크 통합 현황",
+   "parent": "liger-kernel",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Axolotl·TRL 등에서 켜는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "vendor-benchmark-caution",
+   "label": "재현 가능성과 벤더 수치",
+   "parent": "liger-kernel",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프로젝트가 제시한 속도·메모리 수치를 읽는 법.",
    "related": [],
    "added": "2026-12-17"
   }
