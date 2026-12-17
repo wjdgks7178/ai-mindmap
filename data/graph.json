@@ -161913,11 +161913,16 @@
    "label": "LLM 재시도 정책",
    "parent": "llm-plus-rules-validation",
    "domain": "ai-history",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "언제 다시 묻고 언제 포기하나",
    "added": "2026-12-06",
-   "related": []
+   "related": [
+    "circuit-breaker",
+    "idempotency",
+    "dead-letter-queue"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "source-grounding-check",
@@ -240907,6 +240912,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "재임베딩 없이 작은 모델로 바꿔 쓰는 조건.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "x-should-retry-semantics",
+   "label": "x-should-retry 헤더 따르기",
+   "parent": "retry-policy-for-llm",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버가 재시도 여부를 알려 주는 헤더 해석.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "jitter-formula",
+   "label": "지터 계산 방식",
+   "parent": "retry-policy-for-llm",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "full jitter 등 무작위 대기 시간 공식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "retry-token-bucket",
+   "label": "재시도 토큰 버킷",
+   "parent": "retry-policy-for-llm",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재시도량 자체를 제한하는 장치.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "error-class-to-action-table",
+   "label": "오류 코드별 조치표",
+   "parent": "retry-policy-for-llm",
+   "domain": "ai-history",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태 코드마다 재시도·중단·사람 호출을 정한 표.",
    "related": [],
    "added": "2026-12-17"
   }
