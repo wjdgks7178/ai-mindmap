@@ -85692,11 +85692,16 @@
    "label": "다중 바늘 검색",
    "parent": "needle-in-haystack",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "여러 사실을 동시에 찾아야 하는 평가.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "바늘 여러 개를 모두 찾아 종합하는 평가. 바늘·길이가 늘수록 누락이 커진다(LangChain 2024-03).",
+   "related": [
+    "ruler-benchmark",
+    "lost-in-the-middle",
+    "chunked-generation"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "hard-constraints",
@@ -237023,6 +237028,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "광고 길이의 일부만 쓰고 핵심만 넣는 실무 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mrcr-benchmark",
+   "label": "MRCR 벤치마크",
+   "parent": "multi-needle-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 유사 요청이 섞인 긴 대화에서 특정 응답을 되찾는 평가.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sequential-niah",
+   "label": "Sequential-NIAH",
+   "parent": "multi-needle-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "순서가 있는 바늘을 순서대로 뽑게 하는 평가(EMNLP 2025).",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "retrieve-then-reason-gap",
+   "label": "검색 후 추론 격차",
+   "parent": "multi-needle-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "찾은 사실로 추론할 때 점수가 검색보다 낮아지는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "per-item-extraction-pattern",
+   "label": "건별 추출 후 합치기",
+   "parent": "multi-needle-retrieval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "긴 문서를 단위별로 나눠 추출하고 합치는 누락 방지 패턴.",
    "related": [],
    "added": "2026-12-17"
   }
