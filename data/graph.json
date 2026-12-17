@@ -15091,11 +15091,16 @@
    "label": "KL annealing",
    "parent": "posterior-collapse",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "KL 가중치를 점차 키우는 VAE 학습 요령.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "posterior-collapse",
+    "beta-vae",
+    "elbo"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "free-bits",
@@ -242132,6 +242137,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "가중치 특이값으로 립시츠를 제한하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sigmoid-annealing-schedule",
+   "label": "시그모이드 어닐링 스케줄",
+   "parent": "kl-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KL 가중치를 S자로 올리는 스케줄.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "word-dropout-decoder",
+   "label": "단어 드롭아웃",
+   "parent": "kl-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "디코더 입력 단어를 지워 잠재 변수를 쓰게 하는 기법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "kl-monitoring",
+   "label": "KL 값 감시하기",
+   "parent": "kl-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "KL이 0에 붙는지 로그로 확인하는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "cyclical-annealing",
+   "label": "순환 어닐링",
+   "parent": "kl-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치를 주기적으로 0에서 다시 올리는 변형.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sentence-vae",
+   "label": "문장 VAE",
+   "parent": "kl-annealing",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연속 잠재 공간에서 문장을 생성하는 모델.",
    "related": [],
    "added": "2026-12-17"
   }
