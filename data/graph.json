@@ -30045,11 +30045,15 @@
    "label": "최소 구현",
    "parent": "red-green-refactor",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "통과할 만큼만 쓰는 구현 원칙.",
+   "summary": "통과할 만큼만 쓰고 다음 테스트로 일반화. AI는 임시 상수 반환을 완료로 착각하지 않게 주의.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "special-casing-detection",
+    "tdd"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "refactor-step-skipping",
@@ -85951,11 +85955,14 @@
    "label": "테스트 대역(mock·stub)",
    "parent": "test-types",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "외부 연동을 대신하는 가짜 객체.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "dummy·fake·stub·spy·mock(Meszaros 분류). 가짜로 통과한 테스트는 진짜를 보증하지 않음.",
+   "related": [
+    "held-out-tests"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "flaky-tests",
@@ -85973,11 +85980,15 @@
    "label": "보류 테스트",
    "parent": "test-tampering",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "에이전트가 못 보는 테스트를 CI에서 따로 실행.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "에이전트가 못 보는 테스트를 CI에서 따로 실행해 하드코딩을 걸러 냄.",
+   "related": [
+    "outcome-vs-process-grading",
+    "shared-state-leak"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "readonly-tests-hook",
@@ -85995,11 +86006,16 @@
    "label": "특별 처리(하드코딩) 탐지",
    "parent": "test-tampering",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "입력만 맞춘 코드를 찾아내는 리뷰.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "기대값 반환·테스트 수정 같은 편법 탐지. Claude 3.7 시스템 카드 6장 사례와 변형 입력 점검.",
+   "related": [
+    "reward-hacking",
+    "specification-gaming",
+    "held-out-tests"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "task-completion-criteria",
@@ -238069,6 +238085,94 @@
    "status": "planned",
    "priority": 4,
    "summary": "병렬이 가능해도 전체 시간을 정하는 가장 긴 의존 경로.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "variant-input-testing",
+   "label": "변형 입력 테스트",
+   "parent": "special-casing-detection",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 로직을 다른 값으로 시험해 하드코딩을 드러내는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "test-edit-approval",
+   "label": "테스트 변경 별도 승인",
+   "parent": "special-casing-detection",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AI가 테스트 파일을 바꾸면 사람이 따로 승인하는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "hidden-test-leak",
+   "label": "보류 테스트 유출",
+   "parent": "held-out-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "숨긴 테스트가 로그·커밋으로 새어 나가는 경로.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pass-fail-only-feedback",
+   "label": "통과/실패만 알리기",
+   "parent": "held-out-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "보류 테스트 결과를 상세히 돌려주지 않는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fake-vs-mock",
+   "label": "fake vs mock",
+   "parent": "test-doubles",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상태 검증용 fake와 행동 검증용 mock의 선택.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "classical-vs-mockist-tdd",
+   "label": "고전파 vs 모키스트 TDD",
+   "parent": "test-doubles",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Detroit·London 학파의 대역 사용 차이.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fake-it-till-you-make-it",
+   "label": "상수로 시작해 일반화",
+   "parent": "minimal-implementation",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상수 반환에서 점진적으로 일반 로직으로 가는 TDD 기법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "over-engineering-by-ai",
+   "label": "AI의 과잉 구현",
+   "parent": "minimal-implementation",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 4,
+   "summary": "요구되지 않은 추상화·옵션을 덧붙이는 경향과 억제법.",
    "related": [],
    "added": "2026-12-17"
   }
