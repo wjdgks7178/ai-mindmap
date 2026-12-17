@@ -15284,11 +15284,16 @@
    "label": "WGAN-GP(그래디언트 페널티)",
    "parent": "wasserstein-distance",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "weight clipping 대신 기울기 노름에 벌점.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "wgan",
+    "lipschitz-constraint",
+    "wasserstein-distance"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "lipschitz-constraint",
@@ -242083,6 +242088,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "생성자보다 critic을 더 자주 갱신하는 관행.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "gp-interpolation-point",
+   "label": "보간 점 x̂",
+   "parent": "wgan-gp",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "진짜와 가짜 사이 점에서 기울기를 재는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "double-backprop-cost",
+   "label": "이중 역전파 비용",
+   "parent": "wgan-gp",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기의 기울기를 구하는 계산 부담.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "critic-batchnorm-avoid",
+   "label": "critic에서 배치 정규화 피하기",
+   "parent": "wgan-gp",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플 간 의존이 벌점 가정을 깨는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "spectral-normalization",
+   "label": "스펙트럴 정규화",
+   "parent": "wgan-gp",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 특이값으로 립시츠를 제한하는 방법.",
    "related": [],
    "added": "2026-12-17"
   }
