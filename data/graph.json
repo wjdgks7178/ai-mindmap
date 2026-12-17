@@ -127155,11 +127155,16 @@
    "label": "데드 레터 큐",
    "parent": "graceful-degradation",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "실패한 요청을 따로 쌓아 재시도하는 큐.",
+   "summary": "재시도 한도를 넘긴 실패 요청을 본 대기열에서 빼 따로 보관하고, 원인 분석 뒤 다시 투입하는 장치.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "retry-policy",
+    "circuit-breaker",
+    "idempotency"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "degraded-mode-design-llm",
@@ -240785,6 +240790,61 @@
    "status": "planned",
    "priority": 5,
    "summary": "추적 과제의 난이도를 정하는 두 변수.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dlq-redrive",
+   "label": "DLQ 재투입(redrive)",
+   "parent": "dead-letter-queue",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수정 후 DLQ 메시지를 원본 큐로 되돌리는 절차.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "max-receive-count",
+   "label": "maxReceiveCount 정하기",
+   "parent": "dead-letter-queue",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "너무 낮으면 일시 오류도 DLQ행, 너무 높으면 낭비.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dlq-retention-trap",
+   "label": "DLQ 보존 기간 함정",
+   "parent": "dead-letter-queue",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "enqueue 시각이 유지돼 DLQ에서 일찍 삭제될 수 있다.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "dlq-alarm",
+   "label": "DLQ 알람",
+   "parent": "dead-letter-queue",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DLQ에 메시지가 쌓이면 바로 알리는 모니터링.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "poison-message",
+   "label": "포이즌 메시지",
+   "parent": "dead-letter-queue",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "처리할 때마다 실패해 큐를 막는 메시지.",
    "related": [],
    "added": "2026-12-17"
   }
