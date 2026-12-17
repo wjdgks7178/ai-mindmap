@@ -15123,11 +15123,16 @@
    "label": "VQ-VAE",
    "parent": "posterior-collapse",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이산 코드북으로 사후 붕괴를 피하는 변형.",
    "added": "2026-11-13",
-   "related": []
+   "related": [
+    "vae",
+    "posterior-collapse",
+    "free-bits"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "strong-decoder-problem",
@@ -242241,6 +242246,61 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 기법을 함께 쓰는 설계.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "vq-codebook",
+   "label": "코드북",
+   "parent": "vq-vae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "K개의 벡터로 이루어진 이산 사전.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "straight-through-estimator",
+   "label": "straight-through 기울기 복사",
+   "parent": "vq-vae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미분 불가능한 선택에 기울기를 우회 전달하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "commitment-loss",
+   "label": "commitment loss",
+   "parent": "vq-vae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인코더 출력이 코드에서 멀어지지 않게 하는 항.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "codebook-collapse",
+   "label": "코드북 붕괴",
+   "parent": "vq-vae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부 코드만 쓰이는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "vq-autoregressive-prior",
+   "label": "이산 토큰 위의 자기회귀 사전분포",
+   "parent": "vq-vae",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드 번호열을 언어 모델로 학습해 생성.",
    "related": [],
    "added": "2026-12-17"
   }
