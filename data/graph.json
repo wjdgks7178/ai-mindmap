@@ -30549,11 +30549,15 @@
    "label": "일관된 자리표시자",
    "parent": "data-masking",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "같은 값에 같은 표시를 써 문맥을 유지하는 방법.",
+   "summary": "같은 값에 <PERSON_1> 같은 같은 표시를 써 문맥 유지. Presidio는 번호 부여를 직접 지원하지 않아 매핑 직접 구현.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "mapping-table-security",
+    "prompt-no-secrets"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "re-identification-risk",
@@ -30575,11 +30579,15 @@
    "label": "대응표 보안",
    "parent": "data-masking",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "복원용 대응표를 AI와 분리해 보관하는 법.",
+   "summary": "복원용 대응표를 AI·로그와 분리 보관·암호화. 복원이 불필요하면 단방향(redact·hash).",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "placeholder-consistency",
+    "prompt-no-secrets"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "korean-pii-patterns",
@@ -240171,6 +240179,61 @@
    "status": "planned",
    "priority": 5,
    "summary": "프롬프트·도구·루프·자원·채점기 동일성 점검표.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "alias-variant-merging",
+   "label": "표기 변형 묶기",
+   "parent": "placeholder-consistency",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "\"철수씨\"·\"김 대리\"를 같은 인물로 묶는 규칙과 오탐 위험.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pii-detection-miss",
+   "label": "PII 탐지 누락",
+   "parent": "placeholder-consistency",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "탐지가 놓친 값이 그대로 AI에 노출되는 위험.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "one-way-vs-reversible-masking",
+   "label": "단방향 vs 복원 가능 가림",
+   "parent": "mapping-table-security",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "복원이 필요한지에 따라 방식을 고르는 기준.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "secrets-manager-for-keys",
+   "label": "비밀 관리 서비스에 키 보관",
+   "parent": "mapping-table-security",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "복호화 키·솔트를 코드 밖에서 관리하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mapping-retention-policy",
+   "label": "대응표 보존 기간 정책",
+   "parent": "mapping-table-security",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "작업 후 대응표를 폐기하는 기준.",
    "related": [],
    "added": "2026-12-17"
   }
