@@ -94203,11 +94203,16 @@
    "label": "LLM의 글자 세기 한계",
    "parent": "tokenizer-quirks",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "철자 질문이 어려운 이유.",
+   "summary": "LLM은 토큰 단위로 읽어 글자 세기가 어려움. 직접 측정: strawberry → cl100k [str|aw|berry], o200k [st|raw|berry]. 코드 실행으로 보완.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "tokenization",
+    "hallucination",
+    "glitch-tokens"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "number-tokenization",
@@ -240364,6 +240369,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "빈도 대신 우도 기반 점수로 병합 쌍을 고르는 방식.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "spell-out-then-count",
+   "label": "철자 풀어 쓴 뒤 세기",
+   "parent": "character-counting-llm",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "글자 단위로 나열한 뒤 세게 하는 프롬프트.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "length-limit-verification",
+   "label": "글자 수 제한 검증",
+   "parent": "character-counting-llm",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "원고·트윗 글자 수는 코드로 확인하는 습관.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "token-boundary-inspection",
+   "label": "토큰 경계 확인하기",
+   "parent": "character-counting-llm",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "tiktoken으로 단어가 어떻게 쪼개지는지 직접 보는 실습.",
    "related": [],
    "added": "2026-12-17"
   }
