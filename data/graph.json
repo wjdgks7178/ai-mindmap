@@ -86380,11 +86380,17 @@
    "label": "검색 결과 상위 K 제한",
    "parent": "token-budget",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "참고 문서 칸의 상한 두기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "RAG에 넘기는 청크 수 K. 중간에 묻히면 성능 저하(Lost in the Middle). 평가 세트로 K를 스윕, 2단계(넓게 검색→리랭킹→K).",
+   "related": [
+    "lost-in-the-middle",
+    "reranking",
+    "token-budget",
+    "retrieval-eval-set"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "token-usage-logging",
@@ -239930,6 +239936,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "코드로 곡선을 그려 비교하는 실습.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "two-stage-retrieval-k",
+   "label": "2단계 검색(넓게→좁게)",
+   "parent": "retrieval-topk-limit",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "후보 N을 넓게 뽑고 리랭킹으로 K를 줄이는 구조.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "k-sweep-experiment",
+   "label": "K 스윕 실험",
+   "parent": "retrieval-topk-limit",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "K별 Recall과 답 정확도를 비교해 적정값을 찾는 실험.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "chunk-ordering",
+   "label": "청크 배치 순서",
+   "parent": "retrieval-topk-limit",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "가장 관련 높은 청크를 앞·뒤에 두는 전략.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "top-k-name-collision",
+   "label": "top-k 용어 혼동",
+   "parent": "retrieval-topk-limit",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "검색 top-k와 샘플링 top-k의 차이.",
    "related": [],
    "added": "2026-12-17"
   }
