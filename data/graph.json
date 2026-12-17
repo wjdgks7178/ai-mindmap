@@ -233543,11 +233543,15 @@
    "label": "worktree 정리 규칙",
    "parent": "claude-worktree-flag",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "종료 시 자동 삭제와 유지 판단.",
-   "related": [],
-   "added": "2026-12-16"
+   "related": [
+    "claude-worktree-flag",
+    "worktree-lock"
+   ],
+   "added": "2026-12-16",
+   "done": "2026-12-17"
   },
   {
    "id": "worktree-pr-start",
@@ -241349,6 +241353,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "node_modules를 복사하지 않고 재설치하는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-name-reuse-risk",
+   "label": "worktree 이름 재사용 위험",
+   "parent": "worktree-cleanup-rules",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "remove 후 같은 이름이 브랜치를 덮어쓰는 문제.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "subagent-worktree-sweep",
+   "label": "서브에이전트 worktree 주기 청소",
+   "parent": "worktree-cleanup-rules",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "cleanupPeriodDays 기준 자동 청소 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-p-mode-unlock",
+   "label": "비대화형 worktree 잠금 해제",
+   "parent": "worktree-cleanup-rules",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "-p 실행 뒤 남는 lock 풀기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-resume",
+   "label": "worktree 세션 재개",
+   "parent": "worktree-cleanup-rules",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "--worktree와 --resume으로 이어하기.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktree-ignored-file-loss",
+   "label": "gitignore 파일 소실 방지",
+   "parent": "worktree-cleanup-rules",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "종료 전 비추적 파일을 챙기는 습관.",
    "related": [],
    "added": "2026-12-17"
   }
