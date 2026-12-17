@@ -14834,11 +14834,17 @@
    "label": "샘플링 절단 방식 비교",
    "parent": "min-p-sampling",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "top-k·top-p·min-p를 같은 분포에 적용해 보기",
    "added": "2026-11-12",
-   "related": []
+   "related": [
+    "top-p-sampling",
+    "min-p-sampling",
+    "top-k-sampling",
+    "typical-sampling"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "decoding-strategy-comparison",
@@ -241553,6 +241559,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "서브에이전트 파일에 쓸 수 있는 설정 항목.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "temperature-truncation-interaction",
+   "label": "온도와 절단의 상호작용",
+   "parent": "sampling-truncation-comparison",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온도를 올릴 때 절단이 필요한 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "confident-vs-uncertain-distribution",
+   "label": "확신형·헷갈림형 분포",
+   "parent": "sampling-truncation-comparison",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 규칙이 분포마다 다르게 작동하는 예.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "api-sampling-parameters",
+   "label": "API가 노출하는 샘플링 설정",
+   "parent": "sampling-truncation-comparison",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서비스별로 조절 가능한 샘플링 값 확인.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "truncation-by-hand-code",
+   "label": "절단 규칙 직접 구현해 보기",
+   "parent": "sampling-truncation-comparison",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파이썬 몇 줄로 세 규칙을 비교.",
    "related": [],
    "added": "2026-12-17"
   }
