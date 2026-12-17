@@ -7283,11 +7283,15 @@
    "label": "구조화 출력",
    "parent": "tool-choice-strict",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "응답을 고정 JSON 스키마로 받는 기능.",
+   "summary": "output_config.format json_schema로 응답을 JSON 스키마에 고정, strict 도구와 함께. dict/record는 {}가 됨.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "forced-tool-limits",
+    "function-calling-schema"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "forced-tool-limits",
@@ -87593,22 +87597,30 @@
    "label": "재시도와 지수 백오프",
    "parent": "sdk-vs-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "429·5xx에서 기다렸다 다시 시도하는 방법.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "429·5xx 재시도. Anthropic SDK 기본 2회 재시도, retry-after 또는 0.5~8초 지수 백오프, 지출 상한 429는 계속 실패.",
+   "related": [
+    "tool-call-error-handling",
+    "idempotency-key"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "streaming-responses",
    "label": "스트리밍 응답",
    "parent": "sdk-vs-api",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
-   "summary": "결과를 조각으로 받아 바로 보여 주기.",
-   "related": [],
-   "added": "2026-11-25"
+   "summary": "stream=true로 SSE 이벤트(message_start→content_block_delta→message_stop) 수신. 스트림 중 오류는 SDK가 재시도 안 함.",
+   "related": [
+    "sse-server-sent-events",
+    "output-token-limit"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-17"
   },
   {
    "id": "agent-sdk-vs-client-sdk",
@@ -238506,6 +238518,83 @@
    "status": "planned",
    "priority": 5,
    "summary": "독립 작업을 동시에 호출하라고 지시하는 문구.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "jitter",
+   "label": "지터(jitter)",
+   "parent": "retry-backoff",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "대기 시간에 무작위 값을 더해 동시 재시도 쏠림을 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "spend-cap-vs-rate-limit-429",
+   "label": "지출 상한 429 vs 속도 제한 429",
+   "parent": "retry-backoff",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 429라도 기다리면 풀리는지 구분하는 법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "partial-json-parsing",
+   "label": "부분 JSON 파싱",
+   "parent": "streaming-responses",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "input_json_delta를 모아 도구 입력을 완성하는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "mid-stream-error",
+   "label": "스트림 중 오류",
+   "parent": "streaming-responses",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "200 응답 뒤 발생하는 error 이벤트의 처리.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "sse-client-implementation",
+   "label": "SSE 클라이언트 구현",
+   "parent": "streaming-responses",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "fetch·EventSource로 SSE를 직접 읽는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pydantic-output-format",
+   "label": "Pydantic으로 출력 형식 지정",
+   "parent": "structured-outputs",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "파이썬 모델로 스키마를 만들고 parsed_output으로 받는 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "json-mode-vs-structured-outputs",
+   "label": "JSON 모드 vs 구조화 출력",
+   "parent": "structured-outputs",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "형식 요청과 스키마 보장의 차이.",
    "related": [],
    "added": "2026-12-17"
   }
