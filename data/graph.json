@@ -11014,11 +11014,16 @@
    "label": "사전학습 데이터",
    "parent": "pretraining",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
-   "summary": "웹 크롤·책·코드 등 학습 재료와 정제(중복 제거·필터링) 과정.",
+   "summary": "웹·책·코드 등과 정제(필터·중복 제거). FineWeb 약 15조 토큰(96 스냅샷), FineWeb-Edu 약 1.3조 토큰이 MMLU·ARC 향상(arXiv 2406.17557).",
    "added": "2026-11-08",
-   "related": []
+   "related": [
+    "ai-data",
+    "rlhf",
+    "fineweb-pii-removal"
+   ],
+   "done": "2026-12-17"
   },
   {
    "id": "base-vs-instruct",
@@ -240469,6 +240474,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "프롬프트 원문을 저장하지 않거나 가리는 규칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "fineweb-edu-filter",
+   "label": "FineWeb-Edu 교육 필터",
+   "parent": "pretraining-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "교육적 내용으로 거른 부분집합이 벤치마크를 올린 사례.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "pretraining-dedup",
+   "label": "사전학습 중복 제거",
+   "parent": "pretraining-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문서·문단 중복을 제거하는 이유와 방법.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "data-mixture-ratio",
+   "label": "데이터 출처 혼합 비율",
+   "parent": "pretraining-data",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "웹·책·코드·다국어 비율을 정하는 문제.",
    "related": [],
    "added": "2026-12-17"
   }
