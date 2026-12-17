@@ -233507,11 +233507,14 @@
    "label": ".worktreeinclude",
    "parent": "claude-worktree-flag",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "gitignore 파일(.env)을 새 작업 트리로 복사하는 설정.",
-   "related": [],
-   "added": "2026-12-16"
+   "related": [
+    "worktree-per-agent"
+   ],
+   "added": "2026-12-16",
+   "done": "2026-12-17"
   },
   {
    "id": "worktree-base-ref",
@@ -241302,6 +241305,50 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 worktree에서 허용한 규칙이 모든 worktree에 적용되는 현상.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktreeinclude-secrets-minimal",
+   "label": "비밀 파일 복사 범위 최소화",
+   "parent": "worktreeinclude-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "목록에 꼭 필요한 파일만 넣는 원칙.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktreeinclude-glob-pitfall",
+   "label": "** 패턴 함정",
+   "parent": "worktreeinclude-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ignore된 디렉터리 안 파일이 복사되지 않는 경우.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktreecreate-hook-copy",
+   "label": "WorktreeCreate 훅에서 복사",
+   "parent": "worktreeinclude-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "훅 사용 시 직접 복사해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-17"
+  },
+  {
+   "id": "worktreeinclude-vs-node-modules",
+   "label": "의존성 폴더는 복사하지 않기",
+   "parent": "worktreeinclude-file",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "node_modules를 복사하지 않고 재설치하는 이유.",
    "related": [],
    "added": "2026-12-17"
   }
