@@ -94050,11 +94050,17 @@
    "label": "RAG와 긴 컨텍스트 비교",
    "parent": "self-route",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "언제 무엇을 쓰나.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "context-window",
+    "effective-context-length",
+    "prompt-caching",
+    "rag"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "query-routing",
@@ -246667,6 +246673,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "외부 공급자로 데이터가 나가는 서버리스의 규제·약관 점검.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "lc-higher-accuracy-rag-cheaper",
+   "label": "LC는 정확, RAG는 저렴",
+   "parent": "rag-vs-long-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "긴 컨텍스트 우세와 RAG 비용 우위의 트레이드오프.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "synthesis-questions-need-lc",
+   "label": "종합 질문과 긴 컨텍스트",
+   "parent": "rag-vs-long-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "전체 요약·비교 질문이 RAG보다 긴 컨텍스트에 맞는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "self-route-fallback",
+   "label": "RAG 실패 시 긴 컨텍스트 폴백",
+   "parent": "rag-vs-long-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "답할 수 없다는 판단을 받으면 긴 컨텍스트로 재시도하는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "remeasure-on-own-data",
+   "label": "내 데이터로 다시 측정",
+   "parent": "rag-vs-long-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "연구 결과가 모델·데이터에 따라 달라 직접 비교해야 하는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
