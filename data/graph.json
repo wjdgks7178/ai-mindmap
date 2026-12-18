@@ -238722,11 +238722,19 @@
    "label": "위치 편향 완화(순서 뒤집기)",
    "parent": "preference-label-cost",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "같은 쌍을 순서를 바꿔 두 번 판정해 평균내는 방법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "length-controlled-win-rate",
+    "llm-as-judge",
+    "mt-bench",
+    "position-bias",
+    "self-enhancement-bias",
+    "verbosity-bias"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "length-controlled-win-rate",
@@ -248638,6 +248646,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "순위와 정답 등급을 함께 반영하는 검색 평가 지표.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "swap-and-tie-rule",
+   "label": "순서 교환·무승부 규칙",
+   "parent": "position-bias-mitigation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "두 순서 모두 이긴 쪽만 승, 엇갈리면 무승부로 보는 판정 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "few-shot-judge-prompt",
+   "label": "심판 few-shot 프롬프트",
+   "parent": "position-bias-mitigation",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "예시를 주어 심판의 일관성을 높이는 방법(GPT-4 65.0→77.5%).",
    "related": [],
    "added": "2026-12-18"
   }
