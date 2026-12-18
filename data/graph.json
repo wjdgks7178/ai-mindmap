@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-17",
+ "updated": "2026-12-18",
  "nodes": [
   {
    "id": "ai",
@@ -31034,11 +31034,14 @@
    "label": "채점기 종류",
    "parent": "eval-transcripts",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "코드·모델·사람 채점기의 장단점.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "llm-as-judge"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "failure-triage",
@@ -243385,6 +243388,50 @@
    "summary": "에이전트 작업을 완성 전에 공유하는 흐름.",
    "related": [],
    "added": "2026-12-17"
+  },
+  {
+   "id": "outcome-vs-path-grading",
+   "label": "결과 채점 vs 경로 채점",
+   "parent": "grader-types",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 호출 순서가 아니라 최종 상태를 채점하는 원칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "judge-unknown-escape",
+   "label": "심판의 모름 탈출구",
+   "parent": "grader-types",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "LLM 심판에게 판정 불가 선택지를 줘 억지 판정을 줄이기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "grader-bug-case-core-bench",
+   "label": "채점기 버그 사례 CORE-Bench",
+   "parent": "grader-types",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "채점이 너무 엄격해 점수 42%가 95%로 바뀐 사례.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rubric-per-dimension-judge",
+   "label": "항목별 심판 분리",
+   "parent": "grader-types",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "기준표의 항목마다 별도 LLM 심판을 두는 구조.",
+   "related": [],
+   "added": "2026-12-18"
   }
  ]
 }
