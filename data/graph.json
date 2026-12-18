@@ -239489,11 +239489,17 @@
    "label": "MCP 헤더 미러링",
    "parent": "mcp-transport",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "Mcp-Method·Mcp-Name 헤더로 게이트웨이가 본문 없이 라우팅하는 방식.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "json-rpc",
+    "mcp-origin-validation",
+    "mcp-stateless-2026",
+    "mcp-transport"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "mcp-mrtr",
@@ -249544,6 +249550,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "세션이 없으면 서버 인스턴스를 늘리기 쉬운 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "x-mcp-header-extension",
+   "label": "x-mcp-header 확장",
+   "parent": "mcp-header-mirroring",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 매개변수를 Mcp-Param 헤더로 미러링하도록 스키마에 다는 속성과 제약.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "base64-header-encoding",
+   "label": "Base64 센티널 헤더 인코딩",
+   "parent": "mcp-header-mirroring",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "비ASCII·공백 값을 =?base64?...?= 형식으로 안전하게 싣는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "header-body-mismatch-security",
+   "label": "헤더-본문 불일치 보안",
+   "parent": "mcp-header-mirroring",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "라우터와 서버가 서로 다른 값을 믿을 때 생기는 허점과 검증 의무.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "gateway-routing-mcp",
+   "label": "게이트웨이의 MCP 라우팅·정책",
+   "parent": "mcp-header-mirroring",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "본문 파싱 없이 헤더로 도구별 라우팅·속도 제한을 하는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
