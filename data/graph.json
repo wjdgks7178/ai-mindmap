@@ -239615,11 +239615,19 @@
    "label": "지터(jitter)",
    "parent": "retry-backoff",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "대기 시간에 무작위 값을 더해 동시 재시도 쏠림을 줄이는 방법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "decorrelated-jitter",
+    "exponential-backoff-jitter",
+    "full-jitter",
+    "retry-after-priority",
+    "retry-budget",
+    "thundering-herd"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "spend-cap-vs-rate-limit-429",
@@ -248668,6 +248676,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "예시를 주어 심판의 일관성을 높이는 방법(GPT-4 65.0→77.5%).",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "retry-simulation-lab",
+   "label": "재시도 시뮬레이션 실습",
+   "parent": "jitter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "파이썬으로 지터 유무에 따른 총 요청 수와 완료 시간을 비교하는 실습.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "cron-offset-jitter",
+   "label": "크론 시작 시각 분산",
+   "parent": "jitter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정각 몰림을 피하려 예약 작업 시각을 어긋나게 두는 지터의 변형.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "jitter-with-server-signals",
+   "label": "지터와 서버 신호의 조합",
+   "parent": "jitter",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "Retry-After가 있을 때 지터를 어떻게 얹는가.",
    "related": [],
    "added": "2026-12-18"
   }
