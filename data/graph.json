@@ -93385,11 +93385,17 @@
    "label": "검색 지표 nDCG",
    "parent": "mteb",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "순위 품질을 재는 지표.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "beir",
+    "mrr",
+    "precision-at-k",
+    "recall-at-k"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "embedding-model-selection",
@@ -245058,6 +245064,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "직접 접근이 가능한 오픈 모델의 익명성 입증 어려움.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "graded-relevance-labeling",
+   "label": "단계형 관련도 라벨링",
+   "parent": "retrieval-metrics-ndcg",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "관련 여부가 아니라 0~3 단계로 라벨을 붙여 nDCG에 쓰는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ndcg-at-k",
+   "label": "nDCG@k",
+   "parent": "retrieval-metrics-ndcg",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "상위 k개로 제한해 보고하고 빠진 문서를 0점으로 두는 관행.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ideal-ranking-choice",
+   "label": "이상적 순서의 기준",
+   "parent": "retrieval-metrics-ndcg",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "IDCG를 어느 문서 집합으로 계산하느냐가 점수에 주는 영향.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "exponential-gain-dcg",
+   "label": "지수형 이득 DCG",
+   "parent": "retrieval-metrics-ndcg",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "(2^rel−1) 이득으로 고관련 결과를 더 강조하는 변형.",
    "related": [],
    "added": "2026-12-18"
   }
