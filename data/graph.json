@@ -92720,11 +92720,16 @@
    "label": "플로 기반 로봇 정책",
    "parent": "flow-matching",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "행동 묶음을 플로로 생성.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "diffusion-policy",
+    "pi0",
+    "vla"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "optimal-transport-path",
@@ -244812,6 +244817,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "직선에 가까운 경로가 ODE 단계 수를 줄이는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "action-expert",
+   "label": "Action expert",
+   "parent": "flow-policy-robot",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "VLM 옆에서 로봇 입출력과 행동 토큰을 처리하는 별도 가중치 묶음.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "kv-cache-prefix-suffix",
+   "label": "접두부 KV 캐시",
+   "parent": "flow-policy-robot",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "관측 부분의 키·값을 저장해 행동 토큰만 다시 계산하는 추론 최적화.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pretrain-posttrain-robot",
+   "label": "사전학습·사후학습 데이터",
+   "parent": "flow-policy-robot",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "다양성 위주 사전학습과 일관성 위주 사후학습의 역할 분담.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "beta-timestep-sampling",
+   "label": "흐름 시간 베타 샘플링",
+   "parent": "flow-policy-robot",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "잡음이 많은 구간을 강조해 학습하는 시간 샘플링 분포.",
    "related": [],
    "added": "2026-12-18"
   }
