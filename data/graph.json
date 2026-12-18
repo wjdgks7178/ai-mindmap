@@ -88794,11 +88794,15 @@
    "label": "정확히 한 번 처리의 신화",
    "parent": "idempotency",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "실제로는 최소 한 번+멱등으로 구현.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "idempotency",
+    "idempotency-key-design"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "interrupt-function",
@@ -245889,6 +245893,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "같은 키에 다른 내용이 오면 오류로 막는 안전장치.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "two-generals-problem",
+   "label": "Two Generals 문제",
+   "parent": "exactly-once-myth",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "확인 응답이 유실될 수 있어 합의가 불가능함을 보이는 사고 실험.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ack-before-vs-after-processing",
+   "label": "ack 시점: 처리 전 vs 후",
+   "parent": "exactly-once-myth",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "처리 전 ack는 최대 한 번, 처리 후 ack는 최소 한 번이 되는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "replicate-facts-not-operations",
+   "label": "연산이 아니라 사실을 복제",
+   "parent": "exactly-once-myth",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "재전달이 무해하도록 상태 변화 사실을 전달하는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "delivery-vs-effect-exactly-once",
+   "label": "전달 vs 효과의 정확히 한 번",
+   "parent": "exactly-once-myth",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "네트워크 전달과 애플리케이션 효과를 구분하는 정의 쟁점.",
    "related": [],
    "added": "2026-12-18"
   }
