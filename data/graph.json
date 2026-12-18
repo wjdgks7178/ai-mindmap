@@ -238983,11 +238983,17 @@
    "label": "이미지 다운샘플링 트레이드오프",
    "parent": "media-resolution",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "미리 줄여 비용을 아낄 때 잃는 세부와 판단 기준.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "image-token-formula",
+    "many-image-request-limits",
+    "media-resolution",
+    "ocr-vs-vision-for-documents"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "many-image-request-limits",
@@ -250747,6 +250753,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "JPEG·WebP 다중 압축이 모델 성능에 미치는 영향과 점검.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-cropping-strategy",
+   "label": "크롭으로 해상도 유지하며 절감",
+   "parent": "image-downsampling-tradeoff",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "필요한 영역만 잘라 보내 가독성과 비용을 함께 잡는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "min-text-height-check",
+   "label": "가장 작은 글자 높이 점검",
+   "parent": "image-downsampling-tradeoff",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "읽혀야 할 최소 글자 크기를 기준으로 다운샘플링 한도를 정하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "coordinate-rescaling",
+   "label": "리사이즈와 좌표 되돌리기",
+   "parent": "image-downsampling-tradeoff",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이미지를 줄였을 때 클릭 좌표 등을 원본 비율로 환산하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sample-based-accuracy-check",
+   "label": "표본으로 정확도 확인",
+   "parent": "image-downsampling-tradeoff",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "줄인 이미지의 정확도를 200장 표본 등으로 검증하는 절차.",
    "related": [],
    "added": "2026-12-18"
   }
