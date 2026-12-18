@@ -238500,11 +238500,17 @@
    "label": "fertility(다산성) 지표",
    "parent": "vocab-size-effect",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "단어당 평균 토큰 수로 토크나이저 효율을 재는 지표.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "multiword-tokens",
+    "token-cost-language",
+    "token-counter-habit",
+    "tokenization"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "multiword-tokens",
@@ -248538,6 +248544,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "새 토크나이저는 모델을 처음부터 다시 학습해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "korean-eojeol-vs-word",
+   "label": "어절과 단어: 한국어 fertility 기준",
+   "parent": "fertility-metric",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조사가 붙는 한국어에서 단어 수를 세는 기준에 따라 fertility가 달라지는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fertility-measure-tiktoken",
+   "label": "tiktoken으로 fertility 직접 재기",
+   "parent": "fertility-metric",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "파이썬 tiktoken으로 영·한 문장의 토큰 수를 세어 비교하는 실습.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tokenizer-evaluation-metrics",
+   "label": "토크나이저 평가 지표",
+   "parent": "fertility-metric",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "fertility 외에 연속 단어 비율·압축률 등 토크나이저를 재는 지표들.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "monolingual-tokenizer-effect",
+   "label": "언어 전용 토크나이저의 효과",
+   "parent": "fertility-metric",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "다국어 모델의 토크나이저를 언어 전용으로 바꾸면 성능이 오르는 연구 결과.",
    "related": [],
    "added": "2026-12-18"
   }
