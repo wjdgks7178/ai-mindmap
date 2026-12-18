@@ -239726,11 +239726,17 @@
    "label": "샘플링 파라미터 제거(2026-10-21)",
    "parent": "api-versioning",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "temperature·top_p·top_k를 보내면 400 오류가 되는 변경과 대응.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "adaptive-thinking",
+    "api-migration-checklist",
+    "api-versioning",
+    "effort-parameter"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "api-migration-checklist",
@@ -248900,6 +248906,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "max_tokens로 잘린 구조화 응답을 확인하고 처리하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "prefill-removal",
+   "label": "assistant prefill 제거와 대체",
+   "parent": "sampling-params-removed",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "마지막 assistant 턴을 미리 채우면 400 오류, 용도별 대체 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tokenizer-30-percent-more",
+   "label": "토크나이저 변경: 토큰 약 30% 증가",
+   "parent": "sampling-params-removed",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "새 토크나이저로 같은 글의 토큰이 늘어 비용·max_tokens를 재점검해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "thinking-budget-to-effort",
+   "label": "사고 예산에서 effort로",
+   "parent": "sampling-params-removed",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "thinking budget 대신 effort 수준으로 조절하는 변경.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "diversity-by-prompting",
+   "label": "프롬프트로 다양성 유도",
+   "parent": "sampling-params-removed",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "temperature 없이 여러 안을 얻는 프롬프트 요령.",
    "related": [],
    "added": "2026-12-18"
   }
