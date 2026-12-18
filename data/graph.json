@@ -239128,11 +239128,19 @@
    "label": "일관성 기반 신뢰도",
    "parent": "overconfidence-in-llms",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "여러 번 답하게 해 일치율로 확신을 추정하는 방법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "chain-of-thought",
+    "confidence-threshold-routing",
+    "overconfidence-in-llms",
+    "pass-hat-k",
+    "sampling-params-removed",
+    "self-consistency"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "reverse-challenge-check",
@@ -250240,6 +250248,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "가장 긴 의존 사슬에 강한 모델·예산을 집중하는 전략.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "majority-vote-math",
+   "label": "다수결의 확률 계산",
+   "parent": "consistency-based-confidence",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시도 수에 따라 다수결 정확도가 올라가는 이항 계산과 독립 가정의 한계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "systematic-error-blindspot",
+   "label": "일관되게 틀리는 오류",
+   "parent": "consistency-based-confidence",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "일치율이 높아도 틀릴 수 있는 체계적 오류의 위험.",
    "related": [],
    "added": "2026-12-18"
   }
