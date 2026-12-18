@@ -238994,11 +238994,16 @@
    "label": "다수 이미지 요청 한도",
    "parent": "media-resolution",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "요청당 이미지 수와 20장 초과 시 크기 제한.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "image-downsampling-tradeoff",
+    "image-token-formula",
+    "media-resolution"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "ocr-vs-vision-for-documents",
@@ -250698,6 +250703,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "28×28 픽셀 조각이 시각 토큰이 되는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "files-api-images",
+   "label": "Files API로 이미지 참조",
+   "parent": "many-image-request-limits",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "file_id로 참조해 요청 크기를 줄이는 방법과 한계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-batch-chunking",
+   "label": "이미지 배치 나누기",
+   "parent": "many-image-request-limits",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "20장 단위로 묶어 요청하는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-history-accumulation",
+   "label": "대화 속 이미지 누적",
+   "parent": "many-image-request-limits",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "재전송되는 과거 이미지가 한도·비용을 키우는 문제와 정리법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-compression-artifacts",
+   "label": "이미지 압축과 글자 뭉개짐",
+   "parent": "many-image-request-limits",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "JPEG·WebP 다중 압축이 모델 성능에 미치는 영향과 점검.",
    "related": [],
    "added": "2026-12-18"
   }
