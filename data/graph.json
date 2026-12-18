@@ -239407,11 +239407,17 @@
    "label": "자연어 이름 vs UUID",
    "parent": "tool-response-design",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "UUID를 이름으로 풀어 환각을 줄이는 응답 설계.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "opaque-identifiers",
+    "response-format-enum",
+    "stateful-tool-handles",
+    "tool-response-design"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "response-structure-choice",
@@ -249885,6 +249891,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "사람용과 AI용 오류 메시지의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "duplicate-name-disambiguation",
+   "label": "동명이인 구별 정보",
+   "parent": "natural-language-ids",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "이름만으로 특정할 수 없을 때 보조 필드를 함께 주는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "id-hallucination",
+   "label": "ID 환각",
+   "parent": "natural-language-ids",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델이 존재하지 않는 ID를 지어내거나 옮기다 틀리는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ai-facing-ux",
+   "label": "AI용 응답 UX",
+   "parent": "natural-language-ids",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사람용 화면과 에이전트용 도구 응답을 따로 설계하는 관점.",
    "related": [],
    "added": "2026-12-18"
   }
