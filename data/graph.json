@@ -239525,11 +239525,17 @@
    "label": "SSE(Server-Sent Events)",
    "parent": "mcp-transport",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "서버가 HTTP 응답으로 이벤트를 흘려보내는 기술.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "mcp-stateless-2026",
+    "mcp-transport",
+    "streaming-responses",
+    "websocket"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "jsonrpc-notification",
@@ -249646,6 +249652,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "MRTR을 제안한 MCP 사양 개선 제안 문서.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "eventsource-api",
+   "label": "EventSource API",
+   "parent": "sse-server-sent-events",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "브라우저에서 SSE를 받는 JS 객체와 onmessage·addEventListener 사용법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sse-reconnection",
+   "label": "SSE 재연결과 Last-Event-ID",
+   "parent": "sse-server-sent-events",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "끊긴 스트림을 마지막 이벤트 ID로 이어 받는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sse-connection-limit",
+   "label": "SSE 연결 수 제한",
+   "parent": "sse-server-sent-events",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "HTTP/1.1에서 브라우저당 약 6개 제한과 HTTP/2의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sse-keepalive-comment",
+   "label": "SSE keep-alive 주석",
+   "parent": "sse-server-sent-events",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "콜론 주석 줄로 연결이 끊기지 않게 유지하는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
