@@ -153009,12 +153009,16 @@
    "label": "유한 차분",
    "parent": "numerical-vs-autodiff",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "(f(x+h)−f(x))/h로 미분을 근사하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "automatic-differentiation",
+    "gradient-check"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-18"
   },
   {
    "id": "gradient-check",
@@ -247016,6 +247020,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "== 대신 허용 오차로 부동소수점 값을 비교하는 습관.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "error-order-big-o-h2",
+   "label": "오차 차수 O(h)와 O(h²)",
+   "parent": "finite-difference",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "간격을 줄일 때 전방·중심 차분의 오차가 줄어드는 속도 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "oscillating-function-limit",
+   "label": "진동 함수에서의 중심 차분 한계",
+   "parent": "finite-difference",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "격자점마다 값이 번갈아 나오는 함수에서 미분이 0으로 나오는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "why-not-for-training",
+   "label": "학습에 쓸 수 없는 이유",
+   "parent": "finite-difference",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "매개변수마다 함수를 두 번 평가해야 해 신경망 규모에서 비현실적인 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "black-box-sensitivity",
+   "label": "블랙박스 민감도 측정",
+   "parent": "finite-difference",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공식을 모르는 함수의 입력 민감도를 유한 차분으로 재는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
