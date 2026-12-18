@@ -101718,11 +101718,16 @@
    "label": "LLM 라우터",
    "parent": "hybrid-local-api",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "질의 난이도를 보고 모델을 고르는 구성요소.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "model-routing",
+    "prompt-caching",
+    "routellm"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "routellm",
@@ -246462,6 +246467,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "문서가 바뀔 때 정답을 갱신하고 과적합을 막는 운영.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "router-types-mf-bert",
+   "label": "라우터 종류(mf·bert·sw)",
+   "parent": "llm-router",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "행렬 분해·BERT·가중 Elo 등 라우터 방식의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "router-misroute-cost",
+   "label": "오라우팅의 비용",
+   "parent": "llm-router",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "어려운 질문이 약한 모델로 가 생기는 품질 사고와 대비책.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "model-cascade-vs-router",
+   "label": "캐스케이드 vs 라우터",
+   "parent": "llm-router",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "먼저 답하고 불확실하면 승격하는 방식과 사전에 고르는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "router-eval-own-queries",
+   "label": "내 질문으로 라우터 평가",
+   "parent": "llm-router",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "공개 벤치마크 수치 대신 골든 세트로 라우팅 품질을 검증.",
    "related": [],
    "added": "2026-12-18"
   }
