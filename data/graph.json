@@ -239021,11 +239021,18 @@
    "label": "토큰 사용량과 성능의 관계",
    "parent": "subagent-cost-tradeoff",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "BrowseComp에서 토큰량이 성능 변동 약 80%를 설명한 결과.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "agent-token-multiplier",
+    "effort-scaling-rules",
+    "orchestrator-worker",
+    "subagent-cost-tradeoff",
+    "test-time-compute"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "subagent-model-mix",
@@ -248950,6 +248957,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "temperature 없이 여러 안을 얻는 프롬프트 요령.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "browsecomp-benchmark",
+   "label": "BrowseComp",
+   "parent": "token-usage-vs-performance",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "웹을 깊게 뒤져 찾기 어려운 사실을 답하는 에이전트 평가.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "correlation-not-causation-benchmarks",
+   "label": "벤치마크 상관 해석 주의",
+   "parent": "token-usage-vs-performance",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 6,
+   "summary": "토큰과 성능의 상관을 인과로 읽지 않는 법.",
    "related": [],
    "added": "2026-12-18"
   }
