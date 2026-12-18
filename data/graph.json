@@ -95408,11 +95408,17 @@
    "label": "임베딩 양자화",
    "parent": "matryoshka-embedding",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "값 정밀도를 낮춰 저장 절감.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "binary-quantization",
+    "matryoshka-embeddings",
+    "quantization",
+    "scalar-quantization"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "top-p-vs-top-k",
@@ -247405,6 +247411,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "작은 인덱스로 속도를 얻고 전체 벡터는 재점수용으로만 쓰는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rescoring-multiplier",
+   "label": "재점수 배수",
+   "parent": "embedding-quantization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "top_k의 몇 배를 양자화로 가져와 float로 다시 점수화할지 정하는 값.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "calibration-dataset-int8",
+   "label": "int8 보정 데이터셋",
+   "parent": "embedding-quantization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "차원별 최소·최대 범위를 정하는 보정 데이터가 성능에 주는 영향.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "keep-float-originals",
+   "label": "원본 float 보관",
+   "parent": "embedding-quantization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "양자화본은 메모리 인덱스로, 원본은 디스크에 두는 운영.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "combine-mrl-and-quantization",
+   "label": "MRL과 양자화 결합",
+   "parent": "embedding-quantization",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "차원 축소와 비트 축소를 함께 써 저장량을 더 줄이는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
