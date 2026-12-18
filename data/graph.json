@@ -93138,11 +93138,16 @@
    "label": "허위 생성 위험",
    "parent": "rmf-genai-profile",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "환각을 위험 범주로 다루기.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "automation-bias",
+    "hallucination",
+    "rag"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "llava-training-stages",
@@ -244898,6 +244903,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "같은 잡음이면 같은 결과가 나오는 성질과 SDE와의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "nist-12-genai-risks",
+   "label": "NIST 생성형 AI 12개 위험",
+   "parent": "confabulation-risk",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "CBRN·작화·위험 콘텐츠·프라이버시 등 NIST AI 600-1의 위험 목록.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "confabulated-rationale",
+   "label": "작화된 근거와 인용",
+   "parent": "confabulation-risk",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "틀린 답에도 그럴듯한 논리·출처를 덧붙이는 현상.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "post-deploy-monitoring-confab",
+   "label": "배포 후 작화 모니터링",
+   "parent": "confabulation-risk",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "운영 중 작화 오류를 신고·측정하는 절차.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "permissible-error-level",
+   "label": "용도별 허용 오류 수준",
+   "parent": "confabulation-risk",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "의료·법률·마케팅처럼 용도에 따라 허용 수준을 정하는 법.",
    "related": [],
    "added": "2026-12-18"
   }
