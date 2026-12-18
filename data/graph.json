@@ -239379,11 +239379,17 @@
    "label": "도구 주석(annotations)",
    "parent": "tool-description-writing",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "읽기 전용·파괴적 변경·외부 접근 같은 성질을 도구에 표시.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "human-in-the-loop",
+    "least-privilege",
+    "mcp-origin-validation",
+    "tool-description-writing"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "tool-boundary-statements",
@@ -249736,6 +249742,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "notifications/progress로 긴 작업 상황을 흘리는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "untrusted-tool-metadata",
+   "label": "신뢰 불가 도구 메타데이터",
+   "parent": "tool-annotations",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "악성 서버가 도구 설명·주석을 속일 수 있어 클라이언트가 의심해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-tool-execution-vs-protocol-errors",
+   "label": "도구 실행 오류 vs 프로토콜 오류",
+   "parent": "tool-annotations",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "isError 결과와 JSON-RPC 오류의 구분, 모델이 자기 수정할 수 있는 쪽.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stateful-tool-handles",
+   "label": "상태 핸들 설계",
+   "parent": "tool-annotations",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "세션이 없을 때 장바구니·브라우저를 핸들로 이어 가는 도구 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-tool-naming-rules",
+   "label": "MCP 도구 이름 규칙",
+   "parent": "tool-annotations",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "1~128자, 허용 문자, 서버 간 충돌 시 접두어 구분.",
    "related": [],
    "added": "2026-12-18"
   }
