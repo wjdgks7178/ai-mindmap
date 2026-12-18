@@ -239467,11 +239467,16 @@
    "label": "Origin 검증과 DNS 리바인딩",
    "parent": "mcp-transport",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "로컬 MCP 서버를 웹사이트에서 공격하는 경로와 방어.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "least-privilege",
+    "mcp-transport",
+    "prompt-injection"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "mcp-header-mirroring",
@@ -249445,6 +249450,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "cookies·headers 등이 라우트를 동적 렌더링으로 바꾸는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "dns-rebinding-attack",
+   "label": "DNS 리바인딩 공격",
+   "parent": "mcp-origin-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도메인의 IP를 중간에 127.0.0.1로 바꿔 로컬 서비스를 웹페이지로 호출하는 수법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "localhost-binding",
+   "label": "localhost 바인딩",
+   "parent": "mcp-origin-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "로컬 서버를 127.0.0.1에만 열어 네트워크 노출을 줄이는 설정.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "origin-header",
+   "label": "Origin 헤더",
+   "parent": "mcp-origin-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요청을 시작한 웹페이지의 출처를 알리는 헤더와 서버의 허용 목록 검사.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "local-mcp-server-hardening",
+   "label": "로컬 MCP 서버 점검표",
+   "parent": "mcp-origin-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "바인딩·Origin·인증·최소 권한을 점검하는 체크리스트.",
    "related": [],
    "added": "2026-12-18"
   }
