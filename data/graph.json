@@ -101777,11 +101777,16 @@
    "label": "서버리스 추론",
    "parent": "dedicated-endpoint",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "토큰당 과금하는 공유 용량 추론.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "batch-api",
+    "cold-start",
+    "llm-router"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "cold-start",
@@ -246607,6 +246612,61 @@
    "status": "planned",
    "priority": 5,
    "summary": "사용자 대면 서비스에서 콜드 스타트 허용 시간을 정하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "provider-failover",
+   "label": "공급자 자동 전환",
+   "parent": "serverless-inference",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "장애·속도 제한 시 같은 모델을 서빙하는 다른 공급자로 요청을 돌리는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "provider-selection-policy",
+   "label": "공급자 선택 정책",
+   "parent": "serverless-inference",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "fastest·cheapest·특정 공급자 지정으로 비용·속도를 고르는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rate-limit-retry-backoff",
+   "label": "속도 제한과 백오프 재시도",
+   "parent": "serverless-inference",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "429 응답에 대비해 재시도·대체 공급자를 설계하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "scale-to-zero",
+   "label": "scale-to-zero",
+   "parent": "serverless-inference",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요청이 없으면 복제본을 0으로 줄여 비용을 아끼는 설정과 콜드 스타트.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "data-transfer-contract-check",
+   "label": "데이터 전송·약관 확인",
+   "parent": "serverless-inference",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "외부 공급자로 데이터가 나가는 서버리스의 규제·약관 점검.",
    "related": [],
    "added": "2026-12-18"
   }
