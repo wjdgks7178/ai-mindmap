@@ -88741,11 +88741,15 @@
    "label": "서브그래프 체크포인터",
    "parent": "time-travel",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "부모 상속 vs 자체 이력.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "checkpointer",
+    "get-state-history"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "idempotency-key-design",
@@ -245815,6 +245819,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "subgraphs=True로 내부 체크포인트 설정을 얻는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stateless-subgraph",
+   "label": "상태 없는 서브그래프",
+   "parent": "subgraph-checkpointer",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "checkpointer=False로 함수처럼 쓰는 서브그래프와 그 제약.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "subgraph-selection-guide",
+   "label": "서브그래프 모드 선택 기준",
+   "parent": "subgraph-checkpointer",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "맥락 유지 필요 여부로 기본·True·False를 고르는 기준.",
    "related": [],
    "added": "2026-12-18"
   }
