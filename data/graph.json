@@ -88801,11 +88801,15 @@
    "label": "Command(resume)",
    "parent": "edit-state-resume",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "멈춘 그래프를 값과 함께 재개.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "idempotency",
+    "interrupt-function"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "interrupt-rules",
@@ -245575,6 +245579,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "컴파일 시 지정한 중단점과 코드 안 동적 중단의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "resume-map-parallel-interrupts",
+   "label": "병렬 interrupt 한 번에 재개",
+   "parent": "command-resume",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "interrupt ID에 값을 매핑해 여러 중단을 동시에 재개하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "resume-request-id",
+   "label": "재개 요청의 ID 설계",
+   "parent": "command-resume",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "어느 thread의 무엇을 승인하는지 요청에 실어 보내는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "double-resume-handling",
+   "label": "중복 재개 처리",
+   "parent": "command-resume",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 승인이 두 번 들어와도 한 번만 처리되게 하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "command-update-goto",
+   "label": "Command의 update와 goto",
+   "parent": "command-resume",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "노드가 상태 갱신과 다음 노드 선택을 한 번에 반환하는 방식.",
    "related": [],
    "added": "2026-12-18"
   }
