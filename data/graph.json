@@ -240741,11 +240741,18 @@
    "label": "패치 수 계산",
    "parent": "image-patch-tokens",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "해상도와 패치 크기로 토큰 수를 구하는 법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "image-patch-tokens",
+    "image-token-formula",
+    "patch-size-tradeoff",
+    "vision-transformer",
+    "visual-projection-layer"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "visual-projection-layer",
@@ -250955,6 +250962,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "문턱이 부드러울 때 학습 신호가 유지되는 직관.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "attention-quadratic-cost",
+   "label": "어텐션의 제곱 비용",
+   "parent": "patch-count-calculation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "토큰 수 N에 대해 비용이 N²로 느는 이유와 해상도의 영향.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "token-cap-for-multimodal",
+   "label": "멀티모달 모델의 토큰 상한",
+   "parent": "patch-count-calculation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 변·토큰 상한을 두고 이미지를 축소하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "vit-pretraining-claim",
+   "label": "ViT 사전학습 규모 주장",
+   "parent": "patch-count-calculation",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "대규모 데이터 사전학습에서 CNN에 필적한다는 논문 주장과 한계.",
    "related": [],
    "added": "2026-12-18"
   }
