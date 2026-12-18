@@ -239087,11 +239087,19 @@
    "label": "maxTurns·effort로 비용 제한",
    "parent": "subagent-definition-file",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "서브에이전트의 턴 수와 노력 수준을 제한하는 필드.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "iteration-cap",
+    "loop-budget",
+    "max-tokens",
+    "subagent-cost-tradeoff",
+    "subagent-definition-file",
+    "subagent-isolation-worktree"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "bash-loophole",
@@ -249126,6 +249134,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "고친 에이전트 파일이 안 먹을 때 우선순위를 확인하는 순서.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "turn-limit-vs-token-limit",
+   "label": "턴 상한과 토큰 상한의 차이",
+   "parent": "subagent-maxturns-effort",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "maxTurns만으로는 비용이 묶이지 않는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "graceful-stop-summary",
+   "label": "제한 도달 시 미완료 보고",
+   "parent": "subagent-maxturns-effort",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "상한에 걸려 멈출 때 남은 일을 요약에 적게 하는 지시.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "scheduled-agent-guardrails",
+   "label": "정기 실행 에이전트의 안전장치",
+   "parent": "subagent-maxturns-effort",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "야간·자동 실행 서브에이전트에 상한·도구 제한을 두는 체크리스트.",
    "related": [],
    "added": "2026-12-18"
   }
