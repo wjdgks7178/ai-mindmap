@@ -153037,12 +153037,16 @@
    "label": "부동소수점 반올림 오차",
    "parent": "numerical-vs-autodiff",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "컴퓨터가 실수를 근사 표현해서 생기는 오차.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "gradient-check",
+    "softmax-numerical-stability"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-18"
   },
   {
    "id": "symbolic-differentiation",
@@ -247001,6 +247005,17 @@
    "status": "planned",
    "priority": 4,
    "summary": "직접 만든 backward를 gradcheck로 확인하는 절차.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "allclose-comparison",
+   "label": "allclose로 비교하기",
+   "parent": "floating-point-roundoff",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "== 대신 허용 오차로 부동소수점 값을 비교하는 습관.",
    "related": [],
    "added": "2026-12-18"
   }
