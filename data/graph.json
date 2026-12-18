@@ -238407,11 +238407,18 @@
    "label": "stop_reason 읽기",
    "parent": "truncated-output-handling",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "end_turn·max_tokens·tool_use 등 종료 사유 해석.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "agent-loop",
+    "max-tokens",
+    "pause-turn-handling",
+    "stop-reason-refusal",
+    "tool-use"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "incomplete-json-recovery",
@@ -247962,6 +247969,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "요청 범위를 넘어 외부 행동을 취하는 실수와 방지법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "empty-end-turn",
+   "label": "도구 결과 뒤 빈 end_turn",
+   "parent": "stop-reason",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 6,
+   "summary": "tool_result 직후 빈 응답이 오는 이유와 이어가기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "container-id-reuse",
+   "label": "container ID 재사용",
+   "parent": "stop-reason",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 6,
+   "summary": "코드 실행 컨테이너를 다음 요청에 이어 파일을 유지하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stop-reason-dispatcher",
+   "label": "stop_reason 분기 코드 패턴",
+   "parent": "stop-reason",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 6,
+   "summary": "match문으로 일곱 값을 처리하는 디스패처 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "truncated-tool-use",
+   "label": "잘린 tool_use 블록",
+   "parent": "stop-reason",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 6,
+   "summary": "max_tokens로 불완전해진 도구 호출을 실행하지 않고 재시도하는 법.",
    "related": [],
    "added": "2026-12-18"
   }
