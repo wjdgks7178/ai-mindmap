@@ -238326,11 +238326,16 @@
    "label": "권한 계층(chain of command)",
    "parent": "model-spec",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Root·System·Developer·User·Guideline 층위와 충돌 해결.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "hard-constraints",
+    "instruction-hierarchy",
+    "prompt-injection"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "model-spec-core-values",
@@ -247811,6 +247816,52 @@
    "status": "planned",
    "priority": 6,
    "summary": "작품 감상을 해치지 않는 수준으로 존재만 알리는 예외.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "root-rules-default-inaction",
+   "label": "Root 충돌 시 무행동 원칙",
+   "parent": "chain-of-command",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Root 규칙끼리 부딪히면 아무것도 하지 않는 쪽이 기본.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "explicit-vs-implicit-override",
+   "label": "명시적 vs 암묵적 덮어쓰기",
+   "parent": "chain-of-command",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Guideline은 맥락으로도 풀리지만 User 기본값은 명시 지시가 필요.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "delegated-authority",
+   "label": "위임된 권한",
+   "parent": "chain-of-command",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "상위 지시가 인용문·도구 출력에 제한적 영향력을 주는 방식.",
+   "related": [
+    "untrusted-data-rule"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "developer-intent-spirit",
+   "label": "개발자 지시의 취지 해석",
+   "parent": "chain-of-command",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "문구에 없는 요청도 개발자 의도에 맞춰 처리하는 판단(요리 앱 스포츠 질문).",
    "related": [],
    "added": "2026-12-18"
   }
