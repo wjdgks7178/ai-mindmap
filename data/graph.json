@@ -87467,11 +87467,15 @@
    "label": "메시지 자르기·요약",
    "parent": "messages-state",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "쌓이는 대화를 줄이는 전략.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "add-messages-reducer",
+    "context-window"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "extend-messages-state",
@@ -244546,6 +244550,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "append 리듀서로 쌓인 리스트가 커져 컨텍스트를 압박하는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "trim-vs-delete",
+   "label": "자르기 vs 삭제",
+   "parent": "messages-trimming",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델 입력만 줄이는 것과 상태에서 영구 제거하는 것의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "valid-message-history",
+   "label": "유효한 메시지 기록",
+   "parent": "messages-trimming",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "첫 메시지·도구 호출/결과 짝 등 공급자 규칙을 지키는 조건.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "turn-boundary-trim",
+   "label": "턴 경계에 맞춘 자르기",
+   "parent": "messages-trimming",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "start_on·end_on으로 대화 턴 중간에서 자르지 않는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
