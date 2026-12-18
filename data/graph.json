@@ -239542,11 +239542,18 @@
    "label": "JSON-RPC 알림",
    "parent": "json-rpc",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "id 없는 요청이 응답을 받지 않는 이유와 쓰임.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "json-rpc",
+    "jsonrpc-error-codes",
+    "mcp-mrtr",
+    "mcp-transport",
+    "sse-server-sent-events"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "search-tools-detail-level",
@@ -249696,6 +249703,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "콜론 주석 줄로 연결이 끊기지 않게 유지하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "jsonrpc-batch",
+   "label": "JSON-RPC 배치",
+   "parent": "jsonrpc-notification",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요청 여러 개를 배열로 보내고 알림은 응답에서 빠지는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fire-and-forget",
+   "label": "fire-and-forget 메시지",
+   "parent": "jsonrpc-notification",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "응답 없이 보내는 메시지의 장단점과 쓰임.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-progress-notifications",
+   "label": "MCP 진행률 알림",
+   "parent": "jsonrpc-notification",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "notifications/progress로 긴 작업 상황을 흘리는 방식.",
    "related": [],
    "added": "2026-12-18"
   }
