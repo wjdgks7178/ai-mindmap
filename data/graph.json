@@ -239651,11 +239651,17 @@
    "label": "부분 JSON 파싱",
    "parent": "streaming-responses",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "input_json_delta를 모아 도구 입력을 완성하는 방법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "incomplete-json-recovery",
+    "stop-reason",
+    "streaming-responses",
+    "structured-outputs"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "mid-stream-error",
@@ -248759,6 +248765,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "tool 전용 역할이 없는 Claude API 메시지 구조의 특징.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "input-json-delta",
+   "label": "input_json_delta 이벤트",
+   "parent": "partial-json-parsing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 입력 JSON 조각을 전달하는 스트리밍 델타 타입.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "streaming-tool-input-ui",
+   "label": "도구 입력 실시간 표시",
+   "parent": "partial-json-parsing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "부분 파싱 결과를 화면에 점진적으로 보여 주는 UI 기법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "streaming-helpers-sdk",
+   "label": "SDK 스트리밍 도우미",
+   "parent": "partial-json-parsing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조각 이어 붙이기·부분 파싱을 SDK가 대신하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "discard-partial-on-error",
+   "label": "오류 시 부분 입력 폐기",
+   "parent": "partial-json-parsing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "스트림 오류·잘림 때 모은 조각을 실행하지 않는 원칙.",
    "related": [],
    "added": "2026-12-18"
   }
