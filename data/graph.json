@@ -86308,11 +86308,14 @@
    "label": "불안정 테스트(flaky)",
    "parent": "test-types",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "같은 코드에서 결과가 바뀌는 테스트.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "ci-cd"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "held-out-tests",
@@ -243585,6 +243588,61 @@
    "status": "planned",
    "priority": 5,
    "summary": "목 서비스에 오류·지연을 넣어 에이전트의 대응을 보는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "test-quarantine",
+   "label": "테스트 격리 묶음",
+   "parent": "flaky-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "불안정 테스트를 별도 묶음으로 빼 본 CI의 신호를 지키는 조치.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "inject-clock-pattern",
+   "label": "시계 주입 패턴",
+   "parent": "flaky-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시스템 시계를 감싸 테스트에서 고정 시간을 주입.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "poll-instead-of-sleep",
+   "label": "sleep 대신 폴링",
+   "parent": "flaky-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "고정 대기 대신 조건이 될 때까지 기다리는 테스트 작성.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "retry-masking-risk",
+   "label": "재시도가 가리는 위험",
+   "parent": "flaky-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자동 재실행이 진짜 버그와 flaky를 섞어 가리는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "agent-weakens-tests",
+   "label": "에이전트의 테스트 약화",
+   "parent": "flaky-tests",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "빨간불을 없애려 테스트를 완화·삭제하는 에이전트 행동.",
    "related": [],
    "added": "2026-12-18"
   }
