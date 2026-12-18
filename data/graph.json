@@ -88696,11 +88696,15 @@
    "label": "리플레이 vs 포크",
    "parent": "time-travel",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "같은 지점에서 다시 실행과 값 수정 실행의 차이.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "checkpointer",
+    "time-travel"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "side-effects-on-replay",
@@ -245671,6 +245675,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "while True 대신 상태+조건부 엣지로 재입력을 받는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "as-node-parameter",
+   "label": "update_state의 as_node",
+   "parent": "replay-vs-fork",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "갱신을 어느 노드가 한 것으로 볼지 지정하는 인자와 필요한 상황.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "counterfactual-experiment-fork",
+   "label": "반사실 실험(포크)",
+   "parent": "replay-vs-fork",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "만약 값이 달랐다면을 포크로 시험해 보는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "replay-nondeterminism",
+   "label": "리플레이의 비결정성",
+   "parent": "replay-vs-fork",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "LLM 호출이 다시 실행되어 결과가 달라질 수 있는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fork-keeps-history",
+   "label": "포크는 이력을 보존",
+   "parent": "replay-vs-fork",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "되감기가 아니라 새 가지를 추가해 원 기록을 남기는 성질.",
    "related": [],
    "added": "2026-12-18"
   }
