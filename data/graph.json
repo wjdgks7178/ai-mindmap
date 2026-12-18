@@ -95419,11 +95419,16 @@
    "label": "골든 질문 세트",
    "parent": "rag-evaluation",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "정답 문서가 있는 평가 질문.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "faithfulness-metric",
+    "grader-types",
+    "rag-evaluation"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "llm-judge-rag",
@@ -246402,6 +246407,61 @@
    "status": "planned",
    "priority": 6,
    "summary": "답이 질문에 맞는지 재는 지표로 충실도와 짝을 이룸.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "no-answer-questions",
+   "label": "정답 없는 질문 포함",
+   "parent": "golden-question-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "문서에 없는 질문에 모른다고 답하는지 점검하는 평가 문항.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "eval-edge-cases-list",
+   "label": "평가 엣지 케이스 목록",
+   "parent": "golden-question-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "모호함·오타·빈정거림·긴 입력 같은 의도적 어려운 문항.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "volume-over-quality-eval",
+   "label": "양 우선 평가 설계",
+   "parent": "golden-question-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "약한 신호라도 자동 채점되는 문항을 많이 두는 원칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "gold-doc-id-labeling",
+   "label": "정답 문서 ID 라벨링",
+   "parent": "golden-question-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "질문마다 근거 문서 ID를 붙여 검색 지표를 계산하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "golden-set-maintenance",
+   "label": "골든 세트 유지보수",
+   "parent": "golden-question-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "문서가 바뀔 때 정답을 갱신하고 과적합을 막는 운영.",
    "related": [],
    "added": "2026-12-18"
   }
