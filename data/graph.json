@@ -238695,11 +238695,18 @@
    "label": "길이 보정 승률",
    "parent": "preference-label-cost",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "응답 길이가 평가를 부풀리는 것을 보정한 승률.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "chatbot-arena",
+    "llm-as-judge",
+    "metric-gaming",
+    "position-bias",
+    "verbosity-bias"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "d-rlaif",
@@ -248243,6 +248250,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "결정·제약·미해결 사항이 빠지기 쉬운 이유와 점검 목록.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "alpacaeval",
+   "label": "AlpacaEval",
+   "parent": "length-controlled-win-rate",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "LLM 심판으로 모델 응답을 기준 모델과 비교하는 자동 평가.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "glm-bias-correction",
+   "label": "GLM으로 편향 제거",
+   "parent": "length-controlled-win-rate",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "일반화 선형 모델로 교란 변수(길이)를 고정해 효과를 분리하는 통계 기법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "arena-correlation",
+   "label": "Arena 상관도로 평가 검증",
+   "parent": "length-controlled-win-rate",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자동 평가가 인간 투표 순위와 얼마나 맞는지 재는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
