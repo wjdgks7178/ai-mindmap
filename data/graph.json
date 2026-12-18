@@ -93402,11 +93402,16 @@
    "label": "임베딩 모델 고르기",
    "parent": "mteb",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "용도·언어·비용별 선택 기준.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "matryoshka-embeddings",
+    "rag",
+    "text-embedding"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "multilingual-embedding",
@@ -245108,6 +245113,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "(2^rel−1) 이득으로 고관련 결과를 더 강조하는 변형.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "own-eval-set-embedding",
+   "label": "내 질문-정답 평가 세트",
+   "parent": "embedding-model-selection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "실제 질문과 정답 문서 쌍으로 임베딩 후보를 직접 비교하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "reembedding-cost",
+   "label": "재임베딩 비용",
+   "parent": "embedding-model-selection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "임베딩 모델을 바꾸면 전체 문서를 다시 변환해야 하는 비용.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "api-vs-self-hosted-embedding",
+   "label": "API vs 직접 호스팅 임베딩",
+   "parent": "embedding-model-selection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "단가·속도·데이터 반출 제약으로 호스팅 방식을 고르는 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "leaderboard-average-trap",
+   "label": "리더보드 평균의 함정",
+   "parent": "embedding-model-selection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "평균 순위가 내 작업·언어의 순위와 다를 수 있는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
