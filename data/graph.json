@@ -238511,11 +238511,17 @@
    "label": "다단어 토큰(SuperBPE·Thunder-Tok)",
    "parent": "vocab-size-effect",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "공백을 넘는 토큰으로 fertility를 낮추는 토크나이저 연구.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "byte-pair-encoding",
+    "fertility-metric",
+    "token-cost-language",
+    "tokenization"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "embedding-table-cost",
@@ -248488,6 +248494,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "조각별 집필에서 앞뒤 일관성을 유지하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "superbpe",
+   "label": "SuperBPE",
+   "parent": "multiword-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "공백을 넘는 슈퍼워드를 2단계로 학습하는 토크나이저(COLM 2025).",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "thunder-tok",
+   "label": "Thunder-Tok",
+   "parent": "multiword-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "구조적 무효 후보 필터링과 가능도 가지치기로 fertility를 낮추는 토크나이저.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pretokenization-curriculum",
+   "label": "사전 토큰화 커리큘럼",
+   "parent": "multiword-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 6,
+   "summary": "공백 제약을 단계적으로 푸는 학습 순서.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tokenizer-retraining-cost",
+   "label": "토크나이저 교체 비용",
+   "parent": "multiword-tokens",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "새 토크나이저는 모델을 처음부터 다시 학습해야 하는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
