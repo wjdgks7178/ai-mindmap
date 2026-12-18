@@ -93730,11 +93730,15 @@
    "label": "이미지 조건 종류",
    "parent": "controlnet-inpainting",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "엣지·깊이·분할·포즈.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "controlnet",
+    "diffusion-model"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "inpainting-workflow",
@@ -245937,6 +245941,61 @@
    "status": "planned",
    "priority": 5,
    "summary": "네트워크 전달과 애플리케이션 효과를 구분하는 정의 쟁점.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "canny-edge-condition",
+   "label": "Canny 엣지 조건",
+   "parent": "image-conditions",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "윤곽선 이미지로 구도를 고정하는 가장 흔한 ControlNet 조건.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "depth-map-condition",
+   "label": "깊이 지도 조건",
+   "parent": "image-conditions",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "깊이 추정으로 앞뒤 거리를 유지하며 생성하는 조건.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pose-condition",
+   "label": "포즈 조건",
+   "parent": "image-conditions",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "사람 골격 그림으로 자세를 고정하는 조건.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "conditioning-scale",
+   "label": "조건 강도(conditioning scale)",
+   "parent": "image-conditions",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "조건 이미지가 생성에 미치는 영향을 조절하는 값.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "multi-controlnet",
+   "label": "다중 ControlNet",
+   "parent": "image-conditions",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "여러 조건을 리스트로 결합하고 겹침을 다루는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
