@@ -93749,11 +93749,15 @@
    "label": "인페인팅 작업 흐름",
    "parent": "controlnet-inpainting",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "마스크 지정부터 합성까지.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "image-conditions",
+    "zero-convolution"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "adapter-merging",
@@ -246044,6 +246048,61 @@
    "status": "planned",
    "priority": 6,
    "summary": "새 모듈을 0 초기화 연결로 붙여 안정적으로 미세조정하는 일반 원리.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mask-white-black-rule",
+   "label": "마스크의 흑백 규칙",
+   "parent": "inpainting-workflow",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "흰색은 다시 그릴 곳, 검은색은 유지하는 마스크 약속.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mask-blur-blend",
+   "label": "마스크 블러",
+   "parent": "inpainting-workflow",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "가장자리를 부드럽게 해 원본과 새 영역의 경계를 감추는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "inpaint-strength-param",
+   "label": "인페인팅 strength",
+   "parent": "inpainting-workflow",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "원본에 더하는 잡음 양이 결과의 변화 폭과 품질을 정하는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "padding-mask-crop",
+   "label": "padding_mask_crop",
+   "parent": "inpainting-workflow",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "마스크 영역을 확대 처리한 뒤 합성해 품질을 높이는 옵션.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "inpaint-vs-regular-checkpoint",
+   "label": "전용 vs 일반 체크포인트",
+   "parent": "inpainting-workflow",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "인페인팅 전용과 일반 체크포인트의 품질·보존 트레이드오프.",
    "related": [],
    "added": "2026-12-18"
   }
