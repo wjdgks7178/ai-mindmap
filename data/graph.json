@@ -88586,11 +88586,17 @@
    "label": "규칙과 LLM의 결합",
    "parent": "rule-based-ai",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "결정적 규칙과 LLM 판단을 섞는 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "hard-constraints",
+    "prompt-chaining",
+    "rules-vs-judgment",
+    "workflow-vs-agent"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "ai-inventory",
@@ -247551,6 +247557,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "합친 뒤 각 작업 성능을 따로 재측정하는 절차.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rule-gate-before-llm",
+   "label": "LLM 앞의 규칙 게이트",
+   "parent": "hybrid-rules-llm",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "형식·권한·한도를 코드로 먼저 검사해 LLM 호출 전에 걸러내는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rule-validate-llm-output",
+   "label": "LLM 출력의 규칙 검증",
+   "parent": "hybrid-rules-llm",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "금액 상한·형식 같은 항목을 코드로 재검증하는 단계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "role-split-rules-llm-human",
+   "label": "규칙·LLM·사람 역할 분담",
+   "parent": "hybrid-rules-llm",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "판정·해석·최종 결정을 누가 맡을지 나누는 기준표.",
    "related": [],
    "added": "2026-12-18"
   }
