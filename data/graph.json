@@ -86345,11 +86345,16 @@
    "label": "테스트 읽기 전용·훅",
    "parent": "test-tampering",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "권한·훅으로 tests/ 변경을 막기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "agent-weakens-tests",
+    "codeowners",
+    "task-completion-criteria"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "special-casing-detection",
@@ -243885,6 +243890,61 @@
    "status": "planned",
    "priority": 6,
    "summary": "결정적 규칙과 모델 판단 중 무엇을 쓸지의 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "deny-rule-all-modes",
+   "label": "deny 규칙은 모든 모드에서 유지",
+   "parent": "readonly-tests-hook",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자동·bypass 모드에서도 적용되는 거부 규칙의 성질.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-specific-rule-bypass",
+   "label": "도구별 규칙 우회",
+   "parent": "readonly-tests-hook",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "WebFetch 차단이 curl을 못 막듯 규칙이 셸로 우회되는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "guideline-vs-enforcement",
+   "label": "지침 vs 강제",
+   "parent": "readonly-tests-hook",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "CLAUDE.md는 권고, 훅·deny는 하네스가 강제하는 구분.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "enforced-set-small",
+   "label": "강제 장치는 적게",
+   "parent": "readonly-tests-hook",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "훅·deny가 늘수록 오작동·유지 비용이 커지는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "legit-test-change-process",
+   "label": "정당한 테스트 변경 절차",
+   "parent": "readonly-tests-hook",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "요구가 바뀌어 테스트를 고쳐야 할 때의 예외 절차.",
    "related": [],
    "added": "2026-12-18"
   }
