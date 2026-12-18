@@ -93825,11 +93825,14 @@
    "label": "어댑터 합치기",
    "parent": "lora-finetune",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "여러 LoRA를 합성·병합.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "lora"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "latent-action-model",
@@ -247504,6 +247507,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "마트료시카는 임베딩 저장·처리만 저렴하게 만든다는 한계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ties-merging",
+   "label": "TIES 병합",
+   "parent": "adapter-merging",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "중복을 자르고 부호 충돌을 해소해 평균하는 3단계 병합.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "dare-drop-rescale",
+   "label": "DARE(드롭 후 재조정)",
+   "parent": "adapter-merging",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "매개변수를 무작위로 버리고 남은 값을 재조정해 간섭을 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "merge-weights-density",
+   "label": "병합 가중치와 density",
+   "parent": "adapter-merging",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "어댑터별 가중치와 유지 비율을 정하는 요령.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "merged-model-per-task-eval",
+   "label": "병합 모델의 작업별 평가",
+   "parent": "adapter-merging",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "합친 뒤 각 작업 성능을 따로 재측정하는 절차.",
    "related": [],
    "added": "2026-12-18"
   }
