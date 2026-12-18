@@ -239914,11 +239914,16 @@
    "label": "generateStaticParams",
    "parent": "ssg-vs-ssr",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "동적 경로를 빌드 시 미리 생성하는 App Router 함수.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "app-router-vs-pages-router",
+    "isr-revalidation",
+    "ssg-vs-ssr"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "fetch-cache-options",
@@ -249346,6 +249351,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "여러 서버를 띄울 때 공유 캐시 핸들러가 필요한 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "dynamic-params-option",
+   "label": "dynamicParams 옵션",
+   "parent": "generate-static-params",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "목록 밖 경로를 런타임에 만들지 404로 할지 정하는 세그먼트 설정.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "nested-generate-static-params",
+   "label": "중첩 동적 세그먼트의 params 생성",
+   "parent": "generate-static-params",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "위에서 아래로·아래에서 위로 두 방식과 부모 params 전달.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "build-time-vs-runtime-generation",
+   "label": "빌드 시 생성 vs 첫 방문 생성",
+   "parent": "generate-static-params",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "전부·일부·없음으로 나누는 정적 생성 전략.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fetch-memoization",
+   "label": "fetch 메모이제이션",
+   "parent": "generate-static-params",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 요청을 한 렌더 안에서 자동으로 합치는 동작.",
    "related": [],
    "added": "2026-12-18"
   }
