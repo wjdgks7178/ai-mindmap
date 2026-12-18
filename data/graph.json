@@ -101788,11 +101788,15 @@
    "label": "콜드 스타트",
    "parent": "dedicated-endpoint",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "유휴 상태에서 깨울 때 생기는 지연.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "batch-api",
+    "kv-cache"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "reserved-capacity",
@@ -246559,6 +246563,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "환경마다 달라지는 보정 값을 직접 계산해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "min-instances-warm-pool",
+   "label": "최소 인스턴스·웜 풀",
+   "parent": "cold-start",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "항상 켜 둘 인스턴스 수로 지연과 비용을 맞바꾸는 설정.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "memory-snapshot-boot",
+   "label": "메모리 스냅샷 부팅",
+   "parent": "cold-start",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "데워진 컨테이너 상태를 저장해 부팅을 단축하는 기법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "weights-preloading",
+   "label": "가중치 사전 로딩",
+   "parent": "cold-start",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델 파일을 이미지·볼륨에 미리 두어 부팅 중 내려받기를 피하기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "first-response-latency-target",
+   "label": "첫 응답 지연 목표",
+   "parent": "cold-start",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사용자 대면 서비스에서 콜드 스타트 허용 시간을 정하는 법.",
    "related": [],
    "added": "2026-12-18"
   }
