@@ -88450,11 +88450,17 @@
    "label": "softmax 출력층",
    "parent": "activation-functions",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "여러 클래스 점수를 확률로 바꾸는 함수.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "cross-entropy",
+    "log-sum-exp",
+    "logits",
+    "softmax"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "universal-approximation",
@@ -245319,6 +245325,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "감쇠 효과가 γλ 곱으로 정해져 함께 튜닝해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "softmax-numerical-stability",
+   "label": "softmax 수치 안정성",
+   "parent": "softmax-output",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "최댓값을 빼서 지수 오버플로를 막는 계산 요령.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "softmax-vs-sigmoid-multilabel",
+   "label": "softmax vs sigmoid(다중 라벨)",
+   "parent": "softmax-output",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "배타적 클래스와 다중 라벨 문제에서 출력층을 고르는 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "svm-vs-softmax-loss",
+   "label": "SVM 손실 vs softmax 손실",
+   "parent": "softmax-output",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "마진만 넘으면 만족하는 SVM과 계속 확률을 올리는 softmax의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "softmax-probability-as-confidence",
+   "label": "확률을 신뢰도로 읽을 때",
+   "parent": "softmax-output",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정규화 강도에 따라 값이 변해 순서만 의미 있다는 점.",
    "related": [],
    "added": "2026-12-18"
   }
