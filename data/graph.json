@@ -239689,11 +239689,19 @@
    "label": "프롬프트로 도구 사용 유도",
    "parent": "forced-tool-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "auto에서 지시문으로 특정 도구를 쓰게 하는 방법.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "forced-tool-limits",
+    "input-examples-field",
+    "reasoning-extraction-refusal",
+    "stop-reason",
+    "strict-tool-use",
+    "tool-description-writing"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "cache-friendly-prompt-layout",
@@ -250459,6 +250467,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "tool_choice를 바꾸면 메시지 블록 캐시가 무효화되는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-call-missing-handling",
+   "label": "도구 호출 누락 처리",
+   "parent": "instruction-based-tool-nudge",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "유도했는데 도구를 안 불렀을 때 감지·재시도하는 로직.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-description-3-4-sentences",
+   "label": "도구 설명 3~4문장 원칙",
+   "parent": "instruction-based-tool-nudge",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "무엇·언제·파라미터 의미·한계를 담는 상세 설명 작성 기준.",
    "related": [],
    "added": "2026-12-18"
   }
