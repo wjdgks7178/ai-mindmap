@@ -239707,11 +239707,19 @@
    "label": "JSON 모드 vs 구조화 출력",
    "parent": "structured-outputs",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "형식 요청과 스키마 보장의 차이.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "constrained-decoding",
+    "json-schema",
+    "schema-unsupported-constraints",
+    "stop-reason",
+    "strict-tool-use",
+    "structured-outputs"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "sampling-params-removed",
@@ -248859,6 +248867,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "스트림에서는 상태가 200이라 type으로 분기해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "dict-field-pitfall",
+   "label": "dict·z.record 필드의 함정",
+   "parent": "json-mode-vs-structured-outputs",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "키가 정해진 필드에 dict를 쓰면 빈 객체만 나오는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "parse-helper-pydantic",
+   "label": "parse()와 Pydantic 도우미",
+   "parent": "json-mode-vs-structured-outputs",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "스키마 전송·검증·타입 객체 반환을 한 번에 하는 SDK 함수.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "structured-output-truncation",
+   "label": "구조화 출력의 잘림 대비",
+   "parent": "json-mode-vs-structured-outputs",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "max_tokens로 잘린 구조화 응답을 확인하고 처리하는 법.",
    "related": [],
    "added": "2026-12-18"
   }
