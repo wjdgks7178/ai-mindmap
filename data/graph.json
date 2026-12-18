@@ -93319,11 +93319,17 @@
    "label": "MAE",
    "parent": "jepa",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "가려진 픽셀 복원 방식과 비교.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "autoencoder",
+    "jepa",
+    "masked-language-model",
+    "vision-transformer"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "coala",
@@ -246914,6 +246920,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "224 대비 384 해상도가 이득 없이 학습 시간을 늘린 사례.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "high-masking-ratio",
+   "label": "높은 마스킹 비율",
+   "parent": "masked-autoencoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "이미지는 중복이 많아 75% 가려도 유용한 학습 과제가 되는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "asymmetric-encoder-decoder",
+   "label": "비대칭 인코더-디코더",
+   "parent": "masked-autoencoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "인코더는 보이는 패치만, 가벼운 디코더가 복원하는 효율적 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "generative-vs-nongenerative-ssl",
+   "label": "생성적 vs 비생성적 자기지도",
+   "parent": "masked-autoencoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "픽셀을 복원하는 방식과 표현을 예측하는 방식의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mae-pretrain-low-label",
+   "label": "라벨이 적은 도메인의 MAE 사전학습",
+   "parent": "masked-autoencoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "무라벨 이미지로 사전학습한 뒤 소량 라벨로 미세조정하는 흐름.",
    "related": [],
    "added": "2026-12-18"
   }
