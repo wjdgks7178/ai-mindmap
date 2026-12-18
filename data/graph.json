@@ -95397,11 +95397,16 @@
    "label": "임베딩 자르기",
    "parent": "matryoshka-embedding",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "앞 차원만 쓰고 정규화.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "embedding-quantization",
+    "matryoshka-embeddings",
+    "mrl-two-stage-search"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "embedding-quantization",
@@ -247455,6 +247460,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "차원 축소와 비트 축소를 함께 써 저장량을 더 줄이는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "truncate-dim-parameter",
+   "label": "truncate_dim 매개변수",
+   "parent": "embedding-truncation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "모델 로드 때 출력 차원을 정해 잘린 임베딩을 받는 설정.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "matryoshka-loss",
+   "label": "MatryoshkaLoss",
+   "parent": "embedding-truncation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "전체와 잘린 차원 모두에 손실을 적용해 앞 차원이 의미를 갖게 학습.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "truncation-dimension-selection",
+   "label": "자를 차원 고르기",
+   "parent": "embedding-truncation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "후보 차원별 recall로 허용 손실 안의 최소 차원을 정하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "not-faster-model-only-cheaper-storage",
+   "label": "모델은 빨라지지 않는다",
+   "parent": "embedding-truncation",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "마트료시카는 임베딩 저장·처리만 저렴하게 만든다는 한계.",
    "related": [],
    "added": "2026-12-18"
   }
