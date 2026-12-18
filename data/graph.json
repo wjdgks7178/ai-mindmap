@@ -94067,11 +94067,16 @@
    "label": "질의 라우팅",
    "parent": "self-route",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "질문 유형별 처리 경로 선택.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "llm-router",
+    "rag-vs-long-context",
+    "tool-use"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "self-reflection-confidence",
@@ -246717,6 +246722,61 @@
    "status": "planned",
    "priority": 6,
    "summary": "연구 결과가 모델·데이터에 따라 달라 직접 비교해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "adaptive-rag",
+   "label": "Adaptive-RAG",
+   "parent": "query-routing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "질의 복잡도 분류기로 검색 없음·단일·다단계 중 고르는 프레임워크.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "retrieval-depth-routing",
+   "label": "검색 깊이 라우팅",
+   "parent": "query-routing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "단순 조회는 1회, 다단계 추론은 반복 검색으로 나누는 분기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "data-source-routing",
+   "label": "데이터 소스 라우팅",
+   "parent": "query-routing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "문서·SQL·웹 중 질문에 맞는 소스로 보내는 분기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "router-fallback-strong-path",
+   "label": "불확실 시 강한 경로 폴백",
+   "parent": "query-routing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "오분류 위험을 줄이려 더 안전한 경로로 되돌리는 설계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "routing-accuracy-eval",
+   "label": "라우팅 정확도 평가",
+   "parent": "query-routing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "라벨된 질문 세트로 경로 선택 정확도를 따로 측정하는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
