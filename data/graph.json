@@ -92709,11 +92709,15 @@
    "label": "ODE 샘플링",
    "parent": "flow-matching",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "속도장을 수치 적분해 샘플 생성.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "ode-solver",
+    "pi0"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "flow-policy-robot",
@@ -244861,6 +244865,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "잡음이 많은 구간을 강조해 학습하는 시간 샘플링 분포.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "euler-integration-step",
+   "label": "오일러 적분 단계",
+   "parent": "ode-sampling",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "x(τ+δ)=x(τ)+δ·v로 한 걸음씩 이동하는 가장 단순한 풀이기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "steps-vs-latency-measure",
+   "label": "단계 수와 지연 측정",
+   "parent": "ode-sampling",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "단계 수를 바꿔 품질과 지연 시간을 함께 재서 고르는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "deterministic-ode-vs-sde",
+   "label": "결정적 ODE vs 확률적 SDE",
+   "parent": "ode-sampling",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "같은 잡음이면 같은 결과가 나오는 성질과 SDE와의 차이.",
    "related": [],
    "added": "2026-12-18"
   }
