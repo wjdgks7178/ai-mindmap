@@ -88711,11 +88711,15 @@
    "label": "리플레이의 부작용 주의",
    "parent": "time-travel",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이메일·결제 노드가 다시 실행되는 문제.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "idempotency",
+    "interrupt-rules"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "get-state-history",
@@ -245719,6 +245723,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "되감기가 아니라 새 가지를 추가해 원 기록을 남기는 성질.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pure-vs-effect-node-split",
+   "label": "계산 노드와 전송 노드 분리",
+   "parent": "side-effects-on-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "순수 계산과 외부 부작용을 다른 노드로 나눠 리플레이를 안전하게.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "replay-dry-run-mock",
+   "label": "리플레이용 드라이런",
+   "parent": "side-effects-on-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "분석 목적 리플레이에서 외부 도구를 가짜로 바꾸는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "replay-precheck-list",
+   "label": "리플레이 전 점검 목록",
+   "parent": "side-effects-on-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "쓰기 호출·interrupt·LLM 비용을 확인하는 체크리스트.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "interrupt-retrigger-on-replay",
+   "label": "리플레이 시 interrupt 재트리거",
+   "parent": "side-effects-on-replay",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이전 승인이 재사용되지 않고 다시 멈추는 동작.",
    "related": [],
    "added": "2026-12-18"
   }
