@@ -239189,11 +239189,18 @@
    "label": "/goal 조건 설정",
    "parent": "verification-evidence",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "별도 모델이 매 턴 완료 조건을 판정하는 기능.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "goal-turn-clause",
+    "iteration-cap",
+    "loop-budget",
+    "stop-hook-enforcement",
+    "verification-evidence"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "claude-md-vs-hook",
@@ -249257,6 +249264,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "여러 CLAUDE.md가 모순되면 임의로 하나가 선택되는 현상과 점검법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "definition-of-done-for-agents",
+   "label": "에이전트용 완료 정의 쓰기",
+   "parent": "goal-condition",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "측정 가능한 종료 상태·증명 방법·제약을 담은 조건 작성 요령.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "goal-evaluator-limits",
+   "label": "평가 모델의 한계",
+   "parent": "goal-condition",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 없이 대화만 보고 판정하므로 증거가 대화에 드러나야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "goal-vs-loop-vs-hook",
+   "label": "/goal vs /loop vs Stop 훅",
+   "parent": "goal-condition",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "조건 기반·시간 기반·훅 기반 반복의 차이와 선택법.",
    "related": [],
    "added": "2026-12-18"
   }
