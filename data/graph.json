@@ -153073,12 +153073,17 @@
    "label": "복소수 스텝 미분",
    "parent": "numerical-vs-autodiff",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "반올림 오차를 줄이는 수치 미분 변형.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "finite-difference",
+    "floating-point-roundoff",
+    "gradient-check"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-18"
   },
   {
    "id": "probability-ratio",
@@ -247112,6 +247117,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "반복문·조건문이 있는 프로그램에서 기호 미분이 어려운 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "no-subtractive-cancellation",
+   "label": "뺄셈 없는 수치 미분",
+   "parent": "complex-step-derivative",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "소거 오차 없이 극단적으로 작은 간격을 쓸 수 있는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "holomorphic-requirement",
+   "label": "해석 함수 요건",
+   "parent": "complex-step-derivative",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복소 스텝이 적용되려면 함수가 복소수에서 해석적이어야 하는 조건.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "complex-arithmetic-support",
+   "label": "복소수 연산 지원 코드",
+   "parent": "complex-step-derivative",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "abs·비교 같은 비해석 연산이 복소 스텝을 깨뜨리는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "high-precision-reference-derivative",
+   "label": "고정밀 기준 미분값",
+   "parent": "complex-step-derivative",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "mpmath 등으로 기준값을 만들어 수치 미분의 오차를 재는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
