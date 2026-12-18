@@ -238224,11 +238224,17 @@
    "label": "MRCR 벤치마크",
    "parent": "multi-needle-retrieval",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "여러 유사 요청이 섞인 긴 대화에서 특정 응답을 되찾는 평가.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "context-window",
+    "multi-needle-retrieval",
+    "needle-in-a-haystack",
+    "ruler-benchmark"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "sequential-niah",
@@ -248387,6 +248393,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "공식 창 크기 표기를 해석할 때 확인할 점.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hash-prefix-scoring",
+   "label": "해시 접두 채점",
+   "parent": "mrcr-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "답 앞에 무작위 문자열을 붙이게 해 지시 이행을 확인하는 채점 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sequencematcher-scoring",
+   "label": "SequenceMatcher 유사도 채점",
+   "parent": "mrcr-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "문자열 유사도 비율로 장문 답을 채점하는 방법과 한계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "benchmark-data-bugfix",
+   "label": "벤치마크 데이터 수정과 점수 비교",
+   "parent": "mrcr-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "데이터가 고쳐지면 이전 점수와 비교할 수 없는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "synthetic-conversation-benchmarks",
+   "label": "합성 대화 벤치마크",
+   "parent": "mrcr-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "가짜 긴 대화를 만들어 장문맥을 재는 설계의 장단점.",
    "related": [],
    "added": "2026-12-18"
   }
