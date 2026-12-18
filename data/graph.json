@@ -92731,11 +92731,15 @@
    "label": "최적 수송 경로",
    "parent": "flow-matching",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "OT 보간이 효율적인 이유.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "diffusion-model",
+    "ode-solver"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "vla-fine-tuning",
@@ -244764,6 +244768,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "모델 출력 같은 내부 값은 노드가 직접 검증해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "vector-field-regression",
+   "label": "벡터장 회귀",
+   "parent": "optimal-transport-path",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "각 시점에서 점이 움직일 속도를 신경망이 맞히도록 학습하는 목표.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "linear-interpolation-path",
+   "label": "선형 보간 경로",
+   "parent": "optimal-transport-path",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "잡음과 데이터를 직선으로 잇는 가장 단순한 경로.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "minibatch-ot-approx",
+   "label": "미니배치 OT 근사",
+   "parent": "optimal-transport-path",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "배치 안에서 짝을 맞춰 최적 수송을 근사하는 실무 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fewer-solver-steps",
+   "label": "적은 풀이 단계",
+   "parent": "optimal-transport-path",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "직선에 가까운 경로가 ODE 단계 수를 줄이는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
