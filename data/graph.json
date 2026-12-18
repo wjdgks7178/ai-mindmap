@@ -31120,11 +31120,14 @@
    "label": "파일 시스템 격리",
    "parent": "eval-sandbox",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "작업 폴더 밖 접근을 막는 격리.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "prompt-injection"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "network-isolation-proxy",
@@ -243513,6 +243516,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "CPU·메모리 한계가 평가 결과를 왜곡하는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "network-egress-proxy",
+   "label": "네트워크 프록시 허용 목록",
+   "parent": "filesystem-isolation",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "샌드박스 밖 프록시로 허용 도메인만 통과시키는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "subprocess-inheritance",
+   "label": "하위 프로세스 상속",
+   "parent": "filesystem-isolation",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "샌드박스 제한이 명령이 띄운 프로세스에도 적용되는 성질.",
    "related": [],
    "added": "2026-12-18"
   }
