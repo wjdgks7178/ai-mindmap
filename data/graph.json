@@ -88726,11 +88726,15 @@
    "label": "get_state_history",
    "parent": "time-travel",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "체크포인트 이력 조회.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "checkpointer",
+    "replay-vs-fork"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "subgraph-checkpointer",
@@ -245767,6 +245771,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "이전 승인이 재사용되지 않고 다시 멈추는 동작.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "checkpoint-id-config",
+   "label": "checkpoint_id 설정",
+   "parent": "get-state-history",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "특정 체크포인트를 가리키는 config와 그것으로 재실행하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "history-retention-policy",
+   "label": "이력 보관 정책",
+   "parent": "get-state-history",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "체크포인트 이력의 용량과 오래된 스레드 삭제 정책.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "undo-step-feature",
+   "label": "이전 단계로 돌아가기 기능",
+   "parent": "get-state-history",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사용자에게 되돌리기를 제공하려고 상태 이력을 쓰는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "subgraph-checkpoint-access",
+   "label": "서브그래프 체크포인트 접근",
+   "parent": "get-state-history",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "subgraphs=True로 내부 체크포인트 설정을 얻는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
