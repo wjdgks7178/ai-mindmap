@@ -238713,11 +238713,18 @@
    "label": "direct-RLAIF",
    "parent": "preference-label-cost",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "보상 모델 없이 LLM이 RL 중 직접 보상을 주는 방식.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "constitutional-ai",
+    "dpo",
+    "reward-model",
+    "rlaif",
+    "rlhf"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "compaction-prompt-tuning",
@@ -248283,6 +248290,52 @@
    "status": "planned",
    "priority": 5,
    "summary": "자동 평가가 인간 투표 순위와 얼마나 맞는지 재는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ai-self-improvement-labeler",
+   "label": "같은 크기 AI 라벨러의 자기 개선",
+   "parent": "d-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "정책과 같은 크기·같은 체크포인트가 라벨러여도 개선되는 결과.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "reward-hacking-llm-judge",
+   "label": "LLM 심판 보상 해킹",
+   "parent": "d-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "학습이 심판의 약점을 노려 점수만 올리는 문제.",
+   "related": [
+    "reward-hacking"
+   ],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rlaif-cost-tradeoff",
+   "label": "RLAIF 비용 트레이드오프",
+   "parent": "d-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "사람 라벨 비용 대신 LLM 호출 비용이 생기는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "rlaif-tasks",
+   "label": "RLAIF 실험 과제",
+   "parent": "d-rlaif",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 6,
+   "summary": "요약·도움 대화·무해 대화 세 과제의 설정.",
    "related": [],
    "added": "2026-12-18"
   }
