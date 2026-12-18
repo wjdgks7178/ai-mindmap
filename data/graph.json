@@ -238353,11 +238353,16 @@
    "label": "신뢰 불가 데이터 규칙",
    "parent": "model-spec",
    "domain": "ai-safety",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "도구 출력·웹 콘텐츠 속 지시를 명령이 아닌 정보로 보는 원칙.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "chain-of-command",
+    "indirect-prompt-injection",
+    "prompt-injection"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "constitution-vs-model-spec",
@@ -247862,6 +247867,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "문구에 없는 요청도 개발자 의도에 맞춰 처리하는 판단(요리 앱 스포츠 질문).",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "untrusted-text-blocks",
+   "label": "untrusted_text 블록과 구분자",
+   "parent": "untrusted-data-rule",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "외부 글을 태그·JSON·YAML로 감싸 경계를 분명히 하는 개발자 관행.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "implicit-delegation-agents-md",
+   "label": "암묵적 위임: AGENTS.md·README",
+   "parent": "untrusted-data-rule",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "코딩 에이전트가 프로젝트 문서 지시를 따르는 것이 허용되는 이유와 한계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-instruction-triage",
+   "label": "도구 출력 지시 4단계 판단",
+   "parent": "untrusted-data-rule",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "무시·따름·확인·가정 명시의 분기.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "source-trust-levels",
+   "label": "출처 신뢰도 등급",
+   "parent": "untrusted-data-rule",
+   "domain": "ai-safety",
+   "status": "planned",
+   "priority": 5,
+   "summary": "AGENTS.md > 임의 파일 > 임의 웹 페이지처럼 출처마다 신뢰를 달리 두는 기준.",
    "related": [],
    "added": "2026-12-18"
   }
