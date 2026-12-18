@@ -93669,11 +93669,16 @@
    "label": "작업 의존 그래프",
    "parent": "task-decomposition",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "병렬 가능 작업 찾기.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "parallel-task-marking",
+    "task-decomposition",
+    "vertical-slice"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "vertical-slice",
@@ -246300,6 +246305,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "수직은 쓸 수 있는 결과를, 수평은 나중에 쓸 부품을 내놓는다는 대비.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "float-slack",
+   "label": "여유(float·slack)",
+   "parent": "task-dependency-graph",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 6,
+   "summary": "전체 일정을 늦추지 않고 미룰 수 있는 시간.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hidden-dependency",
+   "label": "숨은 의존",
+   "parent": "task-dependency-graph",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 6,
+   "summary": "같은 파일·마이그레이션·설정을 공유해 병렬 작업이 충돌하는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "forward-backward-pass",
+   "label": "전방·후방 계산",
+   "parent": "task-dependency-graph",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 6,
+   "summary": "가장 이른·가장 늦은 시작을 구해 여유를 계산하는 CPM 방법.",
    "related": [],
    "added": "2026-12-18"
   }
