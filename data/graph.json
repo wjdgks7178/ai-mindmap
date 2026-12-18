@@ -88756,11 +88756,15 @@
    "label": "멱등 키 만들기",
    "parent": "idempotency",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "UUID 사용·보관 기간·내용 불일치 오류 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "agent-tool-idempotency",
+    "idempotency"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "concurrent-same-key",
@@ -245841,6 +245845,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "맥락 유지 필요 여부로 기본·True·False를 고르는 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "key-reuse-on-retry",
+   "label": "재시도 때 키 재사용",
+   "parent": "idempotency-key-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "재시도마다 새 UUID를 쓰면 멱등이 깨지므로 키를 상태에 저장해 재사용.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "key-no-sensitive-data",
+   "label": "민감 정보를 키로 쓰지 않기",
+   "parent": "idempotency-key-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이메일·식별자를 멱등 키로 쓰면 안 되는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "saved-response-including-500",
+   "label": "저장된 응답(500 포함)",
+   "parent": "idempotency-key-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "첫 요청의 응답을 오류까지 저장해 재시도에 돌려주는 동작.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "param-mismatch-error",
+   "label": "키 재사용 매개변수 불일치",
+   "parent": "idempotency-key-design",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 키에 다른 내용이 오면 오류로 막는 안전장치.",
    "related": [],
    "added": "2026-12-18"
   }
