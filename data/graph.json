@@ -31062,11 +31062,14 @@
    "label": "실행 기록 남기기",
    "parent": "eval-transcripts",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "도구 호출 원문과 ID를 JSONL로 보관하는 방법.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "grader-types"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "capability-vs-regression-evals",
@@ -243430,6 +243433,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "기준표의 항목마다 별도 LLM 심판을 두는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "transcript-reading-habit",
+   "label": "트랜스크립트 읽는 습관",
+   "parent": "trace-logging",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "점수만 보지 않고 실패 기록을 직접 읽어 원인을 가리는 습관.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "outcome-vs-claim",
+   "label": "결과 vs 에이전트의 주장",
+   "parent": "trace-logging",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "에이전트가 성공했다고 말한 것과 환경의 실제 상태를 구분.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "latency-metrics-ttft",
+   "label": "지연 시간 지표",
+   "parent": "trace-logging",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "첫 토큰까지 시간·초당 토큰·마지막 토큰까지 시간.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-call-id",
+   "label": "도구 호출 ID",
+   "parent": "trace-logging",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 호출과 결과를 짝지어 추적하게 하는 고유 식별자.",
    "related": [],
    "added": "2026-12-18"
   }
