@@ -238162,11 +238162,18 @@
    "label": "광고 길이 vs 유효 길이",
    "parent": "ruler-benchmark",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "제작사가 내세우는 컨텍스트 길이와 실측 유지 길이의 격차.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "context-window",
+    "effective-context-length",
+    "lost-in-the-middle",
+    "needle-in-a-haystack",
+    "ruler-benchmark"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "synthetic-vs-real-long-context-eval",
@@ -248336,6 +248343,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "요약·도움 대화·무해 대화 세 과제의 설정.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "length-sweep-testing",
+   "label": "길이별 자체 시험",
+   "parent": "claimed-vs-effective-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자기 과제를 8K·32K·128K로 늘려 가며 정확도 하락점을 찾는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "multi-hop-tracing-task",
+   "label": "다단계 추적 과제",
+   "parent": "claimed-vs-effective-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "흩어진 단서를 따라 변수 값을 추적하는 RULER 과제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "context-limit-vs-quality",
+   "label": "입력 한도와 품질의 차이",
+   "parent": "claimed-vs-effective-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "넣을 수 있음과 잘 처리함의 차이를 일반 개념으로 정리.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "model-card-context-claims",
+   "label": "모델 카드 컨텍스트 주장 읽기",
+   "parent": "claimed-vs-effective-context",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "공식 창 크기 표기를 해석할 때 확인할 점.",
    "related": [],
    "added": "2026-12-18"
   }
