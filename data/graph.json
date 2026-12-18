@@ -95380,11 +95380,17 @@
    "label": "2단계 검색",
    "parent": "matryoshka-embedding",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "작은 차원 후보+전체 차원 재정렬.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "embedding-truncation",
+    "matryoshka-embeddings",
+    "reranking",
+    "vector-database"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "embedding-truncation",
@@ -247355,6 +247361,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "결론에 이른 규칙 사슬을 보여 주는 전문가 시스템의 구성 요소.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "candidate-pool-size-tuning",
+   "label": "후보 수 K' 정하기",
+   "parent": "mrl-two-stage-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "1단계 후보 수와 앞 차원 d를 recall@k로 맞추는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mrl-only-truncation-works",
+   "label": "MRL 모델에서만 자르기가 통한다",
+   "parent": "mrl-two-stage-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "일반 임베딩을 자르면 품질이 떨어지는 이유와 확인법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "renormalize-after-truncation",
+   "label": "자른 뒤 재정규화",
+   "parent": "mrl-two-stage-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "잘린 벡터를 다시 정규화해야 코사인 유사도가 맞는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "two-stage-latency-memory",
+   "label": "2단계 검색의 지연·메모리",
+   "parent": "mrl-two-stage-search",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "작은 인덱스로 속도를 얻고 전체 벡터는 재점수용으로만 쓰는 구조.",
    "related": [],
    "added": "2026-12-18"
   }
