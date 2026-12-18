@@ -239506,11 +239506,19 @@
    "label": "MRTR(다중 왕복 요청)",
    "parent": "mcp-transport",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "서버가 입력이 필요할 때 InputRequiredResult로 되묻는 방식.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "human-in-the-loop",
+    "mcp-elicitation",
+    "mcp-roots",
+    "mcp-sampling",
+    "mcp-stateless-2026",
+    "mcp-transport"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "sse-server-sent-events",
@@ -249594,6 +249602,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "본문 파싱 없이 헤더로 도구별 라우팅·속도 제한을 하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "input-required-result",
+   "label": "InputRequiredResult",
+   "parent": "mcp-mrtr",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버가 필요한 입력을 inputRequests로 담아 돌려주는 결과 타입.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mrtr-retry-with-input-responses",
+   "label": "inputResponses로 재요청",
+   "parent": "mcp-mrtr",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "클라이언트가 원래 파라미터에 답을 붙여 다시 보내는 절차.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "server-initiated-request-removal",
+   "label": "서버 발신 요청 제거",
+   "parent": "mcp-mrtr",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버가 스트림으로 독립 요청을 보낼 수 없게 된 변경과 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "sep-2322",
+   "label": "SEP-2322",
+   "parent": "mcp-mrtr",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "MRTR을 제안한 MCP 사양 개선 제안 문서.",
    "related": [],
    "added": "2026-12-18"
   }
