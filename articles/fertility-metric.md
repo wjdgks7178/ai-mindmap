@@ -39,7 +39,7 @@ flowchart TD
 |---|---|
 | fertility | 단어당 토큰 수 |
 | 압축률 | 문자당·바이트당 토큰 수 등 다른 분모를 쓰기도 함 |
-| [토큰화](#tokenization) | 모델이 처리하는 최소 단위 |
+| [토큰화](#tokenization) | 글을 토큰으로 나누는 과정 |
 | [어휘 크기](#vocab-size-effect) | fertility를 낮추는 수단 중 하나 |
 
 ## 더 읽을거리

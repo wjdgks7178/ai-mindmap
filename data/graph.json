@@ -238650,11 +238650,17 @@
    "label": "hit rate",
    "parent": "retrieval-eval-set",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "정답 청크가 상위 k에 하나라도 있는 질문의 비율.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "mrr",
+    "precision-at-k",
+    "recall-at-k",
+    "retrieval-eval-set"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "query-type-routing",
@@ -248588,6 +248594,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "다국어 모델의 토크나이저를 언어 전용으로 바꾸면 성능이 오르는 연구 결과.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hit-rate-k-choice",
+   "label": "k 선택과 hit rate 해석",
+   "parent": "hit-rate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "k를 키우면 올라가는 지표를 k와 함께 보고하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "retriever-evaluator",
+   "label": "RetrieverEvaluator 실습",
+   "parent": "hit-rate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "LlamaIndex로 hit_rate·mrr을 재는 코드 흐름.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "eval-set-size-noise",
+   "label": "평가 질문 수와 통계적 흔들림",
+   "parent": "hit-rate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "질문이 적을 때 지표가 크게 흔들리는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "ndcg",
+   "label": "nDCG",
+   "parent": "hit-rate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "순위와 정답 등급을 함께 반영하는 검색 평가 지표.",
    "related": [],
    "added": "2026-12-18"
   }
