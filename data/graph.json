@@ -239538,11 +239538,17 @@
    "label": "tool_use_id",
    "parent": "tool-result-matching",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "도구 호출과 결과를 짝짓는 고유 ID.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "prompt-injection",
+    "stop-reason",
+    "tool-runner",
+    "tool-use"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "skipped-call-result",
@@ -248709,6 +248715,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "Retry-After가 있을 때 지터를 어떻게 얹는가.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-result-ordering-rule",
+   "label": "tool_result 순서 규칙",
+   "parent": "tool-use-id",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "결과 블록이 맨 앞, 텍스트는 뒤에 오는 형식 규칙과 400 오류.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "is-error-flag",
+   "label": "is_error 플래그",
+   "parent": "tool-use-id",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도구 실패를 모델에 알려 재시도·설명을 유도하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "instructive-error-messages",
+   "label": "다음 행동을 알려 주는 오류 메시지",
+   "parent": "tool-use-id",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "failed 대신 원인과 다음 시도를 적는 오류 문구 작성법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tools-in-user-message",
+   "label": "도구 결과는 user 메시지 블록",
+   "parent": "tool-use-id",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "tool 전용 역할이 없는 Claude API 메시지 구조의 특징.",
    "related": [],
    "added": "2026-12-18"
   }
