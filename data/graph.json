@@ -31150,11 +31150,14 @@
    "label": "평가용 목 서비스",
    "parent": "eval-sandbox",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "메일·결제 등 외부 호출을 가짜 서버로 대체.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "pass-hat-k"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "template-autofill-bias",
@@ -243538,6 +243541,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "샌드박스 제한이 명령이 띄운 프로세스에도 적용되는 성질.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "llm-user-simulator",
+   "label": "LLM 사용자 시뮬레이터",
+   "parent": "mock-services-for-evals",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사람 대신 LLM이 사용자를 연기해 대화형 에이전트를 평가.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "benevolence-bias",
+   "label": "호의 편향",
+   "parent": "mock-services-for-evals",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시뮬레이터 사용자가 지나치게 협조적이라 평가가 쉬워지는 편향.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "state-based-grading",
+   "label": "상태 기반 채점",
+   "parent": "mock-services-for-evals",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "대화 문장이 아니라 최종 DB 상태를 정답과 비교.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mock-failure-injection",
+   "label": "실패 주입",
+   "parent": "mock-services-for-evals",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "목 서비스에 오류·지연을 넣어 에이전트의 대응을 보는 방법.",
    "related": [],
    "added": "2026-12-18"
   }
