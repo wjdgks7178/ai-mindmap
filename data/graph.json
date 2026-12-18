@@ -88816,11 +88816,15 @@
    "label": "interrupt 사용 규칙",
    "parent": "edit-state-resume",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "try/except·호출 순서·직렬화 주의.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "idempotency",
+    "interrupt-function"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "approval-flow-design",
@@ -245623,6 +245627,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "노드가 상태 갱신과 다음 노드 선택을 한 번에 반환하는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "side-effects-after-interrupt",
+   "label": "부작용은 interrupt 뒤에",
+   "parent": "interrupt-rules",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "재개 때 반복 실행을 피하려고 쓰기·전송 코드를 interrupt 뒤에 두는 배치.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "interrupt-exception-mechanism",
+   "label": "interrupt의 예외 메커니즘",
+   "parent": "interrupt-rules",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "일시정지가 예외로 구현되어 넓은 except가 삼키는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "interrupt-order-matching",
+   "label": "interrupt 순서 매칭",
+   "parent": "interrupt-rules",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "한 노드의 여러 interrupt가 재개 값과 위치로 짝지어지는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "validation-loop-conditional-edge",
+   "label": "검증 반복은 조건부 엣지로",
+   "parent": "interrupt-rules",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "while True 대신 상태+조건부 엣지로 재입력을 받는 구조.",
    "related": [],
    "added": "2026-12-18"
   }
