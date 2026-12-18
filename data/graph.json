@@ -101751,11 +101751,15 @@
    "label": "라우팅 임계값 보정",
    "parent": "hybrid-local-api",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "비용-품질 균형을 질의 분포에 맞추기.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "hyperparameter-tuning",
+    "llm-router"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "privacy-first-routing",
@@ -246511,6 +246515,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "공개 벤치마크 수치 대신 골든 세트로 라우팅 품질을 검증.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "strong-model-ratio-target",
+   "label": "강한 모델 비율 목표",
+   "parent": "router-threshold-calibration",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "비용 예산에서 역산해 강한 모델로 보낼 질문 비율을 정하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "calibration-sample-representative",
+   "label": "대표성 있는 보정 표본",
+   "parent": "router-threshold-calibration",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "공개 벤치마크가 아닌 내 질문 로그로 보정해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "router-recalibration-monitoring",
+   "label": "재보정과 비율 모니터링",
+   "parent": "router-threshold-calibration",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "질문 분포·가격이 바뀔 때 임계값을 다시 맞추는 운영.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "do-not-copy-doc-numbers",
+   "label": "문서의 숫자를 복사하지 않기",
+   "parent": "router-threshold-calibration",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "환경마다 달라지는 보정 값을 직접 계산해야 하는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
