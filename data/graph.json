@@ -238865,11 +238865,16 @@
    "label": "늦은 청킹(late chunking)",
    "parent": "semantic-chunking",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "긴 문서를 먼저 임베딩한 뒤 청크로 나누는 접근.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "chunking",
+    "contextual-retrieval",
+    "semantic-chunking"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "chunking-eval-comparison",
@@ -248103,6 +248108,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "압축을 높일수록 깨지는 정보와 과제별 허용선.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mean-pooling",
+   "label": "평균 풀링(mean pooling)",
+   "parent": "late-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "토큰 벡터들을 평균 내 문장·청크 벡터 하나로 만드는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "long-context-embedding-models",
+   "label": "장문맥 임베딩 모델",
+   "parent": "late-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "8k 토큰 이상을 한 번에 인코딩하는 임베딩 모델과 늦은 청킹의 전제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "late-chunking-finetuning",
+   "label": "늦은 청킹 전용 파인튜닝",
+   "parent": "late-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 6,
+   "summary": "논문이 제안한 청크 임베딩 개선 학습 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "chunk-context-loss",
+   "label": "청크 맥락 손실 문제",
+   "parent": "late-chunking",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "지시어·생략 때문에 조각이 의미를 잃는 현상과 해결책 비교.",
    "related": [],
    "added": "2026-12-18"
   }
