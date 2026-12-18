@@ -93719,11 +93719,15 @@
    "label": "제로 컨볼루션",
    "parent": "controlnet-inpainting",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "0 초기화 층으로 안정적 연결.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "controlnet",
+    "lora"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "image-conditions",
@@ -245996,6 +246000,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "여러 조건을 리스트로 결합하고 겹침을 다루는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "locked-and-trainable-copy",
+   "label": "잠긴 모델과 학습 복사본",
+   "parent": "zero-convolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "원 모델을 동결하고 복사본만 학습해 능력 손상을 막는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "zero-init-gradient-flow",
+   "label": "0 초기화에서도 기울기가 흐르는 이유",
+   "parent": "zero-convolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "가중치가 0이어도 입력이 0이 아니라 첫 갱신 후 학습이 진행되는 원리.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "swappable-control-modules",
+   "label": "갈아 끼우는 조건 모듈",
+   "parent": "zero-convolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "원 모델을 두고 조건별 ControlNet을 따로 학습·교체하는 운용.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "zero-init-adapters",
+   "label": "0 초기화 어댑터 기법",
+   "parent": "zero-convolution",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "새 모듈을 0 초기화 연결로 붙여 안정적으로 미세조정하는 일반 원리.",
    "related": [],
    "added": "2026-12-18"
   }
