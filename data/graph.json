@@ -239715,11 +239715,19 @@
    "label": "캐시 친화적 프롬프트 배치",
    "parent": "prompt-cache-tool-choice",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "정적 부분을 앞, 변하는 부분을 뒤에 두는 설계.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "cache-breakpoint-placement",
+    "cache-minimum-length",
+    "llmlingua",
+    "prompt-cache-tool-choice",
+    "prompt-caching",
+    "tool-choice-cache-invalidation"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "tool-use-id",
@@ -250529,6 +250537,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "도구가 많을수록 선택 오류와 컨텍스트 비용이 늘어나는 이유와 정리법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "cache-pricing-multipliers",
+   "label": "캐시 가격 배수",
+   "parent": "cache-friendly-prompt-layout",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "쓰기 1.25배·2배, 읽기 0.1배 등 모델별 배수와 손익 계산.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "cache-hit-diagnosis",
+   "label": "캐시 적중 진단",
+   "parent": "cache-friendly-prompt-layout",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "cache_read_input_tokens와 cache_creation_input_tokens로 적중 여부 확인.",
    "related": [],
    "added": "2026-12-18"
   }
