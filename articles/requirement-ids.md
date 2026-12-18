@@ -43,7 +43,7 @@ print(sorted(req - tested))   # ['R-003']
 |---|---|
 | 요구사항 ID | 요구사항 고유 번호 |
 | [요구사항 추적성](#requirements-traceability) | ID로 요구사항↔작업↔테스트를 잇는 관행 전체 |
-| [SDD](#spec-driven-development) | 명세에서 계획·작업·코드로 내려가는 개발 방식 |
+| [SDD](#sdd) | 명세에서 계획·작업·코드로 내려가는 개발 방식 |
 | [검증 증거](#verification-evidence) | 완료를 출력 증거로 확인한다는 원칙 |
 
 ## 더 읽을거리
