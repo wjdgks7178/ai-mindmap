@@ -239643,11 +239643,17 @@
    "label": "중간 결과 우회 처리",
    "parent": "progressive-tool-discovery",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "큰 도구 결과를 컨텍스트를 거치지 않고 코드 안에서 가공.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "domain-allowlist",
+    "pagination-truncation-defaults",
+    "progressive-tool-discovery",
+    "tool-result-clearing"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "forced-call-skips-thinking",
@@ -250270,6 +250276,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "일치율이 높아도 틀릴 수 있는 체계적 오류의 위험.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "pii-tokenization-mcp",
+   "label": "개인정보 토큰화(MCP 클라이언트)",
+   "parent": "intermediate-result-bypass",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "실제 이메일 등을 토큰으로 바꿔 모델이 원본을 못 보게 하는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "code-as-control-flow",
+   "label": "제어 흐름을 코드로",
+   "parent": "intermediate-result-bypass",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "반복·조건·오류 처리를 도구 호출 번갈아 하기 대신 코드로 묶는 이점.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "agent-saved-skills",
+   "label": "에이전트가 저장하는 재사용 스킬",
+   "parent": "intermediate-result-bypass",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "잘 동작한 코드를 SKILL.md와 함께 저장해 재사용하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "code-execution-sandbox-cost",
+   "label": "코드 실행의 운영·보안 비용",
+   "parent": "intermediate-result-bypass",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "샌드박스·자원 제한·모니터링이 필요한 이유.",
    "related": [],
    "added": "2026-12-18"
   }
