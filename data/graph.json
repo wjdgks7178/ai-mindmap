@@ -239456,11 +239456,17 @@
    "label": "MCP 2026-07-28: 세션 제거",
    "parent": "mcp-transport",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "프로토콜 세션과 GET 스트림이 사라지고 요청마다 메타데이터를 싣는 변화.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "mcp-header-mirroring",
+    "mcp-mrtr",
+    "mcp-transport",
+    "sse-server-sent-events"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "mcp-origin-validation",
@@ -249494,6 +249500,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "바인딩·Origin·인증·최소 권한을 점검하는 체크리스트.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "per-request-meta",
+   "label": "요청별 _meta 메타데이터",
+   "parent": "mcp-stateless-2026",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "프로토콜 버전·클라이언트 정보·능력을 매 요청 본문에 싣는 방식.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-subscriptions-listen",
+   "label": "subscriptions/listen",
+   "parent": "mcp-stateless-2026",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "변경 알림을 받기 위해 열어 두는 장기 SSE 응답 스트림.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-backward-compat-fallback",
+   "label": "MCP 구버전 폴백 절차",
+   "parent": "mcp-stateless-2026",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "모던 요청 먼저 시도 후 400 본문을 보고 initialize로 폴백하는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stateless-scaling",
+   "label": "무상태와 수평 확장",
+   "parent": "mcp-stateless-2026",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "세션이 없으면 서버 인스턴스를 늘리기 쉬운 이유.",
    "related": [],
    "added": "2026-12-18"
   }
