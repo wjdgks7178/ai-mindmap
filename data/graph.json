@@ -239930,11 +239930,17 @@
    "label": "fetch 캐시 옵션",
    "parent": "ssg-vs-ssr",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "force-cache·no-store·revalidate의 의미와 버전별 기본값 확인.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "fetch-memoization",
+    "generate-static-params",
+    "isr-revalidation",
+    "ssg-vs-ssr"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "isr-revalidation",
@@ -249395,6 +249401,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "같은 요청을 한 렌더 안에서 자동으로 합치는 동작.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "caching-is-opt-in",
+   "label": "캐시는 옵트인",
+   "parent": "fetch-cache-options",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "기본이 캐시 안 함이며 force-cache를 명시해야 한다는 현재 정책과 이전 버전 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "conflicting-fetch-options",
+   "label": "충돌하는 fetch 옵션",
+   "parent": "fetch-cache-options",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "revalidate와 no-store를 같이 쓰면 둘 다 무시되는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hmr-cache-pitfall",
+   "label": "개발 중 HMR 캐시 함정",
+   "parent": "fetch-cache-options",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "no-store인데도 새 데이터가 안 보이는 개발 환경 현상.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "request-time-apis",
+   "label": "요청 시점 API",
+   "parent": "fetch-cache-options",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "cookies·headers 등이 라우트를 동적 렌더링으로 바꾸는 규칙.",
    "related": [],
    "added": "2026-12-18"
   }
