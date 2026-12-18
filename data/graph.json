@@ -239671,11 +239671,18 @@
    "label": "강제 호출은 생각을 건너뜀",
    "parent": "forced-tool-limits",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "tool_choice 강제 시 thinking 블록이 없는 이유와 대처.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "adaptive-thinking",
+    "forced-tool-limits",
+    "prompt-cache-tool-choice",
+    "strict-tool-use",
+    "structured-outputs"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "instruction-based-tool-nudge",
@@ -250408,6 +250415,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "필요할 때 정의를 불러오는 설계의 장단점.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-choice-options",
+   "label": "tool_choice 네 가지 옵션",
+   "parent": "forced-call-skips-thinking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "auto·any·tool·none의 의미와 기본값.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "forced-tool-unsupported-models",
+   "label": "강제 호출 미지원 모델",
+   "parent": "forced-call-skips-thinking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "일부 모델이 any·tool에 400을 반환하는 변경과 마이그레이션 대안.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "no-text-before-tool-use",
+   "label": "강제 시 도구 호출 앞 텍스트 없음",
+   "parent": "forced-call-skips-thinking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "tool_choice 강제 시 설명 문장이 나오지 않는 동작과 해결.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tool-choice-cache-invalidation",
+   "label": "tool_choice 변경과 캐시 무효화",
+   "parent": "forced-call-skips-thinking",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "tool_choice를 바꾸면 메시지 블록 캐시가 무효화되는 규칙.",
    "related": [],
    "added": "2026-12-18"
   }
