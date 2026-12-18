@@ -86283,11 +86283,15 @@
    "label": "아이스크림 콘 안티패턴",
    "parent": "test-types",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "느린 고수준 테스트만 많은 구성의 문제.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "claude-md",
+    "tdd"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "test-doubles",
@@ -243643,6 +243647,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "빨간불을 없애려 테스트를 완화·삭제하는 에이전트 행동.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "push-tests-down-rule",
+   "label": "테스트를 아래로 내리기",
+   "parent": "test-pyramid-ice-cream",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "상위 테스트 실패 시 하위 테스트를 추가하고 중복 상위 테스트를 삭제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fast-tests-first-pipeline",
+   "label": "빠른 테스트 먼저 파이프라인",
+   "parent": "test-pyramid-ice-cream",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "CI에서 빠른 테스트를 앞에 두어 피드백을 빠르게.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "e2e-critical-paths-only",
+   "label": "E2E는 핵심 흐름만",
+   "parent": "test-pyramid-ice-cream",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "종단 간 테스트를 핵심 사용자 흐름 몇 개로 제한.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "test-pyramid-origin-cohn",
+   "label": "테스트 피라미드의 기원",
+   "parent": "test-pyramid-ice-cream",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Mike Cohn이 제안한 피라미드와 층 이름 논쟁.",
    "related": [],
    "added": "2026-12-18"
   }
