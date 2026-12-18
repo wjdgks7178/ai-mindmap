@@ -249772,11 +249772,16 @@
    "label": "상태 핸들 설계",
    "parent": "tool-annotations",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "세션이 없을 때 장바구니·브라우저를 핸들로 이어 가는 도구 설계.",
-   "related": [],
-   "added": "2026-12-18"
+   "related": [
+    "mcp-stateless-2026",
+    "tool-description-writing",
+    "tool-response-design"
+   ],
+   "added": "2026-12-18",
+   "done": "2026-12-18"
   },
   {
    "id": "mcp-tool-naming-rules",
@@ -249786,6 +249791,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "1~128자, 허용 문자, 서버 간 충돌 시 접두어 구분.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "handle-authorization",
+   "label": "핸들 권한 검증",
+   "parent": "stateful-tool-handles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "핸들은 이름일 뿐이므로 매 호출 권한을 확인해야 하는 이유.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "handle-lifetime-in-description",
+   "label": "핸들 수명을 설명에 적기",
+   "parent": "stateful-tool-handles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "만료 정책을 생성 도구 description에 써서 모델이 판단하게 하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "opaque-identifiers",
+   "label": "불투명 식별자",
+   "parent": "stateful-tool-handles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "내부 구조를 드러내지 않는 ID 설계와 접두어 요령.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "expired-handle-recovery",
+   "label": "만료 핸들 복구",
+   "parent": "stateful-tool-handles",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "만료 오류를 보고 모델이 새 핸들을 만드는 복구 흐름.",
    "related": [],
    "added": "2026-12-18"
   }
