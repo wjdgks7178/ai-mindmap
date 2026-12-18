@@ -238777,11 +238777,16 @@
    "label": "pass^k",
    "parent": "capability-vs-regression-evals",
    "domain": "ai-evaluation",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "k번 모두 성공할 확률로 일관성을 재는 지표.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "capability-vs-regression-evals",
+    "pass-at-k",
+    "state-based-grading"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "answer-leak-via-git-history",
@@ -248013,6 +248018,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "max_tokens로 불완전해진 도구 호출을 실행하지 않고 재시도하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "tau-bench",
+   "label": "τ-bench",
+   "parent": "pass-hat-k",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "소매·항공 도메인에서 사용자 시뮬레이터와 도구로 에이전트를 재는 벤치마크.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "user-simulator",
+   "label": "사용자 시뮬레이터",
+   "parent": "pass-hat-k",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "LLM이 고객 역할을 해 에이전트와 대화하는 평가 구성요소.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "capability-consistency-gap",
+   "label": "능력-일관성 격차",
+   "parent": "pass-hat-k",
+   "domain": "ai-evaluation",
+   "status": "planned",
+   "priority": 5,
+   "summary": "평균 성공률은 높아도 반복하면 급락하는 현상.",
    "related": [],
    "added": "2026-12-18"
   }
