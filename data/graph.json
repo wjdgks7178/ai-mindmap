@@ -87500,11 +87500,14 @@
    "label": "입력 경계에서 검증하기",
    "parent": "typeddict-vs-pydantic",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "외부 입력이 들어오는 첫 노드에서 검증하는 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "private-state-channels"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "dataclass-state",
@@ -244739,6 +244742,28 @@
    "status": "planned",
    "priority": 5,
    "summary": "로그·트레이스에 내부 상태가 남는지 확인하는 항목.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "fail-fast-input",
+   "label": "빠른 실패(입력 검증)",
+   "parent": "state-validation-boundary",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "잘못된 입력을 입구에서 명확한 오류로 중단하는 원칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "internal-output-validation",
+   "label": "안쪽 노드 출력 검증",
+   "parent": "state-validation-boundary",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "모델 출력 같은 내부 값은 노드가 직접 검증해야 하는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
