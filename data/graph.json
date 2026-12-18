@@ -87533,11 +87533,14 @@
    "label": "내부 전용 채널(private state)",
    "parent": "langgraph-multiple-schemas",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "노드끼리만 공유하는 상태.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "partial-state-update"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "streaming-leaks-internal-state",
@@ -244667,6 +244670,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "노드 간 계약이 되는 상태 키 이름을 일관되게 정하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "input-output-schema-split",
+   "label": "입력·출력 스키마 분리",
+   "parent": "private-state-channels",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "input_schema와 output_schema로 호출자에게 보이는 필드를 제한.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "private-not-security",
+   "label": "private은 보안이 아니다",
+   "parent": "private-state-channels",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "내부 키는 설계상 숨김일 뿐 체크포인트 등에는 저장된다는 점.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "intermediate-result-hiding",
+   "label": "중간 결과 숨기기",
+   "parent": "private-state-channels",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "검색 원문·내부 점수를 최종 응답에 섞지 않는 설계.",
    "related": [],
    "added": "2026-12-18"
   }
