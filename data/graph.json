@@ -239936,11 +239936,16 @@
    "label": "증분 정적 재생성(ISR)",
    "parent": "ssg-vs-ssr",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "정적 페이지를 주기적으로 갱신하는 방식.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "fetch-cache-options",
+    "generate-static-params",
+    "ssg-vs-ssr"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "perceived-vs-measured-productivity",
@@ -249297,6 +249302,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "조건 기반·시간 기반·훅 기반 반복의 차이와 선택법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stale-while-revalidate",
+   "label": "stale-while-revalidate",
+   "parent": "isr-revalidation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "오래된 응답을 먼저 주고 뒤에서 갱신하는 캐시 전략.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "revalidate-tag-vs-path",
+   "label": "revalidateTag vs revalidatePath",
+   "parent": "isr-revalidation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 5,
+   "summary": "태그 단위와 경로 단위 무효화의 선택 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "x-nextjs-cache-header",
+   "label": "x-nextjs-cache 헤더",
+   "parent": "isr-revalidation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "HIT·STALE·MISS·REVALIDATED로 캐시 동작을 관찰하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "isr-multi-instance-cache",
+   "label": "다중 인스턴스 ISR 캐시",
+   "parent": "isr-revalidation",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 6,
+   "summary": "여러 서버를 띄울 때 공유 캐시 핸들러가 필요한 이유.",
    "related": [],
    "added": "2026-12-18"
   }
