@@ -238966,11 +238966,17 @@
    "label": "이미지 토큰 계산식",
    "parent": "media-resolution",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "패치 크기로 이미지 토큰 수를 계산하는 공식.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "image-downsampling-tradeoff",
+    "media-resolution",
+    "sampling-params-removed",
+    "tokenizer-30-percent-more"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "image-downsampling-tradeoff",
@@ -250648,6 +250654,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "설명 문구를 바꿔 가며 정확도를 재는 반복 절차.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "resolution-tiers",
+   "label": "해상도 등급(표준·고해상도)",
+   "parent": "image-token-formula",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "긴 변 1,568px/2,576px와 시각 토큰 한도 1,568/4,784의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-resize-rule",
+   "label": "이미지 축소 규칙",
+   "parent": "image-token-formula",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "한도에 맞게 종횡비를 유지해 줄이는 규칙과 컴퓨터 사용 도구의 거절 동작.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "image-cost-estimation",
+   "label": "이미지 비용 추정",
+   "parent": "image-token-formula",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "토큰 × 단가로 이미지 1천 장 비용을 계산하는 법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "visual-token-patch",
+   "label": "시각 토큰과 패치",
+   "parent": "image-token-formula",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "28×28 픽셀 조각이 시각 토큰이 되는 구조.",
    "related": [],
    "added": "2026-12-18"
   }
