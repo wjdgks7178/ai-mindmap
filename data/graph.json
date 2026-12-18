@@ -239172,11 +239172,17 @@
    "label": "Stop 훅으로 검증 강제",
    "parent": "verification-evidence",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "끝내려 할 때 검사를 실행하고 실패하면 계속 작업하게 하는 훅.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "claude-md-vs-hook",
+    "goal-condition",
+    "iteration-cap",
+    "verification-evidence"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-18"
   },
   {
    "id": "goal-condition",
@@ -249167,6 +249173,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "야간·자동 실행 서브에이전트에 상한·도구 제한을 두는 체크리스트.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "stop-hook-active-guard",
+   "label": "stop_hook_active 루프 방지",
+   "parent": "stop-hook-enforcement",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Stop 훅이 이미 이어 가게 했으면 종료를 허용해 무한 루프를 막는 검사.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "prompt-vs-agent-hooks",
+   "label": "prompt 훅 vs agent 훅",
+   "parent": "stop-hook-enforcement",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "단일 LLM 판단과 도구를 쓰는 다단계 검증의 선택 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "hook-exit-code-2",
+   "label": "훅 종료 코드 2",
+   "parent": "stop-hook-enforcement",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "종료 코드 2로 차단하고 stderr를 피드백으로 쓰는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "managed-hooks-only",
+   "label": "allowManagedHooksOnly",
+   "parent": "stop-hook-enforcement",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 6,
+   "summary": "조직이 관리형 훅만 허용해 사용자·프로젝트 훅을 막는 설정.",
    "related": [],
    "added": "2026-12-18"
   }
