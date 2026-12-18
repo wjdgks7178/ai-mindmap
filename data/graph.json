@@ -93327,11 +93327,16 @@
    "label": "가중치 감쇠",
    "parent": "regularization",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "L2 벌점으로 가중치를 작게 유지.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "adamw",
+    "l2-regularization",
+    "overfitting"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "gui-grounding",
@@ -245281,6 +245286,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "프롬프트·온도·청크 크기를 개발 질문으로 고르고 보류 질문으로 확인.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "no-decay-bias-norm",
+   "label": "편향·정규화 층은 감쇠 제외",
+   "parent": "weight-decay",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 6,
+   "summary": "파라미터 그룹으로 감쇠를 적용하지 않는 관행.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "adam-vs-adamw-torch",
+   "label": "Adam과 AdamW의 구현 차이",
+   "parent": "weight-decay",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 6,
+   "summary": "PyTorch에서 weight_decay 인자가 L2인지 분리 감쇠인지의 차이.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "weight-decay-lr-interaction",
+   "label": "감쇠와 학습률의 상호작용",
+   "parent": "weight-decay",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 6,
+   "summary": "감쇠 효과가 γλ 곱으로 정해져 함께 튜닝해야 하는 이유.",
    "related": [],
    "added": "2026-12-18"
   }
