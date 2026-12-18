@@ -249761,11 +249761,17 @@
    "label": "도구 실행 오류 vs 프로토콜 오류",
    "parent": "tool-annotations",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "isError 결과와 JSON-RPC 오류의 구분, 모델이 자기 수정할 수 있는 쪽.",
-   "related": [],
-   "added": "2026-12-18"
+   "related": [
+    "is-error-flag",
+    "jsonrpc-notification",
+    "tool-call-error-handling",
+    "tool-use-id"
+   ],
+   "added": "2026-12-18",
+   "done": "2026-12-18"
   },
   {
    "id": "stateful-tool-handles",
@@ -249835,6 +249841,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "만료 오류를 보고 모델이 새 핸들을 만드는 복구 흐름.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "self-correcting-errors",
+   "label": "자기 수정을 돕는 오류 설계",
+   "parent": "mcp-tool-execution-vs-protocol-errors",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "원인·허용 범위·예시를 담아 모델이 재시도로 고치게 하는 오류 문구.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "mcp-tool-security-musts",
+   "label": "MCP 도구 보안 의무",
+   "parent": "mcp-tool-execution-vs-protocol-errors",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서버는 입력 검증·접근 통제·속도 제한·출력 정제, 클라이언트는 확인·타임아웃·감사 로그.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "business-rule-errors",
+   "label": "업무 규칙 오류를 isError로",
+   "parent": "mcp-tool-execution-vs-protocol-errors",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 6,
+   "summary": "한도 초과 같은 정책 위반을 실행 오류로 알려 모델이 우회하게 하는 방법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "error-message-as-ai-manual",
+   "label": "에러 메시지는 AI의 사용 설명서",
+   "parent": "mcp-tool-execution-vs-protocol-errors",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사람용과 AI용 오류 메시지의 차이.",
    "related": [],
    "added": "2026-12-18"
   }
