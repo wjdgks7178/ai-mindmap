@@ -153021,12 +153021,16 @@
    "label": "기울기 검사 (gradcheck)",
    "parent": "numerical-vs-autodiff",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "직접 구현한 backward를 수치 미분으로 검증.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-05"
+   "related": [
+    "automatic-differentiation",
+    "backpropagation"
+   ],
+   "added": "2026-12-05",
+   "done": "2026-12-18"
   },
   {
    "id": "floating-point-roundoff",
@@ -246964,6 +246968,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "무라벨 이미지로 사전학습한 뒤 소량 라벨로 미세조정하는 흐름.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "truncation-vs-roundoff-error",
+   "label": "절단 오차 vs 반올림 오차",
+   "parent": "gradient-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "간격이 크면 근사 오차, 작으면 반올림 오차가 커지는 트레이드오프.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "gradcheck-double-precision",
+   "label": "gradcheck의 배정밀도 요구",
+   "parent": "gradient-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "float32에서 실패하기 쉬운 이유와 float64 사용법.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "custom-autograd-function-test",
+   "label": "사용자 정의 미분 함수 검증",
+   "parent": "gradient-check",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 4,
+   "summary": "직접 만든 backward를 gradcheck로 확인하는 절차.",
    "related": [],
    "added": "2026-12-18"
   }
