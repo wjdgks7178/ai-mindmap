@@ -86395,11 +86395,16 @@
    "label": "적정 작업 크기",
    "parent": "tasks-breakdown",
    "domain": "methodology",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "AI가 한 번에 끝낼 크기를 정하는 감각.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "context-window",
+    "initializer-agent",
+    "progress-file"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "requirements-traceability",
@@ -243751,6 +243756,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "작은 작업엔 명세가 과하고 큰 작업엔 필요한 경계.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "init-sh-healthcheck",
+   "label": "init.sh 건강 점검",
+   "parent": "task-size-rule",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "세션 시작 때 서버를 띄우고 기본 E2E를 돌려 망가진 상태 발견.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "premature-done-declaration",
+   "label": "성급한 완료 선언",
+   "parent": "task-size-rule",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "진행된 것을 보고 프로젝트가 끝났다고 오판하는 에이전트 행동.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "reviewable-diff-size",
+   "label": "리뷰 가능한 diff 크기",
+   "parent": "task-size-rule",
+   "domain": "methodology",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사람이 한 번에 검토할 수 있는 변경 크기의 기준.",
    "related": [],
    "added": "2026-12-18"
   }
