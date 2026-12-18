@@ -29960,11 +29960,16 @@
    "label": "구간별 정확도 측정",
    "parent": "calibration",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "확신 구간별 실제 정답률을 표로 재는 실습.",
    "added": "2026-11-16",
-   "related": []
+   "related": [
+    "expected-calibration-error",
+    "reliability-diagram",
+    "verbalized-confidence"
+   ],
+   "done": "2026-12-18"
   },
   {
    "id": "self-consistency-voting",
@@ -244187,6 +244192,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "오래된 검증 기록을 언제 다시 확인할지 정하는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "high-confidence-only-verify",
+   "label": "고확신 답만 먼저 검증",
+   "parent": "calibration-curve-by-bin",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "확신 90% 이상 답을 따로 뽑아 검증하는 위험 통제 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "bin-sample-size",
+   "label": "구간별 표본 크기",
+   "parent": "calibration-curve-by-bin",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "구간에 문제가 너무 적으면 정답률이 요동치는 문제.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "calibration-on-new-tasks",
+   "label": "새 과제에서의 보정 약화",
+   "parent": "calibration-curve-by-bin",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 5,
+   "summary": "학습 과제 밖에서 보정이 나빠지는 일반화 문제.",
    "related": [],
    "added": "2026-12-18"
   }
