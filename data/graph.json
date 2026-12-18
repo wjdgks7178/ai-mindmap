@@ -87485,11 +87485,15 @@
    "label": "MessagesState 확장",
    "parent": "messages-state",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "필드를 더한 상태 클래스 만들기.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "add-messages-reducer",
+    "custom-reducer-function"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-18"
   },
   {
    "id": "state-validation-boundary",
@@ -244630,6 +244634,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "도구 호출 메시지와 결과 메시지를 함께 유지해야 하는 규칙.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "typeddict-vs-messagesstate-choice",
+   "label": "TypedDict와 MessagesState 선택",
+   "parent": "extend-messages-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "대화 중심 그래프와 작업 상태 중심 그래프의 상태 정의 기준.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "summary-key-pattern",
+   "label": "summary 키 패턴",
+   "parent": "extend-messages-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "상태에 요약 필드를 두고 오래된 메시지를 대체하는 구조.",
+   "related": [],
+   "added": "2026-12-18"
+  },
+  {
+   "id": "state-field-naming",
+   "label": "상태 필드 이름 짓기",
+   "parent": "extend-messages-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "노드 간 계약이 되는 상태 키 이름을 일관되게 정하는 법.",
    "related": [],
    "added": "2026-12-18"
   }
