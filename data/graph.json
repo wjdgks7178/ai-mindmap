@@ -257561,11 +257561,18 @@
    "label": "텍스트 분류",
    "parent": "nlp",
    "domain": "nlp",
-   "status": "planned",
+   "status": "done",
    "priority": 2,
    "summary": "문서·문장에 범주를 붙이는 기본 과제(감성·스팸 등).",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "bag-of-words",
+    "data-leakage",
+    "sentiment-analysis",
+    "tf-idf",
+    "zero-shot-classification"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "word-embeddings-nlp",
@@ -257696,6 +257703,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "빈도 최다가 아니라 정보량이 큰 쌍을 먼저 합치는 방식.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "tfidf-vectorizer-settings",
+   "label": "TfidfVectorizer 설정",
+   "parent": "text-classification",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "sublinear_tf·max_df·min_df·불용어의 역할.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "complement-naive-bayes",
+   "label": "Complement 나이브 베이즈",
+   "parent": "text-classification",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "빠르고 텍스트에 강한 기본 분류기.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "metadata-leakage-text",
+   "label": "텍스트 메타데이터 누수",
+   "parent": "text-classification",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "헤더·서명 같은 단서가 점수를 부풀리는 문제.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "classic-vs-llm-classification",
+   "label": "고전 방식 vs LLM 분류",
+   "parent": "text-classification",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "비용·속도·정확도를 같은 평가 세트에서 비교하기.",
    "added": "2026-12-19",
    "related": []
   }
