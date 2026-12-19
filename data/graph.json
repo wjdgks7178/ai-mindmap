@@ -102093,11 +102093,14 @@
    "label": "프라이버시 우선 라우팅",
    "parent": "hybrid-local-api",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "민감 질의를 항상 로컬로 보내는 규칙.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "self-hosting-open-model"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "serverless-inference",
@@ -257342,6 +257345,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "클라우드 API로 우회하는 구조.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "fail-closed-routing",
+   "label": "의심 시 막는 설계",
+   "parent": "privacy-first-routing",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검사 불가·탐지기 장애 시 로컬로만 보내거나 거부하는 원칙.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "pii-pseudonymization-placeholders",
+   "label": "PII 자리표시자 치환",
+   "parent": "privacy-first-routing",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "PERSON_001처럼 유형별 가명으로 바꾸는 방법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "pii-detector-limits",
+   "label": "PII 탐지기의 한계",
+   "parent": "privacy-first-routing",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "규칙·NER이 놓치는 형식과 문맥 식별.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "privacy-gateway-coverage",
+   "label": "프라이버시 게이트웨이 적용 범위",
+   "parent": "privacy-first-routing",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "입력·RAG·도구·메모리·로그까지 덮는 위치.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "local-vs-redact-tradeoff",
+   "label": "전체 로컬 vs 가려서 전송",
+   "parent": "privacy-first-routing",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 방식의 보안·품질·비용 비교.",
    "added": "2026-12-19",
    "related": []
   }
