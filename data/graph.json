@@ -171735,11 +171735,15 @@
    "label": "게이티드 교차 어텐션",
    "parent": "cross-attention-fusion",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "tanh 게이트로 안정적 삽입",
    "added": "2026-12-07",
-   "related": []
+   "related": [
+    "frozen-encoder-frozen-llm",
+    "learnable-queries"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "visual-instruction-tuning",
@@ -256376,6 +256380,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "온도 0이어도 결과가 달라질 수 있는 이유.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "zero-init-residual-gate",
+   "label": "0 초기화 잔차 게이트",
+   "parent": "gated-cross-attention",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 층이 처음엔 영향 0이 되도록 하는 안정화 기법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "xattn-insertion-interval",
+   "label": "교차 어텐션 삽입 간격",
+   "parent": "gated-cross-attention",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "몇 층마다 끼울지에 따른 비용·성능 절충.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "interleaved-image-text-data",
+   "label": "교차 배열 이미지-텍스트 데이터",
+   "parent": "gated-cross-attention",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "웹 문서처럼 이미지와 글이 섞인 학습 데이터.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "openflamingo",
+   "label": "OpenFlamingo",
+   "parent": "gated-cross-attention",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Flamingo를 오픈소스로 재현한 구현.",
    "added": "2026-12-19",
    "related": []
   }
