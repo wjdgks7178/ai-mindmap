@@ -241840,11 +241840,14 @@
    "label": "effort와 응답 길이",
    "parent": "effort-parameter",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "effort로 길이를 조절하기 어려운 이유와 프롬프트 지시.",
-   "related": [],
-   "added": "2026-12-17"
+   "related": [
+    "effort-parameter"
+   ],
+   "added": "2026-12-17",
+   "done": "2026-12-19"
   },
   {
    "id": "effort-high-max-tokens",
@@ -253419,6 +253422,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "품질이 유지되는 최저 effort 고르기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "prompt-for-length",
+   "label": "길이는 프롬프트로",
+   "parent": "effort-vs-response-length",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "3문장 이내 같은 길이 지시.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "effort-tool-call-effects",
+   "label": "effort가 도구 호출에 미치는 영향",
+   "parent": "effort-vs-response-length",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "낮은 effort는 호출을 합치고 서두를 생략.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "thinking-vs-length",
+   "label": "사고량과 응답 길이는 별개",
+   "parent": "effort-vs-response-length",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "두 다이얼 모델.",
    "related": [],
    "added": "2026-12-19"
   }
