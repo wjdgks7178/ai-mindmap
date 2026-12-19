@@ -171826,11 +171826,15 @@
    "label": "시각 지시 튜닝",
    "parent": "llava-projection",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "GPT-4로 만든 이미지 지시 데이터",
    "added": "2026-12-07",
-   "related": []
+   "related": [
+    "frozen-encoder-frozen-llm",
+    "gated-cross-attention"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "frozen-encoder-frozen-llm",
@@ -257939,6 +257943,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "데이터셋·문턱·보간이 다르면 비교할 수 없는 이유.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "llava-instruct-158k",
+   "label": "LLaVA-Instruct-158K",
+   "parent": "visual-instruction-tuning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화·상세 설명·복잡한 추론으로 나뉜 15.8만 개 지시 데이터.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "synthetic-instruction-data",
+   "label": "합성 지시 데이터",
+   "parent": "visual-instruction-tuning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "더 강한 모델로 학습 데이터를 만들 때의 이점과 위험.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "projection-layer-alignment",
+   "label": "투영 층 정렬 단계",
+   "parent": "visual-instruction-tuning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이미지 특징을 언어 모델 공간에 맞추는 1단계 학습.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "gpt4-as-judge-bias",
+   "label": "GPT-4 심판의 이해관계",
+   "parent": "visual-instruction-tuning",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "데이터도 평가도 같은 모델이 맡을 때의 문제.",
    "added": "2026-12-19",
    "related": []
   }
