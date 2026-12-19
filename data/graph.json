@@ -87580,11 +87580,14 @@
    "label": "그래프의 입출력 계약",
    "parent": "langgraph-multiple-schemas",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "팀 간 합의로서 입출력 스키마.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "schema-evolution"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "checkpointer-savers",
@@ -256188,6 +256191,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "폐기·재발급·사용 기록 점검 순서.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "output-keys-streaming",
+   "label": "스트리밍 출력 제한",
+   "parent": "api-contract-graph",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "stream에서 비공개 채널이 보이지 않게 output_keys 쓰기.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "contract-versioning",
+   "label": "그래프 계약 버전 관리",
+   "parent": "api-contract-graph",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필드 추가와 삭제를 호환성 기준으로 나누기.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "first-node-only-validation",
+   "label": "첫 노드 검증의 한계",
+   "parent": "api-contract-graph",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Pydantic 입력 검증이 첫 노드에만 적용되는 점.",
    "added": "2026-12-19",
    "related": []
   }
