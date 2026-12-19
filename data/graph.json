@@ -102574,11 +102574,15 @@
    "label": "샘플링 설정 조합",
    "parent": "top-k-sampling",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "온도·top-k·top-p를 함께 쓸 때의 순서.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "min-p-sampling",
+    "temperature-sampling"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "compute-optimal-allocation",
@@ -257234,6 +257238,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "날짜·참석자·변경 사항·다음 일정.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "sampler-chain",
+   "label": "샘플러 체인",
+   "parent": "sampling-parameter-order",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "여러 샘플러를 순서대로 이어 후보를 줄이는 구조.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "repetition-penalty-sampler",
+   "label": "반복 벌점 샘플러",
+   "parent": "sampling-parameter-order",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이미 나온 토큰의 확률을 낮추는 단계.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "sampling-defaults-mismatch",
+   "label": "샘플링 기본값 불일치",
+   "parent": "sampling-parameter-order",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "도구·문서마다 기본값이 달라 생기는 문제.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "seed-and-reproducibility",
+   "label": "시드와 재현성",
+   "parent": "sampling-parameter-order",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "샘플링 결과를 같게 만들려면 고정해야 할 것.",
    "added": "2026-12-19",
    "related": []
   }
