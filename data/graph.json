@@ -95630,11 +95630,15 @@
    "label": "RAG에서 LLM 심판",
    "parent": "rag-evaluation",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "자동 채점의 편향 점검.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "llm-as-judge",
+    "position-bias"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "rope",
@@ -254299,6 +254303,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "강화학습을 넘는 다단계 정책 학습의 기회.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "reference-free-evaluation",
+   "label": "참조 없는 평가",
+   "parent": "llm-judge-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정답 라벨 없이 RAG를 평가하는 방식.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "judge-input-bundle",
+   "label": "심판에게 줄 입력 묶음",
+   "parent": "llm-judge-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "질문·검색 문서·답을 함께.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "judge-model-swap-recheck",
+   "label": "심판 모델 교체 시 재확인",
+   "parent": "llm-judge-rag",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "프롬프트·모델이 바뀌면 일치율 다시 측정.",
    "related": [],
    "added": "2026-12-19"
   }
