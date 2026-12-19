@@ -171795,11 +171795,12 @@
    "label": "이미지 축소 정책",
    "parent": "image-token-cost",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "토큰 절약을 위한 사전 리사이즈",
    "added": "2026-12-07",
-   "related": []
+   "related": [],
+   "done": "2026-12-19"
   },
   {
    "id": "patch-vs-tile-tokenization",
@@ -256557,6 +256558,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "프레임률과 명령 갱신 빈도가 다른 이유.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "visual-token-formula",
+   "label": "시각 토큰 계산식",
+   "parent": "image-downscaling-policy",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가로·세로를 28로 나눈 올림값을 곱해 비용을 추정하는 법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "crop-vs-resize",
+   "label": "자르기 vs 줄이기",
+   "parent": "image-downscaling-policy",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "필요한 영역만 남길지 전체를 줄일지의 선택.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "lossy-compression-text-risk",
+   "label": "손실 압축과 글자 흐림",
+   "parent": "image-downscaling-policy",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "JPEG 재압축이 문서 인식에 미치는 영향.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "high-resolution-tier-cost",
+   "label": "고해상도 등급 비용",
+   "parent": "image-downscaling-policy",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 이미지가 표준보다 최대 3배 토큰을 쓰는 경우.",
    "added": "2026-12-19",
    "related": []
   }
