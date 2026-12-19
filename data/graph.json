@@ -251090,11 +251090,15 @@
    "label": "ViT 사전학습 규모 주장",
    "parent": "patch-count-calculation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 6,
    "summary": "대규모 데이터 사전학습에서 CNN에 필적한다는 논문 주장과 한계.",
-   "related": [],
-   "added": "2026-12-18"
+   "related": [
+    "inductive-bias",
+    "vision-transformer"
+   ],
+   "added": "2026-12-18",
+   "done": "2026-12-19"
   },
   {
    "id": "finetune-data-size",
@@ -252275,6 +252279,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "새 정보와 낡은 정보가 섞일 때.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "small-data-vit-finetune",
+   "label": "작은 데이터와 ViT 미세조정",
+   "parent": "vit-pretraining-claim",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사전학습 모델을 불러와 적은 이미지로 다듬기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "vit-vs-cnn-data-regime",
+   "label": "데이터 양에 따른 ViT와 CNN",
+   "parent": "vit-pretraining-claim",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "적을 땐 CNN, 많을 땐 ViT라는 일반 해석.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "transfer-benchmarks-vtab",
+   "label": "전이 벤치마크 VTAB",
+   "parent": "vit-pretraining-claim",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "사전학습 모델의 전이를 재는 벤치마크.",
    "related": [],
    "added": "2026-12-19"
   }
