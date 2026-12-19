@@ -253352,11 +253352,14 @@
    "label": "GraphRAG 질의 모드 4종",
    "parent": "graph-vs-vector-retrieval",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Local·Global·DRIFT·Basic.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "graph-rag"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "start-with-vector-rag",
@@ -254901,6 +254904,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "컨텍스트 데이터의 토큰 예산.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "local-search-entity-entry",
+   "label": "Local의 개체 진입점",
+   "parent": "graphrag-query-modes",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "질의를 개체 설명 임베딩과 매칭해 시작.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "drift-search",
+   "label": "DRIFT 검색",
+   "parent": "graphrag-query-modes",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "로컬 탐색에 커뮤니티 맥락을 결합.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "basic-search-fallback",
+   "label": "Basic은 벡터 top-k",
+   "parent": "graphrag-query-modes",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "기본 RAG로 충분한 질문.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "mode-cost-order",
+   "label": "모드별 비용 순서",
+   "parent": "graphrag-query-modes",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "Basic < Local < Global 경향.",
    "related": [],
    "added": "2026-12-19"
   }
