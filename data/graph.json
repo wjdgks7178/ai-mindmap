@@ -251079,11 +251079,15 @@
    "label": "멀티모달 모델의 토큰 상한",
    "parent": "patch-count-calculation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "긴 변·토큰 상한을 두고 이미지를 축소하는 이유.",
-   "related": [],
-   "added": "2026-12-18"
+   "related": [
+    "context-window",
+    "image-token-formula"
+   ],
+   "added": "2026-12-18",
+   "done": "2026-12-19"
   },
   {
    "id": "vit-pretraining-claim",
@@ -252312,6 +252316,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "사전학습 모델의 전이를 재는 벤치마크.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "vision-request-limits",
+   "label": "이미지 요청 한도",
+   "parent": "token-cap-for-multimodal",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "장수·장당 크기·요청 바이트 한도 구분.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "crop-before-upload",
+   "label": "필요한 영역만 잘라 올리기",
+   "parent": "token-cap-for-multimodal",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 5,
+   "summary": "축소로 글씨가 뭉개지는 것을 막는 실무 팁.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "files-api-reference",
+   "label": "Files API로 이미지 참조",
+   "parent": "token-cap-for-multimodal",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "file_id로 요청 크기를 줄이는 방식.",
    "related": [],
    "added": "2026-12-19"
   }
