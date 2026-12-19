@@ -252783,11 +252783,14 @@
    "label": "3중 모듈 이중화",
    "parent": "sensor-redundancy",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "다수결로 한 번의 고장을 흡수하는 구조.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "sensor-redundancy"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "common-cause-failure",
@@ -254632,6 +254635,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "AI 확인 절차의 공통 원인.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "majority-vote-logic",
+   "label": "다수결 투표 논리",
+   "parent": "triple-modular-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "홀수 개 장치에서 값 정하기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "voter-single-point",
+   "label": "투표기라는 단일 실패점",
+   "parent": "triple-modular-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "다수결 장치 자체의 고장.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "ai-ensemble-voting",
+   "label": "AI 앙상블 다수결",
+   "parent": "triple-modular-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서로 다른 모델 셋의 일치 확인.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "tmr-failure-calc",
+   "label": "TMR 고장 확률 계산",
+   "parent": "triple-modular-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "3p²(1-p)+p³.",
    "related": [],
    "added": "2026-12-19"
   }
