@@ -257545,11 +257545,16 @@
    "label": "토큰화",
    "parent": "nlp",
    "domain": "nlp",
-   "status": "planned",
+   "status": "done",
    "priority": 2,
    "summary": "글을 모델이 다루는 조각으로 나누는 단계.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "sentencepiece",
+    "tokenization",
+    "wordpiece-unigram"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "text-classification",
@@ -257669,6 +257674,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "사전학습 모델을 내 데이터로 미세조정하는 방법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "word-vs-subword-vocab",
+   "label": "단어 vs 서브워드 어휘",
+   "parent": "tokenization-nlp",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어휘 크기와 미등록 단어 문제의 비교.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "wordpiece-likelihood-merge",
+   "label": "WordPiece의 우도 병합",
+   "parent": "tokenization-nlp",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 4,
+   "summary": "빈도 최다가 아니라 정보량이 큰 쌍을 먼저 합치는 방식.",
    "added": "2026-12-19",
    "related": []
   }
