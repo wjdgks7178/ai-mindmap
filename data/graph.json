@@ -257515,11 +257515,15 @@
    "label": "객체 탐지",
    "parent": "computer-vision",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 2,
    "summary": "이미지 안 대상의 위치(상자)와 종류를 함께 찾는 과제.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "image-segmentation",
+    "small-object-detection"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "ocr-document-understanding",
@@ -257575,6 +257579,61 @@
    "summary": "추출 요약과 생성 요약의 차이.",
    "related": [],
    "added": "2026-12-19"
+  },
+  {
+   "id": "iou-intersection-over-union",
+   "label": "IoU(겹침 비율)",
+   "parent": "object-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측 상자와 정답 상자가 얼마나 겹치는지 재는 값.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "map-detection-metric",
+   "label": "mAP",
+   "parent": "object-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "클래스별 평균 정밀도의 평균, 탐지 대표 지표.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "one-stage-vs-two-stage-detector",
+   "label": "단일 단계 vs 후보 영역 방식",
+   "parent": "object-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "YOLO류와 R-CNN류의 속도·정확도 절충.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "non-max-suppression",
+   "label": "비최대 억제(NMS)",
+   "parent": "object-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 대상에 겹친 상자를 정리하는 후처리.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "detr-transformer-detector",
+   "label": "DETR",
+   "parent": "object-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트랜스포머로 탐지를 집합 예측으로 푸는 방식.",
+   "added": "2026-12-19",
+   "related": []
   }
  ]
 }
