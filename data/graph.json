@@ -102478,11 +102478,14 @@
    "label": "추론 비용·지연 트레이드오프",
    "parent": "test-time-compute",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "오래 생각할수록 늘어나는 비용과 시간.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "effort-parameter"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "verifier-design",
@@ -253502,6 +253505,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "생략하면 모델마다 다른 단계로 돈다.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "adaptive-compute-allocation",
+   "label": "난이도별 연산 배분",
+   "parent": "inference-cost-latency-tradeoff",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쉬운 문제엔 적게, 어려운 문제엔 많이.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "small-model-more-compute",
+   "label": "작은 모델 + 더 많은 생각",
+   "parent": "inference-cost-latency-tradeoff",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "14배 큰 모델과 비교한 논문 주장.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "cost-latency-accuracy-triangle",
+   "label": "비용·지연·정확도 삼각형",
+   "parent": "inference-cost-latency-tradeoff",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "셋 중 하나를 올리면 다른 둘이 영향.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "task-effort-table",
+   "label": "작업별 설정표",
+   "parent": "inference-cost-latency-tradeoff",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "작업·effort·예상 비용을 표로.",
    "related": [],
    "added": "2026-12-19"
   }
