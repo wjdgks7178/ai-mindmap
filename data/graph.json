@@ -88819,11 +88819,14 @@
    "label": "동시에 같은 키가 올 때",
    "parent": "idempotency",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "잠금·충돌 응답 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "idempotency-key"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "agent-tool-idempotency",
@@ -256224,6 +256227,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "Pydantic 입력 검증이 첫 노드에만 적용되는 점.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "atomic-key-claim",
+   "label": "멱등 키 원자적 선점",
+   "parent": "concurrent-same-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "키가 없을 때만 삽입하는 한 번의 연산으로 중복 실행 막기.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "double-texting-strategies",
+   "label": "더블 텍스팅 전략",
+   "parent": "concurrent-same-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "enqueue·reject·interrupt·rollback 비교와 선택 기준.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "partial-tool-call-cleanup",
+   "label": "중단된 도구 호출 정리",
+   "parent": "concurrent-same-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "interrupt 후 끝나지 않은 도구 호출을 처리하는 법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "idempotency-key-expiry",
+   "label": "멱등 키 만료",
+   "parent": "concurrent-same-key",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "저장 기간과 만료 후 재사용 문제.",
    "added": "2026-12-19",
    "related": []
   }
