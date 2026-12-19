@@ -101351,11 +101351,15 @@
    "label": "센서 융합",
    "parent": "lidar-vs-camera",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "여러 센서 출력을 합쳐 하나의 인식으로 만드는 과정.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "radar-sensing",
+    "sensor-redundancy"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "radar-sensing",
@@ -251582,6 +251586,50 @@
    "status": "planned",
    "priority": 6,
    "summary": "시스템이 현재 조건이 범위 안인지 감지하는 일.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "early-vs-late-fusion",
+   "label": "초기 융합 vs 후기 융합",
+   "parent": "sensor-fusion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "원시 데이터를 합칠지 판단을 합칠지.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "kalman-filter-basics",
+   "label": "칼만 필터 기초",
+   "parent": "sensor-fusion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "분산 역수로 가중해 합치는 최적 추정.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "complementary-vs-redundant-sensors",
+   "label": "보완 센서 vs 중복 센서",
+   "parent": "sensor-fusion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서로 다른 정보 vs 같은 정보의 독립 측정.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "sensor-time-sync",
+   "label": "센서 시간·좌표 정렬",
+   "parent": "sensor-fusion",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "서로 다른 센서의 측정 시각·좌표계 맞추기.",
    "related": [],
    "added": "2026-12-19"
   }
