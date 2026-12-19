@@ -103030,11 +103030,16 @@
    "label": "ARO 벤치마크",
    "parent": "clip-limitations",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "속성·관계·순서 이해를 시험하는 벤치마크.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "attribute-binding",
+    "compositional-evaluation",
+    "contrastive-pretraining-shortcuts"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "attribute-binding",
@@ -256602,6 +256607,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "같은 이미지가 표준보다 최대 3배 토큰을 쓰는 경우.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "negclip",
+   "label": "NegCLIP",
+   "parent": "aro-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "어순을 바꾼 문장을 하드 네거티브로 넣어 CLIP을 미세조정한 모델.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "hard-negative-mining-composition",
+   "label": "구성 인식 하드 네거티브",
+   "parent": "aro-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문장 구조를 바꾼 오답으로 대조 학습을 강화하는 기법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "bag-of-words-vlm",
+   "label": "단어 주머니 현상",
+   "parent": "aro-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델이 어순·관계를 무시하고 단어 유무만 쓰는 문제.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "order-perturbation-test",
+   "label": "어순 교란 시험",
+   "parent": "aro-benchmark",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단어 순서를 섞어 모델의 반응을 보는 진단.",
    "added": "2026-12-19",
    "related": []
   }
