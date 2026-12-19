@@ -102764,11 +102764,14 @@
    "label": "LLM 개체 추출",
    "parent": "knowledge-graph",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "문서에서 개체·관계·주장을 뽑는 단계.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "knowledge-graph"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "global-questions",
@@ -253180,6 +253183,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "도입 전 소규모 평가.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "textunit",
+   "label": "TextUnit",
+   "parent": "entity-extraction-llm",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "분석·참조의 기본 단위로 쪼갠 텍스트 조각.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "extraction-prompt-tuning",
+   "label": "추출 프롬프트 튜닝",
+   "parent": "entity-extraction-llm",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "도메인 용어와 개체 유형을 명시하기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "extraction-hallucination",
+   "label": "추출 단계의 환각",
+   "parent": "entity-extraction-llm",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 5,
+   "summary": "없는 관계를 만들거나 놓치는 문제.",
    "related": [],
    "added": "2026-12-19"
   }
