@@ -255620,11 +255620,15 @@
    "label": "라이다 스푸핑",
    "parent": "lidar-weather-noise",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "센서를 속여 회피 동작을 유도하는 연구.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "ai-safety",
+    "sensor-fusion"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "point-cloud-noise-filter",
@@ -255645,6 +255649,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "레이더와 라이다 중 누가 유리한가.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "cross-sensor-verification",
+   "label": "센서 교차 검증",
+   "parent": "lidar-spoofing",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 센서가 속아도 다른 센서로 이상 감지.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "input-trust-ai",
+   "label": "AI 입력 신뢰 문제",
+   "parent": "lidar-spoofing",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 4,
+   "summary": "센서·문서·웹 입력을 조작할 수 있다는 관점.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "prompt-injection-analogy",
+   "label": "프롬프트 인젝션과의 유사성",
+   "parent": "lidar-spoofing",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "입력을 믿는 시스템의 공통 위험.",
    "related": [],
    "added": "2026-12-19"
   }
