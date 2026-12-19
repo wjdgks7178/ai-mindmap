@@ -87431,11 +87431,14 @@
    "label": "병렬 분기와 상태 충돌",
    "parent": "langgraph-reducer",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "같은 단계에서 같은 키를 갱신할 때의 규칙.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "fan-out-fan-in"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "partial-state-update",
@@ -252989,6 +252992,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "InMemory와 영속 백엔드의 선택.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "send-api-map-reduce",
+   "label": "Send와 맵-리듀스",
+   "parent": "parallel-branch-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "항목 수를 모를 때 노드를 병렬로 돌리기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "overwrite-reducer",
+   "label": "Overwrite로 리듀서 건너뛰기",
+   "parent": "parallel-branch-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 6,
+   "summary": "병합 규칙을 우회해 값을 비우기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "mixing-routing-risk",
+   "label": "정적·동적 라우팅 혼용 위험",
+   "parent": "parallel-branch-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "두 경로가 모두 실행되는 문제.",
    "related": [],
    "added": "2026-12-19"
   }
