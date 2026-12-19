@@ -102430,11 +102430,15 @@
    "label": "길이 정규화",
    "parent": "beam-search",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "긴 문장이 불리하지 않게 점수 보정.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "beam-search",
+    "greedy-decoding"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "beam-vs-sampling",
@@ -253602,6 +253606,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "약 8.5K 초등 수학 서술형.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "log-prob-sum-bias",
+   "label": "로그 확률 합의 편향",
+   "parent": "length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "길어질수록 점수가 낮아지는 구조.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "coverage-penalty",
+   "label": "커버리지 패널티",
+   "parent": "length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "원문 단어를 빠짐없이 다루도록 유도.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "length-exponent",
+   "label": "길이 지수 조절",
+   "parent": "length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정규화가 지나치면 긴 문장을 선호.",
    "related": [],
    "added": "2026-12-19"
   }
