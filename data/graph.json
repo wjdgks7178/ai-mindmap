@@ -252794,11 +252794,14 @@
    "label": "공통 원인 고장",
    "parent": "sensor-redundancy",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "고장이 독립이라는 가정이 깨지는 경우.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "sensor-redundancy"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "diverse-redundancy",
@@ -254585,6 +254588,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "병목 이동을 확인하는 측정.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "independence-assumption",
+   "label": "독립 가정",
+   "parent": "common-cause-failure",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 4,
+   "summary": "동시 고장 확률을 곱으로 계산할 수 있는 조건.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "shared-dependency",
+   "label": "공유 의존성",
+   "parent": "common-cause-failure",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "같은 전원·소프트웨어에 묶인 구성요소.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "geographic-redundancy",
+   "label": "지리적 이중화",
+   "parent": "common-cause-failure",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "분리된 데이터센터로 같은 사건을 피하기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "same-model-twice-not-independent",
+   "label": "같은 모델 두 번은 독립 검증이 아니다",
+   "parent": "common-cause-failure",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AI 확인 절차의 공통 원인.",
    "related": [],
    "added": "2026-12-19"
   }
