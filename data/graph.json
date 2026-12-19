@@ -96085,11 +96085,16 @@
    "label": "AGENTS.md 장기 기억",
    "parent": "deep-agents",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "항상 로드되는 기억 파일.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "agent-virtual-filesystem",
+    "prompt-no-secrets",
+    "state-vs-memory"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "vllm-openai-server",
@@ -258082,6 +258087,61 @@
    "status": "planned",
    "priority": 4,
    "summary": "멀티 사용자에서 격리 키를 설정하는 이유.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "agents-md-nearest-file-rule",
+   "label": "가장 가까운 AGENTS.md 우선",
+   "parent": "agents-md-memory",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모노레포에서 충돌 시 어느 파일이 이기는지.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "memory-scope-user-agent-org",
+   "label": "메모리 범위 3종",
+   "parent": "agents-md-memory",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "사용자·에이전트·조직 단위의 격리와 위험.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "memory-consolidation-background",
+   "label": "백그라운드 메모리 정리",
+   "parent": "agents-md-memory",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "대화 사이에 기억을 요약·정리하는 방식.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "memory-file-prompt-injection",
+   "label": "공유 메모리와 프롬프트 주입",
+   "parent": "agents-md-memory",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "쓰기 가능한 공유 메모리가 공격 통로가 되는 이유.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "agents-md-vs-skills",
+   "label": "AGENTS.md vs 스킬",
+   "parent": "agents-md-memory",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "항상 로드되는 지침과 필요 시 로드되는 절차.",
    "added": "2026-12-19",
    "related": []
   }
