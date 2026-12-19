@@ -105642,11 +105642,15 @@
    "label": "DINOv2+SigLIP 인코더",
    "parent": "openvla",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "두 시각 특징을 합친 인코더.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "self-supervised-learning",
+    "sensor-fusion"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "openvla-lora-finetune",
@@ -254057,6 +254061,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "큰 모델의 실시간 제어 부담.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "dinov2-geometry",
+   "label": "DINOv2의 공간·형태 정보",
+   "parent": "dinov2-siglip-encoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "자기지도 시각 특징의 강점(일반 설명).",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "siglip-semantics",
+   "label": "SigLIP의 의미 정렬",
+   "parent": "dinov2-siglip-encoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "이미지-텍스트 대조 학습의 강점.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "dual-encoder-cost",
+   "label": "이중 인코더의 계산 비용",
+   "parent": "dinov2-siglip-encoder",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "두 눈을 쓰는 대가.",
    "related": [],
    "added": "2026-12-19"
   }
