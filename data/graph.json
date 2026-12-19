@@ -252742,11 +252742,14 @@
    "label": "도플러 속도 측정",
    "parent": "radar-sensing",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "반사파의 주파수 변화로 접근·이탈 속도를 직접 얻는 원리.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "sensor-fusion"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "imaging-4d-radar",
@@ -255501,6 +255504,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "의미와 속도·날씨 강건성의 결합.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "time-of-flight-distance",
+   "label": "비행시간 거리 계산",
+   "parent": "doppler-velocity",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "d=ct/2: 200ns는 약 30m.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "velocity-aliasing",
+   "label": "속도 에일리어싱",
+   "parent": "doppler-velocity",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "측정 최대 속도를 넘으면 값이 되감김.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "frame-diff-velocity",
+   "label": "프레임 비교 속도 추정",
+   "parent": "doppler-velocity",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "표준 라이다의 속도 추정 방식.",
    "related": [],
    "added": "2026-12-19"
   }
