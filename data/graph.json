@@ -171875,11 +171875,15 @@
    "label": "패치 대 타일 토큰화",
    "parent": "image-token-cost",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "이미지 비용 계산 방식 차이",
    "added": "2026-12-07",
-   "related": []
+   "related": [
+    "image-downscaling-policy",
+    "vision-transformer"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "command-parent-graph",
@@ -257987,6 +257991,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "데이터도 평가도 같은 모델이 맡을 때의 문제.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "image-detail-parameter",
+   "label": "이미지 detail 옵션",
+   "parent": "patch-vs-tile-tokenization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "low·high·original·auto가 비용과 해상도에 미치는 영향.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "patch-budget-rejection",
+   "label": "패치 예산과 거절 한도",
+   "parent": "patch-vs-tile-tokenization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예산 초과 시 축소, 한도 초과 시 거절되는 규칙.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "image-token-multiplier",
+   "label": "이미지 토큰 배수",
+   "parent": "patch-vs-tile-tokenization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모델별 배수가 최종 토큰 수를 바꾸는 방식.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "measure-image-cost-by-sample",
+   "label": "샘플로 이미지 비용 실측",
+   "parent": "patch-vs-tile-tokenization",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "소량 호출의 사용량으로 전체 비용 추정.",
    "added": "2026-12-19",
    "related": []
   }
