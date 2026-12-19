@@ -255512,11 +255512,14 @@
    "label": "비행시간 거리 계산",
    "parent": "doppler-velocity",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "d=ct/2: 200ns는 약 30m.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "sensor-fusion"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "velocity-aliasing",
@@ -255537,6 +255540,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "표준 라이다의 속도 추정 방식.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "timing-precision-1ns",
+   "label": "1ns 오차는 15cm",
+   "parent": "time-of-flight-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "시간 정밀도가 거리 정밀도를 정한다.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "lidar-wavelengths",
+   "label": "라이다 파장 선택",
+   "parent": "time-of-flight-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "600~1000nm·1550nm·532nm의 용도.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "lidar-weather-noise",
+   "label": "라이다와 폭우 노이즈",
+   "parent": "time-of-flight-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "물방울이 펄스를 반사하는 문제.",
    "related": [],
    "added": "2026-12-19"
   }
