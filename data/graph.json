@@ -87514,11 +87514,14 @@
    "label": "dataclass 상태",
    "parent": "typeddict-vs-pydantic",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "검증 없는 간단한 상태 정의.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "langgraph-reducer"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "pydantic-validators",
@@ -252906,6 +252909,39 @@
    "status": "planned",
    "priority": 6,
    "summary": "checkpointer=True로 내부 이력 얻기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "state-schema-three-options",
+   "label": "상태 스키마 3종",
+   "parent": "dataclass-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "TypedDict·dataclass·Pydantic 중 고르기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "state-key-rename-risk",
+   "label": "키 이름 변경 위험",
+   "parent": "dataclass-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "기존 스레드의 저장 값이 사라지는 문제.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "default-values-in-state",
+   "label": "상태 기본값",
+   "parent": "dataclass-state",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "빈 칸 대신 시작값을 두는 설계.",
    "related": [],
    "added": "2026-12-19"
   }
