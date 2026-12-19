@@ -95834,11 +95834,15 @@
    "label": "엣지용 양자화",
    "parent": "edge-inference",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "작은 기기에 모델 맞추기.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "on-device-ai",
+    "quantization"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "llm-serving-monitoring",
@@ -253253,6 +253257,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "벡터/그래프 중 맞는 방식 고르기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "memory-per-parameter",
+   "label": "파라미터당 메모리 계산",
+   "parent": "model-quantization-edge",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "bf16 2바이트·4비트 약 0.5바이트 감각.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "awq-salient-weights",
+   "label": "AWQ 중요 채널 보호",
+   "parent": "model-quantization-edge",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 5,
+   "summary": "활성값 통계로 중요한 가중치를 지키는 방법.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "quantization-accuracy-check",
+   "label": "양자화 후 정확도 확인",
+   "parent": "model-quantization-edge",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 4,
+   "summary": "내 과제 질문으로 비트별 비교.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "tinychat-edge",
+   "label": "TinyChat",
+   "parent": "model-quantization-edge",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 6,
+   "summary": "4비트 온디바이스 추론 프레임워크.",
    "related": [],
    "added": "2026-12-19"
   }
