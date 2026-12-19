@@ -96060,11 +96060,14 @@
    "label": "에이전트 가상 파일시스템",
    "parent": "deep-agents",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "컨텍스트를 파일로 오프로딩.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "memory-privacy-retention"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "async-subagents-deep",
@@ -258035,6 +258038,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "소량 호출의 사용량으로 전체 비용 추정.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "filesystem-backend-virtual-mode",
+   "label": "디스크 백엔드와 virtual_mode",
+   "parent": "agent-virtual-filesystem",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "경로 탈출을 막는 설정과 보안.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "composite-backend-routing",
+   "label": "CompositeBackend 경로 분배",
+   "parent": "agent-virtual-filesystem",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "접두사로 영속·임시 저장소를 나누는 법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "large-tool-result-offloading",
+   "label": "큰 도구 결과 오프로딩",
+   "parent": "agent-virtual-filesystem",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "결과를 파일로 빼고 프롬프트엔 경로만 두는 방법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "store-backend-namespace",
+   "label": "StoreBackend 네임스페이스",
+   "parent": "agent-virtual-filesystem",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 4,
+   "summary": "멀티 사용자에서 격리 키를 설정하는 이유.",
    "added": "2026-12-19",
    "related": []
   }
