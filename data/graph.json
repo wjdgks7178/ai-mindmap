@@ -86750,11 +86750,14 @@
    "label": "AI에게 키 붙여 넣지 않기",
    "parent": "env-secrets",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "채팅·로그에 키가 남는 위험.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "secret-rotation"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "feature-list-json",
@@ -256141,6 +256144,50 @@
    "status": "planned",
    "priority": 4,
    "summary": "데이터를 모으느냐 모델만 공유하느냐.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "placeholder-secrets-in-prompt",
+   "label": "자리표시자로 키 대신하기",
+   "parent": "prompt-no-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "프롬프트에 실제 값 대신 이름·가짜 값을 쓰는 방법.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "context-ignore-env",
+   "label": "컨텍스트에서 .env 제외",
+   "parent": "prompt-no-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AI 도구가 비밀 파일을 읽지 못하게 막는 설정.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "mcp-config-secrets",
+   "label": "MCP 설정 파일의 비밀",
+   "parent": "prompt-no-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평문 키를 두지 않고 변수 참조로 바꾸기.",
+   "added": "2026-12-19",
+   "related": []
+  },
+  {
+   "id": "leaked-key-response-steps",
+   "label": "키 유출 대응 순서",
+   "parent": "prompt-no-secrets",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 4,
+   "summary": "폐기·재발급·사용 기록 점검 순서.",
    "added": "2026-12-19",
    "related": []
   }
