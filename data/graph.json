@@ -251068,11 +251068,16 @@
    "label": "어텐션의 제곱 비용",
    "parent": "patch-count-calculation",
    "domain": "multimodal",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "토큰 수 N에 대해 비용이 N²로 느는 이유와 해상도의 영향.",
-   "related": [],
-   "added": "2026-12-18"
+   "related": [
+    "context-window",
+    "rag",
+    "self-attention"
+   ],
+   "added": "2026-12-18",
+   "done": "2026-12-19"
   },
   {
    "id": "token-cap-for-multimodal",
@@ -252349,6 +252354,28 @@
    "status": "planned",
    "priority": 6,
    "summary": "file_id로 요청 크기를 줄이는 방식.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "long-input-cost-mitigation",
+   "label": "긴 입력 비용 줄이기",
+   "parent": "attention-quadratic-cost",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검색·요약·상한으로 입력을 줄이는 방법들.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "sparse-attention-approx",
+   "label": "희소·근사 어텐션",
+   "parent": "attention-quadratic-cost",
+   "domain": "multimodal",
+   "status": "planned",
+   "priority": 6,
+   "summary": "계산을 줄이지만 실제 속도 향상이 어려운 이유.",
    "related": [],
    "added": "2026-12-19"
   }
