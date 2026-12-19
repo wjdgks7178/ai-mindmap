@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18",
+ "updated": "2026-12-19",
  "nodes": [
   {
    "id": "ai",
@@ -102533,11 +102533,16 @@
    "label": "미세조정 vs RAG",
    "parent": "fine-tuning-open-model",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "스타일 맞춤과 지식 보강의 선택.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "agentic-rag",
+    "lora",
+    "rag"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "cot-monitoring",
@@ -250997,6 +251002,61 @@
    "summary": "대규모 데이터 사전학습에서 CNN에 필적한다는 논문 주장과 한계.",
    "related": [],
    "added": "2026-12-18"
+  },
+  {
+   "id": "finetune-data-size",
+   "label": "미세조정에 필요한 데이터 양",
+   "parent": "finetune-vs-rag",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "수백~수천 예시로 시작하는 감각과 품질 우선 원칙.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "rag-silent-failure",
+   "label": "RAG의 조용한 실패",
+   "parent": "finetune-vs-rag",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "그럴듯하지만 틀린 문서를 가져와 자신 있게 틀리는 문제.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "small-docs-whole-context",
+   "label": "작은 문서는 통째로 넣기",
+   "parent": "finetune-vs-rag",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "문서가 작고 고정이면 검색 없이 컨텍스트에 넣는 선택지.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "fact-injection-limits",
+   "label": "미세조정으로 사실 주입의 한계",
+   "parent": "finetune-vs-rag",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "새 사실을 학습시키기 어려운 이유와 다양한 표현 학습.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "prompt-first-ladder",
+   "label": "프롬프트 먼저 사다리",
+   "parent": "finetune-vs-rag",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "프롬프트→RAG→미세조정 순으로 올라가는 원칙.",
+   "related": [],
+   "added": "2026-12-19"
   }
  ]
 }
