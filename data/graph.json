@@ -87590,11 +87590,14 @@
    "label": "스토어 네임스페이스",
    "parent": "state-vs-memory",
    "domain": "langgraph",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "장기 메모리의 키 구조 설계.",
-   "related": [],
-   "added": "2026-11-25"
+   "related": [
+    "langgraph-store"
+   ],
+   "added": "2026-11-25",
+   "done": "2026-12-19"
   },
   {
    "id": "memory-privacy-retention",
@@ -252942,6 +252945,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "빈 칸 대신 시작값을 두는 설계.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "namespace-hierarchy-design",
+   "label": "네임스페이스 계층 설계",
+   "parent": "store-namespaces",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "(org, user, 용도) 계층으로 범위 정하기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "namespace-deletion",
+   "label": "네임스페이스 단위 삭제",
+   "parent": "store-namespaces",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "개인정보 삭제 요청에 대비한 설계.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "store-search-limit",
+   "label": "검색 한도와 정렬",
+   "parent": "store-namespaces",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "limit 초과가 조용히 잘리는 점.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "store-backends",
+   "label": "스토어 백엔드",
+   "parent": "store-namespaces",
+   "domain": "langgraph",
+   "status": "planned",
+   "priority": 5,
+   "summary": "InMemory와 영속 백엔드의 선택.",
    "related": [],
    "added": "2026-12-19"
   }
