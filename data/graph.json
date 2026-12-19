@@ -101427,11 +101427,14 @@
    "label": "센서 중복성",
    "parent": "lidar-vs-camera",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "한 센서 실패를 다른 센서가 보완하는 설계.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "sensor-fusion"
+   ],
+   "done": "2026-12-19"
   },
   {
    "id": "camera-only-approach",
@@ -252624,6 +252627,50 @@
    "status": "planned",
    "priority": 5,
    "summary": "비용 절감과 중복성 사이의 선택.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "triple-modular-redundancy",
+   "label": "3중 모듈 이중화",
+   "parent": "sensor-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "다수결로 한 번의 고장을 흡수하는 구조.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "common-cause-failure",
+   "label": "공통 원인 고장",
+   "parent": "sensor-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 4,
+   "summary": "고장이 독립이라는 가정이 깨지는 경우.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "diverse-redundancy",
+   "label": "이종 이중화",
+   "parent": "sensor-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 5,
+   "summary": "서로 다른 구현·센서로 약점 공유를 피하기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "redundancy-downsides",
+   "label": "이중화의 부작용",
+   "parent": "sensor-redundancy",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 6,
+   "summary": "복잡성·방심·운영 압박.",
    "related": [],
    "added": "2026-12-19"
   }
