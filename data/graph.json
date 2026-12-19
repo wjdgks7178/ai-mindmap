@@ -252423,11 +252423,15 @@
    "label": "모델보다 검색 먼저",
    "parent": "rag-silent-failure",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "RAG 개선은 검색 품질부터 점검하는 원칙.",
-   "related": [],
-   "added": "2026-12-19"
+   "related": [
+    "hybrid-search",
+    "rag"
+   ],
+   "added": "2026-12-19",
+   "done": "2026-12-19"
   },
   {
    "id": "source-date-display",
@@ -254511,6 +254515,39 @@
    "status": "planned",
    "priority": 5,
    "summary": "10억 모델을 작은 모델로 옮기기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "failure-triage-retrieval-vs-generation",
+   "label": "실패 분류: 검색 vs 생성",
+   "parent": "retrieval-quality-first",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 4,
+   "summary": "정답 문서가 상위에 있었는지로 나누기.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "retrieval-hit-rate",
+   "label": "검색 적중률",
+   "parent": "retrieval-quality-first",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "정답 문서가 상위 k개에 있는 비율.",
+   "related": [],
+   "added": "2026-12-19"
+  },
+  {
+   "id": "document-version-control",
+   "label": "문서 버전 관리",
+   "parent": "retrieval-quality-first",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 5,
+   "summary": "낡은 문서가 1위로 나오는 문제.",
    "related": [],
    "added": "2026-12-19"
   }
