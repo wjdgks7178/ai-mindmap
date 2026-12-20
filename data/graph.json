@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19",
+ "updated": "2026-12-20",
  "nodes": [
   {
    "id": "ai",
@@ -257681,11 +257681,12 @@
    "label": "비최대 억제(NMS)",
    "parent": "object-detection",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "같은 대상에 겹친 상자를 정리하는 후처리.",
    "added": "2026-12-19",
-   "related": []
+   "related": [],
+   "done": "2026-12-20"
   },
   {
    "id": "detr-transformer-detector",
@@ -258346,6 +258347,66 @@
    "summary": "층을 나누는 설계와 하나로 합치는 설계의 절충.",
    "added": "2026-12-19",
    "related": []
+  },
+  {
+   "id": "soft-nms",
+   "label": "Soft-NMS",
+   "parent": "non-max-suppression",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "점수를 깎아 겹친 물체를 살리는 NMS 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-20"
+  },
+  {
+   "id": "class-wise-nms",
+   "label": "클래스별 NMS",
+   "parent": "non-max-suppression",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "클래스마다 따로 NMS를 돌리는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-20"
+  },
+  {
+   "id": "nms-threshold-tuning",
+   "label": "NMS 임계값 튜닝",
+   "parent": "non-max-suppression",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "붙은 물체 누락과 중복 박스 사이의 균형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-20"
+  },
+  {
+   "id": "set-prediction-no-nms",
+   "label": "집합 예측과 NMS 제거",
+   "parent": "non-max-suppression",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "DETR류가 후처리 없이 중복을 피하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-20"
+  },
+  {
+   "id": "diou-nms",
+   "label": "DIoU-NMS",
+   "parent": "non-max-suppression",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 4,
+   "summary": "중심점 거리까지 고려하는 NMS 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-20"
   }
  ]
 }
