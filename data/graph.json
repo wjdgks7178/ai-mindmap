@@ -264497,12 +264497,15 @@
    "label": "HybridSVD",
    "parent": "side-features-in-cf",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "PureSVD에 부가 정보 결합.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "new-item-feature-tower"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "warp-loss",
@@ -269730,6 +269733,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "운영 중 시스템과의 실제 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "puresvd",
+   "label": "PureSVD",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결측을 0으로 두고 절단 SVD를 하는 단순 추천",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "cholesky-factorization",
+   "label": "촐레스키 분해",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대칭 양정치 행렬을 삼각 행렬 곱으로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "bilinear-form-similarity",
+   "label": "쌍선형 유사도",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내적에 유사도 행렬을 끼운 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "lanczos-truncated-svd",
+   "label": "Lanczos 절단 SVD",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "희소 행렬의 상위 특이값을 빠르게 구하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "scaled-svd-debiasing",
+   "label": "스케일링 SVD와 편향 제거",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "열 노름 스케일로 인기 편향 줄이기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "item-cold-start-linear-map",
+   "label": "항목 콜드스타트 선형 사상",
+   "parent": "hybridsvd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특징에서 잠재 벡터로 가는 선형 변환",
    "aka": [],
    "related": [],
    "added": "2026-12-21"
