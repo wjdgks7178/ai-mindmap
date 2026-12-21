@@ -264586,12 +264586,15 @@
    "label": "마지막 구간 홀드아웃 평가",
    "parent": "implicit-library-als",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시간 분할 튜닝.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "global-temporal-split"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "embedding-dimension-k",
@@ -270043,6 +270046,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "요인 수를 줄여도 품질 유지하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "prequential-evaluation",
+   "label": "프리퀀셜 평가",
+   "parent": "holdout-last-month-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터가 오는 대로 예측 후 학습을 반복하는 평가",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "test-period-length",
+   "label": "테스트 기간 길이 선택",
+   "parent": "holdout-last-month-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "너무 짧거나 길 때의 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "future-item-recommendation",
+   "label": "미래 항목 추천 오류",
+   "parent": "holdout-last-month-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시점에 없던 항목을 추천하는 누수 증상",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "retrain-before-deploy",
+   "label": "배포 전 재학습",
+   "parent": "holdout-last-month-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증·테스트 구간까지 포함해 최종 학습",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "unsampled-metrics",
+   "label": "비샘플링 지표",
+   "parent": "holdout-last-month-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 후보에서 계산한 순위 지표",
    "aka": [],
    "related": [],
    "added": "2026-12-21"
