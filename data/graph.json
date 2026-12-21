@@ -263830,12 +263830,15 @@
    "label": "셔플 금지 규칙",
    "parent": "train-test-split-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시간순서가 정보다.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "timeseriessplit-sklearn"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "wape-metric",
@@ -268194,6 +268197,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "시험을 늘리면 훈련이 줄어듦.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "interpolation-vs-extrapolation",
+   "label": "보간 vs 외삽",
+   "parent": "no-shuffle-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "섞으면 보간 문제로 변한다.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "tree-models-extrapolation-limit",
+   "label": "트리 모델의 외삽 한계",
+   "parent": "no-shuffle-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "훈련 범위를 벗어난 값을 못 예측.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "group-kfold-independence",
+   "label": "그룹 KFold",
+   "parent": "no-shuffle-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "환자·고객 단위로 나누기.",
    "added": "2026-12-21",
    "related": []
   }
