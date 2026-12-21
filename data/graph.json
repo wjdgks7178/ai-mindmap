@@ -264104,12 +264104,15 @@
    "label": "특징 선택 누수",
    "parent": "future-leakage-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분할 전 선택의 거짓 정확도.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "preprocessing-leakage-future"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "sklearn-pipeline-leakage-future",
@@ -267738,6 +267741,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "과거 값으로만 채우기.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "label-shuffle-sanity-check",
+   "label": "라벨 섞기 점검",
+   "parent": "feature-selection-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "누수를 잡는 대조 실험.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "p-greater-than-n",
+   "label": "특징이 표본보다 많을 때",
+   "parent": "feature-selection-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과적합과 누수에 취약.",
    "added": "2026-12-21",
    "related": []
   }
