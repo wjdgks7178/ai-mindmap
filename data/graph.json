@@ -264112,12 +264112,15 @@
    "label": "용도에 맞춘 예측 기간 평가",
    "parent": "forecast-horizon-error-growth",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "쓰는 h로 평가.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "recursive-vs-direct-forecast"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "seasonal-naive-step-sd",
@@ -268435,6 +268438,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "스케일링 vs 라벨 사용 선택.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "error-by-horizon-curve",
+   "label": "단계별 오차 곡선",
+   "parent": "horizon-matched-evaluation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "h에 따른 RMSE 그래프.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "model-per-horizon",
+   "label": "horizon별 모델 배정",
+   "parent": "horizon-matched-evaluation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단기·장기 다른 모델.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "horizon-weighted-metric",
+   "label": "horizon 가중 지표",
+   "parent": "horizon-matched-evaluation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "용도에 맞게 가중.",
    "added": "2026-12-21",
    "related": []
   }
