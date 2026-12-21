@@ -40,7 +40,7 @@ flowchart TD
 | 기본 MF·WALS | 어려움 |
 | 블록 행렬 확장 | 가능(멀티핫) |
 | 신경망(투 타워) | 자유롭게 |
-| [콜드 스타트](#cold-start-recsys) | 학습에 없던 항목·사용자 문제 |
+| [콜드 스타트](#recsys-cold-start) | 학습에 없던 항목·사용자 문제 |
 
 ## 더 읽을거리
 - [Google: Collaborative filtering – advantages & disadvantages](https://developers.google.com/machine-learning/recommendation/collaborative/summary) — 부가 특징과 블록 행렬 확장.
