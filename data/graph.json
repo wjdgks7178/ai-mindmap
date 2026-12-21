@@ -263777,12 +263777,15 @@
    "label": "확장 창 vs 슬라이딩 창",
    "parent": "train-test-split-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오래된 데이터를 버릴지.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "recency-weighted-profile"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "split-gap-leakage",
@@ -267425,6 +267428,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "과소·과대 예측의 비용이 다를 때.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "structural-break",
+   "label": "구조 변화(레짐 전환)",
+   "parent": "expanding-vs-sliding-window-train",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "평균·분산이 갑자기 바뀌는 시점.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "window-length-selection",
+   "label": "창 길이 고르기",
+   "parent": "expanding-vs-sliding-window-train",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "후보를 교차검증으로 비교.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "retraining-schedule",
+   "label": "재학습 주기",
+   "parent": "expanding-vs-sliding-window-train",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "얼마나 자주 다시 학습할지.",
    "added": "2026-12-21",
    "related": []
   }
