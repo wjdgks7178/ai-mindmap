@@ -263888,12 +263888,15 @@
    "label": "분위수 손실",
    "parent": "median-vs-mean-forecast",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "특정 분위수를 목표로 학습.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "quantile-forecasts"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "asymmetric-cost-forecast",
@@ -267835,6 +267838,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "이월·리드타임이 있는 현실.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "lightgbm-quantile-objective",
+   "label": "LightGBM 분위수 목적",
+   "parent": "quantile-loss-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "alpha로 분위수 지정.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "smoothed-pinball-loss",
+   "label": "스무딩된 핀볼 손실",
+   "parent": "quantile-loss-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "0에서의 미분 문제 완화.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "quantile-regression-forest",
+   "label": "분위수 회귀 숲",
+   "parent": "quantile-loss-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트리 앙상블로 분포 추정.",
    "added": "2026-12-21",
    "related": []
   }
