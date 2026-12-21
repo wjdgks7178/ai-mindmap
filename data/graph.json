@@ -264661,12 +264661,15 @@
    "label": "배치 내 음성 표본",
    "parent": "sampling-bias-correction",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 배치를 음성으로.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "logq-correction"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "logq-correction",
@@ -270157,6 +270160,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "전역 최적 보장이 없다는 뜻",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "hard-negative-facebook-search",
+   "label": "하드 네거티브의 함정",
+   "parent": "in-batch-negatives-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하드 음성만 쓰면 재현율이 급락한 사례",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "false-negative-masking",
+   "label": "거짓 음성 마스킹",
+   "parent": "in-batch-negatives-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답보다 높은 점수의 배치 항목 제외",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "hash-frequency-estimator",
+   "label": "해시 기반 빈도 추정",
+   "parent": "in-batch-negatives-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "항목 샘플링 확률을 스트리밍으로 추정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "batch-size-negatives-tradeoff",
+   "label": "배치 크기와 음성 수",
+   "parent": "in-batch-negatives-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치가 클수록 음성이 많아지는 관계",
    "aka": [],
    "related": [],
    "added": "2026-12-21"
