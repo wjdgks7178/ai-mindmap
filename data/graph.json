@@ -263828,12 +263828,15 @@
    "label": "WAPE",
    "parent": "mape-zero-problem",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오차 합을 실제 합으로 나눔.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "smape-metric"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "smape-metric",
@@ -267497,6 +267500,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "과대·과소 경향 측정.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "wmape-custom-weights",
+   "label": "가중 MAPE(단가 가중)",
+   "parent": "wape-metric",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "금액 가중으로 중요도 반영.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "volume-dominance-wape",
+   "label": "큰 항목의 지배",
+   "parent": "wape-metric",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거래량 큰 항목이 점수를 좌우.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "low-forecast-bias-mape",
+   "label": "MAPE의 낮은 예측 편향",
+   "parent": "wape-metric",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "낮게 예측하는 방법이 유리.",
    "added": "2026-12-21",
    "related": []
   }
