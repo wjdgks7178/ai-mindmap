@@ -264070,12 +264070,15 @@
    "label": "롤링 평가의 계산 비용",
    "parent": "rolling-forecasting-origin",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "반복 학습 비용.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "stretch-tsibble"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "recursive-vs-direct-forecast",
@@ -268338,6 +268341,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "복잡한 모델일수록 큰 초기 구간.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "parallel-origin-evaluation",
+   "label": "원점별 병렬 평가",
+   "parent": "computational-cost-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "원점이 서로 독립이라 병렬화 쉬움.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "warm-start-incremental",
+   "label": "워밍 스타트·증분 학습",
+   "parent": "computational-cost-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "이전 가중치에서 이어 학습.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "candidate-prefilter-models",
+   "label": "후보 모델 사전 선별",
+   "parent": "computational-cost-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가벼운 모델로 먼저 거르기.",
    "added": "2026-12-21",
    "related": []
   }
