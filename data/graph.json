@@ -264169,12 +264169,15 @@
    "label": "파이프라인으로 누수 막기",
    "parent": "future-leakage-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "fit은 훈련에만.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "preprocessing-leakage-future"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "lag-feature-leakage",
@@ -268399,6 +268402,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "운영과 같은 순서로 재현.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "gridsearchcv-pipeline",
+   "label": "GridSearchCV와 파이프라인",
+   "parent": "sklearn-pipeline-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "튜닝 중 누수 방지.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "transformer-fit-transform-rule",
+   "label": "fit과 transform 규칙",
+   "parent": "sklearn-pipeline-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시험에는 transform만.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "leakage-severity-by-transformer",
+   "label": "변환기별 누수 크기",
+   "parent": "sklearn-pipeline-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "스케일링 vs 라벨 사용 선택.",
    "added": "2026-12-21",
    "related": []
   }
