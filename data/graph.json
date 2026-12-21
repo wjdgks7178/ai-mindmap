@@ -263999,12 +263999,15 @@
    "label": "교차검증 RMSE vs 훈련 RMSE",
    "parent": "rolling-forecasting-origin",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "훈련 지표가 낙관적인 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "rolling-origin-evaluation"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "initial-window-size",
@@ -267677,6 +267680,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "잔차가 백색 잡음인지.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "information-criteria-aic",
+   "label": "정보 기준 AIC",
+   "parent": "cv-vs-training-rmse",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복잡도 벌점으로 과적합 방지.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "model-complexity-curve",
+   "label": "모델 복잡도 곡선",
+   "parent": "cv-vs-training-rmse",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복잡도와 오차의 U자 관계.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "minimum-training-size-cv",
+   "label": "교차검증 최소 훈련 크기",
+   "parent": "cv-vs-training-rmse",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "처음 몇 개를 훈련에만 쓸지.",
    "added": "2026-12-21",
    "related": []
   }
