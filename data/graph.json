@@ -263470,12 +263470,15 @@
    "label": "계절 차분",
    "parent": "seasonal-period",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "y(t)-y(t-m)로 반복 제거.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "differencing-stationarity"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "mase-metric",
@@ -266809,6 +266812,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 계절 성분을 분해.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "seasonal-strength-fs",
+   "label": "계절 강도 F_S",
+   "parent": "seasonal-differencing-seasonal",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "계절 차분 필요 판단 지표.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "undifferencing-forecasts",
+   "label": "차분 되돌리기",
+   "parent": "seasonal-differencing-seasonal",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측을 원 단위로 복원.",
    "added": "2026-12-21",
    "related": []
   }
