@@ -264181,12 +264181,15 @@
    "label": "래그·이동평균 특징 누수",
    "parent": "future-leakage-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시점 이후 값 포함 금지.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "split-gap-leakage"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "popularity-fallback-recsys",
@@ -268374,6 +268377,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "가벼운 모델로 먼저 거르기.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "center-true-rolling-leak",
+   "label": "center=True 롤링의 누수",
+   "parent": "lag-feature-leakage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가운데 정렬 창이 미래를 포함.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "backtest-simulation-features",
+   "label": "시점별 특징 생성 백테스트",
+   "parent": "lag-feature-leakage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "운영과 같은 순서로 재현.",
    "added": "2026-12-21",
    "related": []
   }
