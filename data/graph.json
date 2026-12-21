@@ -263792,12 +263792,15 @@
    "label": "gap으로 누출 줄이기",
    "parent": "train-test-split-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "훈련 끝과 시험 사이 간격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "lag-feature-leakage"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "test-set-length-rule",
@@ -267533,6 +267536,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "낮게 예측하는 방법이 유리.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "embargo-purging",
+   "label": "퍼징과 임바고",
+   "parent": "split-gap-leakage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "금융 교차검증의 누출 방지.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "label-horizon-overlap",
+   "label": "라벨 지평선 겹침",
+   "parent": "split-gap-leakage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "미래 N일 라벨의 겹침 문제.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "high-capacity-memorization",
+   "label": "고용량 모델의 암기",
+   "parent": "split-gap-leakage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트리·KNN이 누출에 취약.",
    "added": "2026-12-21",
    "related": []
   }
