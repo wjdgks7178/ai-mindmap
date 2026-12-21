@@ -264441,12 +264441,15 @@
    "label": "leave-one-out의 시간 모순",
    "parent": "popularity-baseline-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "미래 항목 추천 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "recentpop-decaypop"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "popularity-bias-coverage",
@@ -269557,6 +269560,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "MostPop·RecentPop·DecayPop·TrendPop 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "global-temporal-split",
+   "label": "전역 시간 분할",
+   "parent": "leave-one-out-leak",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 날짜를 기준으로 학습·테스트 나누기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "data-leakage-recsys",
+   "label": "추천 평가의 데이터 누수",
+   "parent": "leave-one-out-leak",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미래 정보가 학습에 섞이는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "random-split-leak",
+   "label": "무작위 분할의 누수",
+   "parent": "leave-one-out-leak",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 순서를 무시한 분할의 위험",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-21"
+  },
+  {
+   "id": "per-user-test-time",
+   "label": "사용자별 테스트 시점",
+   "parent": "leave-one-out-leak",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "t0를 사용자마다 달리 두는 평가",
    "aka": [],
    "related": [],
    "added": "2026-12-21"
