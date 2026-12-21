@@ -264055,12 +264055,15 @@
    "label": "초기 구간 크기",
    "parent": "rolling-forecasting-origin",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "너무 작은 훈련 세트 제외.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "stretch-tsibble"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "computational-cost-rolling",
@@ -268302,6 +268305,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "누수 점검 체크리스트.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "min-train-size-rule",
+   "label": "최소 훈련 크기 경험 법칙",
+   "parent": "initial-window-size",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모수의 5~10배, 계절 2~3주기.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "fold-weighting",
+   "label": "폴드 가중과 제외",
+   "parent": "initial-window-size",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "초기 폴드의 영향 점검.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "parameter-to-sample-ratio",
+   "label": "모수 대 표본 비율",
+   "parent": "initial-window-size",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "복잡한 모델일수록 큰 초기 구간.",
    "added": "2026-12-21",
    "related": []
   }
