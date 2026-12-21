@@ -39,4 +39,3 @@ flowchart TD
 
 ## 더 읽을거리
 - [fabletools: MAAPE](https://search.r-project.org/CRAN/refmans/fabletools/html/MAAPE.html) — 함수 사용법과 논문 출처.
-- [IDEAS/RePEc: Kim & Kim 2016](https://ideas.repec.org/a/eee/intfor/v32y2016i3p669-679.html) — 논문 서지(초록 페이지는 열람하지 못함).
