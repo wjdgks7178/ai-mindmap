@@ -264095,12 +264095,15 @@
    "label": "계절 나이브 표준편차 계단",
    "parent": "forecast-horizon-error-growth",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "k=⌊(h-1)/m⌋.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "prediction-interval-widening"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "preprocessing-leakage-future",
@@ -267979,6 +267982,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "모델 간 교차검증 점수표.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "step-function-interval",
+   "label": "계단형 예측 구간",
+   "parent": "seasonal-naive-step-sd",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "계절 방법 구간의 모양.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "seasonal-naive-baseline-limits",
+   "label": "계절 나이브의 한계",
+   "parent": "seasonal-naive-step-sd",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "추세가 있으면 뒤처짐.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "horizon-multiplier-table",
+   "label": "h별 표준편차 배수표",
+   "parent": "seasonal-naive-step-sd",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기준선별 배수 비교.",
    "added": "2026-12-21",
    "related": []
   }
