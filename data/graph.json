@@ -263815,12 +263815,15 @@
    "label": "시험 구간 길이 규칙",
    "parent": "train-test-split-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최장 예측 기간 이상.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "diebold-mariano-test"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "no-shuffle-rule",
@@ -268158,6 +268161,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "직선 연장의 오차.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "metric-sampling-variance",
+   "label": "지표의 표본 변동",
+   "parent": "test-set-length-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시험이 짧을 때의 불확실성.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "horizon-coverage-evaluation",
+   "label": "예측 기간 커버리지",
+   "parent": "test-set-length-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "긴 horizon 오차를 재려면.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "test-vs-training-size-tradeoff",
+   "label": "시험·훈련 길이 균형",
+   "parent": "test-set-length-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "시험을 늘리면 훈련이 줄어듦.",
    "added": "2026-12-21",
    "related": []
   }
