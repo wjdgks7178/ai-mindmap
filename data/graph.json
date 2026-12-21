@@ -264029,12 +264029,15 @@
    "label": "재귀 vs 직접 다단계 예측",
    "parent": "forecast-horizon-error-growth",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 모델 반복 vs h별 모델.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "rolling-origin-evaluation"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "prediction-interval-by-horizon",
@@ -267569,6 +267572,39 @@
    "status": "planned",
    "priority": 4,
    "summary": "트리·KNN이 누출에 취약.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "mimo-multi-output-forecast",
+   "label": "MIMO 다출력 예측",
+   "parent": "recursive-vs-direct-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "한 모델이 전체 예측 기간을 출력.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "error-accumulation-recursive",
+   "label": "재귀 오차 누적",
+   "parent": "recursive-vs-direct-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측을 입력으로 쓸 때의 오차 전파.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "deseasonalize-before-forecast",
+   "label": "예측 전 계절 제거",
+   "parent": "recursive-vs-direct-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "계절 제거가 정확도를 높인다.",
    "added": "2026-12-21",
    "related": []
   }
