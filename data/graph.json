@@ -264089,12 +264089,15 @@
    "label": "전처리 누수",
    "parent": "future-leakage-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전체 평균으로 정규화.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "feature-selection-leakage-future"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-21"
   },
   {
    "id": "feature-selection-leakage-future",
@@ -267713,6 +267716,28 @@
    "status": "planned",
    "priority": 4,
    "summary": "처음 몇 개를 훈련에만 쓸지.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "centered-moving-average-leak",
+   "label": "중심 이동평균의 미래 사용",
+   "parent": "preprocessing-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "양쪽 창이 미래를 본다.",
+   "added": "2026-12-21",
+   "related": []
+  },
+  {
+   "id": "forward-fill-imputation",
+   "label": "전방 채움 결측 처리",
+   "parent": "preprocessing-leakage-future",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과거 값으로만 채우기.",
    "added": "2026-12-21",
    "related": []
   }
