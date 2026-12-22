@@ -270650,12 +270650,17 @@
       "label": "인기 거듭제곱 샘플링",
       "parent": "popularity-bias-training",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "인기 분포에 0~1 지수를 씌워 완화",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "logq-correction",
+        "noise-contrastive-estimation",
+        "frequent-word-subsampling"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "dcg-consistency-ssm",
@@ -278741,6 +278746,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "Bengio & Senecal의 가중 중요도 샘플링",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "beta-sweep-validation",
+      "label": "β 스윕과 검증",
+      "parent": "tempered-popularity-sampling",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0.5~1.0 범위를 훑어 Recall로 고르기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "negative-sampling-k",
+      "label": "음성 개수 k 선택",
+      "parent": "tempered-popularity-sampling",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "데이터 크기에 따른 k의 범위",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
