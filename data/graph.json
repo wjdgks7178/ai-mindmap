@@ -270510,12 +270510,15 @@
       "label": "학습-서빙 점수 차이",
       "parent": "logq-correction",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "보정은 학습에만 쓰고 서빙은 원점수로",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "hash-frequency-estimator"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "wrong-q-estimate-risk",
@@ -278349,6 +278352,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "파라미터 서버로 통신 없이 일관된 추정",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "logq-positive-item-fix",
+      "label": "양성 항목 분모 문제",
+      "parent": "train-serve-score-gap",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표준 logQ가 양성을 음성과 같은 분포로 다루는 문제와 수정",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "stop-gradient-weighting",
+      "label": "stop-gradient 가중",
+      "parent": "train-serve-score-gap",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오분류 확률에 비례해 예시 손실을 조절하는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "mips-ann-serving",
+      "label": "MIPS ANN 서빙",
+      "parent": "train-serve-score-gap",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최대 내적 검색으로 후보를 뽑는 인덱스",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "offline-eval-uses-serving-score",
+      "label": "오프라인 평가는 서빙 점수로",
+      "parent": "train-serve-score-gap",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보정된 학습 손실이 아니라 순위 지표로 평가",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
