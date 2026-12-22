@@ -270255,12 +270255,15 @@
       "label": "AdaGrad",
       "parent": "logistic-mf",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "누적 기울기로 스텝을 적응시키는 최적화",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "logistic-mf"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "negative-subsampling-lmf",
@@ -277710,6 +277713,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "과거로 학습하고 이후 구간으로 테스트하는 방식",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "rmsprop-adam",
+      "label": "RMSProp과 Adam",
+      "parent": "adagrad-optimizer",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "누적 대신 지수이동평균으로 학습률 감소 문제 완화",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "per-coordinate-learning-rate",
+      "label": "좌표별 학습률",
+      "parent": "adagrad-optimizer",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파라미터마다 다른 스텝 크기를 쓰는 아이디어",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "online-regret-bound",
+      "label": "후회 한계(regret)",
+      "parent": "adagrad-optimizer",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "온라인 학습의 성능 보장 척도",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "sparse-gradient-updates",
+      "label": "희소 기울기 갱신",
+      "parent": "adagrad-optimizer",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비영 좌표에만 비례한 시간으로 업데이트",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
