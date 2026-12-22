@@ -271259,12 +271259,16 @@
       "label": "탐욕적 재순위화의 비용",
       "parent": "mmr-algorithm",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "후보×선택 집합 유사도 계산 O(kN)",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "mmr-in-rag",
+        "candidate-pool-size"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "mmr-in-rag",
@@ -280817,6 +280821,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "정밀 재평가와 다양화의 역할 차이",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "incremental-max-similarity",
+      "label": "증분 최대 유사도 갱신",
+      "parent": "greedy-reranking-cost",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새로 고른 항목과만 비교해 비용을 줄이는 기법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "batched-matrix-similarity",
+      "label": "배치 행렬곱 유사도",
+      "parent": "greedy-reranking-cost",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정규화 임베딩의 행렬곱으로 유사도를 한 번에",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "np-hard-diversification",
+      "label": "다양화의 NP-난해성",
+      "parent": "greedy-reranking-cost",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적 k개 선택이 어려워 그리디를 쓰는 이유",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
