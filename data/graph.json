@@ -270707,12 +270707,15 @@
       "label": "로깅 정책과 성향 점수",
       "parent": "off-policy-evaluation-recsys",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "행동을 고를 확률을 로그에 남기기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "ips-estimator"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "common-support-assumption",
@@ -278966,6 +278969,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "중요도 큰 경우 DM으로 전환",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "thompson-sampling-logging",
+      "label": "톰슨 샘플링 로깅",
+      "parent": "logging-policy-propensity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Bernoulli TS로 수집해 확률을 몬테카를로로 계산",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "propensity-estimation",
+      "label": "성향 점수 추정",
+      "parent": "logging-policy-propensity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확률을 못 남겼을 때 분류기로 π_b를 추정",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "random-policy-logging",
+      "label": "무작위 정책 로깅",
+      "parent": "logging-policy-propensity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "균등 확률로 노출해 편향 없는 로그 수집",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "propensity-logging-schema",
+      "label": "성향 점수 로깅 스키마",
+      "parent": "logging-policy-propensity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추천 로그에 확률·정책 버전을 남기는 형식",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
