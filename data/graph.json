@@ -270900,12 +270900,16 @@
       "label": "얕은 타워 디바이어싱",
       "parent": "ctr-vs-satisfaction",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "편향 요인을 얕은 타워로 분리해 학습",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "counterfactual-clickbait-removal",
+        "ips-estimator"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "counterfactual-clickbait-removal",
@@ -279582,6 +279586,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "항목별 클릭 후 만족도의 간단한 지표",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "position-feature-dropout",
+      "label": "위치 특징 드롭아웃",
+      "parent": "shallow-tower-debiasing",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치 특징에 10% 드롭아웃을 적용해 과의존 방지",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "device-position-cross",
+      "label": "기기×위치 교차",
+      "parent": "shallow-tower-debiasing",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기기 유형별로 위치 편향이 다르다는 점 반영",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "mmoe-multitask-ranking",
+      "label": "MMoE 다중 과제 랭킹",
+      "parent": "shallow-tower-debiasing",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전문가를 공유하고 과제별 게이트를 두는 구조",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "engagement-vs-satisfaction-objectives",
+      "label": "참여 vs 만족 목표",
+      "parent": "shallow-tower-debiasing",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클릭·시청 시간과 좋아요·평점을 함께 예측",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "adversarial-position-loss",
+      "label": "적대적 위치 손실",
+      "parent": "shallow-tower-debiasing",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치를 못 맞히도록 학습하는 편향 제거법",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
