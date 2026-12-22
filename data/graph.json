@@ -271402,12 +271402,16 @@
       "label": "촐레스키 점진 갱신 탐욕 MAP",
       "parent": "determinantal-point-process",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "logdet를 다시 계산하지 않는 빠른 선택",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "determinant-as-volume",
+        "lambda-convention-mmr"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "dpp-kernel-quality-diversity",
@@ -281053,6 +281057,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "새 방향으로 뻗은 길이의 곱 = 부피",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dpp-sliding-window-diversity",
+      "label": "DPP 슬라이딩 윈도",
+      "parent": "greedy-map-cholesky-update",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가까운 w개 항목 사이에만 반발을 두는 확장",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dpp-relevance-diversity-theta",
+      "label": "DPP 관련도-다양성 θ",
+      "parent": "greedy-map-cholesky-update",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "θ·관련도 + (1−θ)·logdet 결합",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "marginal-gain-d-squared",
+      "label": "한계 이득 d_i²",
+      "parent": "greedy-map-cholesky-update",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이미 고른 항목이 설명하지 못하는 부분의 크기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "dpp-map-np-hard",
+      "label": "DPP MAP의 NP-난해성",
+      "parent": "greedy-map-cholesky-update",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐욕이 근사로 쓰이는 이유",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
