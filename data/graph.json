@@ -270239,12 +270239,16 @@
       "label": "평균 백분위 순위(MPR)",
       "parent": "logistic-mf",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "암묵적 피드백용 순위 평가 지표",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "recall-at-k",
+        "ndcg-at-k"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "adagrad-optimizer",
@@ -277670,6 +277674,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "MSD에서 EASE가 앞선 이유와 데이터 규모 차이",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "roc-auc-recsys",
+      "label": "ROC AUC (추천 평가)",
+      "parent": "mean-percentage-ranking",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전체 순위 기반 표준화 지표, 0.5가 무작위",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "popularity-bias-in-metrics",
+      "label": "지표의 인기 편향",
+      "parent": "mean-percentage-ranking",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인기 항목을 맞히기 쉬워 점수가 부풀려지는 문제",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "time-split-evaluation-implicit",
+      "label": "시간 분할 평가",
+      "parent": "mean-percentage-ranking",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과거로 학습하고 이후 구간으로 테스트하는 방식",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
