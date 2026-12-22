@@ -270588,12 +270588,16 @@
       "label": "Count-Min Sketch",
       "parent": "streaming-frequency-estimation",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "횟수를 근사하는 확률적 자료구조",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "hash-frequency-estimator",
+        "wrong-q-estimate-risk"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "drifting-item-distribution",
@@ -278559,6 +278563,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "시청 비율을 0~1 보상으로 바꾸는 규칙",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "pairwise-independent-hash",
+      "label": "쌍별 독립 해시",
+      "parent": "count-min-sketch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "충돌 확률을 1/w로 보장하는 해시 가족",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "markov-inequality-sketch",
+      "label": "마르코프 부등식 증명",
+      "parent": "count-min-sketch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 행의 오차 확률을 1/e로 묶는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "count-sketch-vs-cms",
+      "label": "Count Sketch와 비교",
+      "parent": "count-min-sketch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "부호 해시로 음수 갱신도 다루는 변형",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "heavy-hitters",
+      "label": "헤비 히터",
+      "parent": "count-min-sketch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스트림에서 자주 나오는 항목 찾기",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
