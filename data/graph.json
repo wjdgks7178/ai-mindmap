@@ -270947,12 +270947,16 @@
       "label": "휴리스틱 후처리 감점",
       "parent": "ctr-vs-satisfaction",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "점수에 감쇠 계수를 곱하는 간단한 방법",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "clickbait-score-model",
+        "shallow-tower-debiasing"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "satisfaction-proxy-metrics",
@@ -279746,6 +279750,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "이미지가 텍스트의 빠진 정보를 스포일러하는 경우",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "page-domain-level-demotion",
+      "label": "페이지·도메인 단위 강등",
+      "parent": "heuristic-post-processing-penalty",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "개별 글이 아닌 반복 출처를 낮게 노출",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "phrase-based-clickbait-detection",
+      "label": "구절 기반 클릭베이트 탐지",
+      "parent": "heuristic-post-processing-penalty",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스팸 필터처럼 흔한 구절을 학습해 탐지",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "penalty-lambda-tuning",
+      "label": "감점 λ 튜닝",
+      "parent": "heuristic-post-processing-penalty",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클릭 감소와 만족도 증가의 균형점 찾기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "quick-return-signal",
+      "label": "빠른 복귀 신호",
+      "parent": "heuristic-post-processing-penalty",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클릭 후 피드로 바로 돌아오는 행동 신호",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
