@@ -270455,12 +270455,15 @@
       "label": "하드 네거티브의 함정",
       "parent": "in-batch-negatives-sampling",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "하드 음성만 쓰면 재현율이 급락한 사례",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "false-negative-masking"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "false-negative-masking",
@@ -278246,6 +278249,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "선형 측정으로 복원 vs 일부 칸 관측으로 복원",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "online-hard-negative-mining",
+      "label": "온라인 하드 네거티브 마이닝",
+      "parent": "hard-negative-facebook-search",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배치 안에서 가장 유사한 다른 양성을 어려운 음성으로 사용",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "offline-hard-negative-mining",
+      "label": "오프라인 하드 네거티브 마이닝",
+      "parent": "hard-negative-facebook-search",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의별 상위 K 결과에서 음성을 뽑아 재학습",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "negative-count-limit",
+      "label": "하드 음성 개수 제한",
+      "parent": "hard-negative-facebook-search",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성당 2개 초과 시 품질 하락",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "triplet-loss-retrieval",
+      "label": "트리플렛 손실(검색)",
+      "parent": "hard-negative-facebook-search",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의·양성·음성 세 쌍으로 재현율을 근사",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "impression-vs-click-positive",
+      "label": "클릭 vs 노출 양성",
+      "parent": "hard-negative-facebook-search",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성 정의에 따른 재현율 차이",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
