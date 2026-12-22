@@ -270623,12 +270623,15 @@
       "label": "샘플드 소프트맥스 손실",
       "parent": "popularity-bias-training",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "일부 음성만 써서 소프트맥스를 근사하는 손실",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "logq-correction"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "popularity-group-recall",
@@ -278690,6 +278693,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "분포 변화 감지에 따라 α를 바꾸는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "proposal-distribution-q",
+      "label": "제안 분포 Q",
+      "parent": "sampled-softmax-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "음성을 뽑는 분포: 균등·인기 비례·배치 내",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "full-softmax-sasrec",
+      "label": "전체 소프트맥스 vs BCE",
+      "parent": "sampled-softmax-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순차 추천에서 손실 함수 선택이 성능에 미치는 영향",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "two-tower-extreme-classification",
+      "label": "투 타워 = 극단 다중분류",
+      "parent": "sampled-softmax-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "항목 하나가 클래스 하나인 관점",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "importance-sampling-softmax",
+      "label": "중요도 샘플링과 소프트맥스",
+      "parent": "sampled-softmax-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Bengio & Senecal의 가중 중요도 샘플링",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
