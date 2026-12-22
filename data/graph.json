@@ -270498,12 +270498,15 @@
       "label": "배치 크기와 음성 수",
       "parent": "in-batch-negatives-sampling",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "배치가 클수록 음성이 많아지는 관계",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "logq-correction"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "train-serve-score-gap",
@@ -278400,6 +278403,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "보정된 학습 손실이 아니라 순위 지표로 평가",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cross-batch-negative-sampling",
+      "label": "교차 배치 음성 샘플링",
+      "parent": "batch-size-negatives-tradeoff",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이전 배치 임베딩을 재사용해 음성 수를 늘리는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "gradient-cache",
+      "label": "그래디언트 캐시",
+      "parent": "batch-size-negatives-tradeoff",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 배치를 메모리 제약 안에서 나눠 계산",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "in-batch-expected-objective",
+      "label": "기대 배치 목적함수",
+      "parent": "batch-size-negatives-tradeoff",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배치 샘플링이 전체 목적함수와 어긋나는 이유",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "temperature-and-batch",
+      "label": "온도와 배치 크기",
+      "parent": "batch-size-negatives-tradeoff",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "contrastive 학습에서 온도·배치의 상호작용",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
