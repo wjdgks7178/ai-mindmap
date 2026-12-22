@@ -270532,12 +270532,15 @@
       "label": "잘못된 Q 추정의 위험",
       "parent": "logq-correction",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "빈도 추정 오류가 만드는 새 편향",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "hash-frequency-estimator"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "reward-weighted-loss",
@@ -278503,6 +278506,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "음성 레이블이 사실은 미표기일 수 있다는 시각",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "q-estimate-diagnostics",
+      "label": "Q 추정 진단",
+      "parent": "wrong-q-estimate-risk",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추정 Q 분포와 정확한 카운트를 비교하는 점검법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "logq-vs-logq-prime",
+      "label": "log Q와 log Q′",
+      "parent": "wrong-q-estimate-risk",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성 제외 분포를 대용으로 쓸 때의 오차",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "recency-window-frequency",
+      "label": "최근 구간 윈도 빈도",
+      "parent": "wrong-q-estimate-risk",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최근 데이터만으로 항목 빈도를 세는 방법",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
