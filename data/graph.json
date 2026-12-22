@@ -270722,12 +270722,16 @@
       "label": "공통 지지 가정",
       "parent": "off-policy-evaluation-recsys",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "목표 정책 행동을 로깅도 가끔 골랐어야 함",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "ips-estimator",
+        "logging-policy-propensity"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "open-bandit-pipeline",
@@ -279017,6 +279021,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "추천 로그에 확률·정책 버전을 남기는 형식",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "mips-estimator",
+      "label": "MIPS 추정기",
+      "parent": "common-support-assumption",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "행동 임베딩의 주변 중요도 가중으로 큰 행동 공간 OPE",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "weak-overlap-variance",
+      "label": "약한 겹침과 분산",
+      "parent": "common-support-assumption",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지지는 있으나 확률이 작아 w가 커지는 문제",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "epsilon-greedy-logging",
+      "label": "ε-greedy 로깅",
+      "parent": "common-support-assumption",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색 확률로 지지를 넓혀 평가 가능한 로그 수집",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "large-action-space-ope",
+      "label": "큰 행동 공간 OPE",
+      "parent": "common-support-assumption",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "항목이 수천~수백만일 때 IPS가 무너지는 이유",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
