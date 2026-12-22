@@ -270009,12 +270009,15 @@
       "label": "Lanczos 절단 SVD",
       "parent": "hybridsvd",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "희소 행렬의 상위 특이값을 빠르게 구하기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "hybridsvd"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "scaled-svd-debiasing",
@@ -277567,6 +277570,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "인기도를 부트스트랩으로 개인화하는 콜드스타트 기법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ritz-vectors-restart",
+      "label": "Ritz 벡터와 재시작",
+      "parent": "lanczos-truncated-svd",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "부분공간의 근사 특이벡터를 남기고 반복을 다시 시작",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "reorthogonalization",
+      "label": "재직교화",
+      "parent": "lanczos-truncated-svd",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "반올림 오차로 깨진 직교성을 복구하는 단계",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "randomized-svd",
+      "label": "랜덤화 SVD",
+      "parent": "lanczos-truncated-svd",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무작위 투영으로 빠르게 근사하는 절단 SVD",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "svds-propack-arpack",
+      "label": "svds 솔버 선택(ARPACK·PROPACK)",
+      "parent": "lanczos-truncated-svd",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SciPy 희소 SVD의 솔버 차이",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
