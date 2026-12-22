@@ -270564,12 +270564,16 @@
       "label": "해시 충돌의 영향",
       "parent": "streaming-frequency-estimation",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "서로 다른 항목이 한 칸을 공유할 때",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "count-min-sketch",
+        "wrong-q-estimate-risk"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "moving-average-alpha",
@@ -278611,6 +278615,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "스트림에서 자주 나오는 항목 찾기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "heavy-hitter-separation",
+      "label": "헤비 히터 분리",
+      "parent": "hash-collision-effects",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상위 인기 항목은 별도 정확 카운터로 관리",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "hash-width-depth-tradeoff",
+      "label": "폭·깊이 트레이드오프",
+      "parent": "hash-collision-effects",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공간을 늘려 충돌 오차를 줄이는 관계",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "max-vs-min-aggregation",
+      "label": "max·min 집계 방향",
+      "parent": "hash-collision-effects",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "간격 추정과 빈도 추정에서 집계 방향이 다른 이유",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
