@@ -271290,12 +271290,16 @@
       "label": "MMR의 척도 정규화",
       "parent": "mmr-algorithm",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "관련도와 유사도 범위를 맞추기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "mmr-in-rag",
+        "min-max-normalization"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "summac-evaluation",
@@ -280857,6 +280861,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "최적 k개 선택이 어려워 그리디를 쓰는 이유",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "cosine-range-shift",
+      "label": "코사인 범위 이동",
+      "parent": "similarity-normalization-mmr",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "(1+cos)/2로 [0,1]에 맞추기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "rank-based-normalization",
+      "label": "랭크 기반 정규화",
+      "parent": "similarity-normalization-mmr",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분포 모양에 둔감한 정규화",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "lambda-effect-scale",
+      "label": "λ 효과와 점수 규모",
+      "parent": "similarity-normalization-mmr",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "척도에 따라 λ의 의미가 달라지는 문제",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
