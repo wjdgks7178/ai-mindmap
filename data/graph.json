@@ -270784,12 +270784,15 @@
       "label": "nDCG의 일관성 문제",
       "parent": "unbiased-dcg",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정규화가 순서를 뒤집을 수 있는 이유",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "offline-online-correlation"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "offline-online-correlation",
@@ -279223,6 +279226,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "1차 피드에서 2차 피드로 들어가는 인터페이스",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ideal-dcg-unobservable",
+      "label": "이상적 DCG의 비관측성",
+      "parent": "ndcg-inconsistency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "iDCG를 구하려면 진짜 품질 ρ(x)가 필요한 문제",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "post-normalised-dcg",
+      "label": "사후 정규화 DCG",
+      "parent": "ndcg-inconsistency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균 후 iDCG(D)로 한 번만 나누는 방식",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "ndcg-outlier-argument",
+      "label": "nDCG의 이상치 완화 논거",
+      "parent": "ndcg-inconsistency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정규화가 극단값 영향을 줄이는 점",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "metric-aggregation-order",
+      "label": "지표 집계 순서",
+      "parent": "ndcg-inconsistency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플별 정규화 후 평균 vs 평균 후 정규화",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
