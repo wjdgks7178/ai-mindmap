@@ -271080,12 +271080,16 @@
       "label": "다양성의 거리 선택",
       "parent": "intra-list-diversity",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "장르·임베딩 중 어떤 거리를 쓸지",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "gaussian-ild",
+        "dispersion-metric"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "self-information-surprisal",
@@ -280095,6 +280099,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "동일성·대칭성·삼각부등식",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "jaccard-distance-genre",
+      "label": "자카드 거리(장르)",
+      "parent": "distance-choice-diversity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "장르 집합의 교집합/합집합으로 거리 정의",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "svd-item-embedding-distance",
+      "label": "SVD 항목 임베딩 거리",
+      "parent": "distance-choice-diversity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상호작용 행렬의 SVD로 얻은 벡터 간 거리",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "taxonomy-distance",
+      "label": "분류 체계 거리",
+      "parent": "distance-choice-diversity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "카테고리 트리 상의 거리로 다양성 측정",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "same-genre-zero-dispersion",
+      "label": "같은 장르 집합과 분산도 0",
+      "parent": "distance-choice-diversity",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "희소 특징에서 분산도가 0이 되는 현상",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
