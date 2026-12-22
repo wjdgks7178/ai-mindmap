@@ -270361,12 +270361,15 @@
       "label": "배포 전 재학습",
       "parent": "holdout-last-month-eval",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "검증·테스트 구간까지 포함해 최종 학습",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "test-period-length"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "unsampled-metrics",
@@ -278008,6 +278011,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "사용자별 마지막 항목만 테스트로 쓰는 분할",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "refit-fixed-epochs",
+      "label": "재학습 시 에폭 고정",
+      "parent": "retrain-before-deploy",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검증에서 고른 에폭·조기종료 값을 재학습에 그대로 쓰기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "incremental-vs-full-retrain",
+      "label": "증분 학습 vs 전체 재학습",
+      "parent": "retrain-before-deploy",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 데이터만 갱신할지 전부 다시 학습할지",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "validation-split-alignment",
+      "label": "검증-테스트 분할 일치",
+      "parent": "retrain-before-deploy",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검증 방식이 테스트와 맞아야 재학습이 이득",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
