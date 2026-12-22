@@ -270391,12 +270391,15 @@
       "label": "ALS의 병렬성",
       "parent": "alternating-learning-user-item",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자별 풀이가 서로 독립인 이유",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "mapreduce-block-sharding"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "als-vs-sgd-practice",
@@ -278137,6 +278140,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "p_ui와 c_ui를 따로 두는 설계",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "als-sync-barrier",
+      "label": "ALS 동기화 지점",
+      "parent": "embarrassingly-parallel-als",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자 단계와 항목 단계 사이의 배리어",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "gpu-batched-als",
+      "label": "GPU 배치 ALS",
+      "parent": "embarrassingly-parallel-als",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자 여러 명의 선형계를 한 번에 푸는 구현",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "als-load-imbalance",
+      "label": "인기 항목 작업 불균형",
+      "parent": "embarrassingly-parallel-als",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상호작용이 많은 항목이 만드는 부하 쏠림",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
