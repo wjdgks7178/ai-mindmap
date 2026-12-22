@@ -270376,12 +270376,15 @@
       "label": "비샘플링 지표",
       "parent": "holdout-last-month-eval",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전체 후보에서 계산한 순위 지표",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "mean-percentage-ranking"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "embarrassingly-parallel-als",
@@ -278047,6 +278050,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "검증 방식이 테스트와 맞아야 재학습이 이득",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "sampled-metric-correction",
+      "label": "샘플링 지표 보정",
+      "parent": "unsampled-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "편향·MSE를 줄이는 보정 추정",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "sampled-metrics-inconsistency",
+      "label": "샘플링 지표의 불일치",
+      "parent": "unsampled-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플 크기에 따라 알고리즘 우열이 뒤집히는 현상",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "auc-linear-rank",
+      "label": "AUC의 선형성",
+      "parent": "unsampled-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순위에 선형이라 샘플링해도 불편추정인 이유",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "batched-full-ranking",
+      "label": "배치 전체 순위 계산",
+      "parent": "unsampled-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "행렬곱을 배치로 나눠 전체 순위 구하기",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
