@@ -270415,12 +270415,15 @@
       "label": "WRMF 손실",
       "parent": "alternating-learning-user-item",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "신뢰도 가중 행렬 분해 목적함수",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "implicit-alpha-tuning"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "als-convergence-local-minimum",
@@ -278098,6 +278101,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "행렬곱을 배치로 나눠 전체 순위 구하기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "yty-precompute-trick",
+      "label": "YᵀY 사전계산 트릭",
+      "parent": "wrmf-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자별 비용을 비영 관측 수에 비례하게 만드는 분해",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "confidence-function-log",
+      "label": "로그 신뢰도 함수",
+      "parent": "wrmf-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "c = 1 + α·log(1 + r/ε)로 헤비유저 편향 줄이기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "preference-vs-confidence",
+      "label": "선호와 신뢰도의 분리",
+      "parent": "wrmf-loss",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "p_ui와 c_ui를 따로 두는 설계",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
