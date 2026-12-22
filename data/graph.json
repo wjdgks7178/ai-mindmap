@@ -270270,12 +270270,15 @@
       "label": "부정 서브샘플링",
       "parent": "logistic-mf",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "0 칸을 덜 뽑고 α를 낮춰 근사",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "implicit-alpha-tuning"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "mapreduce-block-sharding",
@@ -277761,6 +277764,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "비영 좌표에만 비례한 시간으로 업데이트",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "negative-sampling-strategies",
+      "label": "음성 표본 추출 전략",
+      "parent": "negative-subsampling-lmf",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "균등 vs 인기 비례 추출이 편향에 미치는 영향",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "positive-negative-balance-alpha",
+      "label": "양성·음성 균형 α",
+      "parent": "negative-subsampling-lmf",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성/음성 총 무게가 비슷해지도록 α 정하기",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "one-class-cf",
+      "label": "원클래스 협업 필터링",
+      "parent": "negative-subsampling-lmf",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "긍정과 미표기(unlabeled)만 있는 데이터 문제 설정",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
