@@ -271041,12 +271041,15 @@
       "label": "Gaussian ILD(GILD)",
       "parent": "intra-list-diversity",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "ILD와 분산도를 잇는 가우시안 지표",
       "aka": [],
-      "related": [],
-      "added": "2026-12-21"
+      "related": [
+        "dispersion-metric"
+      ],
+      "added": "2026-12-21",
+      "done": "2026-12-22"
     },
     {
       "id": "topic-diversification",
@@ -280044,6 +280047,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "관련성을 크게 둘 때 분산도가 실패하는 경우",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "gaussian-kernel-distance",
+      "label": "가우시안 커널 거리",
+      "parent": "gaussian-ild",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유사도 커널을 거리로 바꾼 d_K = √(2−2K)",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "median-heuristic-sigma",
+      "label": "중앙값 휴리스틱(σ)",
+      "parent": "gaussian-ild",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "쌍별 거리의 중앙값으로 대역폭을 정하는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "adaptive-sigma-greedy",
+      "label": "적응형 σ 그리디",
+      "parent": "gaussian-ild",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "선택된 집합이 바뀔 때마다 σ를 다시 계산",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-22"
+    },
+    {
+      "id": "distance-metric-axioms",
+      "label": "거리 공리",
+      "parent": "gaussian-ild",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동일성·대칭성·삼각부등식",
       "aka": [],
       "related": [],
       "added": "2026-12-22"
