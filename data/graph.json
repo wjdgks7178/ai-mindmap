@@ -273773,12 +273773,16 @@
    "label": "차분 후 AIC 비교 금지",
    "parent": "aicc",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "d가 다르면 비교 불가.",
+   "summary": "d가 다르면 우도 대상 데이터가 달라 정보 기준 비교가 무효. d는 단위근 검정으로 정한다",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "hyndman-khandakar",
+    "bic-vs-aic"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "adf-test",
@@ -289681,6 +289685,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "AIC와 BIC가 틀리는 방향의 차이",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "diffuse-initialization",
+   "label": "확산 초기화",
+   "parent": "information-criteria-differencing-caveat",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "차분 모형에서 초기 상태를 다루는 방법과 AIC 영향",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "likelihood-on-differenced-data",
+   "label": "차분 데이터 위의 우도",
+   "parent": "information-criteria-differencing-caveat",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "d에 따라 우도 정의가 달라지는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "constant-term-in-ic",
+   "label": "정보 기준에서의 상수항",
+   "parent": "information-criteria-differencing-caveat",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상수를 모수로 세고 같은 d에서 비교하기",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
