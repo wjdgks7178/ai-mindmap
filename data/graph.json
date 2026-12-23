@@ -273878,12 +273878,15 @@
    "label": "Ljung-Box 자유도",
    "parent": "ljung-box-test-arima",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모수 수 보정.",
+   "summary": "ARMA 잔차 Ljung-Box의 χ² 자유도는 ℓ−(p+q). 보정 무시 시 기각률 1.7%로 보수적",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "portmanteau-test"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "scaling-mean-abs",
@@ -290098,6 +290101,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "예측구간 가정 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "conservative-test-size",
+   "label": "보수적 검정",
+   "parent": "ljung-box-dof",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "명목 수준보다 덜 기각하는 검정의 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "acorr-ljungbox-model-df",
+   "label": "acorr_ljungbox model_df 사용",
+   "parent": "ljung-box-dof",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "statsmodels에서 자유도 보정 지정하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "lag-must-exceed-parameters",
+   "label": "시차가 모수 수보다 커야 하는 이유",
+   "parent": "ljung-box-dof",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ℓ ≤ p+q이면 자유도가 0 이하",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "fitdf-r-box-test",
+   "label": "R Box.test fitdf",
+   "parent": "ljung-box-dof",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "R에서 자유도 보정하는 인자",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
