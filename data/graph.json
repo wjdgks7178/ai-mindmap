@@ -5124,7 +5124,7 @@
    "summary": "여러 검색 순위를 1/(rank+k)로 합산(k=60 권장, Azure 문서). 점수 척도 정규화 불필요. 직접 계산 예: d1 0.03252>d3 0.03227>d2 0.01613>d4 0.01587.",
    "added": "2026-11-02",
    "related": [],
-   "done": "2026-11-28"
+   "done": "2026-12-23"
   },
   {
    "id": "bm25-formula",
@@ -286856,6 +286856,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "순위 위치로 점수",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "rank-constant-k",
+   "label": "순위 상수 k",
+   "parent": "reciprocal-rank-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기본 60",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "rank-based-vs-score-based-fusion",
+   "label": "순위 기반 vs 점수 기반 융합",
+   "parent": "reciprocal-rank-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "척도 차이 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cormack-rrf-origin",
+   "label": "RRF의 기원",
+   "parent": "reciprocal-rank-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Cormack 외",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
