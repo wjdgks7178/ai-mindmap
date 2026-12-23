@@ -273248,12 +273248,16 @@
    "label": "반사실 기준선",
    "parent": "algorithm-audit",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "알고리즘이 없었다면의 비교 기준.",
+   "summary": "알고리즘이 없었다면의 비교선을 홀드아웃·시간 역순·소크퍼핏·전후로 고르는 문제",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "randomized-holdout-feed",
+    "sock-puppet-audit"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "dark-pattern-recsys",
@@ -289243,6 +289247,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "근이 복소수 쌍일 때 사이클이 생기는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "baseline-selection-checklist",
+   "label": "기준선 선택 체크리스트",
+   "parent": "audit-counterfactual-baseline",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대조군의 대표성·무작위·시기·대칭성 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "paired-comparison-audit",
+   "label": "짝지은 비교 감사",
+   "parent": "audit-counterfactual-baseline",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "같은 사용자에게 두 피드를 보여 비교하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pre-post-algorithm-change",
+   "label": "알고리즘 변경 전후 비교",
+   "parent": "audit-counterfactual-baseline",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "변경 시점 전후의 시간 교란",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "asymmetric-treatment-effect",
+   "label": "처치 효과의 비대칭",
+   "parent": "audit-counterfactual-baseline",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "켤 때와 끌 때 효과가 다른 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
