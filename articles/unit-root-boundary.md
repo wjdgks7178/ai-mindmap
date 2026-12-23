@@ -49,5 +49,5 @@ print(adfuller(ar1(0.9))[1], adfuller(ar1(1.0))[1])   # 작은 p vs 큰 p
 | [AR의 정상성 제약](#ar-stationarity-constraints) | 상위 노드. 정상 조건 전체 |
 
 ## 더 읽을거리
-- [Forecasting: Principles and Practice (3판) 9장 ARIMA](https://otexts.com/fpp3/arima.html) — 정상성과 차분(검색 결과에서 확인한 일반 출처, 이 노드에서는 직접 열지 않음).
-- [statsmodels adfuller 문서](https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html) — ADF 검정 사용법(검색 결과에서 확인한 일반 출처, 열지는 않음).
+- [statsmodels adfuller 문서](https://www.statsmodels.org/stable/generated/statsmodels.tsa.stattools.adfuller.html) — 귀무가설은 "단위근이 있다", p값이 유의수준보다 크면 단위근을 기각하지 못한다(열어 확인).
+- 정상성·차분의 일반 설명은 [AR의 정상성 제약](#ar-stationarity-constraints) 노드(FPP3 기준)를 참고. FPP3 사이트 본문은 이 실행에서 열지 못했다.
