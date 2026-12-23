@@ -273769,12 +273769,16 @@
    "label": "시계열 교차검증 vs AIC",
    "parent": "aicc",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "실제 예측 성능 비교.",
+   "summary": "정보 기준(훈련 적합도+벌점)과 롤링 원점 교차검증(실제 예측 오차)의 차이와 사용 순서",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "information-criteria-differencing-caveat",
+    "bic-vs-aic"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "information-criteria-differencing-caveat",
@@ -289825,6 +289829,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "분기 4·월 12 등 m 지정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "tscv-multi-step",
+   "label": "다단계 교차검증",
+   "parent": "time-series-cross-validation-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "h단계 오차로 점수를 내는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "residual-rmse-vs-cv-rmse",
+   "label": "잔차 RMSE vs 교차검증 RMSE",
+   "parent": "time-series-cross-validation-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 적합 잔차가 예측 오차보다 낮은 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "kfold-cv-misuse-time-series",
+   "label": "K-겹 교차검증의 시계열 오용",
+   "parent": "time-series-cross-validation-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 순서를 섞어 미래 정보가 새는 문제",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
