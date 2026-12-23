@@ -272612,12 +272612,13 @@
    "label": "첫 토큰 정확도 의존",
    "parent": "constrained-decoding-trie",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "접두사 방식의 구조적 한계",
+   "summary": "접두사 탈락 시 하위 항목 전체가 사라져 앞 토큰이 성능을 좌우",
    "aka": [],
    "related": [],
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "post-filtering-vs-constrained",
@@ -287031,6 +287032,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "도메인 지식 주입 두 길 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "early-beam-pruning",
+   "label": "조기 빔 가지치기",
+   "parent": "first-token-accuracy-dependence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "빔에서 앞쪽 접두사가 탈락하는 현상과 측정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "taal-alignment",
+   "label": "TAAL 시간적 자기회귀 정렬",
+   "parent": "first-token-accuracy-dependence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "앞 두 토큰 결합 분포를 이력에 정렬하는 학습",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pmi-prefix-rerank",
+   "label": "PMI 접두사 재순위",
+   "parent": "first-token-accuracy-dependence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "전역 인기를 나눠 빔 후보를 다시 매기기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "beam-width-tradeoff",
+   "label": "빔 폭과 비용의 절충",
+   "parent": "first-token-accuracy-dependence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "빔을 넓힐 때 정확도 vs 지연",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
