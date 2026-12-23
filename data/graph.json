@@ -273816,12 +273816,16 @@
    "label": "ndiffs",
    "parent": "kpss-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "필요한 차분 횟수 추정.",
+   "summary": "정상성 검정을 차분 수준별로 반복해 필요한 d를 추정하는 휴리스틱",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "adf-test",
+    "pmdarima-auto-arima"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "kpss-adf-combined",
@@ -289916,6 +289920,42 @@
    "status": "planned",
    "priority": 5,
    "summary": "검정통계량·p값·임계값·시차",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "nsdiffs",
+   "label": "nsdiffs",
+   "parent": "ndiffs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계절 차분 횟수를 추정하는 함수",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pp-test",
+   "label": "Phillips–Perron 검정",
+   "parent": "ndiffs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "ADF의 대안 단위근 검정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ndiffs-test-disagreement",
+   "label": "ndiffs 검정 불일치",
+   "parent": "ndiffs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "KPSS와 ADF가 다른 d를 줄 때",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
