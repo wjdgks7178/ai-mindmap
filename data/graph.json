@@ -272881,12 +272881,15 @@
    "label": "집단별 데이터 불균형",
    "parent": "user-side-fairness",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기록량 차이가 만드는 품질 격차",
+   "summary": "기록량 차이로 활발한 사용자에게 모델이 치우쳐 생기는 품질 격차",
    "aka": [],
-   "related": [],
-   "added": "2026-12-21"
+   "related": [
+    "cold-start"
+   ],
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "fairness-notion-selection",
@@ -287371,6 +287374,42 @@
    "status": "planned",
    "priority": 5,
    "summary": "8·4비트 양자화로 지연·메모리 절감",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "active-inactive-user-gap",
+   "label": "활발·비활발 사용자 격차",
+   "parent": "group-data-imbalance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "활동량으로 나눈 집단의 NDCG 차이 측정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "fair-reranking-constraint",
+   "label": "공정성 제약 재순위화",
+   "parent": "group-data-imbalance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "기본 추천기 위에 집단 공정성 제약을 얹는 후처리",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "fairness-utility-sacrifice",
+   "label": "유리 집단 성능 희생",
+   "parent": "group-data-imbalance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "공정화가 유리한 집단 품질을 낮추는 절충",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
