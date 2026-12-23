@@ -272796,12 +272796,13 @@
    "label": "인기 가중 그라운딩",
    "parent": "generate-then-map-grounding",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "매핑 거리에 인기도·협업 통계 반영",
+   "summary": "거리를 (1+인기)^γ로 나눠 인기·협업 정보를 그라운딩에 반영",
    "aka": [],
    "related": [],
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "full-catalog-ranking-eval",
@@ -287229,6 +287230,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "LLM에게 제목 동일성 판정을 맡기는 방식과 한계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pda-popularity-deconfounding",
+   "label": "PDA 인기 편향 제거",
+   "parent": "popularity-weighted-grounding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "예측 점수를 인기도로 재가중하는 원 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "gamma-hyperparameter-tuning",
+   "label": "γ 인기 영향도 튜닝",
+   "parent": "popularity-weighted-grounding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인기 가중을 얼마나 줄지 정하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cf-score-as-grounding-signal",
+   "label": "CF 점수를 그라운딩 신호로",
+   "parent": "popularity-weighted-grounding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "전통 추천 모델 점수를 거리 보정에 쓰기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "nearest-item-rank-invariance",
+   "label": "최근접 항목 순위 불변성",
+   "parent": "popularity-weighted-grounding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "min 정규화가 1위를 고정하는 성질",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
