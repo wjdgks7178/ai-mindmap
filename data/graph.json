@@ -273498,12 +273498,15 @@
    "label": "단위근 경계",
    "parent": "ar-stationarity-constraints",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "φ=1일 때 랜덤워크.",
+   "summary": "φ=1이면 랜덤워크가 되어 분산이 t에 비례해 증가, φ=0.99와 검정으로 구별 어려움",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "ar-stationarity-constraints"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "ar2-stationarity-triangle",
@@ -288818,6 +288821,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "대체 텍스트·색 대비 등 접근성 고려",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "random-walk-variance",
+   "label": "랜덤워크의 분산 증가",
+   "parent": "unit-root-boundary",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충격이 누적되어 분산이 t에 비례하는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "near-unit-root",
+   "label": "준단위근",
+   "parent": "unit-root-boundary",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "φ가 1에 매우 가까운 정상 과정의 구별 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "spurious-regression",
+   "label": "가짜 회귀",
+   "parent": "unit-root-boundary",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "단위근 계열끼리 회귀하면 관계가 있는 듯 보이는 문제",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
