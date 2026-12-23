@@ -272638,12 +272638,15 @@
    "label": "제목→항목 매칭",
    "parent": "ood-at-k-metric",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "생성된 제목을 카탈로그 항목에 대응시키는 규칙",
+   "summary": "자유 텍스트 제목을 카탈로그 항목에 대응시키는 규칙과 그 편향",
    "aka": [],
-   "related": [],
-   "added": "2026-12-21"
+   "related": [
+    "constrained-decoding-trie"
+   ],
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "recllm-cgen-token",
@@ -287129,6 +287132,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "신선도·지역·재고를 디코딩 단계에서 강제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "fuzzy-matching-threshold",
+   "label": "퍼지 매칭 임계값",
+   "parent": "title-to-item-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "유사도 컷오프가 오탐·미탐을 바꾸는 방식",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "embedding-nearest-item",
+   "label": "임베딩 최근접 항목 매칭",
+   "parent": "title-to-item-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "의미 유사도로 생성 제목을 항목에 붙이기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "matcher-net-bias",
+   "label": "매처의 순편향",
+   "parent": "title-to-item-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "과소·과대 계상 방향을 숫자로 재기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "catalog-dependent-hallucination",
+   "label": "카탈로그별 환각률 차이",
+   "parent": "title-to-item-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "영화·식당·장난감 카탈로그에서 환각률이 다른 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
