@@ -273801,12 +273801,15 @@
    "label": "ADF 검정",
    "parent": "kpss-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "귀무가설이 단위근인 검정.",
+   "summary": "귀무가설이 단위근인 검정. 기각 실패는 단위근 확정이 아니며 φ가 1에 가까우면 검정력이 낮음",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "unit-root-boundary"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "ndiffs",
@@ -289865,6 +289868,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "시간 순서를 섞어 미래 정보가 새는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "adf-test-power",
+   "label": "ADF 검정의 검정력",
+   "parent": "adf-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "φ와 표본 길이에 따른 기각 비율",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "adf-regression-options",
+   "label": "ADF 회귀 옵션",
+   "parent": "adf-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상수·추세 포함 여부와 시차 선택",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "structural-break-unit-root",
+   "label": "구조 변화와 단위근 검정",
+   "parent": "adf-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "구조 변화가 있으면 단위근 검정이 틀리는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "adfuller-return-values",
+   "label": "adfuller 반환값 읽기",
+   "parent": "adf-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 5,
+   "summary": "검정통계량·p값·임계값·시차",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
