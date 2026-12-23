@@ -273528,12 +273528,16 @@
    "label": "AR의 충격 반응",
    "parent": "ar-stationarity-constraints",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "충격이 시간이 지나며 줄어드는 모습.",
+   "summary": "충격 1이 시간에 따라 남는 크기 ψ_h. AR(1)은 φ^h, 반감기 ln0.5/lnφ",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "unit-root-boundary",
+    "ar2-stationarity-triangle"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "characteristic-roots",
@@ -288908,6 +288912,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "자기상관으로 AR 계수를 구하는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "half-life-of-shock",
+   "label": "충격의 반감기",
+   "parent": "impulse-response-ar",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충격이 절반으로 줄어드는 시점 계산",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "long-run-cumulative-effect",
+   "label": "장기 누적 효과",
+   "parent": "impulse-response-ar",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충격 반응의 합 1/(1−φ)",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "forecast-interval-widening",
+   "label": "예측구간이 넓어지는 이유",
+   "parent": "impulse-response-ar",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "충격 반응으로 보는 예측 오차 누적",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ar-acf-decay",
+   "label": "AR의 ACF 감쇠",
+   "parent": "impulse-response-ar",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자기상관이 φ^h로 줄어드는 모양",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
