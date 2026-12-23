@@ -273734,12 +273734,16 @@
    "label": "ARIMA의 상수항",
    "parent": "hyndman-khandakar",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "d와 상수의 관계.",
+   "summary": "상수 c와 d의 조합이 0·평균·상수·직선·곡선 중 어떤 장기 예측을 낳는지",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "hyndman-khandakar",
+    "ar2-stationarity-triangle"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "bic-vs-aic",
@@ -289721,6 +289725,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "상수를 모수로 세고 같은 d에서 비교하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "drift-in-arima",
+   "label": "ARIMA 드리프트",
+   "parent": "arima-constant-term",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "d=1에서 c≠0이 만드는 직선 예측",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cyclic-forecast-condition",
+   "label": "순환 예측 조건",
+   "parent": "arima-constant-term",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AR(2)에서 φ₁²+4φ₂<0일 때 나타나는 사이클",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "c-mu-conversion",
+   "label": "c와 μ의 변환",
+   "parent": "arima-constant-term",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "c=μ(1−Σφ)로 두 표현 오가기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "trend-t-vs-c-statsmodels",
+   "label": "statsmodels trend 옵션",
+   "parent": "arima-constant-term",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "'n','c','t','ct'의 의미",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
