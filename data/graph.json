@@ -273661,12 +273661,15 @@
    "label": "Wold 분해",
    "parent": "ar-as-ma-infinity",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정상 과정의 MA(∞) 표현 정리.",
+   "summary": "공분산 정상 시계열은 MA(∞) + 결정적 부분으로 표현된다는 존재 정리",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "psi-weights"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "psi-weights",
@@ -289528,6 +289531,54 @@
    "status": "planned",
    "priority": 5,
    "summary": "공정 관리에서 EWMA 쓰기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "covariance-stationarity",
+   "label": "공분산 정상성",
+   "parent": "wold-decomposition",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균·분산·자기공분산이 시간에 따라 변하지 않는 조건",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "deterministic-component",
+   "label": "결정적 성분",
+   "parent": "wold-decomposition",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "과거 값으로 완전히 결정되는 사인파 같은 성분",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "square-summable-coefficients",
+   "label": "제곱합 유한 계수",
+   "parent": "wold-decomposition",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "Wold 계수가 만족해야 하는 조건",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "minimum-phase-filter",
+   "label": "최소위상 필터",
+   "parent": "wold-decomposition",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "인과적이고 역필터도 안정한 MA 표현",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
