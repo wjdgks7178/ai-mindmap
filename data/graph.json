@@ -272809,12 +272809,18 @@
    "label": "전체 카탈로그 순위 평가",
    "parent": "generate-then-map-grounding",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "작은 후보 집합이 아닌 전체에서 평가",
+   "summary": "정답을 카탈로그 전체와 겨루게 하는 평가 vs 샘플링 평가의 편향",
    "aka": [],
-   "related": [],
-   "added": "2026-12-21"
+   "related": [
+    "precision-at-k",
+    "map-metric",
+    "sampled-metrics-bias",
+    "sampled-metric-correction"
+   ],
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "inference-latency-title-decoding",
@@ -287278,6 +287284,42 @@
    "status": "planned",
    "priority": 5,
    "summary": "min 정규화가 1위를 고정하는 성질",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "auc-sampling-consistency",
+   "label": "AUC의 샘플링 일관성",
+   "parent": "full-catalog-ranking-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "샘플링해도 값이 유지되는 유일한 지표",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "full-ranking-cost-reduction",
+   "label": "전체 순위 평가 비용 절감",
+   "parent": "full-catalog-ranking-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "전체 항목 점수화를 빠르게 하는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "candidate-set-size-disclosure",
+   "label": "후보 집합 크기 확인",
+   "parent": "full-catalog-ranking-eval",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "논문 표를 읽을 때 후보 수부터 보는 습관",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
