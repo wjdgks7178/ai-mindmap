@@ -273832,12 +273832,16 @@
    "label": "KPSS+ADF 병용",
    "parent": "kpss-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "두 검정 교차 확인.",
+   "summary": "가설이 반대인 ADF와 KPSS를 함께 돌려 네 가지 조합으로 판단",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "adf-test",
+    "ndiffs"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "portmanteau-test",
@@ -289956,6 +289960,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "KPSS와 ADF가 다른 d를 줄 때",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "conflicting-stationarity-tests",
+   "label": "정상성 검정의 충돌",
+   "parent": "kpss-adf-combined",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ADF와 KPSS가 모두 기각될 때의 원인",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "inconclusive-stationarity-tests",
+   "label": "정상성 검정의 증거 부족",
+   "parent": "kpss-adf-combined",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "둘 다 기각하지 못할 때의 대응",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "d0-d1-model-comparison",
+   "label": "d=0, d=1 두 후보 비교",
+   "parent": "kpss-adf-combined",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "검정이 갈릴 때 두 모형을 예측 성능으로 비교",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
