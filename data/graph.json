@@ -273544,12 +273544,16 @@
    "label": "특성근",
    "parent": "ar-stationarity-constraints",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정상성을 근의 위치로 판정.",
+   "summary": "AR 정상성을 다항식 근이 단위원 밖(지연 다항식) 또는 안(특성방정식)인지로 판정",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "unit-root-boundary",
+    "ar2-stationarity-triangle"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "ma1-weights-decay",
@@ -289191,6 +289195,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "큰 차수가 급변을 누르는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "lag-polynomial",
+   "label": "지연 다항식",
+   "parent": "characteristic-roots",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "L 연산자로 AR·MA를 다항식으로 쓰는 표현",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "sign-convention-armaprocess",
+   "label": "ArmaProcess 부호 관례",
+   "parent": "characteristic-roots",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AR 계수를 1,−φ 형태로 넣는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "roots-near-unit-circle",
+   "label": "단위원 근처의 근",
+   "parent": "characteristic-roots",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "절댓값이 1에 가까워 정상 판정이 불안정한 경우",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "complex-roots-oscillation",
+   "label": "복소근과 진동",
+   "parent": "characteristic-roots",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근이 복소수 쌍일 때 사이클이 생기는 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
