@@ -273722,12 +273722,16 @@
    "label": "pmdarima auto_arima",
    "parent": "hyndman-khandakar",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "파이썬 구현.",
+   "summary": "파이썬에서 Hyndman-Khandakar 단계 탐색으로 ARIMA 차수를 자동 선택하는 함수",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "hyndman-khandakar",
+    "stepwise-vs-exhaustive-arima"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "arima-constant-term",
@@ -289773,6 +289777,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "'n','c','t','ct'의 의미",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "auto-arima-default-aic-vs-aicc",
+   "label": "auto_arima 기본 기준 AIC vs R의 AICc",
+   "parent": "pmdarima-auto-arima",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구마다 기본 정보 기준이 다른 점",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "auto-arima-random-search",
+   "label": "auto_arima 무작위 탐색",
+   "parent": "pmdarima-auto-arima",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "n_fits개 후보만 적합하는 대안",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "auto-arima-trace-debug",
+   "label": "auto_arima trace 디버깅",
+   "parent": "pmdarima-auto-arima",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 5,
+   "summary": "후보별 적합 상태를 출력해 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "seasonal-arima-m-parameter",
+   "label": "계절 주기 m 설정",
+   "parent": "pmdarima-auto-arima",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "분기 4·월 12 등 m 지정",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
