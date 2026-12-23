@@ -273368,12 +273368,15 @@
    "label": "트리 강화 임베딩",
    "parent": "post-hoc-vs-intrinsic-explanation",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "결정 트리와 임베딩을 결합한 설명 가능 모델.",
+   "summary": "GBDT 규칙을 임베딩 주의망에 넣어 정확도와 설명을 함께 얻는 내재적 모델",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "explicit-factor-model"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "model-agnostic-explainer",
@@ -288472,6 +288475,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "유사도 같은 간단한 모델로 복잡 모델의 추천을 설명",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "gbdt-cross-features",
+   "label": "GBDT 교차 특징",
+   "parent": "tree-enhanced-embedding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트리 리프를 교차 특징 규칙으로 쓰기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "attention-as-explanation",
+   "label": "주의 점수를 설명으로 쓰기",
+   "parent": "tree-enhanced-embedding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 높은 요소를 추천 이유로 제시하는 방식과 논쟁",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "logloss-vs-ndcg-gap",
+   "label": "logloss와 NDCG의 괴리",
+   "parent": "tree-enhanced-embedding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "확률 정확도와 순위 품질이 따로 노는 경우",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "unseen-cross-generalization",
+   "label": "보지 못한 교차의 일반화",
+   "parent": "tree-enhanced-embedding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "트리 규칙이 새 조합에 약한 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
