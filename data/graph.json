@@ -273646,12 +273646,15 @@
    "label": "지수가중 vs 단순 이동평균",
    "parent": "ma-smoothing-vs-ma-model",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가중 방식 차이.",
+   "summary": "SMA는 최근 n개 동일 가중, EWMA는 모든 과거에 지수 감쇠 가중. α=2/(n+1)로 평균 나이 대응",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "centered-moving-average"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "wold-decomposition",
@@ -289489,6 +289492,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "q+1시차부터 분산이 고정되는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "mean-age-of-weights",
+   "label": "가중치의 평균 나이",
+   "parent": "ewma-vs-sma",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SMA (n−1)/2, EWMA (1−α)/α 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "alpha-estimation-sse",
+   "label": "α 추정(SSE 최소화)",
+   "parent": "ewma-vs-sma",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제곱오차합 최소화로 α와 초기 수준 구하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ewma-control-chart",
+   "label": "EWMA 관리도",
+   "parent": "ewma-vs-sma",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 5,
+   "summary": "공정 관리에서 EWMA 쓰기",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
