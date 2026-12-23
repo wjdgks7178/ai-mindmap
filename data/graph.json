@@ -273571,12 +273571,15 @@
    "label": "비가역 MA와 식별",
    "parent": "ma-invertibility",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "같은 자기상관을 내는 두 θ.",
+   "summary": "θ와 1/θ가 같은 자기상관을 내므로 가역한 해(|θ|<1)를 선택",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "ma1-weights-decay"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "innovations-algorithm",
@@ -289011,6 +289014,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "양·음의 θ가 만드는 가중치 패턴",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "spectral-factorization-ma",
+   "label": "스펙트럼 분해와 MA 식별",
+   "parent": "non-invertible-ma-identifiability",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "자기공분산에서 MA 계수를 복원하는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "unit-circle-ma-boundary",
+   "label": "단위원 위의 MA",
+   "parent": "non-invertible-ma-identifiability",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "|θ|=1인 경계에서의 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "variance-rescaling-theta-inverse",
+   "label": "θ→1/θ 분산 조정",
+   "parent": "non-invertible-ma-identifiability",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "오차 분산을 θ²배로 바꾸는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "maximum-likelihood-ma-estimation",
+   "label": "MA의 최대우도 추정",
+   "parent": "non-invertible-ma-identifiability",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측되지 않는 오차를 두고 추정하는 법",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
