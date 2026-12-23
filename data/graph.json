@@ -273923,12 +273923,15 @@
    "label": "샘플링 확률 예측",
    "parent": "quantization-binning",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 경로 생성.",
+   "summary": "분포에서 경로를 여러 번 뽑아 중앙값·분위수로 예측하는 방식",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "cross-entropy-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "pretraining-leakage-check",
@@ -290251,6 +290254,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "여러 봉우리를 가진 예측을 표현하는 이점",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "weighted-quantile-loss",
+   "label": "가중 분위수 손실(WQL)",
+   "parent": "probabilistic-sampling-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 예측을 9개 분위수에서 평가하는 지표",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "sample-path-count-tradeoff",
+   "label": "경로 수와 안정성의 절충",
+   "parent": "probabilistic-sampling-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "꼬리 분위수가 흔들리는 문제와 비용",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "median-point-forecast",
+   "label": "중앙값 점 예측",
+   "parent": "probabilistic-sampling-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "샘플 경로의 중앙값으로 점 예측을 만드는 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "dequantize-unscale",
+   "label": "역양자화·역스케일링",
+   "parent": "probabilistic-sampling-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰을 구간 중심값으로, 다시 원 단위로",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
