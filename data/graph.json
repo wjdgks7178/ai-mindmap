@@ -272666,12 +272666,13 @@
    "label": "매처 검증",
    "parent": "ood-at-k-metric",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오탐·미탐을 표본 확인해 지표 신뢰 확보",
+   "summary": "사람이 단 정답 표본과 비교해 매처의 오탐·미탐·순편향을 재는 절차",
    "aka": [],
    "related": [],
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "catalog-size-hallucination",
@@ -287180,6 +287181,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "영화·식당·장난감 카탈로그에서 환각률이 다른 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "stratified-validation-sample",
+   "label": "층화 검증 표본",
+   "parent": "matcher-validation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "판정 결과별로 나눠 뽑아 희소한 오류도 잡기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "independent-candidate-pool",
+   "label": "독립 후보 풀 설계",
+   "parent": "matcher-validation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "검증 대상 규칙과 별개로 후보를 만들어 착시 막기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cohen-kappa",
+   "label": "코헨 카파",
+   "parent": "matcher-validation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "우연 일치를 뺀 판정자 간 일치도",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "llm-judge-as-matcher",
+   "label": "LLM 판정기 매처",
+   "parent": "matcher-validation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "LLM에게 제목 동일성 판정을 맡기는 방식과 한계",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
