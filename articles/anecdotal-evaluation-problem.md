@@ -35,5 +35,5 @@ flowchart LR
 | 사용자 연구 | 실제 사람 반응 |
 
 ## 더 읽을거리
-- [Graph-based Explainable Recommendation Systems: Are We Rigorously Evaluating Explanations?](https://arxiv.org/pdf/2408.00166v1) — 검색 결과에 나온 서지(본문 미열람).
+- Montagna 외, "Graph-based Explainable Recommendation Systems: Are We Rigorously Evaluating Explanations?" — 검색 결과에서 제목만 확인(링크 미확인, 본문 미열람). 관련 서베이: [Review of Explainable Graph-Based Recommender Systems (arXiv 2408.00166)](https://arxiv.org/abs/2408.00166) — 초록에서 데이터셋·설명 평가 방법·향후 방향을 다룬다고만 확인.
 - [Knowledge is Power, Understanding is Impact (arXiv 2301.05944)](https://arxiv.org/abs/2301.05944) — 정량 비교 사례(열어 확인).
