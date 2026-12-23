@@ -272625,12 +272625,13 @@
    "label": "사후 필터링 vs 제약 디코딩",
    "parent": "constrained-decoding-trie",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "낭비되는 추론 예산 비교",
+   "summary": "무효 항목을 만든 뒤 거를지 만드는 중 막을지: 예산 낭비 비교",
    "aka": [],
    "related": [],
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "title-to-item-matching",
@@ -287080,6 +287081,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "빔을 넓힐 때 정확도 vs 지연",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "hash-bitmap-constraint",
+   "label": "해시 비트맵 제약",
+   "parent": "post-filtering-vs-constrained",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "거짓 양성이 있는 가벼운 허용 집합 검사",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "dynamic-constraint-update",
+   "label": "동적 제약 갱신",
+   "parent": "post-filtering-vs-constrained",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재고·신선도가 바뀔 때 trie를 갱신하는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "cold-start-constrained-recall",
+   "label": "콜드스타트 제약 Recall",
+   "parent": "post-filtering-vs-constrained",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "새 항목만 허용할 때 제약 없는 모델이 0%인 이유",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "business-rule-decoding",
+   "label": "비즈니스 규칙 디코딩",
+   "parent": "post-filtering-vs-constrained",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "신선도·지역·재고를 디코딩 단계에서 강제",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
