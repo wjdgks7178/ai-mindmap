@@ -273556,12 +273556,15 @@
    "label": "MA(1) 가중치 감쇠",
    "parent": "ma-invertibility",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "(-θ)^j 가중치.",
+   "summary": "가역 MA(1)을 AR(∞)로 쓸 때 가중치 (−θ)^j, |θ|<1이면 감소",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "ar-as-ma-infinity"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "non-invertible-ma-identifiability",
@@ -288960,6 +288963,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "자기상관이 φ^h로 줄어드는 모양",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ma2-invertibility-region",
+   "label": "MA(2) 가역 영역",
+   "parent": "ma1-weights-decay",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세 부등식으로 만드는 가역 영역",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ar-infinity-representation",
+   "label": "AR(∞) 표현",
+   "parent": "ma1-weights-decay",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가역 MA를 무한 자기회귀로 쓰기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "effective-memory-length",
+   "label": "유효 기억 길이",
+   "parent": "ma1-weights-decay",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "가중치가 충분히 줄어드는 시점으로 보는 기억",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "theta-sign-interpretation",
+   "label": "θ의 부호 해석",
+   "parent": "ma1-weights-decay",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "양·음의 θ가 만드는 가중치 패턴",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
