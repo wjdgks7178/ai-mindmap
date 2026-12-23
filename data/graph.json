@@ -273962,12 +273962,15 @@
    "label": "직접 다단계 예측",
    "parent": "chronos-bolt-patch",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "재귀 없이 한 번에.",
+   "summary": "미래 H개를 한 번에 출력하는 예측. Chronos-Bolt는 패치+분위수 직접 출력",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "probabilistic-sampling-forecast"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "recursive-vs-direct-forecasting",
@@ -290302,6 +290305,42 @@
    "status": "planned",
    "priority": 4,
    "summary": "토큰을 구간 중심값으로, 다시 원 단위로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "patching-time-series",
+   "label": "시계열 패치",
+   "parent": "direct-multi-step-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연속 관측을 묶어 입력 토큰으로 쓰는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "quantile-head-output",
+   "label": "분위수 출력 헤드",
+   "parent": "direct-multi-step-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "모형이 분위수를 직접 내는 구조",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "chronos-bolt-model-sizes",
+   "label": "Chronos-Bolt 모형 크기",
+   "parent": "direct-multi-step-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 5,
+   "summary": "tiny·mini·small·base 파라미터 수",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
