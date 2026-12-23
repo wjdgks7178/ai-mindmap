@@ -273685,12 +273685,16 @@
    "label": "예측 구간의 분산 누적",
    "parent": "ar-as-ma-infinity",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "MA(∞) 계수로 계산.",
+   "summary": "예측 구간은 충격 누적으로 넓어지며 정상 모형은 포화, 단위근 모형은 계속 확대",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "psi-weights",
+    "unit-root-boundary"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "stepwise-vs-exhaustive-arima",
@@ -289449,6 +289453,42 @@
    "status": "planned",
    "priority": 5,
    "summary": "ψ 가중치를 구하는 statsmodels 함수",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "interval-too-narrow",
+   "label": "예측구간이 좁은 이유",
+   "parent": "forecast-interval-variance",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모수·차수 불확실성이 빠진 구간",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "residual-diagnostics-for-intervals",
+   "label": "구간 가정을 위한 잔차 진단",
+   "parent": "forecast-interval-variance",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무상관·정규성 점검",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ma-q-variance-saturation",
+   "label": "MA(q) 분산 포화",
+   "parent": "forecast-interval-variance",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "q+1시차부터 분산이 고정되는 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
