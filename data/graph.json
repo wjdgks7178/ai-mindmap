@@ -272342,12 +272342,13 @@
    "label": "DebiasFirst(IPS 보정)",
    "parent": "position-bias-llm-ranker",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "입력·출력 위치 성향으로 손실을 역가중",
    "aka": [],
    "related": [],
-   "added": "2026-12-21"
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "rankgpt-permutation-generation",
@@ -284527,6 +284528,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "O(n·2^n)",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "inverse-propensity-scoring",
+   "label": "역성향 가중(IPS)",
+   "parent": "debiasfirst-ips",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측 편향을 가중치로 보정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "position-aware-augmentation",
+   "label": "위치 인지 증강",
+   "parent": "debiasfirst-ips",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패시지를 여러 위치에 배치",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "transition-propensity-estimation",
+   "label": "전이 성향 추정",
+   "parent": "debiasfirst-ips",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "셔플로 입력→출력 위치 빈도",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "first-listwise-reranker",
+   "label": "FIRST 리스트와이즈 재순위화",
+   "parent": "debiasfirst-ips",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IPS가 얹히는 기반 학습 목표",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
