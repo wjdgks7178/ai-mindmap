@@ -273586,12 +273586,15 @@
    "label": "혁신 알고리즘",
    "parent": "ma-invertibility",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "MA 오차 추정.",
+   "summary": "한 단계 예측을 상관 없는 과거 혁신의 가중합으로 재귀 계산하는 알고리즘",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "non-invertible-ma-identifiability"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "classical-decomposition-ma",
@@ -289062,6 +289065,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "관측되지 않는 오차를 두고 추정하는 법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "durbin-levinson-algorithm",
+   "label": "Durbin-Levinson 알고리즘",
+   "parent": "innovations-algorithm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측을 과거 관측으로 표현하는 재귀 알고리즘",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "one-step-prediction-error-variance",
+   "label": "한 단계 예측 오차 분산",
+   "parent": "innovations-algorithm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "v_t가 σ²로 수렴하는 모습",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "gaussian-likelihood-innovations",
+   "label": "혁신 기반 가우시안 우도",
+   "parent": "innovations-algorithm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측 오차와 분산으로 우도 계산하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "arma-innovations-statsmodels",
+   "label": "arma_innovations 사용법",
+   "parent": "innovations-algorithm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 5,
+   "summary": "statsmodels에서 혁신을 구하는 법",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
