@@ -273746,12 +273746,15 @@
    "label": "BIC vs AIC",
    "parent": "aicc",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "벌점 강도 차이.",
+   "summary": "BIC는 ln(T) 벌점으로 작은 모형을 고르고 일관적, 예측에는 AIC/AICc 권고",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "aicc"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "time-series-cross-validation-vs-aic",
@@ -289630,6 +289633,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "최대 p,q를 정하는 기준",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "consistency-of-selection",
+   "label": "모형 선택의 일관성",
+   "parent": "bic-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "진짜 모형을 점점 더 정확히 고르는 성질",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "same-sample-ic-comparison",
+   "label": "같은 표본에서 정보 기준 비교",
+   "parent": "bic-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보마다 표본 길이가 다르면 비교가 틀어지는 함정",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "leave-v-out-cv-bic",
+   "label": "BIC와 leave-v-out CV",
+   "parent": "bic-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "BIC가 CV와 비슷해지는 관계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "underfit-vs-overfit-selection",
+   "label": "과소·과대 선택",
+   "parent": "bic-vs-aic",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "AIC와 BIC가 틀리는 방향의 차이",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
