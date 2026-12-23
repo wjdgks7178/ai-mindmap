@@ -273414,12 +273414,15 @@
    "label": "특징 제거 점검",
    "parent": "explanation-faithfulness-explainable",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "설명 근거를 지워 추천이 바뀌는지 확인.",
+   "summary": "설명이 가리킨 근거를 지우고 추천이 바뀌는지 확인해 충실성 시험",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "plausibility-vs-faithfulness"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "persuasive-explanation-risk",
@@ -288614,6 +288617,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "원래 해석 가능하다는 말을 시험하는 법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "counterfactual-explanation-recsys",
+   "label": "반사실 설명",
+   "parent": "feature-ablation-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추천을 뒤집는 최소 변경으로 설명하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "out-of-distribution-ablation",
+   "label": "분포 밖 입력 문제",
+   "parent": "feature-ablation-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "제거한 입력이 학습 분포를 벗어나 생기는 오류",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "control-feature-ablation",
+   "label": "대조 특징 제거",
+   "parent": "feature-ablation-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "무관한 특징을 같은 방식으로 지워 기준선 만들기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "rank-sensitivity-by-position",
+   "label": "순위 구간별 민감도",
+   "parent": "feature-ablation-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "상위권과 하위권에서 제거 효과가 다른 이유",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
