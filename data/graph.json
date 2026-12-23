@@ -273616,12 +273616,15 @@
    "label": "중심 이동평균",
    "parent": "ma-smoothing-vs-ma-model",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "양쪽 구간 평균.",
+   "summary": "시점을 가운데 둔 대칭 이동평균. 짝수 차수는 2×m-MA로 중심화",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "classical-decomposition-ma"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "ewma-vs-sma",
@@ -289140,6 +289143,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "양 끝 관측에서 추세를 못 구하는 문제",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "trailing-moving-average",
+   "label": "후행 이동평균",
+   "parent": "centered-moving-average",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과거 m개만 평균하는 이동평균과 지연",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "weighted-moving-average",
+   "label": "가중 이동평균",
+   "parent": "centered-moving-average",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합이 1인 대칭 가중치로 매끄럽게 만들기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "moving-average-convolution",
+   "label": "이동평균의 합성곱 표현",
+   "parent": "centered-moving-average",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "np.convolve로 가중치를 합성하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "ma-order-smoothness-tradeoff",
+   "label": "차수와 매끄러움의 절충",
+   "parent": "centered-moving-average",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "큰 차수가 급변을 누르는 문제",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
