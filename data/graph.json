@@ -273893,12 +273893,15 @@
    "label": "평균 절댓값 스케일링",
    "parent": "quantization-binning",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시리즈마다 크기를 맞춤.",
+   "summary": "문맥 구간 |x|의 평균으로 나누는 정규화. 0 보존, 스케일 불변",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "quantization-binning"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "cross-entropy-forecasting",
@@ -290149,6 +290152,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "R에서 자유도 보정하는 인자",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "zero-preserving-normalization",
+   "label": "0을 보존하는 정규화",
+   "parent": "scaling-mean-abs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0이 의미 있는 시계열에서의 정규화 선택",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "scale-range-overflow",
+   "label": "스케일 범위 초과",
+   "parent": "scaling-mean-abs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "토큰 범위 ±15s를 벗어나는 경우",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "inverse-scaling-forecast",
+   "label": "역변환으로 예측값 복원",
+   "parent": "scaling-mean-abs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측 토큰을 s를 곱해 원 단위로",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "spiky-series-scaling",
+   "label": "스파이크 시계열의 스케일링",
+   "parent": "scaling-mean-abs",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "거의 0인 계열에서 s가 작아지는 문제",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
