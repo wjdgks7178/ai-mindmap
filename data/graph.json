@@ -273848,12 +273848,15 @@
    "label": "포트맨토 검정",
    "parent": "ljung-box-test-arima",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 시차를 한 번에.",
+   "summary": "여러 시차의 잔차 자기상관을 하나의 통계량 Q·Q*로 묶어 검정",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "ljung-box-test-arima"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "residual-acf-plot",
@@ -289996,6 +289999,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "검정이 갈릴 때 두 모형을 예측 성능으로 비교",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "box-pierce-vs-ljung-box",
+   "label": "Box-Pierce vs Ljung-Box",
+   "parent": "portmanteau-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소표본 보정 차이",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "model-df-adjustment",
+   "label": "자유도 조정(model_df)",
+   "parent": "portmanteau-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ARIMA 모수 수만큼 χ² 자유도 줄이기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "lag-choice-portmanteau",
+   "label": "포트맨토 시차 선택",
+   "parent": "portmanteau-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "10, 2m, T/5 규칙",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "white-noise-size-check",
+   "label": "백색잡음 크기 점검",
+   "parent": "portmanteau-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "귀무 하에서 기각률이 명목 수준인지 확인",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
