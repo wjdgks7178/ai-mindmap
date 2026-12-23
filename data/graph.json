@@ -273863,12 +273863,15 @@
    "label": "잔차 ACF 그림",
    "parent": "ljung-box-test-arima",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시각 진단.",
+   "summary": "잔차 ACF를 ±1.96/√T 구간과 비교해 모형에 남은 구조를 보는 시각 진단",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "portmanteau-test"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-23"
   },
   {
    "id": "ljung-box-dof",
@@ -290047,6 +290050,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "귀무 하에서 기각률이 명목 수준인지 확인",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "acf-confidence-band",
+   "label": "ACF 신뢰 구간",
+   "parent": "residual-acf-plot",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "±1.96/√T의 의미와 한계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "multiple-testing-acf-bars",
+   "label": "ACF 막대의 다중 비교",
+   "parent": "residual-acf-plot",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "20개 막대에서 한두 개 벗어나는 건 정상",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "residual-pattern-reading",
+   "label": "잔차 패턴 읽기",
+   "parent": "residual-acf-plot",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "낮은 시차·계절 시차의 큰 막대가 가리키는 것",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "residual-histogram-normality",
+   "label": "잔차 히스토그램과 정규성",
+   "parent": "residual-acf-plot",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 4,
+   "summary": "예측구간 가정 점검",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
