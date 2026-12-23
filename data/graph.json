@@ -271516,12 +271516,15 @@
    "label": "파이프라인 단계 선택 기준",
    "parent": "post-processing-vs-in-training",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "문제 위치에 따라 단계 고르기",
+   "summary": "문제 위치(모델 운영 여부·데이터 편향·조절 필요)에 따라 전처리/학습 중/후처리 고르기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-21"
+   "related": [
+    "diversity-reranking"
+   ],
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "exclusion-by-omission",
@@ -286917,6 +286920,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "등급 관련도는 nDCG",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "lambda-ab-tuning",
+   "label": "λ 가중치 A/B 튜닝",
+   "parent": "pipeline-stage-selection",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "MMR 관련도-다양성 균형값을 실험으로 정하기",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "inference-time-diversity-control",
+   "label": "추론 시 다양성 조절",
+   "parent": "pipeline-stage-selection",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "재학습 없이 정확도-다양성 균형을 바꾸는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "d3rec-diffusion-diversity",
+   "label": "D3Rec 확산 추천 다양성",
+   "parent": "pipeline-stage-selection",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "카테고리 선호 가이던스로 다양성을 조절하는 확산 모델",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "pareto-accuracy-diversity",
+   "label": "정확도-다양성 파레토 프런티어",
+   "parent": "pipeline-stage-selection",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "두 목표의 최적 절충선으로 방법을 비교하는 법",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
