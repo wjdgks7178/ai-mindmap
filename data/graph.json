@@ -272827,12 +272827,15 @@
    "label": "제목 디코딩 지연",
    "parent": "generate-then-map-grounding",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "7B 모델이 제목을 생성하는 비용",
+   "summary": "7B 모델이 제목을 토큰 단위로 생성하는 데 드는 지연·GPU 비용",
    "aka": [],
-   "related": [],
-   "added": "2026-12-21"
+   "related": [
+    "constrained-decoding-trie"
+   ],
+   "added": "2026-12-21",
+   "done": "2026-12-23"
   },
   {
    "id": "demographic-parity-recsys",
@@ -287320,6 +287323,54 @@
    "status": "planned",
    "priority": 4,
    "summary": "논문 표를 읽을 때 후보 수부터 보는 습관",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "beam-size-gpu-cost",
+   "label": "빔 크기와 GPU 비용",
+   "parent": "inference-latency-title-decoding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "빔 폭에 따른 메모리·시간 증가 곡선",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "llm-as-reranker-only",
+   "label": "LLM은 재순위만 맡기기",
+   "parent": "inference-latency-title-decoding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 4,
+   "summary": "후보는 전통 모델, LLM은 상위 일부만 처리하는 설계",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "prefix-kv-cache-recsys",
+   "label": "접두사 KV 캐시",
+   "parent": "inference-latency-title-decoding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "사용자 이력 프롬프트의 계산을 재사용하는 방법",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-23"
+  },
+  {
+   "id": "quantization-recsys-llm",
+   "label": "양자화로 추천 LLM 줄이기",
+   "parent": "inference-latency-title-decoding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 5,
+   "summary": "8·4비트 양자화로 지연·메모리 절감",
    "aka": [],
    "related": [],
    "added": "2026-12-23"
