@@ -275510,12 +275510,15 @@
    "label": "Mixup 증강",
    "parent": "tsmixup",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이미지에서 온 아이디어.",
+   "summary": "두 예시의 입력·라벨을 λ~Beta(α,α)로 섞어 학습(Zhang 2018). 예시 사이를 선형으로 정규화. α=0.2는 68%가 원본에 가까움. 논문: ImageNet ResNet-50 Top-1 23.5→23.3",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "dirichlet-weights"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "mixing-ratio-validation",
@@ -294880,6 +294883,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균 0 가정을 넘어서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cutmix",
+   "label": "CutMix",
+   "parent": "mixup-augmentation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영역을 잘라 붙이는 증강.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "vicinal-risk-minimization",
+   "label": "근방 위험 최소화(VRM)",
+   "parent": "mixup-augmentation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "mixup의 이론적 틀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "label-smoothing-vs-mixup",
+   "label": "라벨 스무딩 vs mixup",
+   "parent": "mixup-augmentation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화 기법 비교.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
