@@ -274987,12 +274987,15 @@
    "label": "빈도주의 신뢰 구간 해석",
    "parent": "ci-misreading",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "반복 시 포함 비율.",
+   "summary": "95%는 구간을 만드는 절차의 장기 포함 비율. 직접 시뮬(n=25, 1만 회): 참평균 포함 94.8%, 그러나 새 관측값 포함은 31.3%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "confidence-vs-prediction-interval"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "credible-interval",
@@ -293421,6 +293424,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "h마다 따로 커버리지 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "coverage-probability-definition",
+   "label": "포함 확률(coverage probability)",
+   "parent": "frequentist-ci-interpretation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "P(u(X)<θ<v(X))=γ의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conservative-interval",
+   "label": "보수적 구간",
+   "parent": "frequentist-ci-interpretation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "포함 확률이 γ 이상인 구간.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "repeated-sampling-simulation",
+   "label": "반복 표본 시뮬레이션",
+   "parent": "frequentist-ci-interpretation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 1만 개를 만들어 포함 비율 세기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
