@@ -295913,9 +295913,60 @@
    "label": "선형 시간 ALS 트릭",
    "parent": "implicit-als-confidence",
    "domain": "recommender-systems",
+   "status": "done",
+   "priority": 3,
+   "summary": "YᵀCᵘY=YᵀY+Yᵀ(Cᵘ−I)Y, YᵀY는 한 번만, 소비한 n_u개만 보정해 전체 O(f²N+f³m). 실험(f=50,n_u=30): n=80,000에서 22.72ms→0.097ms(약 234배), 결과 차이 1.8e-11",
+   "aka": [],
+   "related": [
+    "implicit-als-confidence"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "heavy-user-nu-cost",
+   "label": "헤비 유저의 비용",
+   "parent": "linear-time-als-trick",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n_u가 크면 느려짐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "gram-matrix-precompute",
+   "label": "그람 행렬 사전 계산",
+   "parent": "linear-time-als-trick",
+   "domain": "recommender-systems",
    "status": "planned",
    "priority": 3,
    "summary": "YᵀY 재사용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "implicit-als-cg-solver",
+   "label": "켤레기울기로 선형계 풀기",
+   "parent": "linear-time-als-trick",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역행렬 대신 근사 해.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "numpy-timing-microbenchmark",
+   "label": "마이크로벤치마크 요령",
+   "parent": "linear-time-als-trick",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 평균으로 시간 재기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
