@@ -275728,12 +275728,16 @@
    "label": "설문 표본 편향",
    "parent": "valued-watchtime",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "응답자만 대표.",
+   "summary": "설문 응답자는 참여도·만족도가 높은 쪽으로 치우침. 시뮬: 진짜 0.624, 응답자 평균 0.715, IPW 0.623, 사후층화 0.627(응답률 7.8%)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "missing-not-at-random",
+    "propensity-weighting-recsys"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "goodharts-law-recsys",
@@ -296097,6 +296101,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "제목·썸네일이 약속한 내용과 일치 정도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "post-stratification",
+   "label": "사후층화",
+   "parent": "survey-sampling-bias-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보조 변수 구간별 가중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "random-probe-sample",
+   "label": "무작위 소표본 강응답",
+   "parent": "survey-sampling-bias-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대표성 있는 소수에게 집중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "engagement-response-correlation",
+   "label": "참여도와 응답의 상관",
+   "parent": "survey-sampling-bias-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "활발한 사용자가 더 답함.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
