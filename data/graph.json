@@ -275317,12 +275317,16 @@
    "label": "동조 편향",
    "parent": "uniform-vs-popularity-sampling",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "다수를 따르는 편향.",
+   "summary": "클릭이 취향이 아니라 남들을 따라서 생길 때. DICE(arXiv 2006.11011): 관심·동조 임베딩 분리, 음성이 더 인기인 쌍(O2)은 관심의 증거. 시뮬: 균등 음성에서 O1 81.2% vs O2 18.8%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "popularity-alpha-smoothing",
+    "missing-not-at-random"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "ann-retrieval-serving",
@@ -294363,6 +294367,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증 지표로 α 고르기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "collider-effect-recsys",
+   "label": "충돌 효과(collider)",
+   "parent": "conformity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 원인이 만나는 클릭 노드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "interest-conformity-disentanglement",
+   "label": "관심·동조 분리 임베딩",
+   "parent": "conformity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원인별 임베딩을 따로 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "non-iid-test-intervention",
+   "label": "비 IID 테스트(개입)",
+   "parent": "conformity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인기 분포가 바뀐 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "social-proof-display",
+   "label": "사회적 증거 표시",
+   "parent": "conformity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "판매량·별점 배지가 클릭에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
