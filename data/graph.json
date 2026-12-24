@@ -275482,12 +275482,16 @@
    "label": "GP 사전분포 샘플링",
    "parent": "gaussian-process-kernels",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "평균 0 사전에서 곡선 뽑기.",
+   "summary": "f~N(0,K)에서 다변량 정규 벡터를 뽑아 커널이 믿는 곡선을 확인. 직접 실행: 지터 0이면 숄레스키 실패, 1e-10 이상 성공; 5,000곡선 표본분산 0.947(이론 1)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "rbf-kernel",
+    "kernel-composition-add-mul"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "dirichlet-weights",
@@ -294828,6 +294832,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "합·곱도 유효한 커널.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cholesky-jitter",
+   "label": "숄레스키와 지터",
+   "parent": "gp-prior-sampling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수치 안정성을 위한 대각 항.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "gp-posterior-sampling",
+   "label": "GP 사후 샘플링",
+   "parent": "gp-prior-sampling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터를 지나는 곡선 뽑기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "prior-predictive-check",
+   "label": "사전 예측 점검",
+   "parent": "gp-prior-sampling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전이 데이터와 닮았는지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mean-function-gp",
+   "label": "GP 평균 함수",
+   "parent": "gp-prior-sampling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 0 가정을 넘어서.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
