@@ -274856,12 +274856,16 @@
    "label": "분위수 회귀 손실",
    "parent": "pinball-loss",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모델 학습에 쓰는 핀볼 손실.",
+   "summary": "분위수마다 핀볼 손실로 모델 학습(sklearn loss='quantile'). 직접 실험: 시험 포함률 0.109/0.488/0.908, 구간 폭 x<2 1.26 vs x>8 7.13; sklearn 문서 예제는 시험 포함률 79.6%로 좁음",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "asymmetric-cost",
+    "pinball-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "asymmetric-cost",
@@ -292732,6 +292736,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "선형 가정이 깨지는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "prediction-interval-coverage-check",
+   "label": "예측 구간 포함률 점검",
+   "parent": "quantile-regression-loss",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험 구간 포함률로 보정 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conformal-prediction-intervals",
+   "label": "컨포멀 예측 구간",
+   "parent": "quantile-regression-loss",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "포함률을 보장하도록 구간을 보정.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
