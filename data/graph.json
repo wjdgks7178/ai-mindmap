@@ -275544,12 +275544,15 @@
    "label": "사전 데이터 적합 네트워크(PFN)",
    "parent": "forecastpfn",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "합성 사전분포로 학습해 베이즈 추론 근사.",
+   "summary": "합성 사전분포에서 뽑은 대량 데이터로 트랜스포머를 미리 학습해 새 데이터는 순전파 1회로 베이즈 근사 예측. ForecastPFN(2311.01933): 다중 계절성·선형/지수 추세·Weibull 잡음 사전, 새 데이터셋 0.2초",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "mixing-ratio-validation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "one-forward-pass-forecast",
@@ -295022,6 +295025,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습에 안 쓴 데이터셋으로 일반화 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "synthetic-prior-design",
+   "label": "합성 사전분포 설계",
+   "parent": "prior-data-fitted-network",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추세·계절성·잡음 모듈 조합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bayesian-inference-amortization",
+   "label": "베이즈 추론의 상환(amortized)",
+   "parent": "prior-data-fitted-network",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추론 비용을 학습 때로 미룸.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "noise-free-label-training",
+   "label": "잡음 없는 라벨 학습",
+   "parent": "prior-data-fitted-network",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성이라 정답 추세로 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "arbitrary-horizon-query",
+   "label": "임의 호라이즌 질의",
+   "parent": "prior-data-fitted-network",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미래 시점을 질의로 입력.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
