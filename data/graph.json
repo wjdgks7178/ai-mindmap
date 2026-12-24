@@ -274059,12 +274059,15 @@
    "label": "시계열 패치 임베딩",
    "parent": "input-vs-output-patch-length",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "묶음을 토큰 벡터로.",
+   "summary": "P개 점을 한 토큰으로 묶어 토큰 수를 약 L/S로 줄이고 긴 과거를 본다(PatchTST, L=336 P=16 S=8이면 N=42)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "timesfm"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "autoregressive-error-accumulation",
@@ -290727,6 +290730,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "SQL로 호출하는 시계열 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "patchtst",
+   "label": "PatchTST",
+   "parent": "patch-embedding-ts",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패칭+채널 독립 트랜스포머 예측 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "channel-independence-ts",
+   "label": "채널 독립",
+   "parent": "patch-embedding-ts",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다변량을 단변량 여러 개로 보는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "patch-length-selection",
+   "label": "패치 길이 고르기",
+   "parent": "patch-embedding-ts",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "P·S 선택이 정확도·속도에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "masked-patch-pretraining",
+   "label": "마스크 패치 자기지도 학습",
+   "parent": "patch-embedding-ts",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "패치를 가리고 복원하며 사전학습.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
