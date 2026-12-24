@@ -292326,12 +292326,16 @@
    "label": "CRPS 확률 예측 지표",
    "parent": "gift-eval-leaderboard",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "분포 전체를 평가하는 지표.",
+   "summary": "CRPS=E|X−y|−½E|X−X'|, 점 예측이면 MAE. 직접 계산: N(1,3)은 평균 오차 0.078에도 CRPS 0.693, 폐쇄형 0.602·샘플 0.620·핀볼×2 0.607 일치",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "gift-eval-leaderboard",
+    "scaled-mae"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "rolling-window-evaluation",
@@ -292353,6 +292357,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "CSV 형식과 validate 스크립트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "proper-scoring-rules",
+   "label": "고유 점수 규칙",
+   "parent": "crps-metric",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정직한 예측이 최적이 되는 점수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sample-based-forecast-evaluation",
+   "label": "표본 기반 확률 예측 평가",
+   "parent": "crps-metric",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플 N개로 CRPS 추정하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
