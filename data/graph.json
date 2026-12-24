@@ -274302,12 +274302,17 @@
    "label": "이상치 전 정규성 점검",
    "parent": "grubbs-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "확률도·히스토그램.",
+   "summary": "이상치 검정 전 정규 확률도·히스토그램으로 가정 점검. 이상치가 정규성 검정을 깨뜨리는 순환을 직접 실험으로 확인",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "generalized-esd-test",
+    "iqr-outlier-rule",
+    "tietjen-moore-test"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "swamping-effect",
@@ -291230,6 +291235,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "작을수록 기각하는 검정 읽기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "normal-probability-plot",
+   "label": "정규 확률도(Q-Q)",
+   "parent": "normality-check-outliers",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "직선에서 벗어난 모양으로 비정규 유형 읽기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shapiro-wilk-test",
+   "label": "Shapiro-Wilk 검정",
+   "parent": "normality-check-outliers",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규성 검정과 표본 크기 민감성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "log-transform-skew",
+   "label": "로그 변환으로 치우침 줄이기",
+   "parent": "normality-check-outliers",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오른쪽 치우친 데이터 정규화.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
