@@ -275180,12 +275180,15 @@
    "label": "BPR-MF",
    "parent": "bpr-pairwise-assumption",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "BPR로 학습한 행렬 분해.",
+   "summary": "행렬 분해를 BPR 쌍별 순위 손실로 학습. 논문: Netflix에서 BPR-MF 8차원≈WR-MF 128차원. 합성 실험: AUC 0.494→0.906(30에폭), 인기순 0.713",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "pointwise-vs-pairwise-vs-listwise"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "auc-optimization-recsys",
@@ -294010,6 +294013,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "목록 확률분포를 맞추는 목록별 손실.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hard-negative-sampling-bpr",
+   "label": "어려운 부정 표본 샘플링",
+   "parent": "bpr-mf",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쉬운 부정 예시의 학습 정체를 푸는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "wr-mf",
+   "label": "WR-MF",
+   "parent": "bpr-mf",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중 정규화 행렬 분해, 점별 비교 대상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bpr-knn",
+   "label": "BPR-kNN",
+   "parent": "bpr-mf",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BPR 기준을 이웃 모델에 적용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bootstrap-triple-sampling",
+   "label": "삼중쌍 부트스트랩 샘플링",
+   "parent": "bpr-mf",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "(u,i,j)를 무작위로 하나씩 뽑기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
