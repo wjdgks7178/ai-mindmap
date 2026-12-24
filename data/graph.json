@@ -274761,12 +274761,16 @@
    "label": "데이터셋 중복 감사",
    "parent": "pretraining-contamination-check",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이름·출처 대조.",
+   "summary": "이름이 달라도 같은 데이터인지 지문(표준화 후 해시)·차분 상관으로 점검. 직접 실험: 랜덤워크 수준 상관은 무관해도 0.76, 차분 상관은 사본 1.0·무관 0.01",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "benchmark-leakage-forecasting",
+    "pretraining-leakage-check"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "in-house-eval-set",
@@ -292461,6 +292465,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "변수 수에 구애받지 않는 파운데이션 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "spurious-correlation-trending",
+   "label": "추세 시계열의 가짜 상관",
+   "parent": "dataset-overlap-audit",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "랜덤워크끼리도 높은 수준 상관이 나오는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "series-fingerprint-hash",
+   "label": "시계열 지문 해시",
+   "parent": "dataset-overlap-audit",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표준화·반올림 후 해시로 중복 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "resample-before-compare",
+   "label": "주기 맞추기(리샘플링) 후 비교",
+   "parent": "dataset-overlap-audit",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주기가 다른 사본 찾기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
