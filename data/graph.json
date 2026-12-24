@@ -293086,9 +293086,38 @@
    "label": "구간 겹침 평가",
    "parent": "alert-span-widening",
    "domain": "time-series-forecasting",
+   "status": "done",
+   "priority": 3,
+   "summary": "구간 hit·IoU로 평가. 직접 계산: any 규칙에서 윈도 3→20이면 점 정밀도 0.56→0.12, IoU 0.56→0.12인데 구간 hit는 모두 성공",
+   "aka": [],
+   "related": [
+    "alert-span-widening",
+    "anomaly-window-labeling",
+    "nab-scoring"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "iou-time-series-segments",
+   "label": "시계열 구간 IoU",
+   "parent": "segment-overlap-evaluation",
+   "domain": "time-series-forecasting",
    "status": "planned",
    "priority": 3,
-   "summary": "점 단위 대신 구간 IoU로 번짐에 둔감하게.",
+   "summary": "예측·정답 구간의 겹침 비율 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hit-plus-false-alarm-reporting",
+   "label": "hit와 오경보 함께 보고",
+   "parent": "segment-overlap-evaluation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 hit만 쓰면 부풀려지는 점수.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
