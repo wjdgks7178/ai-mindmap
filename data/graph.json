@@ -275614,12 +275614,15 @@
    "label": "롱테일 식별력",
    "parent": "sparsity-uniqueness",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "드문 아이템이 식별력 큼.",
+   "summary": "드문 아이템일수록 신원 특정력 큼. 논문: wt=1/log|supp|, 상위 500위 밖 8개 중 6개로 84% 식별. 시뮬: 롱테일 3개 아는 경우 84% 유일, 인기 아이템은 6개로도 0%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "high-dimensional-fingerprint"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "linkage-attack",
@@ -295152,6 +295155,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "레코드 간 거리와 지문.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rare-item-suppression",
+   "label": "희귀 아이템 제거(억제)",
+   "parent": "long-tail-identifiability",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가자 적은 항목을 데이터에서 제외.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "support-weighted-scoring",
+   "label": "희귀도 가중 점수",
+   "parent": "long-tail-identifiability",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "wt=1/log|supp|.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "diversity-privacy-tension",
+   "label": "다양성과 프라이버시의 긴장",
+   "parent": "long-tail-identifiability",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "롱테일 추천 vs 식별 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "threshold-generalization",
+   "label": "임계값 일반화",
+   "parent": "long-tail-identifiability",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가자 k명 미만은 상위 범주로.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
