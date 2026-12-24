@@ -295476,12 +295476,15 @@
    "label": "회귀형 굿하트",
    "parent": "goodharts-law-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "대리 선택이 잡음도 선택.",
+   "summary": "잡음 낀 지표로 상위를 뽑으면 잡음도 뽑힘: E[G|M]=M·σG²/(σG²+σ²). 시뮬 잡음 sd=2, 상위 0.1%: 지표 7.46 vs 진짜 1.51(이론 0.2배)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "goodharts-law-recsys"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "adversarial-goodhart",
@@ -295503,6 +295506,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "A/B로 상관을 주기적 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "winners-curse-ratings",
+   "label": "승자의 저주(평점)",
+   "parent": "regressional-goodhart",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 수 적은 만점 아이템.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bayesian-average-rating",
+   "label": "베이지안 평균 평점",
+   "parent": "regressional-goodhart",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 수에 따라 전체 평균으로 수축.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shrinkage-estimator",
+   "label": "수축 추정",
+   "parent": "regressional-goodhart",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잡음 큰 추정치를 평균 쪽으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "tails-come-apart",
+   "label": "꼬리가 갈라진다",
+   "parent": "regressional-goodhart",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "극단에서 지표와 목표가 괴리.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
