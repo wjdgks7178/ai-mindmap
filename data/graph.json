@@ -275048,12 +275048,13 @@
    "label": "BPR-max 손실",
    "parent": "gru4rec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "랭킹 손실의 변형.",
+   "summary": "최대 부정 점수보다 높을 확률을 softmax 가중으로 근사: −logΣ sⱼσ(rᵢ−rⱼ). 논문 RSC15 Recall@20 0.5853→0.7208. 부정표본 2048개에서 기울기 BPR 0.063 vs BPR-max 0.125(내 계산)",
    "aka": [],
    "related": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "anonymous-session-cold-start",
@@ -293602,6 +293603,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "세션 대기열 정렬 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "top1-max-loss",
+   "label": "TOP1-max 손실",
+   "parent": "bpr-max-loss",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TOP1을 softmax 가중으로 바꾼 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "vanishing-gradient-ranking",
+   "label": "랭킹 손실의 기울기 소실",
+   "parent": "bpr-max-loss",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부정 표본이 늘면 기울기가 희석.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "additional-negative-samples",
+   "label": "추가 부정 표본",
+   "parent": "bpr-max-loss",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미니배치 밖 인기 비례 샘플.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "score-regularization-softmax",
+   "label": "소프트맥스 점수 정규화",
+   "parent": "bpr-max-loss",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BPR-max의 안정화 항.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
