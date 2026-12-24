@@ -274353,12 +274353,15 @@
    "label": "shift 후 이동 창 계산",
    "parent": "rolling-window-zscore",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "현재 점이 기준에 섞이지 않게.",
+   "summary": "이동 창에서 현재 점을 빼야(shift(1)·closed='left') 이상값이 기준을 올리지 않는다. 직접 실험 Z 4.15(포함) vs 20.91(제외)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "modified-z-score-mad"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "seasonal-adjusted-zscore",
@@ -291353,6 +291356,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "프로모션·고장 등 사건성 이상치 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "pandas-rolling-closed",
+   "label": "pandas rolling의 closed 인자",
+   "parent": "shift-before-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "창 양끝 포함 여부 4가지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "leakage-rolling-center",
+   "label": "center=True와 미래 누수",
+   "parent": "shift-before-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가운데 정렬 창이 실시간에 못 쓰이는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alert-threshold-calibration",
+   "label": "경보 임계값 보정",
+   "parent": "shift-before-rolling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사후 분석과 실시간 임계의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
