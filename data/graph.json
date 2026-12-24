@@ -275089,12 +275089,15 @@
    "label": "추천 어텐션 가중치 해석",
    "parent": "sasrec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "어떤 과거를 보나.",
+   "summary": "SASRec 평균 어텐션 시각화: 희소 데이터는 최근 아이템, 조밀 데이터는 덜 최근까지, 위치 임베딩 제거 시 균등 분산, 비슷한 카테고리끼리 블록 대각선. 어텐션≠인과",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "next-item-prediction"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "next-item-prediction",
@@ -293790,6 +293793,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "순차 추천의 대표 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "positional-embedding-recsys",
+   "label": "추천의 위치 임베딩",
+   "parent": "attention-weights-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서 정보를 모델에 넣는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "item-category-attention-blocks",
+   "label": "아이템 카테고리 어텐션 블록",
+   "parent": "attention-weights-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유사 아이템끼리 큰 가중치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "layer-wise-attention-recency",
+   "label": "층별 최근성 집중",
+   "parent": "attention-weights-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "높은 층일수록 최근에 집중.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
