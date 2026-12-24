@@ -292773,12 +292773,16 @@
    "label": "교환가능성 가정",
    "parent": "conformal-prediction-intervals",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "보정·새 데이터가 같은 분포라는 전제.",
+   "summary": "컨포멀 포함률 보장은 교환가능성 가정 하에서만. 직접 실험: 보정 2,000회 평균 0.8998(sd 0.0095), 잡음 2배로 이동 시 0.564, 주변 0.900이어도 한 영역 0.799",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "conformal-prediction-intervals",
+    "domain-shift-time-series"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "conformal-time-series-shift",
@@ -292800,6 +292804,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균 보장과 구간별 보장의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "weighted-conformal-covariate-shift",
+   "label": "가중 컨포멀(공변량 이동)",
+   "parent": "exchangeability-assumption",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "우도비 가중으로 이동 시 보장 회복.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "coverage-monitoring-production",
+   "label": "운영 중 포함률 모니터링",
+   "parent": "exchangeability-assumption",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 포함률을 지속 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "calibration-set-randomness",
+   "label": "보정 세트 추첨의 변동",
+   "parent": "exchangeability-assumption",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번의 포함률이 흔들리는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
