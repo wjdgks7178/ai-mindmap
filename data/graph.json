@@ -295578,12 +295578,15 @@
    "label": "윌슨 하한 순위",
    "parent": "bayesian-average-rating",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "신뢰구간 하한으로 정렬.",
+   "summary": "찬성 비율의 윌슨 구간 하한으로 순위. 1/1 찬성은 0.207, 900/1000은 0.880. 시뮬: 단순 비율 상위 50의 진짜 찬성률 0.825 vs 윌슨 하한 0.961(오라클 0.987)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "bayesian-average-rating"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "rating-fraud-defense",
@@ -295605,6 +295608,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "장르·시기별 m.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "agresti-coull-interval",
+   "label": "Agresti–Coull 구간",
+   "parent": "wilson-lower-bound",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 표본에서 쓰이는 대안.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "confidence-level-z-choice",
+   "label": "신뢰수준 z 선택",
+   "parent": "wilson-lower-bound",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "z가 클수록 보수적.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "vote-manipulation-ranking",
+   "label": "투표 조작과 순위",
+   "parent": "wilson-lower-bound",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가짜 표 방어.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
