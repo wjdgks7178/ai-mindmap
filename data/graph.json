@@ -274086,12 +274086,16 @@
    "label": "장기 예측",
    "parent": "input-vs-output-patch-length",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "먼 미래로 갈수록 어려움.",
+   "summary": "먼 미래까지 한 번에 예측. 한 층 선형 모델(DLinear·NLinear)이 복잡한 트랜스포머를 앞선다는 2022년 논문과 창 길이 실험",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "patch-embedding-ts",
+    "recursive-vs-direct-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "timesfm",
@@ -290778,6 +290782,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "패치를 가리고 복원하며 사전학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dlinear",
+   "label": "DLinear",
+   "parent": "long-horizon-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분해 + 선형층 기준선.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "lookback-window-length",
+   "label": "관찰 창 길이",
+   "parent": "long-horizon-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력 창을 늘릴 때 모델별 성능 변화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ett-benchmark-datasets",
+   "label": "ETT 등 LTSF 벤치마크",
+   "parent": "long-horizon-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장기 예측 표준 데이터셋 읽기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "strong-simple-baselines-ts",
+   "label": "강한 단순 기준선",
+   "parent": "long-horizon-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Seasonal Naive·선형 모델을 먼저 이겨야 하는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
