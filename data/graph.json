@@ -274812,12 +274812,16 @@
    "label": "배치 추론",
    "parent": "inference-cost-comparison",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 시리즈를 한 번에.",
+   "summary": "여러 시리즈를 묶어 한 번에 예측. TimesFM README 벤치(M4 Max): 배치 1→32에서 지연 11→48ms, 처리량 90→666 시리즈/초",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "throughput-vs-latency",
+    "bigquery-ai-forecast"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "per-series-fitting-cost",
@@ -293147,6 +293151,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 지표만 보면 속기 쉬운 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "padding-variable-length-series",
+   "label": "가변 길이 시리즈 패딩",
+   "parent": "batch-inference-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이가 다른 시리즈를 묶는 패딩·마스크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "batch-size-oom",
+   "label": "배치 크기와 GPU 메모리",
+   "parent": "batch-inference-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OOM 없이 최대 배치 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "batch-forecast-bigquery-staging",
+   "label": "대량 예측 임시 테이블 방식",
+   "parent": "batch-inference-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 묶음은 Parquet 임시 테이블로.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
