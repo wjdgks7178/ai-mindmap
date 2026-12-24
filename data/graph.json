@@ -295657,12 +295657,16 @@
    "label": "경험적 베이즈",
    "parent": "shrinkage-estimator",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "데이터에서 사전을 추정.",
+   "summary": "사전을 데이터에서 추정해 항목별 사후 평균으로 수축. 시뮬(베타-이항): 추정 사전 Beta(20.8,62.1)≈진짜, n≤10 항목 MSE 0.0485→0.0021(23배↓), n≥100은 거의 동일",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "shrinkage-estimator",
+    "bayesian-average-rating"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "bias-variance-tradeoff-shrinkage",
@@ -295696,6 +295700,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "계수를 0쪽으로 당김.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "beta-binomial-marginal-likelihood",
+   "label": "베타-이항 주변 우도",
+   "parent": "empirical-bayes",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전 추정에 쓰는 우도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "robbins-nonparametric-eb",
+   "label": "Robbins 비모수 EB",
+   "parent": "empirical-bayes",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경험적 빈도로 사후 평균 근사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hyperparameter-uncertainty",
+   "label": "하이퍼파라미터 불확실성",
+   "parent": "empirical-bayes",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "EB가 과소평가하는 불확실성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ctr-estimation-eb",
+   "label": "CTR 추정에 EB 적용",
+   "parent": "empirical-bayes",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "광고·상품 클릭률 추정.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
