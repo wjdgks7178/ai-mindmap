@@ -275694,12 +275694,16 @@
    "label": "지수 활성함수 추론",
    "parent": "weighted-logistic-regression-watch-time",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오즈 출력.",
+   "summary": "시청 시간 가중 로지스틱 회귀의 로짓에 exp를 적용하면 기대 시청 시간. 실험: 그룹2 실제 9.68초 vs exp(logit) 10.53(=E[T]/(1−P)), sigmoid는 0.913로 무의미",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "odds-expected-value",
+    "watch-time-length-bias"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "regret-consumption",
@@ -295412,6 +295416,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "긴 영상 노출이 긴 영상 데이터를 늘림.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "heavy-tail-weight-clipping",
+   "label": "시청 시간 가중치 상한",
+   "parent": "exp-activation-inference",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "극단값이 손실을 지배하지 않도록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ranking-by-predicted-watch-time",
+   "label": "예측 시청 시간 순위",
+   "parent": "exp-activation-inference",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순위용으로 쓰는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "logit-odds-probability",
+   "label": "로짓·오즈·확률 변환",
+   "parent": "exp-activation-inference",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "z → eᶻ → σ(z).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "one-minus-p-correction",
+   "label": "(1−P) 보정",
+   "parent": "exp-activation-inference",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오즈에서 E[T]로 환산.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
