@@ -275498,12 +275498,15 @@
    "label": "Dirichlet 가중치",
    "parent": "tsmixup",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "볼록 결합 비율.",
+   "summary": "TSMixup: k≤3개 시계열을 Dirichlet(α=1.5) 볼록 결합. 논문: in-domain 비슷, 제로샷 개선. 계산: α=0.1이면 한 시계열 0.9 초과 66%, α=10이면 0%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "mixup-augmentation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "mixup-augmentation",
@@ -294919,6 +294922,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "정규화 기법 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dirichlet-distribution",
+   "label": "Dirichlet 분포 기초",
+   "parent": "dirichlet-weights",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단체 위의 확률분포.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "series-scaling-before-mixing",
+   "label": "혼합 전 스케일링",
+   "parent": "dirichlet-weights",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크기가 다른 시계열의 균등 기여.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "convex-combination",
+   "label": "볼록 결합",
+   "parent": "dirichlet-weights",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 ≥0, 합=1.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "effective-sample-count",
+   "label": "유효 개수(1/Σλ²)",
+   "parent": "dirichlet-weights",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "얼마나 고르게 섞였나.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
