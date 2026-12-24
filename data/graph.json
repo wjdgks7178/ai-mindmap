@@ -292757,9 +292757,49 @@
    "label": "컨포멀 예측 구간",
    "parent": "quantile-regression-loss",
    "domain": "time-series-forecasting",
+   "status": "done",
+   "priority": 3,
+   "summary": "보정 데이터의 이탈 점수 q̂로 분위수 구간을 넓혀 포함률을 맞춤. 직접 실험: 포함률 0.900→0.912, x<2 구간 0.855→0.886, 폭 +1.7%",
+   "aka": [],
+   "related": [
+    "pinball-loss",
+    "quantile-regression-loss"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "exchangeability-assumption",
+   "label": "교환가능성 가정",
+   "parent": "conformal-prediction-intervals",
+   "domain": "time-series-forecasting",
    "status": "planned",
    "priority": 3,
-   "summary": "포함률을 보장하도록 구간을 보정.",
+   "summary": "보정·새 데이터가 같은 분포라는 전제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conformal-time-series-shift",
+   "label": "시계열·분포 이동의 컨포멀",
+   "parent": "conformal-prediction-intervals",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자기상관·이동 시 보장이 약해지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conditional-vs-marginal-coverage",
+   "label": "주변 포함률 vs 조건부 포함률",
+   "parent": "conformal-prediction-intervals",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 보장과 구간별 보장의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
