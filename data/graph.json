@@ -275734,12 +275734,15 @@
    "label": "굿하트의 법칙",
    "parent": "clickbait-ctr",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "지표가 목표가 되면.",
+   "summary": "지표를 강하게 최적화하면 지표-목표 관계 붕괴(회귀·극단·인과·적대형). 시뮬: 클릭 유도 가중치 w=0→4에서 CTR 상위 1%의 평균 품질 2.68→0.67",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "surrogate-problem-recsys"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "deceptive-thumbnail",
@@ -295464,6 +295467,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "오즈에서 E[T]로 환산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "regressional-goodhart",
+   "label": "회귀형 굿하트",
+   "parent": "goodharts-law-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대리 선택이 잡음도 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "adversarial-goodhart",
+   "label": "적대형 굿하트",
+   "parent": "goodharts-law-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행위자가 지표를 조작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "proxy-vs-true-objective-audit",
+   "label": "대리-진짜 목표 점검",
+   "parent": "goodharts-law-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "A/B로 상관을 주기적 확인.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
