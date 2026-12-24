@@ -274433,12 +274433,15 @@
    "label": "슬라이딩 윈도와 stride",
    "parent": "conv1d-autoencoder",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "윈도 만드는 방법.",
+   "summary": "윈도 수=⌊(n−L)/S⌋+1. Keras 예제 stride 1·L=288로 3,745개, n=10,000 L=128이면 S=1 9,873개→S=128 78개",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "benchmark-leakage-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "nab-scoring",
@@ -291644,6 +291647,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "이상이 데이터 끝쪽에 몰리는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "window-overlap-leakage",
+   "label": "윈도 겹침과 검증 누수",
+   "parent": "sliding-window-stride",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도 단위 무작위 분할이 점수를 부풀리는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "choosing-window-length",
+   "label": "윈도 길이 고르기",
+   "parent": "sliding-window-stride",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주기·이상 길이에 맞춘 L 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sliding-window-view-numpy",
+   "label": "numpy sliding_window_view",
+   "parent": "sliding-window-stride",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복사 없이 윈도를 만드는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
