@@ -274924,12 +274924,15 @@
    "label": "표본 기반 CRPS 근사",
    "parent": "crps",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "샘플 경로로 계산.",
+   "summary": "샘플 M개로 CRPS≈평균|x−y|−(1/2M²)ΣΣ|xm−xn|. 직접 시뮬: M=5에서 단순 0.539 vs 이론 0.422, fair(M(M−1)) 0.427",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "pinball-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "crps-averaging-scale",
@@ -293238,6 +293241,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "값을 4096개 토큰으로 양자화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fair-crps",
+   "label": "Fair CRPS",
+   "parent": "crps-sample-approximation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분모를 M(M−1)로 바꿔 작은 앙상블 편향 제거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "crps-sorting-formula",
+   "label": "정렬 기반 CRPS 계산",
+   "parent": "crps-sample-approximation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "M² 대신 O(M log M)로 샘플 CRPS 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ensemble-size-effect",
+   "label": "앙상블 크기 효과",
+   "parent": "crps-sample-approximation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플 수가 점수 편향·잡음에 주는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "crps-from-quantiles",
+   "label": "분위수로 CRPS 근사",
+   "parent": "crps-sample-approximation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "핀볼 손실 평균으로 근사.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
