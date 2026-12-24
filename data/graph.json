@@ -275590,12 +275590,15 @@
    "label": "프라이버시-효용 트레이드오프",
    "parent": "differential-privacy-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "노이즈와 정확도.",
+   "summary": "ε를 작게 잡을수록 노이즈↑·정확도↓. 직접 실험(공출현 추천, Δf=132): 프라이버시 없음 Hit@10 0.209, ε=10 0.201, ε=1 0.075(인기도 0.118보다 나쁨), ε=0.1 0.033",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "epsilon-privacy-budget"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "high-dimensional-fingerprint",
@@ -295270,6 +295273,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습 스텝마다 ε 누적.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "contribution-clipping",
+   "label": "사용자 기여 제한",
+   "parent": "privacy-utility-tradeoff",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자당 쌍 수를 줄여 민감도 낮추기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "aggregate-then-noise",
+   "label": "집계 후 노이즈",
+   "parent": "privacy-utility-tradeoff",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 그룹 통계에만 노이즈.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "choosing-epsilon-in-practice",
+   "label": "실무에서 ε 고르기",
+   "parent": "privacy-utility-tradeoff",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쿼리 수·민감도와 함께 판단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "dp-recsys-evaluation",
+   "label": "DP 추천 평가",
+   "parent": "privacy-utility-tradeoff",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프라이버시 수준별 정확도 곡선.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
