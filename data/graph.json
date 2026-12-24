@@ -273999,12 +273999,15 @@
    "label": "Chronos-3",
    "parent": "chronos-bolt-patch",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "후속 모델 계열.",
+   "summary": "Chronos-2(그룹 어텐션·공변량, 2025-10)의 후속. 문맥 32,768, 분위수 103개, 25M~1.5B 5종(모델 카드 기준)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "direct-multi-step-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "fine-tuning-time-series-foundation",
@@ -290471,6 +290474,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "예측 전에 계절 성분을 빼 정확도를 높이는 전처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "chronos-2-group-attention",
+   "label": "Chronos-2 그룹 어텐션",
+   "parent": "chronos-3",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간 어텐션과 그룹 어텐션을 번갈아 쓰는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "covariate-informed-forecasting",
+   "label": "공변량 활용 예측",
+   "parent": "chronos-3",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "휴일·프로모션 같은 외부 변수를 함께 쓰는 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fev-bench-gift-eval",
+   "label": "fev-bench와 GIFT-Eval",
+   "parent": "chronos-3",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시계열 파운데이션 모델 리더보드 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "quantile-resolution-forecast",
+   "label": "분위수 해상도(21→103)",
+   "parent": "chronos-3",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분위수를 촘촘히 내면 얻는 것과 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "text-steering-forecast",
+   "label": "텍스트로 예측 조정(steering)",
+   "parent": "chronos-3",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자연어 지시로 예측을 조정하는 기능.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
