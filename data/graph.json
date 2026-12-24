@@ -274429,12 +274429,16 @@
    "label": "LSTM 오토인코더",
    "parent": "conv1d-autoencoder",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "순환망으로 복원.",
+   "summary": "LSTM 인코더-디코더로 정상 시퀀스를 역순 복원하고 오차 벡터의 마할라노비스 거리로 점수화(EncDec-AD, 2016). 직접 계산: 같은 길이 오차도 상관 방향이면 1.28, 단독 튀면 14.54",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "conv1d-autoencoder",
+    "window-to-point-aggregation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "sliding-window-stride",
@@ -291775,6 +291779,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "드리프트 시 오토인코더를 점진 갱신.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mahalanobis-anomaly-score",
+   "label": "마할라노비스 이상 점수",
+   "parent": "lstm-autoencoder",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상관을 고려한 다변량 오차 점수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fbeta-threshold-selection",
+   "label": "Fβ로 임계값 정하기",
+   "parent": "lstm-autoencoder",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상 시퀀스가 있을 때 τ를 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "reverse-order-reconstruction",
+   "label": "역순 복원 학습",
+   "parent": "lstm-autoencoder",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Seq2seq에서 입력을 거꾸로 복원하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fixed-vector-bottleneck",
+   "label": "고정 길이 벡터 병목",
+   "parent": "lstm-autoencoder",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 시퀀스에서 인코더 요약의 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
