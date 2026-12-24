@@ -274397,12 +274397,16 @@
    "label": "임계값 재조정",
    "parent": "reconstruction-error-threshold",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "드리프트 대응.",
+   "summary": "드리프트로 정상 오차가 커지면 고정 임계값이 오경보(151건). 나이브 재조정은 잠금 현상, 중앙값+5·MAD 창은 오경보 3건·이상 6/6 탐지(직접 시뮬레이션)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "domain-shift-time-series",
+    "modified-z-score-mad"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "window-to-point-aggregation",
@@ -291723,6 +291727,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "오탐이 운영에 미치는 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "threshold-window-poisoning",
+   "label": "재조정 창 오염 공격",
+   "parent": "threshold-drift-recalibration",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "느리게 오차를 올려 악성 데이터를 정상 창에 섞는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "page-hinkley-drift",
+   "label": "Page–Hinkley 드리프트 검출",
+   "parent": "threshold-drift-recalibration",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오차 스트림의 평균 변화를 감지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "adaptation-speed-window-length",
+   "label": "적응 속도와 창 길이",
+   "parent": "threshold-drift-recalibration",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "창이 길수록 안정되지만 늦게 적응.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "online-model-update-anomaly",
+   "label": "온라인 모델 갱신",
+   "parent": "threshold-drift-recalibration",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "드리프트 시 오토인코더를 점진 갱신.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
