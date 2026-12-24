@@ -292801,12 +292801,16 @@
    "label": "주변 포함률 vs 조건부 포함률",
    "parent": "conformal-prediction-intervals",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "평균 보장과 구간별 보장의 차이.",
+   "summary": "컨포멀은 주변(평균) 포함률만 보장, 조건부는 일반적으로 불가능. 직접 실험: 주변 0.900인데 쉬운 영역 1.000·어려운 영역 0.799",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "conformal-prediction-intervals",
+    "exchangeability-assumption"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "weighted-conformal-covariate-shift",
@@ -292840,6 +292844,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 번의 포함률이 흔들리는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "adaptive-prediction-sets",
+   "label": "적응형 예측 집합(APS)",
+   "parent": "conditional-vs-marginal-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어려운 입력에 큰 집합을 주는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "subgroup-coverage-table",
+   "label": "하위 집단별 포함률 표",
+   "parent": "conditional-vs-marginal-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간·집단별 포함률 점검 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "normalized-conformal-score",
+   "label": "정규화 컨포멀 점수",
+   "parent": "conditional-vs-marginal-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불확실성 추정으로 점수를 나눠 적응성 확보.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
