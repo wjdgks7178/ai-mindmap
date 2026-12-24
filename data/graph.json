@@ -275033,12 +275033,15 @@
    "label": "세션 병렬 미니배치",
    "parent": "gru4rec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "GRU4Rec의 학습 요령.",
+   "summary": "GRU4Rec: 세션 1개=슬롯 1개로 동시 진행, 끝나면 교체+은닉 리셋. 시뮬: 슬롯 활용률 84% vs 패딩 25%. 논문 RSC15 Recall@20 0.6206",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "batch-inference-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "bpr-max-loss",
@@ -293563,6 +293566,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균의 흔들림과 데이터의 흩어짐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hidden-state-reset",
+   "label": "은닉 상태 리셋",
+   "parent": "session-parallel-minibatch",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션 교체 시 이전 정보 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "in-batch-negative-sampling",
+   "label": "미니배치 내 부정 표본",
+   "parent": "session-parallel-minibatch",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 예시의 아이템을 부정 예시로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "session-ordering-for-batch",
+   "label": "세션 순서 정하기",
+   "parent": "session-parallel-minibatch",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션 대기열 정렬 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
