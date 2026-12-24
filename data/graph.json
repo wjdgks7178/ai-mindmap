@@ -275119,12 +275119,15 @@
    "label": "전이 행렬",
    "parent": "markov-chain-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "희소 저장·스무딩.",
+   "summary": "i 다음 j의 횟수 표. 직접 시뮬(아이템 500): 25만 칸 중 4,498칸만 값 있음(1.8%), 시험 전이의 20.3%는 학습에 없던 조합 → 스무딩 필요, α=0.1이 최고",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "fpmc"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "fpmc",
@@ -293829,6 +293832,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "높은 층일수록 최근에 집중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "additive-smoothing",
+   "label": "가산 스무딩(라플라스)",
+   "parent": "transition-matrix-sparse",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "(횟수+α)/(합+αd)로 0 확률 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sparse-matrix-storage",
+   "label": "희소 행렬 저장",
+   "parent": "transition-matrix-sparse",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CSR·dict로 0이 아닌 칸만 보관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "unseen-transition-problem",
+   "label": "미관측 전이 문제",
+   "parent": "transition-matrix-sparse",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습에 없던 조합의 확률.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alpha-selection-validation",
+   "label": "α 선택(검증)",
+   "parent": "transition-matrix-sparse",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 데이터로 스무딩 강도 고르기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
