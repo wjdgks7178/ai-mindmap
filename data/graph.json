@@ -275256,12 +275256,15 @@
    "label": "준-어려운 음성",
    "parent": "hard-negative-mining-implicit",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "너무 어렵지도 쉽지도 않게.",
+   "summary": "가장 어려운 음성 대신 중간 난이도. Facebook 논문: 순위 101~500 샘플링이 최고, 쉬운:어려운 100:1 포화. 시뮬: 최상위 음성의 87%가 정답보다 가까움",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "exposure-log-negatives"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "negative-curriculum",
@@ -294182,6 +294185,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "섞는 비율이 재현율을 좌우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "negative-rank-band",
+   "label": "음성 순위 구간 선택",
+   "parent": "semi-hard-negative",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 위 구간에서 뽑을까.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hard-to-easy-transfer",
+   "label": "하드→이지 전이 학습",
+   "parent": "semi-hard-negative",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어려운 모델로 시작해 쉬운 데이터로 이어 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ann-for-negative-mining",
+   "label": "근사 최근접 탐색 음성 마이닝",
+   "parent": "semi-hard-negative",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ANN 한 샤드로 충분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "triplet-margin-loss",
+   "label": "삼중 마진 손실",
+   "parent": "semi-hard-negative",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답이 음성보다 마진만큼 가까워야 함.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
