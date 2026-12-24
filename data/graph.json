@@ -275679,12 +275679,15 @@
    "label": "시청 시간의 길이 편향",
    "parent": "weighted-logistic-regression-watch-time",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "긴 영상이 유리.",
+   "summary": "시청 시간 목표는 길이 때문에 긴 영상이 유리. D2Q(KDD'22): 길이 교란 제거, 길이 그룹별 분위수 라벨. 시뮬: 상위 10% 시청 시간 영상이 전부 180초 이상(전체 20%)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "odds-expected-value"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "exp-activation-inference",
@@ -295361,6 +295364,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "1/(1−P)≈1+P.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "d2q-quantile-label",
+   "label": "D2Q 분위수 라벨",
+   "parent": "watch-time-length-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이 그룹 내 시청 시간 분위수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "backdoor-adjustment",
+   "label": "백도어 조정",
+   "parent": "watch-time-length-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교란 변수를 층별로 통제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "completion-rate-metric",
+   "label": "완주율 지표",
+   "parent": "watch-time-length-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시청 시간/영상 길이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "feedback-loop-duration",
+   "label": "길이 피드백 루프",
+   "parent": "watch-time-length-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 영상 노출이 긴 영상 데이터를 늘림.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
