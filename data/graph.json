@@ -295527,12 +295527,15 @@
    "label": "베이지안 평균 평점",
    "parent": "regressional-goodhart",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "평가 수에 따라 전체 평균으로 수축.",
+   "summary": "(C·m+Σ평점)/(C+n): 가상 평점 C개를 깔고 평균. 시뮬: C=0이면 상위 50이 평가 1개짜리라 진짜 평균 4.05, C=5이면 4.60(최고), C=50이면 4.47",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "regressional-goodhart"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "shrinkage-estimator",
@@ -295554,6 +295557,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "극단에서 지표와 목표가 괴리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "choosing-c-prior-strength",
+   "label": "C(사전 강도) 고르기",
+   "parent": "bayesian-average-rating",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증으로 C 조절.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "wilson-lower-bound",
+   "label": "윌슨 하한 순위",
+   "parent": "bayesian-average-rating",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신뢰구간 하한으로 정렬.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rating-fraud-defense",
+   "label": "평점 조작 방어",
+   "parent": "bayesian-average-rating",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가짜 평점 공격 대응.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "group-specific-prior-mean",
+   "label": "그룹별 사전 평균",
+   "parent": "bayesian-average-rating",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장르·시기별 m.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
