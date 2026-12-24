@@ -275149,12 +275149,16 @@
    "label": "n-gram 세션 추천",
    "parent": "markov-chain-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "직전 n개 사용.",
+   "summary": "직전 n−1개만 보는 순차 추천. 직접 시뮬(합성 2차 의존): 세션 2천 개일 때 Hit@10 바이그램 0.448/트라이그램 0.499, 2만 개일 때 0.465/0.796. 못 본 문맥은 백오프",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "transition-matrix-sparse",
+    "fpmc"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "pointwise-vs-pairwise-vs-listwise",
@@ -293931,6 +293935,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "Tucker·PARAFAC보다 가벼운 분해.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "katz-backoff",
+   "label": "Katz 백오프",
+   "parent": "n-gram-session-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 문맥이 없으면 짧은 문맥으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "linear-interpolation-ngram",
+   "label": "선형 보간",
+   "parent": "n-gram-session-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 n의 추정치를 가중 평균.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-length-tradeoff",
+   "label": "문맥 길이 트레이드오프",
+   "parent": "n-gram-session-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n이 클수록 정확·희소.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
