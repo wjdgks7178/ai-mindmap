@@ -274118,12 +274118,16 @@
    "label": "인과 마스크",
    "parent": "decoder-only-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "미래를 보지 못하게 가림.",
+   "summary": "각 위치가 앞쪽 패치만 보게 가려 한 번에 여러 문맥 길이를 학습(TimesFM). 패딩·패치 마스크와 구분",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "patch-embedding-ts",
+    "timesfm"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "llm-for-time-series",
@@ -290986,6 +290990,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "확률 예측 평가 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "padding-mask-time-series",
+   "label": "패딩·패치 마스킹",
+   "parent": "causal-mask-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문맥 길이가 달라도 학습하게 하는 마스크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "decoder-vs-encoder-forecasting",
+   "label": "디코더 vs 인코더 시계열 모델",
+   "parent": "causal-mask-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TimesFM과 Chronos-2 구조 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "teacher-forcing-time-series",
+   "label": "교사 강요와 병렬 학습",
+   "parent": "causal-mask-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 위치의 다음 구간을 한 번에 학습.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
