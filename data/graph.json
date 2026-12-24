@@ -275357,12 +275357,15 @@
    "label": "인기의 비정상성",
    "parent": "example-age-feature-extreme",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시간에 따라 변하는 분포.",
+   "summary": "인기는 시간에 따라 변하지만 학습은 몇 주 평균. 시뮬: 업로드 3일 미만의 실제 시청 점유 37.4% vs 나이 없는 모델 예측 2.3%, 20일 이상은 23.9% vs 56.5%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "freshness-recommendation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "serving-time-zero-age",
@@ -294415,6 +294418,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "판매량·별점 배지가 클릭에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "time-decay-sample-weighting",
+   "label": "시간 감쇠 샘플 가중",
+   "parent": "popularity-nonstationarity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 예시에 큰 가중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "online-learning-recsys",
+   "label": "추천의 온라인 학습",
+   "parent": "popularity-nonstationarity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자주 갱신해 비정상성 따라가기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "exploration-quota-new-items",
+   "label": "신규 아이템 탐색 쿼터",
+   "parent": "popularity-nonstationarity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신규에 노출을 보장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "feedback-loop-rich-get-richer",
+   "label": "피드백 루프(부익부)",
+   "parent": "popularity-nonstationarity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추천이 데이터를 만들고 데이터가 추천을 만듦.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
