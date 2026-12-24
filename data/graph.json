@@ -274777,12 +274777,17 @@
    "label": "사내 평가 세트",
    "parent": "pretraining-contamination-check",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "가장 안전한 평가.",
+   "summary": "학습 종료 이후의 사내 최근 구간으로 시간 순서 분할 평가. 직접 백테스트: 16개 시점에서 Seasonal Naive MAE 1.21(sd 0.22) vs Naive 2.54·평균 7.43",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "dataset-overlap-audit",
+    "domain-frequency-coverage",
+    "scaled-mae"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "batch-inference-forecasting",
@@ -292501,6 +292506,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "주기가 다른 사본 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "time-series-split-gap",
+   "label": "TimeSeriesSplit과 gap",
+   "parent": "in-house-eval-set",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시험 직전 표본을 비워 누수 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rolling-origin-backtest",
+   "label": "롤링 시작점 백테스트",
+   "parent": "in-house-eval-set",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 시점으로 반복 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "evaluation-overfitting-test-set",
+   "label": "시험 구간 과적합",
+   "parent": "in-house-eval-set",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 결과를 보고 설정을 고치는 위험.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
