@@ -274095,12 +274095,16 @@
    "label": "TimesFM",
    "parent": "decoder-only-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "Google의 시계열 파운데이션 모델.",
+   "summary": "Google의 디코더 전용 패치 기반 시계열 모델. 2.5는 200M·문맥 16k·분위수 헤드, 3.0 가중치는 비상업 라이선스(README)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "chronos-3",
+    "foundation-vs-local-models"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "causal-mask-time-series",
@@ -290675,6 +290679,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "누수를 피해 직접 재평가하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "timesfm-xreg-covariates",
+   "label": "TimesFM XReg 공변량",
+   "parent": "timesfm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 변수를 회귀로 결합하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "timesfm-3-license",
+   "label": "TimesFM 3.0 라이선스와 BigQuery",
+   "parent": "timesfm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비상업 가중치와 클라우드 서비스 경로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "continuous-quantile-head",
+   "label": "연속 분위수 헤드",
+   "parent": "timesfm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분위수를 연속적으로 출력하는 헤드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bigquery-ai-forecast",
+   "label": "BigQuery AI.FORECAST",
+   "parent": "timesfm",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SQL로 호출하는 시계열 예측.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
