@@ -296189,12 +296189,15 @@
    "label": "레이킹(보정 가중)",
    "parent": "post-stratification",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 주변 분포를 동시에 맞춤.",
+   "summary": "행·열 주변 합계를 번갈아 맞추는 반복 비례 적합(IPF)으로 설문 가중치 보정. 내 예: 최대 합계 오차 69.6→7.5→0.85→0.011→0, 소표본 칸에 가중치 11.5배",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "post-stratification"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "proportional-allocation",
@@ -296228,6 +296231,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "사전 지표로 실험 분산 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ipf-convergence",
+   "label": "IPF 수렴 조건",
+   "parent": "raking-calibration",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "양수 셀이면 수렴 보장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "marginal-vs-joint-distribution",
+   "label": "주변 vs 결합 분포",
+   "parent": "raking-calibration",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주변만 맞추는 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "survey-weight-design-effect",
+   "label": "가중치와 설계 효과",
+   "parent": "raking-calibration",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 변동이 분산에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
