@@ -292841,12 +292841,16 @@
    "label": "보정 세트 추첨의 변동",
    "parent": "exchangeability-assumption",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "한 번의 포함률이 흔들리는 이유.",
+   "summary": "컨포멀 포함률은 보정 세트 추첨에 따라 Beta(n+1−l,l)로 흔들림. n=1000이면 sd 0.0095(0.88~0.92), n=50이면 sd 0.041; 시뮬레이션이 이론과 일치",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "conformal-prediction-intervals",
+    "exchangeability-assumption"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "adaptive-prediction-sets",
@@ -292920,6 +292924,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 모델의 의견 차이로 û 추정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "beta-coverage-distribution",
+   "label": "포함률의 Beta 분포",
+   "parent": "calibration-set-randomness",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보정 크기별 포함률 분포 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conservative-alpha-small-n",
+   "label": "작은 n에서 보수적 α",
+   "parent": "calibration-set-randomness",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보정 데이터가 적을 때 목표를 높게 잡기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
