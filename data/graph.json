@@ -275391,12 +275391,15 @@
    "label": "대리 문제(surrogate)",
    "parent": "history-rollback",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "평점 예측과 시청 예측 차이.",
+   "summary": "목표를 다른 문제로 바꿔 학습(평점·다음 시청 예측). YouTube 2016: 대리 문제 선택이 A/B 성능에 큰 영향, 오프라인 측정 어려움, 검색어를 bag of tokens로 바꿔 지름길 차단",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "pointwise-vs-pairwise-vs-listwise"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "equal-examples-per-user",
@@ -294557,6 +294560,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "헤비 유저 지배 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shortcut-features",
+   "label": "지름길 특징",
+   "parent": "surrogate-problem-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "방금 본 것을 그대로 가리켜 과적합 유발.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "offline-online-metric-gap",
+   "label": "오프라인-온라인 지표 격차",
+   "parent": "surrogate-problem-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오프라인 정확도와 A/B 결과의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bag-of-tokens-search-history",
+   "label": "검색 이력 bag of tokens",
+   "parent": "surrogate-problem-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서를 버려 지름길 차단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-transfer-problem",
+   "label": "맥락 전이 문제",
+   "parent": "surrogate-problem-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검색에서 잘 된 대리가 홈에서 안 될 수 있음.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
