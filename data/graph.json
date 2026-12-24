@@ -274900,12 +274900,17 @@
    "label": "구간 폭 vs 커버리지",
    "parent": "winkler-score",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정밀도와 신뢰도의 균형.",
+   "summary": "구간은 넓히면 커버리지↑·정보↓. Winkler=폭+(2/α)×이탈 거리. 직접 시뮬레이션: 참 80% 구간(±1.28)에서 최소 3.51, 좁으면 4.96·넓으면 5.04",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "crps-metric",
+    "normalized-conformal-score",
+    "pinball-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "crps-sample-approximation",
@@ -293118,6 +293123,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "구간 hit만 쓰면 부풀려지는 점수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "strictly-proper-interval-score",
+   "label": "구간 점수의 고유성",
+   "parent": "interval-width-vs-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "참 분위수 구간이 최적이 되는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "report-coverage-width-together",
+   "label": "커버리지와 폭 함께 보고",
+   "parent": "interval-width-vs-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 지표만 보면 속기 쉬운 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
