@@ -274834,12 +274834,17 @@
    "label": "스킬 점수",
    "parent": "probabilistic-forecast-evaluation",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "기준 모형 대비 개선율.",
+   "summary": "스킬=1−exp(평균 log(오차비율)), [0.01,100] 클리핑 기하평균(fev-bench). 직접 계산: 산술평균으론 기준선보다 나쁜(1.02) 모델이 기하평균 스킬 0.087",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "crps-metric",
+    "gift-eval-leaderboard",
+    "scaled-mae"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "quantile-regression-loss",
@@ -292582,6 +292587,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "모든 시계열을 한 번에 적합하는 단순 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fev-bench",
+   "label": "fev-bench",
+   "parent": "forecast-skill-score",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "100개 과제·7개 도메인·공변량 과제 포함 벤치마크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "paired-bootstrap-over-tasks",
+   "label": "과제 단위 쌍체 부트스트랩",
+   "parent": "forecast-skill-score",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순위 차이가 우연인지 신뢰구간으로 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "geometric-mean-aggregation",
+   "label": "기하평균 집계",
+   "parent": "forecast-skill-score",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비율 지표를 합치는 올바른 평균.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
