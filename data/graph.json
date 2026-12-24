@@ -292877,9 +292877,49 @@
    "label": "정규화 컨포멀 점수",
    "parent": "conditional-vs-marginal-coverage",
    "domain": "time-series-forecasting",
+   "status": "done",
+   "priority": 3,
+   "summary": "오차÷û(x) 점수로 구간 폭을 입력에 적응. 직접 실험: 어려운 영역 포함률 0.823→0.897, 평균 폭 5.41→4.12(−24%)",
+   "aka": [],
+   "related": [
+    "conditional-vs-marginal-coverage",
+    "conformal-prediction-intervals"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "uncertainty-model-u-of-x",
+   "label": "입력별 불확실성 모델 û(x)",
+   "parent": "normalized-conformal-score",
+   "domain": "time-series-forecasting",
    "status": "planned",
    "priority": 3,
-   "summary": "불확실성 추정으로 점수를 나눠 적응성 확보.",
+   "summary": "잔차 크기를 예측하는 보조 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "heteroscedastic-interval-width",
+   "label": "이분산 구간 폭",
+   "parent": "normalized-conformal-score",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쉬운 곳 좁게, 어려운 곳 넓게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ensemble-variance-uncertainty",
+   "label": "앙상블 분산 불확실성",
+   "parent": "normalized-conformal-score",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 모델의 의견 차이로 û 추정.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
