@@ -275409,12 +275409,15 @@
    "label": "사용자당 예제 수 고정",
    "parent": "history-rollback",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "활동적 사용자 지배 방지.",
+   "summary": "사용자당 같은 수의 학습 예시로 헤비 유저 지배 방지(YouTube 2016 라이브 지표 개선). 시뮬(10만 명 파레토): 상위 1%가 예시 40.9%→상한 20개로 7.0%, 대신 예시 40% 버림",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "surrogate-problem-recsys"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "information-withholding",
@@ -294623,6 +294626,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "셀 수와 탐색 셀 수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "user-inverse-weighting",
+   "label": "사용자별 역가중",
+   "parent": "equal-examples-per-user",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예시 가중을 1/활동량으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "user-level-train-test-split",
+   "label": "사용자 단위 분할",
+   "parent": "equal-examples-per-user",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 사용자 예시 누수 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "heavy-user-vs-average-user-objective",
+   "label": "헤비 유저 vs 평균 사용자 목표",
+   "parent": "equal-examples-per-user",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표에 따른 가중 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "activity-long-tail",
+   "label": "사용자 활동의 롱테일",
+   "parent": "equal-examples-per-user",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "파레토형 활동 분포.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
