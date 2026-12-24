@@ -274014,12 +274014,15 @@
    "label": "시계열 파운데이션 파인튜닝",
    "parent": "zero-shot-forecasting-chronos",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "대상 데이터로 보정.",
+   "summary": "Chronos-2는 기본 LoRA 파인튜닝. 공식 예시에선 이득이 작고 시계열 100개 이상일 때 권장",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "chronos-3"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "foundation-vs-local-models",
@@ -290534,6 +290537,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "자연어 지시로 예측을 조정하는 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "lora-time-series",
+   "label": "시계열 모델 LoRA",
+   "parent": "fine-tuning-time-series-foundation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저랭크 어댑터로 가볍게 파인튜닝.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "chronos2-ensemble-preset",
+   "label": "제로샷+파인튜닝 앙상블",
+   "parent": "fine-tuning-time-series-foundation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AutoGluon chronos2_ensemble 프리셋.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "overfitting-small-series-data",
+   "label": "짧은 시계열 과적합",
+   "parent": "fine-tuning-time-series-foundation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이력이 짧을 때 파인튜닝이 해로운 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "autogluon-timeseries",
+   "label": "AutoGluon 시계열",
+   "parent": "fine-tuning-time-series-foundation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TimeSeriesPredictor로 모델 비교·앙상블.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
