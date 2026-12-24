@@ -295697,12 +295697,15 @@
    "label": "릿지는 수축",
    "parent": "shrinkage-estimator",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "계수를 0쪽으로 당김.",
+   "summary": "β̂=(XᵀX+λI)⁻¹Xᵀy: 계수를 0 쪽으로 수축, 가우시안 사전의 MAP. 실험(변수 30·표본 40·공선성): OLS MSE 13.09(계수 노름 14.87) → λ=20에서 2.48",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "shrinkage-estimator"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "beta-binomial-marginal-likelihood",
@@ -295748,6 +295751,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "광고·상품 클릭률 추정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cross-validation-lambda",
+   "label": "λ 교차검증",
+   "parent": "ridge-as-shrinkage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화 강도 고르기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "als-l2-regularization",
+   "label": "ALS의 L2 정규화",
+   "parent": "ridge-as-shrinkage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "행렬 분해에서의 릿지.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
