@@ -273983,12 +273983,16 @@
    "label": "재귀 vs 직접 예측",
    "parent": "chronos-bolt-patch",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "오차 누적 비교.",
+   "summary": "재귀는 1단계 모델 반복(오차 누적), 직접은 시점별·동시 출력. 편향·분산 통념은 2025 연구가 반박",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "direct-multi-step-forecasting",
+    "probabilistic-sampling-forecast"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "chronos-3",
@@ -290431,6 +290435,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "다른 파운데이션 모델의 학습 코퍼스와 겹침 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mimo-forecasting-strategy",
+   "label": "MIMO 다중 출력 예측",
+   "parent": "recursive-vs-direct-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 모델이 H개 시점을 동시에 출력.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rectify-forecasting-strategy",
+   "label": "Rectify·DirRec 혼합 전략",
+   "parent": "recursive-vs-direct-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재귀와 직접을 결합해 편향 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "deseasonalization-forecasting",
+   "label": "계절성 제거(deseasonalization)",
+   "parent": "recursive-vs-direct-forecasting",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 전에 계절 성분을 빼 정확도를 높이는 전처리.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
