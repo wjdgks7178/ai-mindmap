@@ -275345,12 +275345,16 @@
    "label": "신선도 추천",
    "parent": "example-age-feature-extreme",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "새 콘텐츠를 띄우는 과제.",
+   "summary": "새 콘텐츠·최신 행동을 빨리 반영하되 관련성 유지. YouTube 2016: 예시 나이 특징, 모든 시청으로 학습, 사용자당 예시 수 고정. 시뮬: 3일 미만 영상 코퍼스 3.4%인데 시청 37.4%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "popularity-nonstationarity",
+    "serving-time-zero-age"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "popularity-nonstationarity",
@@ -294505,6 +294509,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "본 적 없는 값 넣을 때 주의.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fresh-content-metrics",
+   "label": "신선도 지표",
+   "parent": "freshness-recommendation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "업로드 24시간 내 비율 등.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "new-item-exploration-slot",
+   "label": "신규 아이템 탐색 슬롯",
+   "parent": "freshness-recommendation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신규에 노출 쿼터 확보.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "viral-bootstrapping",
+   "label": "바이럴 부트스트랩",
+   "parent": "freshness-recommendation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기 노출이 전파를 낳음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fixed-examples-per-user",
+   "label": "사용자당 고정 예시 수",
+   "parent": "freshness-recommendation",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "헤비 유저 지배 방지.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
