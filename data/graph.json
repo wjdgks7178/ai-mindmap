@@ -295811,12 +295811,15 @@
    "label": "ALS vs SGD",
    "parent": "als-l2-regularization",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "병렬성·암묵적 피드백 차이.",
+   "summary": "SGD는 평점 하나씩 간단·빠름, ALS는 병렬화·암묵적 피드백에 유리(Koren 2009). 실험: ALS 4회 RMSE 1.308(0.2초) vs SGD 10에폭 1.316(6.1초, 구현 차이 큼)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "als-l2-regularization"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "rank-vs-regularization",
@@ -295826,6 +295829,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "잠재 차원과 λ의 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "spark-als",
+   "label": "Spark ALS",
+   "parent": "als-vs-sgd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분산 ALS 구현.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "early-stopping-mf",
+   "label": "행렬 분해 조기 종료",
+   "parent": "als-vs-sgd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SGD 과적합 방지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "implicit-als-confidence",
+   "label": "암묵적 피드백 ALS(신뢰도 가중)",
+   "parent": "als-vs-sgd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "관측을 신뢰도로 가중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "parallel-sgd-hogwild",
+   "label": "병렬 SGD(Hogwild)",
+   "parent": "als-vs-sgd",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "락 없는 병렬 경사 하강.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
