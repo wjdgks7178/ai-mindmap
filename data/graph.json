@@ -292829,12 +292829,16 @@
    "label": "운영 중 포함률 모니터링",
    "parent": "exchangeability-assumption",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "실제 포함률을 지속 점검.",
+   "summary": "운영 중 최근 N스텝 포함률을 재고 재보정. 직접 실험: 고정 보정 포함률 0.78→0.54로 붕괴(154스텝 만에 0.8 미만), 롤링 K=500은 0.87~0.90 유지",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "calibration-set-randomness",
+    "exchangeability-assumption"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "calibration-set-randomness",
@@ -292948,6 +292952,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "보정 데이터가 적을 때 목표를 높게 잡기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rolling-window-recalibration",
+   "label": "롤링 창 재보정",
+   "parent": "coverage-monitoring-production",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 K개로 매 시점 구간 폭 재계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "exponential-decay-weights-conformal",
+   "label": "지수 감쇠 가중 컨포멀",
+   "parent": "coverage-monitoring-production",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 데이터에 높은 가중.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
