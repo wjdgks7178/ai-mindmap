@@ -274336,12 +274336,17 @@
    "label": "이상치 라벨링 vs 식별",
    "parent": "masking-effect-outliers",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "후보 표시와 정식 검정.",
+   "summary": "이상치 다루기 3단계: 라벨링(후보 표시)·식별(검정)·수용(견고한 통계). 후보가 곧 이상치는 아님",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "generalized-esd-test",
+    "iqr-outlier-rule",
+    "robust-statistics"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "shift-before-rolling",
@@ -291312,6 +291317,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "측정 오류인지 실제 신호인지 확인하는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "grubbs-recommended-single",
+   "label": "Grubbs: 단일 이상치 권장 검정",
+   "parent": "outlier-labeling-vs-identification",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NIST가 단일 이상치에 권하는 검정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "outlier-handling-policy",
+   "label": "이상치 처리 정책",
+   "parent": "outlier-labeling-vs-identification",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제거·보정·수용을 기록과 함께 결정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "event-vs-error-outlier",
+   "label": "실제 사건 vs 입력 오류",
+   "parent": "outlier-labeling-vs-identification",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프로모션·고장 등 사건성 이상치 구분.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
