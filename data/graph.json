@@ -274029,12 +274029,15 @@
    "label": "파운데이션 vs 지역 모델",
    "parent": "zero-shot-forecasting-chronos",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "ARIMA·ETS와 비교.",
+   "summary": "지역 모델은 시계열마다 적합, 파운데이션은 학습 없이 일괄 예측. 단순한 AR 과정에선 지역 모델이 앞설 수 있다",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "fine-tuning-time-series-foundation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "benchmark-leakage-forecasting",
@@ -290585,6 +290588,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "TimeSeriesPredictor로 모델 비교·앙상블.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "global-vs-local-forecasting",
+   "label": "전역 vs 지역 학습",
+   "parent": "foundation-vs-local-models",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 시계열을 함께 학습하는 전역 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cold-start-forecasting",
+   "label": "신제품 콜드스타트 예측",
+   "parent": "foundation-vs-local-models",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이력이 없는 시계열 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "forecast-ensembling",
+   "label": "예측 앙상블",
+   "parent": "foundation-vs-local-models",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "통계·파운데이션 예측을 섞는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
