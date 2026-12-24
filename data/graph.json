@@ -274660,12 +274660,16 @@
    "label": "하나라도 이상 규칙",
    "parent": "window-to-point-mapping",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "민감한 집계.",
+   "summary": "덮는 윈도 하나라도 이상이면 점도 이상. 직접 시뮬레이션: FN 0이지만 FP 10(경보 구간이 앞뒤 L−1점 번짐)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "anomaly-edge-trimming",
+    "window-to-point-aggregation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "window-ratio-rule",
@@ -292976,6 +292980,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "최근 데이터에 높은 가중.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "two-stage-alert-screening",
+   "label": "2단계 경보 선별",
+   "parent": "any-window-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감한 1차 후 정밀 2차로 오탐 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alert-span-widening",
+   "label": "경보 구간 번짐",
+   "parent": "any-window-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도 길이만큼 앞뒤로 퍼지는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
