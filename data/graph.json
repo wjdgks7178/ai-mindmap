@@ -293010,12 +293010,16 @@
    "label": "경보 구간 번짐",
    "parent": "any-window-rule",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "윈도 길이만큼 앞뒤로 퍼지는 현상.",
+   "summary": "any 규칙에서 경보가 이상 구간 앞뒤로 L−1점씩 번져 FP=2(L−1). 직접 실험 L=3,6,10,20에서 4,10,18,38 일치",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "any-window-rule",
+    "window-ratio-rule"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "choose-r-with-labeled-incidents",
@@ -293073,6 +293077,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "개념 설명과 임상 판정의 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "segment-overlap-evaluation",
+   "label": "구간 겹침 평가",
+   "parent": "alert-span-widening",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점 단위 대신 구간 IoU로 번짐에 둔감하게.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
