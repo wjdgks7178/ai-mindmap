@@ -275559,12 +275559,16 @@
    "label": "순전파 1회 예측",
    "parent": "forecastpfn",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "재학습 없는 추론.",
+   "summary": "학습 없이 사전학습 모델에 입력만 통과시켜 예측. ForecastPFN은 새 데이터셋 0.2초 주장. 직접 측정: Holt-Winters 시계열당 33.1ms(200개 6.62s) vs 배치 행렬곱(장난감)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "prior-data-fitted-network",
+    "batch-inference-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "epsilon-privacy-budget",
@@ -295073,6 +295077,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "미래 시점을 질의로 입력.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fine-tuning-vs-zero-shot-cost",
+   "label": "미세조정 vs 제로샷 비용",
+   "parent": "one-forward-pass-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 단계 유무의 운영 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-length-limit-forecast",
+   "label": "입력 길이 제한",
+   "parent": "one-forward-pass-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최근 N개만 보는 모델의 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "per-series-fit-cost",
+   "label": "시계열별 적합 비용",
+   "parent": "one-forward-pass-forecast",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시계열 수에 비례하는 비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
