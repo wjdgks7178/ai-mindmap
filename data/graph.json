@@ -274570,12 +274570,16 @@
    "label": "맥락 정의의 어려움",
    "parent": "contextual-vs-behavioral-attributes",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "맥락이 불명확할 때.",
+   "summary": "맥락을 거칠게 잡으면 이상을 놓치고(시간대만: 2,360위) 너무 잘게 쪼개면 짧은 이력에서 불안정(시간대×요일 14일: 98위). 직접 시뮬레이션",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "conditional-anomaly",
+    "spatial-contextual-anomaly"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "sequence-anomaly",
@@ -292181,6 +292185,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "잠재 구조를 가진 조건부 모델 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "samples-per-context-cell",
+   "label": "맥락 칸당 샘플 수",
+   "parent": "context-definition-difficulty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "칸당 최소 샘플을 확인하는 경험칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "holiday-promotion-context",
+   "label": "휴일·프로모션 맥락",
+   "parent": "context-definition-difficulty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "달력 이벤트를 맥락 속성으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "learned-context-regression",
+   "label": "학습된 맥락(회귀)",
+   "parent": "context-definition-difficulty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맥락 효과를 모델이 연속적으로 배우기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
