@@ -274472,12 +274472,16 @@
    "label": "이상 탐지 벤치마크 비판",
    "parent": "nab-benchmark",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "라벨 품질 논의.",
+   "summary": "Wu·Keogh: Yahoo 등 벤치마크는 자명함(367개 중 316개 86.1%가 한 줄로 풀림)·이상 밀도·라벨 오류·끝쪽 편향 결함, 대안 UCR 이상 아카이브",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "benchmark-leakage-forecasting",
+    "nab-scoring"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "credit-card-fraud-amount",
@@ -291592,6 +291596,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "탐지 시점이 가치에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ucr-anomaly-archive",
+   "label": "UCR 시계열 이상 아카이브",
+   "parent": "anomaly-benchmark-critique",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시계열당 이상 1개로 설계한 벤치마크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "one-liner-baseline",
+   "label": "한 줄 기준선(차분 임계값)",
+   "parent": "anomaly-benchmark-critique",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복잡한 모델 전에 이겨야 할 단순 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "label-noise-anomaly",
+   "label": "이상 라벨 노이즈",
+   "parent": "anomaly-benchmark-critique",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 라벨 오류가 순위에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "run-to-failure-bias",
+   "label": "고장까지 운전 편향",
+   "parent": "anomaly-benchmark-critique",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상이 데이터 끝쪽에 몰리는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
