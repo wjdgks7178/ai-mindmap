@@ -296330,12 +296330,15 @@
    "label": "중간 확인 문제",
    "parent": "ab-test-sample-size",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "자주 보면 거짓 양성↑.",
+   "summary": "계획 표본 전에 반복 확인·유의하면 중단 시 거짓 양성 급증. Evan Miller: 관측마다 검정 시 26.1%, 10회 확인은 1% 기준이 실제 약 5%. 시뮬: 고정 5.0% vs 10회 확인 18.9%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "ab-test-sample-size"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "sequential-testing",
@@ -296345,6 +296348,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "중간 확인을 허용하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alpha-spending",
+   "label": "알파 소비(alpha spending)",
+   "parent": "peeking-problem",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "중간 확인마다 유의수준 배분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bayesian-ab-testing",
+   "label": "베이지안 A/B 테스트",
+   "parent": "peeking-problem",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사후확률로 의사결정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "multiple-comparisons-ab",
+   "label": "다중 비교와 A/B",
+   "parent": "peeking-problem",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 지표·변형 동시 검정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "fixed-horizon-test",
+   "label": "고정 기간 검정",
+   "parent": "peeking-problem",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전에 정한 표본에서 한 번.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
