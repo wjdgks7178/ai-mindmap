@@ -274749,12 +274749,17 @@
    "label": "학습 마감일 이후 평가",
    "parent": "pretraining-contamination-check",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "시간 분할로 누수 방지.",
+   "summary": "모델 학습 마감일(예: Chronos-3 카드 2025-01-15) 이후 구간만 정답으로 평가해 직접 누수를 시간 기준으로 차단. 문맥은 이전 데이터도 가능",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "benchmark-leakage-forecasting",
+    "dataset-overlap-audit",
+    "in-house-eval-set"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "dataset-overlap-audit",
@@ -292664,6 +292669,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "20·10·1 윈도 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "model-card-cutoff-reliability",
+   "label": "모델 카드 마감일의 신뢰성",
+   "parent": "train-cutoff-date-eval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표기 날짜를 믿어도 되는가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-vs-target-cutoff",
+   "label": "문맥 vs 정답 구간 분리",
+   "parent": "train-cutoff-date-eval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력은 과거, 정답은 마감일 이후.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "data-accumulation-wait",
+   "label": "평가 데이터가 쌓일 때까지",
+   "parent": "train-cutoff-date-eval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계절 주기 이상 필요한 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
