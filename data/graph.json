@@ -274955,24 +274955,32 @@
    "label": "샘플 경로",
    "parent": "bootstrap-prediction-interval",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "미래 시뮬레이션 경로.",
+   "summary": "FPP3 부트스트랩: 과거 잔차를 뽑아 이어 붙여 미래 경로 생성. 직접 시뮬: 10일 합계 sd 29.9 vs 시점별 sd 합 34.2",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "crps-sample-approximation",
+    "horizon-uncertainty-growth"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "horizon-uncertainty-growth",
    "label": "예측 기간별 불확실성 증가",
    "parent": "bootstrap-prediction-interval",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "σ_h가 커지는 이유.",
+   "summary": "FPP3 Table 5.2: 나이브 σ√h, 평균 일정, 계절나이브 σ√(k+1). 시뮬: h=10에서 sd 4.82≈4.80",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "sample-paths",
+    "interval-width-vs-coverage"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "frequentist-ci-interpretation",
@@ -293341,6 +293349,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "매출 비중으로 가중 평균.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sample-path-aggregation",
+   "label": "경로 합계·최댓값 질문",
+   "parent": "sample-paths",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플 경로로 합계·최대 분포 구하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "residual-independence-assumption",
+   "label": "잔차 독립 가정",
+   "parent": "sample-paths",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "부트스트랩·σ_h 공식의 핵심 가정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "block-bootstrap-paths",
+   "label": "블록 부트스트랩 경로",
+   "parent": "sample-paths",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자기상관 잔차를 덩어리로 뽑기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "seasonal-naive-sigma-steps",
+   "label": "계절 나이브 σ 계단",
+   "parent": "horizon-uncertainty-growth",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "σ√(k+1)이 주기마다 계단식으로 늘어남.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "drift-sigma-formula",
+   "label": "드리프트 σ_h 공식",
+   "parent": "horizon-uncertainty-growth",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "σ√(h(1+h/(T−1)))의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "coverage-by-horizon",
+   "label": "호라이즌별 커버리지",
+   "parent": "horizon-uncertainty-growth",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "h마다 따로 커버리지 점검.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
