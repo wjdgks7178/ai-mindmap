@@ -274676,12 +274676,17 @@
    "label": "윈도 비율 규칙",
    "parent": "window-to-point-mapping",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "절충형 집계.",
+   "summary": "덮는 윈도의 이상 비율 ≥ r이면 이상. 직접 시뮬레이션: r=1 FN8, r=0.5 FP2·FN0, r=0.3 FP6, any FP10",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "anomaly-edge-trimming",
+    "any-window-rule",
+    "window-to-point-aggregation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "anomaly-edge-trimming",
@@ -293004,6 +293009,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "윈도 길이만큼 앞뒤로 퍼지는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "choose-r-with-labeled-incidents",
+   "label": "라벨된 사건으로 r 고르기",
+   "parent": "window-ratio-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과거 이상 몇 건으로 r별 TP/FP 표 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "score-aggregation-instead-of-vote",
+   "label": "투표 대신 점수 집계",
+   "parent": "window-ratio-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도 점수의 평균·최대 후 임계값 한 번.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
