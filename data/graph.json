@@ -275017,12 +275017,16 @@
    "label": "모수 vs 관측 불확실성",
    "parent": "ci-misreading",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "두 불확실성 구분.",
+   "summary": "신뢰 구간 σ/√n(모수)과 예측 구간 σ√(1+1/n)(+관측). 시뮬: n=1000에서 폭 0.25 vs 7.85, 새 관측이 평균 CI에 든 비율 31.6% vs PI 94.9%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "interval-width-vs-coverage",
+    "credible-interval"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "session-parallel-minibatch",
@@ -293511,6 +293515,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "사후 예측분포로 만드는 구간.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "aleatoric-vs-epistemic",
+   "label": "우연적 vs 인식적 불확실성",
+   "parent": "parameter-vs-observation-uncertainty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "줄일 수 없는 것과 데이터로 줄이는 것.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "prediction-interval-floor",
+   "label": "예측 구간의 하한(바닥)",
+   "parent": "parameter-vs-observation-uncertainty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본이 무한해도 남는 폭.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "model-uncertainty",
+   "label": "모델 불확실성",
+   "parent": "parameter-vs-observation-uncertainty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 구조 선택에서 오는 불확실성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "standard-error-vs-sd",
+   "label": "표준오차 vs 표준편차",
+   "parent": "parameter-vs-observation-uncertainty",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균의 흔들림과 데이터의 흩어짐.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
