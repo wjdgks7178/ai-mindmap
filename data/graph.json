@@ -274618,12 +274618,16 @@
    "label": "잔차 정규성 점검",
    "parent": "seasonal-adjusted-residual-anomaly",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "Z-점수 전제.",
+   "summary": "STL 잔차가 정규가 아니면 |z|>3.5 규칙이 오탐: 가우시안 4건, t(3) 16건, 로그정규 32건(기대 0.22). 이상 한 개가 Shapiro를 깨뜨리는 순환 확인",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "normality-check-outliers",
+    "seasonal-adjusted-zscore"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "any-window-rule",
@@ -291918,6 +291922,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "행렬 프로파일을 O(n²)에 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "skewness-kurtosis-reading",
+   "label": "왜도·첨도 읽기",
+   "parent": "residual-normality-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분포 모양을 숫자로 요약.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "empirical-quantile-threshold",
+   "label": "경험적 분위수 임계값",
+   "parent": "residual-normality-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규 가정 없이 99.9% 분위수로 정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "box-cox-transform",
+   "label": "Box-Cox 변환",
+   "parent": "residual-normality-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "치우친 데이터를 정규에 가깝게.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
