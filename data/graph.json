@@ -275165,12 +275165,15 @@
    "label": "점별·쌍별·목록별 학습",
    "parent": "bpr-pairwise-assumption",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "랭킹 손실 3종.",
+   "summary": "점별=아이템 독립 점수, 쌍별=본 것>안 본 것(BPR), 목록별=전체 순서. 합성 실험: 로그손실은 B(0.096<0.106)가 낫지만 AUC는 A 0.923 vs B 0.686",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "bpr-max-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "bpr-mf",
@@ -293971,6 +293974,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "n이 클수록 정확·희소.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "calibration-vs-ranking",
+   "label": "보정 vs 순위",
+   "parent": "pointwise-vs-pairwise-vs-listwise",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확률 정확도와 순위 품질의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "implicit-feedback-ranking",
+   "label": "암묵적 피드백 랭킹",
+   "parent": "pointwise-vs-pairwise-vs-listwise",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클릭·구매로 순위를 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "listnet",
+   "label": "ListNet",
+   "parent": "pointwise-vs-pairwise-vs-listwise",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목록 확률분포를 맞추는 목록별 손실.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
