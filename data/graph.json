@@ -274606,12 +274606,16 @@
    "label": "견고한 STL",
    "parent": "seasonal-adjusted-residual-anomaly",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이상치 영향 줄임.",
+   "summary": "robust=True는 이상치 영향을 줄이고 잔차에 남긴다. 직접 실험: 같은 위상 스파이크에서 계절 오차 0.98→0.02, 스파이크 잔차 20.5→37.6(실제 40)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "robust-statistics",
+    "seasonal-adjusted-zscore"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "residual-normality-check",
@@ -291958,6 +291962,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "치우친 데이터를 정규에 가깝게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "loess-smoothing",
+   "label": "Loess 국소 회귀",
+   "parent": "robust-stl",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "STL의 평활화 기반.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "recurring-anomaly-same-phase",
+   "label": "같은 위상에 반복되는 이상",
+   "parent": "robust-stl",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계절 패턴으로 오인되는 반복 이상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "log-transform-before-stl",
+   "label": "STL 전 로그 변환",
+   "parent": "robust-stl",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "곱셈 계절성을 가법으로.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
