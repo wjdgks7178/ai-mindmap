@@ -275211,12 +275211,15 @@
    "label": "노출 로그 기반 음성",
    "parent": "false-negatives-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "노출 후 무시한 항목.",
+   "summary": "노출됐지만 클릭 안 된 항목을 음성으로 쓰기. Facebook 검색 임베딩 논문: 무작위 음성 대비 사람 검색 재현율 절대 55% 하락, 양성당 어려운 음성은 최대 2개",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "hard-negative-mining-implicit"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "missing-not-at-random",
@@ -294143,6 +294146,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "성향을 아는 소규모 실험 데이터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "position-bias-negatives",
+   "label": "위치 편향과 음성",
+   "parent": "exposure-log-negatives",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노출 위치 때문에 안 눌린 것.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "retrieval-vs-ranking-negatives",
+   "label": "검색 단계 vs 랭킹 단계의 음성",
+   "parent": "exposure-log-negatives",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단계별로 알맞은 음성이 다름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "easy-hard-negative-mix",
+   "label": "쉬운·어려운 음성 섞기",
+   "parent": "exposure-log-negatives",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "섞는 비율이 재현율을 좌우.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
