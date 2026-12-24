@@ -275466,12 +275466,16 @@
    "label": "커널 합성(+, ×)",
    "parent": "gaussian-process-kernels",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "조합으로 다양한 모양.",
+   "summary": "커널 합=OR(성분 겹침), 곱=AND(변조). 직접 실험: 추세+계절 데이터는 선형+주기 RMSE 0.17, 진폭 증가 데이터는 선형×주기 0.35가 최고",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "rbf-kernel",
+    "periodic-kernel"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "gp-prior-sampling",
@@ -294776,6 +294780,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "sin/cos 기저로 계절성 모형화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "additive-gp-decomposition",
+   "label": "가법 GP 분해",
+   "parent": "kernel-composition-add-mul",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성분별 예측으로 해석.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "kernel-structure-search",
+   "label": "커널 구조 탐색",
+   "parent": "kernel-composition-add-mul",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합·곱 공간을 자동 탐색.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "amplitude-modulation-kernel",
+   "label": "진폭 변조 커널",
+   "parent": "kernel-composition-add-mul",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형×주기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "valid-kernel-closure",
+   "label": "커널 닫힘 성질",
+   "parent": "kernel-composition-add-mul",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합·곱도 유효한 커널.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
