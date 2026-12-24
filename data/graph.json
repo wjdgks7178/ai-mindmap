@@ -296228,12 +296228,15 @@
    "label": "분산 감소(CUPED)",
    "parent": "stratified-variance",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "사전 지표로 실험 분산 줄이기.",
+   "summary": "사전 지표로 Y−θ(X−X̄) 조정, θ=cov/var, 분산이 (1−ρ²)배. 시뮬 ρ=0.817: 분산 65~67% 감소(이론 66.8%), 효과 추정은 불편",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "stratified-variance"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "ipf-convergence",
@@ -296267,6 +296270,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "가중치 변동이 분산에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cuped-pre-period-choice",
+   "label": "사전 기간 선택",
+   "parent": "variance-reduction-cuped",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "X를 어느 기간으로 잡을까.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "did-vs-cuped",
+   "label": "DiD vs CUPED",
+   "parent": "variance-reduction-cuped",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "θ=1 고정과 최적 θ의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ab-test-sample-size",
+   "label": "A/B 테스트 표본 크기",
+   "parent": "variance-reduction-cuped",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분산 감소로 필요 표본 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "regression-adjustment-experiments",
+   "label": "회귀 조정(실험)",
+   "parent": "variance-reduction-cuped",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공변량으로 분산 줄이기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
