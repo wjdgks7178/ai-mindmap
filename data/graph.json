@@ -274238,12 +274238,16 @@
    "label": "IQR 규칙",
    "parent": "modified-z-score-mad",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "사분위 범위 1.5배.",
+   "summary": "Q1−1.5·IQR~Q3+1.5·IQR 밖을 이상치 후보로. 직접 계산: 예시 데이터에서 95만 검출, 정규 데이터 오탐 약 0.71%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "mad-constant-06745",
+    "modified-z-score-mad"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "robust-statistics",
@@ -291094,6 +291098,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "치우친 데이터에 3.5 규칙이 틀어지는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "box-plot-reading",
+   "label": "상자그림 읽기",
+   "parent": "iqr-outlier-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상자·수염·점의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "outlier-vs-anomaly",
+   "label": "이상치와 이상 징후의 차이",
+   "parent": "iqr-outlier-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제거할 오류와 조사할 신호를 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "residual-outlier-detection-ts",
+   "label": "시계열 잔차에서 이상치 찾기",
+   "parent": "iqr-outlier-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계절·추세 제거 후 IQR 적용.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
