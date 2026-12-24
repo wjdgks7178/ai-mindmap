@@ -275238,12 +275238,15 @@
    "label": "성향 점수 가중",
    "parent": "false-negatives-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "노출 확률로 보정.",
+   "summary": "관측 확률의 역수로 가중해 불편 추정(IPS). 시뮬: 실제 3.358, 단순 평균 4.281, IPS 3.358(sd 0.080), SNIPS sd 0.061, 클리핑 3.104(편향)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "missing-not-at-random"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "semi-hard-negative",
@@ -294116,6 +294119,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "노출 결정이 데이터를 바꿈.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "doubly-robust-recsys",
+   "label": "이중 로버스트 추정",
+   "parent": "propensity-weighting-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IPS와 결측 대치 모델 결합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "randomized-exposure-experiment",
+   "label": "무작위 노출 실험",
+   "parent": "propensity-weighting-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성향을 아는 소규모 실험 데이터.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
