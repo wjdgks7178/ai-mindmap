@@ -274844,12 +274844,15 @@
    "label": "모델 크기와 지연",
    "parent": "inference-cost-comparison",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "파라미터 수 vs 응답 시간.",
+   "summary": "Chronos-T5는 8M~710M. 토큰당 계산≈2×파라미터라 크기·지연이 거의 비례. 정확도 이득이 작으면 작은 모델이 이김",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "batch-inference-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "forecast-skill-score",
@@ -293187,6 +293190,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 묶음은 Parquet 임시 테이블로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "latency-benchmarking-method",
+   "label": "지연 측정 방법",
+   "parent": "model-size-latency",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "워밍업·반복·분위수로 재기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "autoregressive-horizon-cost",
+   "label": "예측 길이와 자기회귀 비용",
+   "parent": "model-size-latency",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호라이즌이 길면 단계가 늘어남.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "stat-model-cpu-baseline",
+   "label": "통계 모델 CPU 기준선",
+   "parent": "model-size-latency",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ETS·ARIMA의 속도·비용 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "chronos-token-vocabulary",
+   "label": "Chronos 토큰 어휘",
+   "parent": "model-size-latency",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "값을 4096개 토큰으로 양자화.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
