@@ -274271,12 +274271,16 @@
    "label": "Generalized ESD 검정",
    "parent": "grubbs-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 이상치, 상한 지정.",
+   "summary": "이상치 최대 r개만 지정하고 가장 튀는 값을 하나씩 떼며 R_i>λ_i인 가장 큰 i를 센다(NIST). 직접 구현으로 3개 검출 확인",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "iqr-outlier-rule",
+    "modified-z-score-mad"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "tietjen-moore-test",
@@ -291151,6 +291155,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 점의 오염이 추정값을 얼마나 움직이는가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rosner-test-critical-values",
+   "label": "Rosner 임계값 근사",
+   "parent": "generalized-esd-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n≥25에서 정확한 λ_i 근사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sequential-grubbs-pitfall",
+   "label": "순차 Grubbs의 함정",
+   "parent": "generalized-esd-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 단계에서 멈춰 마스킹에 당하는 경우.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "esd-time-series-anomaly",
+   "label": "시계열 이상 탐지와 ESD",
+   "parent": "generalized-esd-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계절 분해 잔차에 ESD를 적용(S-H-ESD).",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
