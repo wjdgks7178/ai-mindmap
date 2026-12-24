@@ -274538,12 +274538,16 @@
    "label": "조건부 이상",
    "parent": "contextual-vs-behavioral-attributes",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "맥락 이상의 다른 이름.",
+   "summary": "조건이 주어졌을 때의 분포로 판단(맥락 이상의 별칭). 직접 실험: 같은 +3 편차가 x=2에선 5.23σ, x=9에선 1.10σ, 전체 Z는 둘 다 구분 못함",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "credit-card-fraud-amount",
+    "spatial-contextual-anomaly"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "spatial-contextual-anomaly",
@@ -292141,6 +292145,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "이웃 센서와 비교하는 설비 모니터링.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "heteroscedastic-anomaly-scoring",
+   "label": "이분산 데이터의 이상 점수",
+   "parent": "conditional-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건에 따라 달라지는 흩어짐을 반영.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "conditional-density-models",
+   "label": "조건부 밀도 모델",
+   "parent": "conditional-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "회귀·트리·혼합 모델로 P(y|x) 추정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "em-algorithm-anomaly",
+   "label": "EM 알고리즘과 이상 탐지",
+   "parent": "conditional-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잠재 구조를 가진 조건부 모델 학습.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
