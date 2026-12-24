@@ -275283,12 +275283,15 @@
    "label": "적응형 음성 표집",
    "parent": "hard-negative-mining-implicit",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모델 상태에 따라.",
+   "summary": "AHNS(arXiv 2401.05191): 부정 항목의 상대 난이도를 정답 점수가 높을수록 낮게, 낮을수록 높게 적응 선택해 FPP·FNP 완화. RNS 난이도≈0, DNS≈0.3, DENS≈0.4로 고정",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "semi-hard-negative"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "popularity-alpha-smoothing",
@@ -294233,6 +294236,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "정답이 음성보다 마진만큼 가까워야 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "false-positive-problem-negsamp",
+   "label": "거짓 양성 문제(FPP)",
+   "parent": "adaptive-negative-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쉬운 음성만 쓰면 부적절 항목 추천.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "false-negative-problem-negsamp",
+   "label": "거짓 음성 문제(FNP)",
+   "parent": "adaptive-negative-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어려운 음성만 쓰면 관심 항목을 음성 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "negative-hardness-definition",
+   "label": "음성 난이도 정의",
+   "parent": "adaptive-negative-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "음성 점수/정답 점수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "two-pass-negative-sampling",
+   "label": "2단계 음성 표집",
+   "parent": "adaptive-negative-sampling",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무작위 후보 뽑고 그중 선택.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
