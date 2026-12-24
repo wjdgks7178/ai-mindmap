@@ -274700,12 +274700,17 @@
    "label": "GIFT-Eval 리더보드",
    "parent": "gift-eval-benchmark",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모델 순위 확인법.",
+   "summary": "GIFT-Eval: 23개 데이터셋·97개 설정에서 CRPS 순위 평균(Seasonal Naive 대비 정규화). 모델 유형(zero-shot 등)·누수 플래그와 함께 읽기",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "benchmark-leakage-forecasting",
+    "forecast-benchmark-design",
+    "scaled-mae"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "multivariate-forecast-benchmark",
@@ -292312,6 +292317,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "점 단위 오차에 둔감한 평가 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "crps-metric",
+   "label": "CRPS 확률 예측 지표",
+   "parent": "gift-eval-leaderboard",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분포 전체를 평가하는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rolling-window-evaluation",
+   "label": "겹치지 않는 롤링 윈도 평가",
+   "parent": "gift-eval-leaderboard",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 10% 시험 구간의 평가 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "benchmark-submission-validation",
+   "label": "벤치마크 결과 제출·검증",
+   "parent": "gift-eval-leaderboard",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "CSV 형식과 validate 스크립트.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
