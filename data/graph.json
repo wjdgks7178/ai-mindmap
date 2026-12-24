@@ -274475,12 +274475,16 @@
    "label": "이상 구간 라벨링",
    "parent": "nab-benchmark",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "점이 아닌 구간 정답.",
+   "summary": "NAB는 이상 라벨 중심으로 윈도(전체 길이 10%÷이상 수)를 두고 사람 라벨을 합치는 알고리즘으로 정답을 만든다. 윈도 5~20%에서 점수 둔감",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "anomaly-benchmark-critique",
+    "nab-scoring"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "anomaly-benchmark-critique",
@@ -291827,6 +291831,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "긴 시퀀스에서 인코더 요약의 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "label-combining-algorithm",
+   "label": "라벨 합치기 알고리즘",
+   "parent": "anomaly-window-labeling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 라벨러의 결과를 하나의 정답으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "onset-vs-failure-labeling",
+   "label": "이상 시작 vs 고장 라벨",
+   "parent": "anomaly-window-labeling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미묘한 변화와 치명적 고장 중 무엇을 이상으로 칠까.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "window-size-sensitivity",
+   "label": "윈도 크기 민감도",
+   "parent": "anomaly-window-labeling",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "5~20% 변경 시 점수 변화.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
