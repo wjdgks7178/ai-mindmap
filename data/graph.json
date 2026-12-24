@@ -275767,12 +275767,16 @@
    "label": "완시청률",
    "parent": "clickbait-ctr",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "끝까지 본 비율.",
+   "summary": "끝까지 본 비율. 시뮬: 클릭베이트 0.1% vs 정상 37.2%로 구분되지만 같은 행동도 길이 15초 0.566→600초 0.000. 길이 보정(분위수·상대 비율) 필요",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "watch-time-length-bias",
+    "goodharts-law-recsys"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "proxy-metric-drift",
@@ -296045,6 +296049,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "철자 오류를 허용해 같은 사람 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "relative-completion-rate",
+   "label": "상대 완시청률",
+   "parent": "completion-rate",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이 구간 기준선 대비.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "autoplay-completion-bias",
+   "label": "자동재생과 완시청 착시",
+   "parent": "completion-rate",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "켜 두기만 해도 완주.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "avg-watch-fraction",
+   "label": "평균 시청 비율",
+   "parent": "completion-rate",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시청 시간/길이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "promise-keeping-metric",
+   "label": "약속 이행 지표",
+   "parent": "completion-rate",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제목·썸네일이 약속한 내용과 일치 정도.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
