@@ -274806,12 +274806,16 @@
    "label": "시리즈별 적합 비용",
    "parent": "inference-cost-comparison",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "통계 모델의 확장 문제.",
+   "summary": "지역 모델은 시계열마다 적합해 비용이 N에 비례. 직접 측정: ETS 0.049초·SARIMA 0.060초/시리즈, N=10만이면 ETS 약 1.35시간(외삽). 전역 선형 모델은 전체 적합 0.003초",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "fine-tuning-time-series-foundation",
+    "foundation-vs-local-models"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "model-size-latency",
@@ -292542,6 +292546,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "평가 결과를 보고 설정을 고치는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "parallel-fitting-statsforecast",
+   "label": "지역 모델 병렬 적합",
+   "parent": "per-series-fitting-cost",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코어 수만큼 비용을 나누는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cost-extrapolation-sampling",
+   "label": "소표본으로 비용 외삽",
+   "parent": "per-series-fitting-cost",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "10~30개로 재 보고 N배.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "global-linear-lag-model",
+   "label": "전역 선형 지연 모델",
+   "parent": "per-series-fitting-cost",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 시계열을 한 번에 적합하는 단순 모델.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
