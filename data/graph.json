@@ -275424,12 +275424,15 @@
    "label": "정보 숨기기",
    "parent": "history-rollback",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "사이트 구조 악용 방지.",
+   "summary": "사이트 구조 지름길(마지막 검색 결과 페이지)을 그대로 주면 대리 문제에 과적합. YouTube 2016: 검색어를 bag of tokens로. 시뮬: 페이지 베끼기 오프라인 recall 0.703 vs 홈 0.010",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "surrogate-problem-recsys"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "rbf-kernel",
@@ -295967,6 +295970,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "반복 평균으로 시간 재기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-mismatch-training-serving",
+   "label": "학습-서빙 맥락 불일치",
+   "parent": "information-withholding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맥락이 다르면 쓸 수 없는 특징.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "order-free-representation",
+   "label": "순서 없는 표현",
+   "parent": "information-withholding",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "bag·평균으로 순서 정보 제거.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
