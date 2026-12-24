@@ -275061,12 +275061,13 @@
    "label": "익명 세션 콜드스타트",
    "parent": "gru4rec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이력 없는 사용자.",
+   "summary": "로그인 없는 방문자는 사용자 프로필이 없어 요인 모델 불가. 세션 클릭만으로 추천. 논문 RSC15 Recall@20: 전체 인기 0.0050 vs 세션 내 인기 0.2672 vs Item-KNN 0.5065",
    "aka": [],
    "related": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "bert4rec",
@@ -293651,6 +293652,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "BPR-max의 안정화 항.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "item-knn-session",
+   "label": "세션 기반 Item-KNN",
+   "parent": "anonymous-session-cold-start",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션 안 공출현으로 이웃 아이템 추천.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "s-pop-baseline",
+   "label": "S-POP 기준선",
+   "parent": "anonymous-session-cold-start",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "현재 세션의 인기 아이템 추천.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "context-features-cold-start",
+   "label": "문맥 정보로 콜드스타트 보충",
+   "parent": "anonymous-session-cold-start",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기기·시간대·유입 경로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "popularity-fallback",
+   "label": "인기 폴백",
+   "parent": "anonymous-session-cold-start",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단서 부족 시 전체 인기로 대체.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
