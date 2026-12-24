@@ -274074,12 +274074,16 @@
    "label": "자기회귀 오차 누적",
    "parent": "input-vs-output-patch-length",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "단계마다 오차가 쌓임.",
+   "summary": "자기 예측을 되먹임해 오차가 지평에 따라 커지는 현상. 직접 시뮬레이션에서 지평 12 오차 재귀 0.836 vs 직접 0.820",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "error-accumulation-recursive",
+    "recursive-vs-direct-forecasting"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "long-horizon-forecasting",
@@ -291392,6 +291396,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "사후 분석과 실시간 임계의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "scheduled-sampling",
+   "label": "스케줄 샘플링",
+   "parent": "autoregressive-error-accumulation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 중 자기 예측을 점차 섞는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "jacobian-amplification-forecast",
+   "label": "야코비안 증폭",
+   "parent": "autoregressive-error-accumulation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 민감도가 재귀 분산을 키우는 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
