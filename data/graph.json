@@ -274319,12 +274319,17 @@
    "label": "스웜핑 효과",
    "parent": "masking-effect-outliers",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "정상을 이상치로 오판.",
+   "summary": "이상치 수를 과대 지정하면 정상값이 이상치로 끌려드는 오류. 직접 실험: Z-점수 마스킹(2.06)과 Tietjen-Moore k=3 과대 기각",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "generalized-esd-test",
+    "normality-check-outliers",
+    "tietjen-moore-test"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "outlier-labeling-vs-identification",
@@ -291271,6 +291276,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "오른쪽 치우친 데이터 정규화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "zscore-masking-demo",
+   "label": "Z-점수 마스킹 실험",
+   "parent": "swamping-effect",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상치끼리 평균·표준편차를 부풀려 서로를 숨김.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "graphical-outlier-check",
+   "label": "그래프로 이상치 확인",
+   "parent": "swamping-effect",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상자그림·산점도·확률도를 검정과 함께 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "outlier-root-cause",
+   "label": "이상치 원인 추적",
+   "parent": "swamping-effect",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "측정 오류인지 실제 신호인지 확인하는 절차.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
