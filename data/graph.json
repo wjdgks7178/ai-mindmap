@@ -295862,12 +295862,15 @@
    "label": "암묵적 피드백 ALS(신뢰도 가중)",
    "parent": "als-vs-sgd",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "관측을 신뢰도로 가중.",
+   "summary": "c_ui=1+α·r_ui로 모든 쌍을 신뢰도 가중하는 ALS, YᵀCᵘY=YᵀY+Yᵀ(Cᵘ−I)Y로 선형 시간(논문 α=40). 내 합성 실험: α≈0 0.531, α=1 0.536, α=40 0.483(인기도 0.133) — α는 검증으로",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "als-vs-sgd"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "parallel-sgd-hogwild",
@@ -295877,6 +295880,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "락 없는 병렬 경사 하강.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "confidence-vs-preference",
+   "label": "신뢰도 vs 선호",
+   "parent": "implicit-als-confidence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "확신의 크기와 선호 여부는 다름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "implicit-feedback-negatives-unknown",
+   "label": "암묵적 데이터의 음성",
+   "parent": "implicit-als-confidence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0은 싫음이 아니라 미관측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "linear-time-als-trick",
+   "label": "선형 시간 ALS 트릭",
+   "parent": "implicit-als-confidence",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "YᵀY 재사용.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
