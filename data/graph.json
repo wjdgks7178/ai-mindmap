@@ -274586,12 +274586,15 @@
    "label": "순서 이상",
    "parent": "collective-anomaly",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이벤트 순서의 이상.",
+   "summary": "이벤트는 흔해도 순서(전이)가 처음 보는 이상. 직접 시뮬레이션: 길이4 부분열 사전, 주입 구간에 불일치 윈도 8개 집중, 청정 오탐 0",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "subsequence-anomaly-discord"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "ecg-anomaly",
@@ -292221,6 +292224,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "맥락 효과를 모델이 연속적으로 배우기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ngram-sequence-detector",
+   "label": "n-gram 사전 탐지(stide류)",
+   "parent": "sequence-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이 k 부분열 사전과 불일치 수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "markov-chain-normal-profile",
+   "label": "마르코프 체인 정상 프로파일",
+   "parent": "sequence-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전이 확률로 정상 순서를 모델링.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "system-call-trace",
+   "label": "시스템 호출 트레이스",
+   "parent": "sequence-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호스트 침입 탐지의 입력 데이터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "window-length-k-tradeoff",
+   "label": "윈도 길이 k의 트레이드오프",
+   "parent": "sequence-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "민감도와 사전 크기·오탐.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
