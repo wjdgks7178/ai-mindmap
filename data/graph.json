@@ -296110,12 +296110,16 @@
    "label": "사후층화",
    "parent": "survey-sampling-bias-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "보조 변수 구간별 가중.",
+   "summary": "표본 수집 후 보조 변수로 층을 나눠 Σ w_h x̄_h로 가중. 시뮬: 응답자 평균 0.715, 사후층화 0.627, 진짜 0.624",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "survey-sampling-bias-recsys",
+    "propensity-weighting-recsys"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "random-probe-sample",
@@ -296137,6 +296141,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "활발한 사용자가 더 답함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mar-within-strata",
+   "label": "층 내 MAR 조건",
+   "parent": "post-stratification",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층 안에서 응답이 값과 무관해야 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "strata-merging",
+   "label": "층 병합",
+   "parent": "post-stratification",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "응답자 0명인 층 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "stratified-variance",
+   "label": "층화 분산",
+   "parent": "post-stratification",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Σ w_h² s_h²/n_h.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "raking-calibration",
+   "label": "레이킹(보정 가중)",
+   "parent": "post-stratification",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 주변 분포를 동시에 맞춤.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
