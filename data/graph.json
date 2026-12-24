@@ -274939,12 +274939,16 @@
    "label": "CRPS 평균과 스케일",
    "parent": "crps",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "스케일 큰 시리즈가 지배.",
+   "summary": "CRPS는 관측 단위 점수라 스케일 큰 시리즈가 평균을 지배. 직접 시뮬: 단순 평균 261.7 vs 309.3은 B만 반영, 스케일 나누면 0.506 vs 0.616",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "scaled-mae",
+    "gift-eval-leaderboard"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "sample-paths",
@@ -293289,6 +293293,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "핀볼 손실 평균으로 근사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "scaled-crps",
+   "label": "스케일 CRPS",
+   "parent": "crps-averaging-scale",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시리즈 규모로 나눈 CRPS.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "relative-score-vs-baseline",
+   "label": "기준 모델 대비 상대 점수",
+   "parent": "crps-averaging-scale",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Seasonal Naive 대비 비율로 보고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rank-aggregation",
+   "label": "순위 기반 집계",
+   "parent": "crps-averaging-scale",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 순위로 모델 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "weighted-business-average",
+   "label": "비즈니스 가중 평균",
+   "parent": "crps-averaging-scale",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매출 비중으로 가중 평균.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
