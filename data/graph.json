@@ -275271,12 +275271,16 @@
    "label": "음성 난이도 커리큘럼",
    "parent": "hard-negative-mining-implicit",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "점진적으로 어렵게.",
+   "summary": "학습 초반 쉬운 음성→점점 어려운 음성. GNNO: 최대 난이도 λ(q)=min(c·q+b, λ_max) 선형 페이싱, 무작위 음성 병행. 한계: 정답별 구분 없음",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "adaptive-negative-sampling",
+    "semi-hard-negative"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "adaptive-negative-sampling",
@@ -294284,6 +294288,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "무작위 후보 뽑고 그중 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "linear-pacing-function",
+   "label": "선형 페이싱 함수",
+   "parent": "negative-curriculum",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "f(q)=c·q+b로 난이도 상승.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "neighborhood-overlap-jaccard",
+   "label": "이웃 겹침(Jaccard) 난이도",
+   "parent": "negative-curriculum",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그래프 이웃 겹침으로 난이도 측정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "item-transition-graph",
+   "label": "항목 전이 그래프",
+   "parent": "negative-curriculum",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순차 데이터에서 만든 전역 그래프.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "curriculum-learning-basics",
+   "label": "커리큘럼 학습 기초",
+   "parent": "negative-curriculum",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쉬운 것부터 배우는 학습 순서.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
