@@ -275654,12 +275654,15 @@
    "label": "오차 허용 기록 매칭",
    "parent": "auxiliary-information-attack",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "교란된 데이터도 매칭.",
+   "summary": "부정확한 보조 정보도 부분 점수 매칭으로 재식별. 논문: 평점 8개(2개 오답)+날짜 14일 오차로 99%. 시뮬: 평점 오차 확률 0.6일 때 정확일치 0.65 vs 부분 점수 0.95",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "linkage-attack"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "odds-expected-value",
@@ -295994,6 +295997,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "bag·평균으로 순서 정보 제거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "partial-credit-similarity",
+   "label": "부분 점수 유사도",
+   "parent": "fuzzy-record-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차이가 작을수록 가점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "perturbation-defense-weakness",
+   "label": "교란 방어의 약점",
+   "parent": "fuzzy-record-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약간의 노이즈로는 재식별 못 막음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "date-tolerance-matching",
+   "label": "날짜 오차 허용 매칭",
+   "parent": "fuzzy-record-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "±14일 범위 매칭.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "record-linkage-statistics",
+   "label": "레코드 연결(통계)",
+   "parent": "fuzzy-record-matching",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "철자 오류를 허용해 같은 사람 찾기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
