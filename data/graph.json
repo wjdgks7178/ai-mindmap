@@ -274868,12 +274868,15 @@
    "label": "비대칭 비용",
    "parent": "pinball-loss",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "과소·과대의 비용 차.",
+   "summary": "모자람·남음 비용이 다르면 최적 준비량은 임계 분위수 Cu/(Cu+Co). 직접 시뮬레이션: 비용 9:1에서 90% 분위수 166.9가 평균 108.4보다 기대비용 96.5 vs 171.9",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "pinball-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "interval-width-vs-coverage",
@@ -292705,6 +292708,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "계절 주기 이상 필요한 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "service-level-quantile",
+   "label": "서비스 수준과 분위수",
+   "parent": "asymmetric-cost",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "품절 확률을 분위수로 표현.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "nonlinear-shortage-cost",
+   "label": "비선형 품절 비용",
+   "parent": "asymmetric-cost",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형 가정이 깨지는 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
