@@ -275134,12 +275134,15 @@
    "label": "FPMC",
    "parent": "markov-chain-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "마르코프+행렬 분해.",
+   "summary": "Rendle 2010: 전이 큐브(사용자×직전×다음)를 쌍별 내적 3개의 합으로 분해해 MC+MF를 결합. 희소 약국 데이터 전이 표 0 아닌 칸 12.1%, FPMC가 MF·MC·FMC를 모두 앞섬",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "transition-matrix-sparse"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "n-gram-session-recsys",
@@ -293880,6 +293883,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "검증 데이터로 스무딩 강도 고르기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "factorized-markov-chain",
+   "label": "분해 마르코프 연쇄(FMC)",
+   "parent": "fpmc",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개인화 없는 전이 행렬 분해.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "transition-cube",
+   "label": "전이 큐브",
+   "parent": "fpmc",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자×직전×다음의 3차원 표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "next-basket-recommendation",
+   "label": "다음 장바구니 추천",
+   "parent": "fpmc",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "장바구니 단위의 순차 추천.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "pairwise-interaction-tensor",
+   "label": "쌍별 상호작용 텐서 분해",
+   "parent": "fpmc",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Tucker·PARAFAC보다 가벼운 분해.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
