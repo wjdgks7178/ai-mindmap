@@ -295772,9 +295772,60 @@
    "label": "ALS의 L2 정규화",
    "parent": "ridge-as-shrinkage",
    "domain": "recommender-systems",
+   "status": "done",
+   "priority": 3,
+   "summary": "ALS 각 단계는 릿지 회귀 pᵤ=(QᵤᵀQᵤ+λI)⁻¹Qᵤᵀrᵤ. 합성 실험: λ=0.001 시험 RMSE 4.597, λ=5에서 최소 1.835, λ=80은 2.471",
+   "aka": [],
+   "related": [
+    "ridge-as-shrinkage"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "als-wr-weighted-lambda",
+   "label": "ALS-WR(가중 λ)",
+   "parent": "als-l2-regularization",
+   "domain": "recommender-systems",
    "status": "planned",
    "priority": 3,
-   "summary": "행렬 분해에서의 릿지.",
+   "summary": "평가 수에 비례해 λ를 키움.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "probabilistic-matrix-factorization",
+   "label": "확률적 행렬 분해(PMF)",
+   "parent": "als-l2-regularization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화의 확률적 기반.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "als-vs-sgd",
+   "label": "ALS vs SGD",
+   "parent": "als-l2-regularization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬성·암묵적 피드백 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rank-vs-regularization",
+   "label": "랭크 vs 정규화",
+   "parent": "als-l2-regularization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잠재 차원과 λ의 관계.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
