@@ -274445,12 +274445,15 @@
    "label": "NAB 점수 체계",
    "parent": "nab-benchmark",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "조기 탐지 보상.",
+   "summary": "NAB: 이상 윈도(파일 10%÷이상 수) 안에서 일찍 잡을수록 +, 윈도 밖 FP는 −, 3개 프로필, 정규화 0~100. scaledSigmoid=2σ(−5y)−1 직접 계산",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "seasonal-adjusted-zscore"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "anomaly-window-labeling",
@@ -291553,6 +291556,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "seasonal 창이 잔차 규모에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "nab-application-profiles",
+   "label": "NAB 응용 프로필",
+   "parent": "nab-scoring",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "standard·low FP·low FN 가중치 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "point-adjustment-critique",
+   "label": "점 조정 평가의 문제",
+   "parent": "nab-scoring",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구간 중 한 점만 맞아도 전체를 맞힌 것으로 치는 관행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "early-detection-reward",
+   "label": "조기 탐지 보상",
+   "parent": "nab-scoring",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "탐지 시점이 가치에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
