@@ -274717,12 +274717,17 @@
    "label": "다변량 예측 벤치마크",
    "parent": "gift-eval-benchmark",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "여러 변수 동시 예측.",
+   "summary": "GIFT-Eval 단변량 15·다변량 8, 다변량 시계열은 2.4%뿐. 다변량 칸은 PatchTST·iTransformer가, 단변량은 파운데이션이 우세(논문 서술)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "chronos-3",
+    "domain-frequency-coverage",
+    "gift-eval-leaderboard"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "domain-frequency-coverage",
@@ -292420,6 +292425,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "벤치마크 순위를 내 업무에 옮기기 전 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "patchtst-itransformer-multivariate",
+   "label": "PatchTST·iTransformer 다변량 성능",
+   "parent": "multivariate-forecast-benchmark",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다변량 칸의 강자 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "flattening-multivariate-data",
+   "label": "다변량 평탄화",
+   "parent": "multivariate-forecast-benchmark",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수 정보를 버리고 독립 시계열로 취급.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "moirai-any-variate",
+   "label": "Moirai의 any-variate 설계",
+   "parent": "multivariate-forecast-benchmark",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수 수에 구애받지 않는 파운데이션 모델.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
