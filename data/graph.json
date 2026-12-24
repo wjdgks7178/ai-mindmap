@@ -275002,12 +275002,15 @@
    "label": "크레더블 구간",
    "parent": "ci-misreading",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "베이즈 구간.",
+   "summary": "베이즈의 \"θ가 이 구간에 있을 확률 95%\". 10번 중 3번 성공+균등 사전: 동일꼬리 [0.109,0.610], HPD [0.093,0.588]. 빈도 포함률 θ=0.05에서 91.4%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "frequentist-ci-interpretation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "parameter-vs-observation-uncertainty",
@@ -293460,6 +293463,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "구간 1만 개를 만들어 포함 비율 세기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "highest-density-interval",
+   "label": "최고밀도 구간(HDI)",
+   "parent": "credible-interval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가장 좁은 크레더블 구간.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "prior-sensitivity",
+   "label": "사전분포 민감도",
+   "parent": "credible-interval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전이 바뀌면 구간이 얼마나 변하나.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "beta-binomial-update",
+   "label": "베타-이항 갱신",
+   "parent": "credible-interval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "성공·실패 횟수로 사후분포 갱신.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bayesian-forecast-interval",
+   "label": "베이즈 예측 구간",
+   "parent": "credible-interval",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사후 예측분포로 만드는 구간.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
