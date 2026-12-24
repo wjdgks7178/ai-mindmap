@@ -275302,12 +275302,15 @@
    "label": "인기도 α 완화",
    "parent": "uniform-vs-popularity-sampling",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "인기도^0.75 표집.",
+   "summary": "음성을 count^α 비례로 표집. word2vec 논문: α=3/4가 유니그램·균등보다 우수. 시뮬(1만 아이템 Zipf): α=1이면 상위 1%가 53%, 0.75면 25%, 0이면 1%",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "adaptive-negative-sampling"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "conformity-bias",
@@ -294336,6 +294339,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "쉬운 것부터 배우는 학습 순서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "negative-sampling-word2vec",
+   "label": "word2vec 네거티브 샘플링",
+   "parent": "popularity-alpha-smoothing",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잡음 분포로 부정 예시 뽑기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alpha-tuning-by-validation",
+   "label": "α 튜닝",
+   "parent": "popularity-alpha-smoothing",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 지표로 α 고르기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
