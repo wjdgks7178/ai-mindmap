@@ -275528,12 +275528,16 @@
    "label": "혼합 비율 검증",
    "parent": "synthetic-data-ratio",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "내 데이터에서 비율 찾기.",
+   "summary": "합성:실제 비율은 검증으로 찾기. Chronos는 약 10%가 일관되게 좋음. 내 장난감: 실제 충분 시 0%가 최적(RMSE 0.365), 실제 1개뿐이면 합성 75~90%가 최적(0.912)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "synthetic-data-ratio",
+    "dirichlet-weights"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "prior-data-fitted-network",
@@ -294970,6 +294974,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "얼마나 고르게 섞였나.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "validation-split-real-only",
+   "label": "실제 데이터 검증 분리",
+   "parent": "mixing-ratio-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성이 섞이지 않은 검증 세트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "synthetic-fidelity",
+   "label": "합성 데이터 충실도",
+   "parent": "mixing-ratio-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합성이 현실과 얼마나 닮았나.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "equal-compute-budget",
+   "label": "동일 학습 예산 비교",
+   "parent": "mixing-ratio-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비율만 바꾸고 스텝 수 고정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "zero-shot-eval-sets",
+   "label": "제로샷 평가 세트",
+   "parent": "mixing-ratio-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습에 안 쓴 데이터셋으로 일반화 확인.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
