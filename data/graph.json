@@ -296174,12 +296174,15 @@
    "label": "층화 분산",
    "parent": "post-stratification",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "Σ w_h² s_h²/n_h.",
+   "summary": "층화 평균 분산=Σ w_h² s_h²/n_h. 시뮬(4층 평균 2·4·6·8, 층 내 sd 1, n=100): SRS sd 0.246 vs 층화 sd 0.102(분산비 5.8)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "post-stratification"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "raking-calibration",
@@ -296189,6 +296192,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 주변 분포를 동시에 맞춤.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "proportional-allocation",
+   "label": "비례 배분",
+   "parent": "stratified-variance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층 크기에 비례해 배정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ab-test-stratified-assignment",
+   "label": "A/B 테스트 층화 배정",
+   "parent": "stratified-variance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그룹을 층으로 균형 배정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "variance-reduction-cuped",
+   "label": "분산 감소(CUPED)",
+   "parent": "stratified-variance",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사전 지표로 실험 분산 줄이기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
