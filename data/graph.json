@@ -275195,12 +275195,16 @@
    "label": "AUC 최적화",
    "parent": "bpr-pairwise-assumption",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "쌍 순서 정확도와의 관계.",
+   "summary": "AUC=본 것>안 본 것 쌍 비율(계단함수, 미분 불가). BPR은 −lnσ(x)로 대체. 직접 확인: 분리도↑일 때 AUC 0.498→0.978, 평균 −lnσ 0.886→0.114",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "bpr-mf",
+    "bpr-max-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "exposure-log-negatives",
@@ -294061,6 +294065,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "(u,i,j)를 무작위로 하나씩 뽑기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "heaviside-surrogate-loss",
+   "label": "헤비사이드 대리 손실",
+   "parent": "auc-optimization-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계단 함수를 부드럽게 바꾸기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "auc-vs-topk-metrics",
+   "label": "AUC vs Top-K 지표",
+   "parent": "auc-optimization-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 쌍 vs 상위 몇 개.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mann-whitney-auc",
+   "label": "Mann–Whitney와 AUC",
+   "parent": "auc-optimization-recsys",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순위합으로 AUC 계산.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
