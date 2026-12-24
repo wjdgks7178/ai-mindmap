@@ -275663,12 +275663,16 @@
    "label": "오즈와 기대값 근사",
    "parent": "weighted-logistic-regression-watch-time",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "E[T](1+P) 유도.",
+   "summary": "양성은 시청 시간 가중·음성은 1인 로지스틱 회귀의 오즈=ΣTi/(N−k)=E[T]/(1−P)≈E[T](1+P). 시뮬(200만 노출, P=3.2%): 오즈 2.774 vs E[T](1+P) 2.771",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "watch-time-length-bias",
+    "exp-activation-inference"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "watch-time-length-bias",
@@ -295321,6 +295325,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "프라이버시 수준별 정확도 곡선.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "weighted-logistic-regression-sample-weights",
+   "label": "표본 가중 로지스틱 회귀",
+   "parent": "odds-expected-value",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "sample_weight로 시청 시간 반영.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "expected-watch-time-per-impression",
+   "label": "노출당 기대 시청 시간",
+   "parent": "odds-expected-value",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클릭 안 하면 0초로 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "small-p-approximation",
+   "label": "P가 작을 때의 근사",
+   "parent": "odds-expected-value",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1/(1−P)≈1+P.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
