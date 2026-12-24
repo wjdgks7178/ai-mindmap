@@ -275333,12 +275333,15 @@
    "label": "근사 최근접 이웃 서빙",
    "parent": "candidate-sampling-importance-weight",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "수백 후보를 빠르게.",
+   "summary": "수백만 아이템에서 내적 상위 수백 개를 수십 ms 안에: IVF·HNSW 등 근사 검색. 직접 실험(50만×64): 군집 데이터 nprobe=1 recall 1.0 ×41, 무작위 데이터는 nprobe=64에서도 0.43",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "freshness-recommendation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "freshness-recommendation",
@@ -294608,6 +294611,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "검색에서 잘 된 대리가 홈에서 안 될 수 있음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ivf-nlist-nprobe",
+   "label": "IVF의 nlist와 nprobe",
+   "parent": "ann-retrieval-serving",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "셀 수와 탐색 셀 수.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
