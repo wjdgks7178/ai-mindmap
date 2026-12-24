@@ -275101,12 +275101,15 @@
    "label": "다음 아이템 예측",
    "parent": "sasrec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "순차 추천의 과제.",
+   "summary": "순차 추천의 기본 과제: 입력을 한 칸 민 시퀀스를 정답으로 학습, leave-one-out 평가. 표본(101개) 평가는 무작위 모델도 Hit@10≈0.098 vs 전체 순위 0.001(직접 시뮬)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "bert4rec"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "transition-matrix-sparse",
@@ -293751,6 +293754,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "SASRec과 BERT4Rec의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sampled-evaluation-bias",
+   "label": "표본 평가의 편향",
+   "parent": "next-item-prediction",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "100개 부정 표본이 점수를 부풀림.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shifted-sequence-training",
+   "label": "시프트 시퀀스 학습",
+   "parent": "next-item-prediction",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력과 정답을 한 칸 어긋나게.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hit-rate-ndcg-at-k",
+   "label": "Hit@K와 NDCG@K",
+   "parent": "next-item-prediction",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순차 추천의 대표 지표.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
