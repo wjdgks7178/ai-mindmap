@@ -274223,12 +274223,15 @@
    "label": "0.6745 상수",
    "parent": "modified-z-score-mad",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "MAD를 표준편차 척도로.",
+   "summary": "정규분포에서 MAD/σ = Φ⁻¹(0.75) ≈ 0.6745, 역수 1.4826을 곱하면 σ 추정치(직접 시뮬레이션 확인)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "modified-z-score-mad"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "iqr-outlier-rule",
@@ -291067,6 +291070,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "주기별 가중과 실·합성 비율 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "scipy-mad-scale-normal",
+   "label": "SciPy MAD 사용법",
+   "parent": "mad-constant-06745",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "median_abs_deviation의 scale 인자.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "non-normal-mad-threshold",
+   "label": "비정규 분포에서의 MAD 임계값",
+   "parent": "mad-constant-06745",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "치우친 데이터에 3.5 규칙이 틀어지는 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
