@@ -274409,12 +274409,16 @@
    "label": "윈도에서 점으로 집계",
    "parent": "reconstruction-error-threshold",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "덮는 모든 윈도가 이상일 때.",
+   "summary": "점을 덮는 윈도 판정을 합치는 규칙. 직접 시뮬레이션: all은 FP 0, any는 FP 10, majority FP 4. Keras 예제 슬라이스 한 칸 어긋남 지적",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "nab-scoring",
+    "sliding-window-stride"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "lstm-autoencoder",
@@ -291683,6 +291687,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "복사 없이 윈도를 만드는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "point-score-averaging",
+   "label": "윈도 점수의 점별 평균·최대",
+   "parent": "window-to-point-aggregation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이진 합치기 대신 점수를 합치는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "keras-anomaly-example-offbyone",
+   "label": "예제 코드 off-by-one 점검",
+   "parent": "window-to-point-aggregation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스 경계가 본문과 다를 때 확인하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "alert-fatigue-threshold",
+   "label": "경보 피로와 임계값",
+   "parent": "window-to-point-aggregation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오탐이 운영에 미치는 비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
