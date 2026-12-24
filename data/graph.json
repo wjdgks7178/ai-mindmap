@@ -274684,12 +274684,16 @@
    "label": "이상 구간 가장자리 잘림",
    "parent": "window-to-point-mapping",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "모두 이상 규칙의 부작용.",
+   "summary": "all 규칙은 이상 윈도 판정이 절반 포함 기준일 때 10점 이상을 2점으로 깎음(TP2 FN8). any는 FP10, 비율≥0.5는 FP2 (직접 시뮬레이션)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "nab-scoring",
+    "window-to-point-aggregation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "gift-eval-leaderboard",
@@ -292272,6 +292276,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "민감도와 사전 크기·오탐.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "detection-delay-window",
+   "label": "윈도 탐지 지연",
+   "parent": "anomaly-edge-trimming",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "윈도가 채워질 때까지 걸리는 지연.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "window-length-vs-anomaly-length",
+   "label": "윈도 길이 vs 이상 길이",
+   "parent": "anomaly-edge-trimming",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이상보다 짧은 윈도가 필요한 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "segment-level-evaluation",
+   "label": "구간 단위 평가",
+   "parent": "anomaly-edge-trimming",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점 단위 오차에 둔감한 평가 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
