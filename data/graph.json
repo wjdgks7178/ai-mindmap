@@ -274550,12 +274550,16 @@
    "label": "공간 맥락 이상",
    "parent": "contextual-vs-behavioral-attributes",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "위치가 맥락.",
+   "summary": "위치가 맥락일 때 이웃 대비로 판단. 직접 실험: 전체 Z는 479위(−0.80), 이웃 3×3 중앙값 차 MAD 점수는 1위(7.57)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "credit-card-fraud-amount",
+    "seasonal-adjusted-zscore"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "context-definition-difficulty",
@@ -292101,6 +292105,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "결제 즉시 판정이 필요한 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "neighborhood-size-choice",
+   "label": "이웃 크기 정하기",
+   "parent": "spatial-contextual-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "맥락 범위를 너무 작게/크게 잡을 때.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "spatial-regression-residual",
+   "label": "공간 회귀 잔차 이상",
+   "parent": "spatial-contextual-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고도 등 공변량을 제거한 뒤 이상 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "sensor-network-anomaly",
+   "label": "센서망 이상 탐지",
+   "parent": "spatial-contextual-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이웃 센서와 비교하는 설비 모니터링.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
