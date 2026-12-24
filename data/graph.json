@@ -295542,12 +295542,16 @@
    "label": "수축 추정",
    "parent": "regressional-goodhart",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "잡음 큰 추정치를 평균 쪽으로.",
+   "summary": "잡음 큰 개별 추정치를 전체 평균으로 당겨 MSE 감소. James–Stein은 3개 이상 평균에서 MLE 지배. 시뮬: K=200 MSE 0.999→0.338, K=3은 이득 없음",
    "aka": [],
-   "related": [],
-   "added": "2026-12-24"
+   "related": [
+    "bayesian-average-rating",
+    "regressional-goodhart"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
   },
   {
    "id": "tails-come-apart",
@@ -295644,6 +295648,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "가짜 표 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "empirical-bayes",
+   "label": "경험적 베이즈",
+   "parent": "shrinkage-estimator",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터에서 사전을 추정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "bias-variance-tradeoff-shrinkage",
+   "label": "편향-분산 교환(수축)",
+   "parent": "shrinkage-estimator",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "편향 조금, 분산 크게 감소.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "hierarchical-model-partial-pooling",
+   "label": "계층 모델과 부분 풀링",
+   "parent": "shrinkage-estimator",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "그룹 평균을 서로 빌려 씀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ridge-as-shrinkage",
+   "label": "릿지는 수축",
+   "parent": "shrinkage-estimator",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "계수를 0쪽으로 당김.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
