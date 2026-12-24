@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-23",
+ "updated": "2026-12-24",
  "nodes": [
   {
    "id": "ai",
@@ -273938,12 +273938,15 @@
    "label": "사전학습 데이터 누수 점검",
    "parent": "kernelsynth-synthetic-data",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "평가 데이터 겹침 확인.",
+   "summary": "제로샷 주장 전에 평가 데이터가 학습에 섞였는지 대조: Chronos는 학습 28개·in-domain 15개·zero-shot 27개로 분리",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "synthetic-data-foundation-models"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "synthetic-data-foundation-models",
@@ -290383,6 +290386,54 @@
    "aka": [],
    "related": [],
    "added": "2026-12-23"
+  },
+  {
+   "id": "in-domain-vs-zero-shot-benchmark",
+   "label": "in-domain vs zero-shot 벤치마크",
+   "parent": "pretraining-leakage-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Benchmark I와 II를 나눠 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "temporal-leakage-forecasting",
+   "label": "시계열 시간 누수",
+   "parent": "pretraining-leakage-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 구간보다 미래 정보가 학습에 쓰이는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "model-card-training-data",
+   "label": "모델 카드의 학습 데이터 확인",
+   "parent": "pretraining-leakage-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공개 모델이 무엇으로 학습됐는지 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "moirai-lotsa-corpus",
+   "label": "Moirai의 LOTSA 코퍼스",
+   "parent": "pretraining-leakage-check",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 파운데이션 모델의 학습 코퍼스와 겹침 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
   }
  ]
 }
