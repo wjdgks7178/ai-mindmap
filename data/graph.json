@@ -274519,12 +274519,15 @@
    "label": "거리 기반 이상치",
    "parent": "point-anomaly",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "멀리 떨어진 점.",
+   "summary": "k번째 최근접 이웃 거리를 이상 점수로. 직접 실험: 상관 0.95 데이터의 조합 이상점을 변수별 Z는 38위, 5-NN 거리는 2위로 포착",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "robust-statistics"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "conditional-anomaly",
@@ -291998,6 +292001,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "곱셈 계절성을 가법으로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "lof-local-outlier-factor",
+   "label": "LOF 국소 이상 인자",
+   "parent": "distance-based-outlier",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이웃 대비 상대 밀도로 점수화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "curse-of-dimensionality-outlier",
+   "label": "차원의 저주와 이상 탐지",
+   "parent": "distance-based-outlier",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고차원에서 거리가 무뎌지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "knn-k-sensitivity",
+   "label": "k 선택 민감도",
+   "parent": "distance-based-outlier",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k에 따라 이상 순위가 바뀐다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "feature-scaling-distance",
+   "label": "거리 계산 전 스케일링",
+   "parent": "distance-based-outlier",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수 단위가 다를 때 표준화.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
