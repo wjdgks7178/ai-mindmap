@@ -275436,12 +275436,15 @@
    "label": "RBF 커널",
    "parent": "gaussian-process-kernels",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "부드러운 국소 변동.",
+   "summary": "k=σ²exp(−d²/2ℓ²) 매끈한 국소 변동 커널. 직접 실험: ℓ=1에서 RMSE 0.081 최저, ℓ=0.1은 0.435·ℓ=10은 0.631. 구간 밖 외삽은 평균 0으로 복귀",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "periodic-kernel"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "periodic-kernel",
@@ -294674,6 +294677,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "파레토형 활동 분포.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "lengthscale-selection",
+   "label": "길이척도 선택",
+   "parent": "rbf-kernel",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주변 우도로 ℓ 최적화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "stationary-kernel",
+   "label": "정상(stationary) 커널",
+   "parent": "rbf-kernel",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "거리에만 의존하는 커널.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "matern-kernel",
+   "label": "Matérn 커널",
+   "parent": "rbf-kernel",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "덜 매끈한 함수를 위한 커널.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "gp-marginal-likelihood",
+   "label": "GP 주변 우도",
+   "parent": "rbf-kernel",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하이퍼파라미터 학습 기준.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
