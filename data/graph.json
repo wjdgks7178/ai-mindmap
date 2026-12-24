@@ -275074,12 +275074,15 @@
    "label": "BERT4Rec",
    "parent": "sasrec",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "양방향 트랜스포머 순차 추천.",
+   "summary": "양방향 트랜스포머+Cloze(마스크 채우기)로 순차 추천. 논문: ML-20m HR@1 0.3440 vs SASRec 0.2544. 끝에 [mask]를 붙여 다음 아이템 예측",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "bert"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "attention-weights-recsys",
@@ -293700,6 +293703,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "단서 부족 시 전체 인기로 대체.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "cloze-objective-recsys",
+   "label": "Cloze 목적함수(추천)",
+   "parent": "bert4rec",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가린 아이템을 앞뒤 문맥으로 맞히기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "train-test-mismatch-cloze",
+   "label": "학습-평가 불일치",
+   "parent": "bert4rec",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Cloze와 다음 아이템 예측 사이의 간극.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "mask-proportion-rho",
+   "label": "마스크 비율 ρ",
+   "parent": "bert4rec",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터에 따라 0.2~0.6으로 조정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "unidirectional-vs-bidirectional-rec",
+   "label": "단방향 vs 양방향 순차 모델",
+   "parent": "bert4rec",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SASRec과 BERT4Rec의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
