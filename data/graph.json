@@ -274287,12 +274287,15 @@
    "label": "Tietjen-Moore 검정",
    "parent": "grubbs-test",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "개수를 지정하는 다중 이상치 검정.",
+   "summary": "이상치 개수 k를 정확히 지정하는 검정. E_k가 0에 가까우면 이상치. 직접 시뮬레이션에서 k를 잘못 넣어도 기각될 수 있음을 확인",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "generalized-esd-test"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "normality-check-outliers",
@@ -291191,6 +291194,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "계절 분해 잔차에 ESD를 적용(S-H-ESD).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "simulation-critical-values",
+   "label": "시뮬레이션 임계값",
+   "parent": "tietjen-moore-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표준정규 표본으로 기준 분포 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "choosing-k-outliers",
+   "label": "이상치 개수 k 정하기",
+   "parent": "tietjen-moore-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k를 모를 때의 접근.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "lower-tailed-test",
+   "label": "하측 검정",
+   "parent": "tietjen-moore-test",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작을수록 기각하는 검정 읽기.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
