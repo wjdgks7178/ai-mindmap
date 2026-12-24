@@ -274220,12 +274220,16 @@
    "label": "시계열 도메인 이동",
    "parent": "pretraining-data-mixture-ts",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "분포 차이.",
+   "summary": "학습·예측 분포 차이: 시간적(수준) 이동·개념 표류·도메인 이동. 직접 실험으로 창별 정규화가 수준 이동 MAE 46.12→0.41",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "fine-tuning-time-series-foundation",
+    "google-trends-wiki-data"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "mad-constant-06745",
@@ -291461,6 +291465,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "빈도·지평·결측을 데이터와 함께 기록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "revin-normalization",
+   "label": "RevIN 가역 정규화",
+   "parent": "domain-shift-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "창별 정규화와 복원으로 수준 이동 완화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "concept-drift-forecasting",
+   "label": "개념 표류 대응",
+   "parent": "domain-shift-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력→출력 관계 변화에 적응하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "shifts-framework",
+   "label": "ShifTS 프레임워크",
+   "parent": "domain-shift-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간적 이동 후 개념 표류를 처리하는 틀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "ood-generalization-time-series",
+   "label": "시계열 OOD 일반화",
+   "parent": "domain-shift-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분포 밖 데이터에서의 예측 성능.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
