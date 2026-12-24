@@ -274130,12 +274130,16 @@
    "label": "LLM의 시계열 활용",
    "parent": "decoder-only-time-series",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "llmtime 같은 접근.",
+   "summary": "숫자를 자릿수 문자열로 적어 LLM이 이어 쓰게 하는 제로샷 예측(LLMTime). 토큰화가 성능을 좌우하고 GPT-4가 GPT-3보다 못할 수 있다",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "chronos-3",
+    "foundation-vs-local-models"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "scaled-mae",
@@ -290830,6 +290834,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "Seasonal Naive·선형 모델을 먼저 이겨야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "number-tokenization-llm",
+   "label": "LLM의 숫자 토큰화",
+   "parent": "llm-for-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BPE와 자릿수별 토큰화의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "llmtime-sampling-quantiles",
+   "label": "LLMTime 표본 기반 분위수",
+   "parent": "llm-for-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 20개로 점·확률 예측 만들기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "gpt4ts-fine-tuned-llm",
+   "label": "GPT4TS형 LLM 백본 미세조정",
+   "parent": "llm-for-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "LLM을 시계열용으로 일부 미세조정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "rlhf-calibration",
+   "label": "RLHF와 불확실성 보정",
+   "parent": "llm-for-time-series",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정렬 학습이 확률 보정에 미치는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
