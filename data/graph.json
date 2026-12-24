@@ -296393,9 +296393,49 @@
    "label": "고정 기간 검정",
    "parent": "peeking-problem",
    "domain": "recommender-systems",
+   "status": "done",
+   "priority": 3,
+   "summary": "표본 크기를 미리 정하고 도달 시 한 번만 검정. 시뮬: 거짓 양성 5.0%(10회 확인 시 18.9%). Evan Miller 권고: 사전 고정·일찍 멈추지 않기",
+   "aka": [],
+   "related": [
+    "peeking-problem",
+    "ab-test-sample-size"
+   ],
+   "added": "2026-12-24",
+   "done": "2026-12-24"
+  },
+  {
+   "id": "weekly-cycle-experiment-duration",
+   "label": "주 단위 실험 기간",
+   "parent": "fixed-horizon-test",
+   "domain": "recommender-systems",
    "status": "planned",
    "priority": 3,
-   "summary": "사전에 정한 표본에서 한 번.",
+   "summary": "요일 효과를 없애는 기간 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "guardrail-monitoring-during-test",
+   "label": "실험 중 가드레일 감시",
+   "parent": "fixed-horizon-test",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "나쁜 변형 조기 중단 장치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "early-stopping-for-harm",
+   "label": "해로움 조기 중단",
+   "parent": "fixed-horizon-test",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "효과 반대 방향 감시.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
