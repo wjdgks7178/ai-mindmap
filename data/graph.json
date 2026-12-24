@@ -274601,12 +274601,16 @@
    "label": "심전도 이상",
    "parent": "collective-anomaly",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "낮은 값이 길게 이어짐.",
+   "summary": "심전도에서 낮은 값은 정상이나 오래 이어지면 이상(심방 조기 수축, Chandola 2009). 합성 실험: 점 Z 0.13은 못 잡고 부분 수열 거리 3.73은 잡음(실제 ECG 아님)",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "collective-anomaly",
+    "subsequence-anomaly-discord"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-24"
   },
   {
    "id": "subsequence-anomaly-discord",
@@ -293033,6 +293037,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "윈도 점수의 평균·최대 후 임계값 한 번.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "beat-template-matching",
+   "label": "박동 템플릿 매칭",
+   "parent": "ecg-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 박동 파형과의 거리로 이상 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "window-length-vs-beat-length",
+   "label": "윈도 길이 vs 박동 길이",
+   "parent": "ecg-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "박동보다 짧은 윈도가 놓치는 것.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-24"
+  },
+  {
+   "id": "medical-anomaly-disclaimer",
+   "label": "의료 신호 이상 탐지의 한계",
+   "parent": "ecg-anomaly",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개념 설명과 임상 판정의 구분.",
    "aka": [],
    "related": [],
    "added": "2026-12-24"
