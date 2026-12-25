@@ -258852,12 +258852,15 @@
    "label": "층 얼리기(freeze)",
    "parent": "transfer-learning-vision",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "어떤 층을 고정하고 어떤 층을 풀지 정하기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "transfer-learning-vision"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "discriminative-learning-rate",
@@ -303576,6 +303579,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "여러 해상도의 특징 맵을 함께 써서 작은 물체를 보는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "batchnorm-in-freezing",
+   "label": "고정 층의 배치 정규화",
+   "parent": "feature-extractor-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층을 얼려도 BN 통계가 갱신되는지 확인해야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gradual-unfreezing",
+   "label": "점진적 해동",
+   "parent": "feature-extractor-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "뒤쪽 층부터 단계적으로 풀어 학습하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
