@@ -278291,12 +278291,18 @@
    "label": "준선형 근사 점수화",
    "parent": "hierarchical-softmax-limits",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "클래스 수에 덜 비례.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "mips",
+    "tree-design-quality",
+    "noise-contrastive-estimation",
+    "importance-sampling-softmax"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "session-length-short",
@@ -297908,6 +297914,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "|V|/log|V|와 실제 250배의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "differentiated-softmax",
+   "label": "차등 소프트맥스",
+   "parent": "sublinear-scoring",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈도에 따라 임베딩 크기를 달리해 비용을 줄이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "training-only-vs-inference-speedup",
+   "label": "학습 전용 가속 대 추론 가속",
+   "parent": "sublinear-scoring",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샘플링은 학습에만, 추론은 색인이 필요하다는 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "full-distribution-cost",
+   "label": "전체 분포 계산 비용",
+   "parent": "sublinear-scoring",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 클래스 확률이 필요할 때 다시 선형이 되는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
