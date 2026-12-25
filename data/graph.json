@@ -71065,11 +71065,15 @@
    "label": "카드 변경 시 승인 재검토",
    "parent": "card-required-gate",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "카드 폐기·갱신 때 기존 승인을 다시 확인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "use-code-stable-ids",
+    "post-approval-use-audit"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-25"
   },
   {
    "id": "exception-expiry-reapproval",
@@ -300444,6 +300448,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "최종 책임 임원의 별칭.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "card-version-linked-approval",
+   "label": "카드 버전과 연결된 승인",
+   "parent": "re-review-on-card-change",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어느 카드 버전에서 승인했는지 기록하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "card-change-type-trigger",
+   "label": "카드 변경 유형별 트리거",
+   "parent": "re-review-on-card-change",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "용도·개인정보 변경은 재검토, 오탈자는 기록만.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "active-approval-lookup",
+   "label": "활성 승인 조회",
+   "parent": "re-review-on-card-change",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "카드에 걸린 현재 유효한 승인을 찾는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "approval-revocation-notice",
+   "label": "승인 취소 통지",
+   "parent": "re-review-on-card-change",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "승인 취소·조건 변경 때 사용자에게 알리는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dataset-withdrawal",
+   "label": "데이터셋 철회",
+   "parent": "re-review-on-card-change",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "데이터셋을 거두어들일 때의 접근 중단 판단.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
