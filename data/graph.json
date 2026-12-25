@@ -104410,11 +104410,15 @@
    "label": "PRM800K",
    "parent": "process-reward-model",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "단계별 사람 라벨 80만 개 데이터.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "process-reward-model",
+    "process-supervision"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "step-labeling-cost",
@@ -304735,6 +304739,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터 정제가 모델 성능에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "step-level-label-scheme",
+   "label": "단계 라벨 체계",
+   "parent": "prm800k",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 풀이 단계를 맞음·틀림 등으로 표시하는 라벨 형식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "first-error-step",
+   "label": "첫 오류 단계",
+   "parent": "prm800k",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "풀이에서 처음 틀린 단계를 찾는 과정 감독의 관점.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
