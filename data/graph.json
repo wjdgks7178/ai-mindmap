@@ -258832,12 +258832,16 @@
    "label": "DIoU-NMS",
    "parent": "non-max-suppression",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "중심점 거리까지 고려하는 NMS 변형.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "non-max-suppression",
+    "soft-nms"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "feature-extractor-freezing",
@@ -303477,6 +303481,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "붙어 있는 물체가 많은 장면에서의 탐지 어려움.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "diou-loss",
+   "label": "DIoU 손실",
+   "parent": "diou-nms",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "박스 회귀에서 중심 거리를 더해 수렴을 빠르게 하는 손실.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "giou-ciou",
+   "label": "GIoU와 CIoU",
+   "parent": "diou-nms",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IoU 손실의 개선 변형들과 DIoU와의 관계.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
