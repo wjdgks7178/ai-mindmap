@@ -130776,11 +130776,14 @@
    "label": "doom loop 대응 사다리",
    "parent": "strategy-switch-on-plateau",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "observe·steer·escalate·block·stop 단계.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "repeated-tool-call-detection"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "escalation-cap",
@@ -302482,6 +302485,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "에폭·점수를 이름에 넣어 구분하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "loop-key",
+   "label": "loopKey",
+   "parent": "doom-loop-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구별로 '같은 호출'의 기준 필드를 정하는 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "steer-message",
+   "label": "steer 메시지",
+   "parent": "doom-loop-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 중임을 모델에게 알려 주는 개입 메시지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "doom-loop-hook-override",
+   "label": "훅으로 동작 덮어쓰기",
+   "parent": "doom-loop-ladder",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "감지 결과를 훅에서 보고 동작을 낮추거나 올리는 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
