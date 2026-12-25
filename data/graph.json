@@ -129803,11 +129803,14 @@
    "label": "실패 이력 주입",
    "parent": "repeated-tool-call-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미 실패한 방법을 프롬프트에 알리기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "repeated-tool-call-detection"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "percentile-vs-mean",
@@ -301766,6 +301769,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "4회·3회·6회처럼 패턴별 반복 기준과 조정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "failure-summary-compression",
+   "label": "실패 요약 압축",
+   "parent": "inject-failed-attempts",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패 이력이 길어질 때 핵심만 남기는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "failure-fact-vs-verdict",
+   "label": "실패 사실과 단정 구분",
+   "parent": "inject-failed-attempts",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오류는 사실로 적고 방법 전체를 금지하지 않기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
