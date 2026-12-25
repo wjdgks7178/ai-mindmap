@@ -131789,11 +131789,14 @@
    "label": "빈 end_turn 탐지",
    "parent": "stop-reason-dashboard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "내용 없이 end_turn으로 끝난 응답을 따로 표시.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "stop-reason-dashboard"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "schema-validation-after-stop",
@@ -303084,6 +303087,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "경로가 낡지 않게 관리하는 담당자.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tool-result-text-pitfall",
+   "label": "tool_result 뒤 텍스트 함정",
+   "parent": "empty-end-turn-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구 결과 뒤에 텍스트를 덧붙여 빈 응답을 부르는 실수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "continue-prompt-retry",
+   "label": "이어 가기 프롬프트 재시도",
+   "parent": "empty-end-turn-detection",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "빈 응답 뒤 새 user 메시지로 계속하게 하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
