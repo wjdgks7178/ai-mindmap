@@ -259296,12 +259296,16 @@
    "label": "Object Query",
    "parent": "detr-transformer-detector",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "디코더에 넣는 학습형 질의 벡터.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "detr-transformer-detector",
+    "hungarian-matching-loss"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "deformable-detr",
@@ -305083,6 +305087,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "고정된 지역 창 안에서만 attention을 계산하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "query-count-design",
+   "label": "query 수 설계",
+   "parent": "object-queries",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미지당 최대 물체 수보다 충분히 큰 query 수를 정하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "detr-decoder",
+   "label": "DETR 디코더",
+   "parent": "object-queries",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "object query와 인코더 특징을 합쳐 예측을 내는 트랜스포머 디코더.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
