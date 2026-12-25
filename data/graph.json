@@ -128330,11 +128330,18 @@
    "label": "싼 검사부터 순서",
    "parent": "input-validation-before-llm",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인증→크기→쿼터→내용→캐시→호출.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "input-size-limits",
+    "untrusted-content-segregation",
+    "allowlist-validation",
+    "reject-dont-repair",
+    "syntactic-vs-semantic-validation"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "reflog-expiry",
@@ -301001,6 +301008,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "어떤 속성값으로 결정했는지 남겨 사후 감사.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "cache-after-authorization",
+   "label": "권한 확인 뒤 캐시",
+   "parent": "validation-order-cheap-first",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 사용자 결과가 새지 않게 캐시를 인증 뒤에 둔다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "expensive-check-last",
+   "label": "비싼 검사는 마지막",
+   "parent": "validation-order-cheap-first",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 기반 분류 같은 비싼 검사를 뒤로 미루는 원칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
