@@ -278456,12 +278456,16 @@
    "label": "서비스 수준과 인력 계획",
    "parent": "quantile-decision-making",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "수요 높은 분위수로 인력 산정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "critical-fractile",
+    "erlang-c"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "feature-latent-mapping",
@@ -298409,6 +298413,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "Cu와 Co를 현실에서 추정하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mmc-queue",
+   "label": "M/M/c 대기열",
+   "parent": "service-level-staffing",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "포아송 도착·지수 서비스·c개 서버의 기본 모형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "offered-traffic-erlang",
+   "label": "제공 트래픽(erlang)",
+   "parent": "service-level-staffing",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도착률×평균 처리 시간으로 정의하는 부하 단위.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "abandonment-erlang-a",
+   "label": "이탈과 Erlang A",
+   "parent": "service-level-staffing",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대기 중 이탈을 반영해 인원 과대 산정을 줄이는 모형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "demand-quantile-forecast-staffing",
+   "label": "인력용 수요 분위수 예측",
+   "parent": "service-level-staffing",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "P90 등 분위수 예측을 근무표에 연결하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
