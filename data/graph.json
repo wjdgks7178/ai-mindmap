@@ -73012,11 +73012,14 @@
    "label": "스키마 변경 사유 기록",
    "parent": "schema-version-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "커밋 메시지에 경보와 승인자 남김.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-change-pr-review"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-25"
   },
   {
    "id": "adjusted-abandonment-rate",
@@ -300062,6 +300065,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "잘못된 변경을 되돌리는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "conventional-commits",
+   "label": "Conventional Commits",
+   "parent": "schema-change-reason-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "type·scope·description·푸터로 커밋 메시지를 구조화하는 규약.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "architectural-decision-record",
+   "label": "아키텍처 결정 기록(ADR)",
+   "parent": "schema-change-reason-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결정의 근거·절충·결과를 문서로 남기는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "commit-trailers",
+   "label": "커밋 트레일러",
+   "parent": "schema-change-reason-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Reviewed-by·Refs 같은 메타데이터를 푸터에 남기는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "breaking-change-marker",
+   "label": "호환성 파괴 표시",
+   "parent": "schema-change-reason-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "'!' 또는 BREAKING CHANGE 푸터로 MAJOR 변경을 알림.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "schema-changelog-generation",
+   "label": "스키마 변경 이력 자동 생성",
+   "parent": "schema-change-reason-log",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "커밋 규약으로 CHANGELOG를 자동 생성.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
