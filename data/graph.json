@@ -129730,11 +129730,15 @@
    "label": "워밍업 기간",
    "parent": "min-delta-patience",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "초기에는 정지하지 않는 start_from_epoch 개념.",
+   "summary": "초기 불안정 구간에는 멈춤 판정을 하지 않는 유예 기간(start_from_epoch).",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "min-delta-patience",
+    "progress-score-design"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "noise-vs-improvement",
@@ -301532,6 +301536,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "지표가 흔들리는 폭보다 큰 눈금으로 개선을 판정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "min-run-guarantee",
+   "label": "최소 실행 횟수 보장",
+   "parent": "warmup-no-stop-period",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "워밍업과 patience로 최소 몇 번은 돈다는 하한 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "explore-phase-agent-loop",
+   "label": "에이전트 루프의 탐색 단계",
+   "parent": "warmup-no-stop-period",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기 시도를 탐색으로 보고 정체 판정을 유예하는 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
