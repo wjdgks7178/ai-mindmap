@@ -259409,12 +259409,15 @@
    "label": "LLM 비전 기반 OCR",
    "parent": "pdf-to-markdown-for-llm",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "멀티모달 모델로 스캔 문서 읽기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "pdf-to-markdown-for-llm"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "untrusted-document-input-safety",
@@ -304189,6 +304192,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "추출은 소형, 요약·답변은 중형 이상으로 나누는 구성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "page-image-token-cost",
+   "label": "페이지 이미지 토큰 비용",
+   "parent": "ocr-llm-vision",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PDF 한 쪽이 텍스트 1,500~3,000토큰·이미지 최대 1,568토큰이 되는 비용 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "vision-ocr-hallucination",
+   "label": "비전 OCR 환각",
+   "parent": "ocr-llm-vision",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "읽을 수 없는 글자를 그럴듯하게 채우는 위험과 검증.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
