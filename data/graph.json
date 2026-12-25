@@ -129275,11 +129275,15 @@
    "label": "계정 위험도별 패스키 정책",
    "parent": "synced-vs-device-bound-passkeys",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "일반은 동기화, 고위험은 보안 키 요구.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "synced-vs-device-bound-passkeys",
+    "recovery-as-weakest-link"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "exclude-credentials",
@@ -301032,6 +301036,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델 기반 분류 같은 비싼 검사를 뒤로 미루는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "nist-aal-levels",
+   "label": "인증 보증 수준(AAL)",
+   "parent": "passkey-risk-tiering",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NIST가 정의한 인증 강도의 단계 AAL1~3.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "exportable-key-rule",
+   "label": "키 내보내기 가능 여부",
+   "parent": "passkey-risk-tiering",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "AAL2는 허용, AAL3는 금지되는 키 속성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hardware-bound-key-required",
+   "label": "하드웨어 고정 키 요구",
+   "parent": "passkey-risk-tiering",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고위험 계정에 하드웨어 보안 키를 요구하는 정책.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "two-security-keys-registration",
+   "label": "보안 키 2개 등록",
+   "parent": "passkey-risk-tiering",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분실 대비로 하드웨어 키를 둘 이상 등록하게 하는 안내.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "account-risk-scoring",
+   "label": "계정 위험도 점수화",
+   "parent": "passkey-risk-tiering",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자산 가치·권한·규제로 계정 위험을 분류.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
