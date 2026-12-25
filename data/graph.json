@@ -259261,12 +259261,16 @@
    "label": "열린 집합 인식",
    "parent": "closed-set-classification",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "모르는 클래스를 거부하는 설정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "closed-set-classification",
+    "softmax-confidence-calibration"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "clip-contrastive-pretraining",
@@ -303661,6 +303665,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "보정을 확인한 뒤 임계값으로 자동·수동을 가르는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "openmax",
+   "label": "OpenMax",
+   "parent": "open-set-recognition",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "끝에서 두 번째 층 활성화로 미지 클래스 확률을 추정하는 층.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "unknown-class-handling",
+   "label": "모르는 입력 처리 설계",
+   "parent": "open-set-recognition",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값·기타 클래스·사람 검수로 미지 입력을 다루는 운영 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
