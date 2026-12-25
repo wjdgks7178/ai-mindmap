@@ -276076,12 +276076,16 @@
    "label": "평점 후함·박함",
    "parent": "pearson-correlation-recsys",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사용자별 평점 성향.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "adjusted-cosine",
+    "social-desirability-bias"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "explanation-aims-seven",
@@ -297529,6 +297533,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "CF를 유사도·이웃·예측 단계로 나눈 1999 틀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "baseline-predictor",
+   "label": "기준 예측기 μ+b_u+b_i",
+   "parent": "rating-bias-generosity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 평균에 사용자·아이템 편향을 더한 1차 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "user-bias-term",
+   "label": "사용자 편향 항",
+   "parent": "rating-bias-generosity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자가 평균보다 후하거나 박한 정도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "item-bias-term",
+   "label": "아이템 편향 항",
+   "parent": "rating-bias-generosity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아이템이 평균보다 높게 평가받는 정도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "bias-shrinkage",
+   "label": "편향 축소",
+   "parent": "rating-bias-generosity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가가 적은 사용자의 평균을 전체 평균 쪽으로 당기기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rating-drift-over-time",
+   "label": "시간에 따른 평점 성향 변화",
+   "parent": "rating-bias-generosity",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자의 후함이 시간·맥락에 따라 달라지는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
