@@ -104442,11 +104442,15 @@
    "label": "단계 라벨링 비용",
    "parent": "process-reward-model",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "과정 감독의 데이터 비용 부담.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "process-supervision",
+    "prm800k"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "reward-overoptimization",
@@ -304912,6 +304916,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "마진 값이 너무 작거나 크면 생기는 문제와 튜닝.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "label-until-first-error",
+   "label": "첫 오류까지만 라벨링",
+   "parent": "step-labeling-cost",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "첫 틀린 단계까지만 표시해 라벨 노동을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "labeler-expertise-cost",
+   "label": "라벨러 전문성 비용",
+   "parent": "step-labeling-cost",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "풀이를 이해할 수 있는 라벨러가 필요해 단가가 오르는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
