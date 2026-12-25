@@ -258820,12 +258820,16 @@
    "label": "집합 예측과 NMS 제거",
    "parent": "non-max-suppression",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "DETR류가 후처리 없이 중복을 피하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "non-max-suppression",
+    "detr-transformer-detector"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "diou-nms",
@@ -303505,6 +303509,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "IoU 손실의 개선 변형들과 DIoU와의 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "no-object-class",
+   "label": "'물체 없음' 클래스",
+   "parent": "set-prediction-no-nms",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "남는 query가 배경으로 학습되게 하는 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
