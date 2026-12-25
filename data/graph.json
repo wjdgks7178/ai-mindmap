@@ -205758,11 +205758,15 @@
    "label": "임베딩 차원과 비용",
    "parent": "mteb",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "차원이 클수록 저장·검색 비용이 커지는 관계.",
-   "related": [],
-   "added": "2026-12-12"
+   "related": [
+    "mteb",
+    "embedding-drift"
+   ],
+   "added": "2026-12-12",
+   "done": "2026-12-25"
   },
   {
    "id": "sts-task",
@@ -303731,6 +303735,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "STS 성능이 검색·클러스터링 성능으로 이어지는지의 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "vector-storage-estimate",
+   "label": "벡터 저장 용량 추정",
+   "parent": "embedding-dimension-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "개수×차원×바이트로 저장 용량을 어림하는 산술.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dimension-quality-curve",
+   "label": "차원-품질 곡선",
+   "parent": "embedding-dimension-cost",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원을 줄일 때 품질이 꺾이는 지점을 평가로 찾기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
