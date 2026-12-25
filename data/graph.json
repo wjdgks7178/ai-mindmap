@@ -96346,11 +96346,15 @@
    "label": "어텐션 업트레이닝",
    "parent": "grouped-query-attention",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "기존 체크포인트를 변환.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "grouped-query-attention",
+    "multi-query-attention"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "kv-heads-config",
@@ -304625,6 +304629,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "원 가중치를 고정하고 추가 가중치만 학습해 망각을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "kv-head-pooling-conversion",
+   "label": "K·V 헤드 풀링 변환",
+   "parent": "uptraining-attention",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 K·V 헤드를 그룹별로 합쳐 하나로 만드는 변환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "conversion-quality-check",
+   "label": "변환 후 품질 확인",
+   "parent": "uptraining-attention",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변환·업트레이닝 뒤 평가 세트로 품질 손실을 점검.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
