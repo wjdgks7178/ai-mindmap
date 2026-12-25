@@ -129834,11 +129834,14 @@
    "label": "상한 도달 비율",
    "parent": "limit-from-percentile",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상한에서 잘리는 실행의 비율 지표.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "limit-from-percentile"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "per-task-type-limits",
@@ -301871,6 +301874,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "폭주가 섞여 p99가 올라가는 문제와 성공 실행만 집계하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "limit-hit-target",
+   "label": "도달 비율 목표",
+   "parent": "limit-hit-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정상 실행의 상한 도달을 낮게 유지하는 목표 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hit-rate-breakdown",
+   "label": "도달 비율 분해",
+   "parent": "limit-hit-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "업무·모델·프롬프트 버전별로 나눠 원인 찾기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hit-rate-spike-alert",
+   "label": "도달 비율 급증 알림",
+   "parent": "limit-hit-rate",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갑작스런 증가를 변경·장애 신호로 알리기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
