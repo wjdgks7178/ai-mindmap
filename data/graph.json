@@ -96420,11 +96420,14 @@
    "label": "LLM 다수결",
    "parent": "self-consistency",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "여러 답 중 최빈값 선택.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "self-consistency"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "sampling-temperature-diversity",
@@ -304527,6 +304530,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "샘플이 서로 독립이 아니면 다수결 이득이 줄어드는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "answer-extraction-parsing",
+   "label": "답 추출 파싱",
+   "parent": "majority-vote-llm",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표를 세기 위해 최종 답을 정해진 형식으로 뽑는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tie-breaking-vote",
+   "label": "동률 처리",
+   "parent": "majority-vote-llm",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최빈값이 동점일 때 샘플을 늘리거나 사람에게 넘기는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
