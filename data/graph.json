@@ -128304,11 +128304,16 @@
    "label": "외부 콘텐츠 분리",
    "parent": "input-validation-before-llm",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "웹·메일 내용을 구분해 영향력을 낮추기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "input-validation-before-llm",
+    "indirect-prompt-injection",
+    "lethal-trifecta"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "validation-order-cheap-first",
@@ -300508,6 +300513,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터셋을 거두어들일 때의 접근 중단 판단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "data-vs-instruction-channel",
+   "label": "데이터 채널과 지시 채널",
+   "parent": "untrusted-content-segregation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서와 명령을 구조적으로 분리하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tool-permission-minimization",
+   "label": "도구 권한 최소화",
+   "parent": "untrusted-content-segregation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 콘텐츠를 읽는 세션에 도구 권한을 주지 않는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "exfiltration-path-blocking",
+   "label": "유출 경로 차단",
+   "parent": "untrusted-content-segregation",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이미지 URL·링크 등 외부 전송 통로를 막는 방어.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
