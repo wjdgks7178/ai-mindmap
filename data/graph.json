@@ -275901,12 +275901,15 @@
    "label": "임베딩 건강 점검",
    "parent": "norm-vs-frequency-diagnostic",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "노름·분산·붕괴 확인.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "xavier-normal-init"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "alpha-tuning-norm",
@@ -296946,6 +296949,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "빈도-노름 상관이 원인을 말해 주지 않는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "embedding-collapse",
+   "label": "임베딩 붕괴",
+   "parent": "embedding-health-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임베딩이 저차원 부분공간만 차지해 성능이 정체되는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "singular-value-spectrum",
+   "label": "특이값 스펙트럼",
+   "parent": "embedding-health-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "SVD 특이값 분포로 임베딩 사용 차원을 본다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "effective-rank-rankme",
+   "label": "유효 랭크와 RankMe",
+   "parent": "embedding-health-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특이값 엔트로피로 붕괴 정도를 숫자로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "multi-embedding",
+   "label": "다중 임베딩",
+   "parent": "embedding-health-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임베딩 집합 여러 개로 다양성 확보.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dead-dimension",
+   "label": "죽은 차원",
+   "parent": "embedding-health-check",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분산이 0에 가까워 정보를 안 담는 차원.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
