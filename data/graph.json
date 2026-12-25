@@ -104477,11 +104477,15 @@
    "label": "병렬 샘플링",
    "parent": "best-of-n",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "N개를 동시에 생성해 지연을 줄이기.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "best-of-n",
+    "self-consistency-cost"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "verifier-selection",
@@ -305012,6 +305016,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "관련 자료·힌트가 주어지면 모델이 아는 것으로 평가하는 경향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rate-limit-fanout",
+   "label": "동시 호출과 요금 한도",
+   "parent": "parallel-sampling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N개 병렬 호출이 처리량 한도를 N배 쓰는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "latency-vs-cost-parallel",
+   "label": "지연-비용 교환",
+   "parent": "parallel-sampling",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "병렬화로 지연은 줄고 총 토큰 비용은 N배로 유지되는 거래.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
