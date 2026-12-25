@@ -129403,11 +129403,14 @@
    "label": "루프 원인 진단",
    "parent": "graph-recursion-error",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "종료 조건·도구 실패를 스트림으로 확인.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "graph-recursion-error"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "stream-last-state",
@@ -301224,6 +301227,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "삭제 시점에 이유를 물어 UX 문제를 파악.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "langgraph-stream-updates",
+   "label": "stream_mode updates",
+   "parent": "loop-root-cause",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노드별 상태 변화를 노드 이름과 함께 스트리밍.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "langgraph-stream-debug",
+   "label": "stream_mode debug",
+   "parent": "loop-root-cause",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "체크포인트·태스크 이벤트를 포함한 가장 상세한 스트림.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "iteration-counter-state",
+   "label": "반복 카운터 상태",
+   "parent": "loop-root-cause",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태에 반복 횟수를 두고 상한에서 종료 경로로 보내기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tool-failure-handling-loop",
+   "label": "도구 실패 처리와 루프",
+   "parent": "loop-root-cause",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실패를 처리하지 않아 같은 도구를 반복 호출하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "router-end-condition",
+   "label": "라우터 종료 조건",
+   "parent": "loop-root-cause",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건 함수가 END로 가지 못하는 결함 점검.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
