@@ -275945,12 +275945,16 @@
    "label": "테스트 시점 임베딩 정규화(TTEN)",
    "parent": "embedding-normalization-cosine",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "추론 때만 정규화.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "alpha-tuning-norm",
+    "sampled-softmax-loss"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "norm-popularity-trade-off",
@@ -297050,6 +297054,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "요청 안에서 공통인 쿼리 노름은 순위에 영향이 없다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "bpr-vs-ssm-popularity",
+   "label": "BPR 대 SSM의 인기 편향",
+   "parent": "test-time-embedding-normalization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실에 따라 코사인이 인기와 얽히는 정도가 다르다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "unbiased-test-set",
+   "label": "비편향 테스트셋",
+   "parent": "test-time-embedding-normalization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인기 분포를 고르게 맞춰 만든 평가 세트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "lightgcn",
+   "label": "LightGCN",
+   "parent": "test-time-embedding-normalization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단순화한 그래프 합성곱 기반 협업 필터링.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "normalization-strength-p",
+   "label": "정규화 세기 p",
+   "parent": "test-time-embedding-normalization",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "TTEN의 p=0~1 손잡이와 트레이드오프.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
