@@ -130740,11 +130740,14 @@
    "label": "최고본 체크포인트",
    "parent": "best-state-restore",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "점수 갱신 때마다 결과물을 저장.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "best-state-restore"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "metric-gaming-guard",
@@ -302443,6 +302446,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "patience 동안 지나는 에폭만큼 최고 성능과 멀어지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "save-top-k",
+   "label": "상위 k개 보관",
+   "parent": "best-so-far-checkpoint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 상위 k개 체크포인트만 남겨 디스크를 아끼는 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "last-checkpoint-resume",
+   "label": "마지막 체크포인트 재개",
+   "parent": "best-so-far-checkpoint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최신 상태 파일로 중단된 학습을 이어 가는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "checkpoint-filename-template",
+   "label": "체크포인트 파일명 템플릿",
+   "parent": "best-so-far-checkpoint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "에폭·점수를 이름에 넣어 구분하는 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
