@@ -303816,12 +303816,16 @@
    "label": "기울어진 삼각형 학습률",
    "parent": "discriminative-learning-rate",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "빠르게 올렸다 천천히 내리는 학습률 스케줄.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "discriminative-learning-rate",
+    "warmup-no-stop-period"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-25"
   },
   {
    "id": "param-group-lr",
@@ -305186,6 +305190,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "층을 풀 때 옵티마이저 파라미터 그룹을 다시 만들어야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "linear-warmup-decay",
+   "label": "선형 워밍업·감쇠",
+   "parent": "slanted-triangular-lr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습률을 선형으로 올렸다 선형으로 내리는 일반 스케줄.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "cosine-lr-decay",
+   "label": "코사인 학습률 감쇠",
+   "parent": "slanted-triangular-lr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코사인 곡선으로 부드럽게 줄이는 학습률 스케줄.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
