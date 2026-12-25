@@ -129660,11 +129660,15 @@
    "label": "재개 전 승인 단계",
    "parent": "resume-after-limit",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "원인 확인 후 사람이 허락해 재개.",
+   "summary": "한도로 멈춘 에이전트를 재개하기 전, 원인을 확인한 사람이 승인하는 관문(canUseTool·defer 활용).",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "resume-after-limit",
+    "human-in-the-loop"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "stop-details-categories",
@@ -301624,6 +301628,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "모든 복구 시도를 사용자에게 알리고 이의 신청 경로를 안내.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "can-use-tool-callback",
+   "label": "canUseTool 콜백",
+   "parent": "resume-approval-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "앞 단계에서 결정 안 된 도구 호출을 앱이 허용·거부하는 SDK 콜백.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tool-defer-decision",
+   "label": "호출 보류(defer)",
+   "parent": "resume-approval-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "PreToolUse 훅이 호출을 미뤄 프로세스를 끝내고 나중에 세션을 재개하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ask-user-question-tool",
+   "label": "AskUserQuestion 도구",
+   "parent": "resume-approval-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Claude가 선택지로 사용자에게 방향을 묻는 도구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "permission-evaluation-order",
+   "label": "권한 평가 순서",
+   "parent": "resume-approval-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훅→거부→ask→모드→허용→콜백 순으로 도구 호출을 판정하는 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "stall-summary-report",
+   "label": "정체 요약 보고",
+   "parent": "resume-approval-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "멈춘 이유와 진행 상황을 사람이 빨리 판단하도록 요약해 알리기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
