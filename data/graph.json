@@ -129778,11 +129778,14 @@
    "label": "행동 지문",
    "parent": "repeated-tool-call-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "도구·정렬된 인자·결과를 해시로 요약.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "repeated-tool-call-detection"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "legit-polling-exception",
@@ -301727,6 +301730,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "정체 감지 후 접근을 바꾸라고 프롬프트에 알리기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fingerprint-normalization",
+   "label": "지문 정규화",
+   "parent": "action-fingerprint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "시간·ID 제거와 대소문자·공백 정리로 지문 안정화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fuzzy-action-similarity",
+   "label": "행동 유사도 비교",
+   "parent": "action-fingerprint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완전 일치가 아닌 비슷한 호출을 묶는 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "stuck-detector-thresholds",
+   "label": "정체 감지기 임계값",
+   "parent": "action-fingerprint",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "4회·3회·6회처럼 패턴별 반복 기준과 조정.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
