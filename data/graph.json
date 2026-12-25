@@ -278421,12 +278421,17 @@
    "label": "예측 기간별 커버리지",
    "parent": "interval-coverage-calibration",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "멀수록 낮아짐.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "conformal-time-series",
+    "empirical-coverage",
+    "rolling-origin-evaluation"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "critical-fractile",
@@ -298326,6 +298331,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "평균 포함률 보장과 매 시점 보장의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "naive-forecast-sqrt-h",
+   "label": "나이브 예측의 √h 확대",
+   "parent": "horizon-wise-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1단계 오차 표준편차에 √h를 곱하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "model-uncertainty-forecast",
+   "label": "모형 불확실성",
+   "parent": "horizon-wise-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선택한 모형 자체가 틀릴 가능성이 구간에 안 들어가는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "bootstrapped-forecast-intervals",
+   "label": "부트스트랩 예측 구간",
+   "parent": "horizon-wise-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잔차 재표집으로 구간을 만드는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "horizon-coverage-curve",
+   "label": "기간별 포함률 곡선",
+   "parent": "horizon-wise-coverage",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "h=1..H 포함률을 그려 과신 지점을 찾는 진단.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
