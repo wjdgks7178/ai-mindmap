@@ -178073,12 +178073,16 @@
    "label": "임베딩 모델 메타데이터",
    "parent": "embedding-drift",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "문서마다 모델·버전·차원을 기록",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "embedding-drift",
+    "incremental-reindexing"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-25"
   },
   {
    "id": "vector-renormalization",
@@ -303841,6 +303845,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "한 번의 호출로 별칭이 가리키는 인덱스를 바꾸는 원자적 전환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mixed-model-detection",
+   "label": "혼합 모델 탐지",
+   "parent": "embedding-model-metadata",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의 모델과 저장 벡터 모델이 다를 때 경고하는 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "source-hash-staleness",
+   "label": "원문 해시와 낡음 판단",
+   "parent": "embedding-model-metadata",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원문이 바뀌었는지 해시로 알아 재임베딩 대상을 고르기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
