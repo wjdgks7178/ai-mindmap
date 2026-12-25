@@ -129336,11 +129336,15 @@
    "label": "복구 수단 보증 수준",
    "parent": "passkey-recovery-design",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "이메일만·보안 키 등 복구 수단의 강도 구분.",
+   "summary": "로그인 수단을 잃었을 때 복구 절차의 강도를 계정 보증 수준(AAL)에 맞추는 원칙(NIST 800-63B-4).",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "passkey-recovery-design",
+    "security-key-hardware"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "pregel-message-passing",
@@ -301560,6 +301564,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "초기 시도를 탐색으로 보고 정체 판정을 유예하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "saved-recovery-code",
+   "label": "저장 복구 코드",
+   "parent": "recovery-assurance-level",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가입 때 발급해 보관하는 64비트 이상 1회용 코드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "issued-recovery-code",
+   "label": "발급 복구 코드",
+   "parent": "recovery-assurance-level",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "주소로 보내 유효 시간 안에 입력하게 하는 코드(이메일 24시간 등).",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "recovery-contact",
+   "label": "복구 연락처",
+   "parent": "recovery-assurance-level",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신뢰하는 지인에게 복구 코드를 보내는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "repeated-identity-proofing",
+   "label": "신원 재확인",
+   "parent": "recovery-assurance-level",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "복구 때 가입 시 신원 확인 절차를 다시 거치는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "recovery-notification",
+   "label": "복구 알림 의무",
+   "parent": "recovery-assurance-level",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 복구 시도를 사용자에게 알리고 이의 신청 경로를 안내.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
