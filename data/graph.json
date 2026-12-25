@@ -287645,12 +287645,16 @@
    "label": "순위 상수 k",
    "parent": "reciprocal-rank-fusion",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "기본 60",
    "aka": [],
-   "related": [],
-   "added": "2026-12-23"
+   "related": [
+    "cormack-rrf-origin",
+    "weighted-rrf"
+   ],
+   "added": "2026-12-23",
+   "done": "2026-12-25"
   },
   {
    "id": "rank-based-vs-score-based-fusion",
@@ -298524,6 +298528,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "학습 순위 방법들의 결과를 RRF로 합친 시도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rank-window-size",
+   "label": "순위 윈도 크기",
+   "parent": "rank-constant-k",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 검색기가 융합 전에 내는 후보 수와 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "outlier-system-rank",
+   "label": "이상치 시스템의 높은 순위",
+   "parent": "rank-constant-k",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 시스템의 1위가 융합을 좌우하는 문제와 k의 완충.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "k-sensitivity-analysis",
+   "label": "k 민감도 분석",
+   "parent": "rank-constant-k",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 세트에서 k를 바꿔 지표 변화를 보는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "score-decay-shape",
+   "label": "점수 감쇠 곡선",
+   "parent": "rank-constant-k",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1/(k+r)가 지수 감쇠와 다른 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
