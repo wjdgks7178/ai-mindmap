@@ -129417,11 +129417,16 @@
    "label": "스트리밍으로 마지막 상태 추적",
    "parent": "partial-result-on-limit",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "stream_mode=values로 예외 시에도 값을 남기기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "loop-root-cause",
+    "partial-result-report",
+    "graph-recursion-error-handling"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "partial-result-report",
@@ -301287,6 +301292,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "조건 함수가 END로 가지 못하는 결함 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "stream-vs-invoke-failure",
+   "label": "stream과 invoke의 실패 차이",
+   "parent": "stream-last-state",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예외 시 invoke는 결과가 없고 stream은 받은 청크를 보관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "checkpointer-resume",
+   "label": "체크포인터로 재개",
+   "parent": "stream-last-state",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영속 상태로 실행을 조회·재개하는 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "last-state-logging-privacy",
+   "label": "마지막 상태 로깅과 개인정보",
+   "parent": "stream-last-state",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상태를 로그에 남길 때의 마스킹 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "progress-explanation-to-user",
+   "label": "진행 상황 설명",
+   "parent": "stream-last-state",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "어디까지 했고 무엇이 남았는지 사용자에게 알리는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
