@@ -131018,11 +131018,15 @@
    "label": "에이전트 폐기",
    "parent": "agent-registry",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "권한·의존성을 깨끗이 제거.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "agent-registry",
+    "agent-lifecycle-7-stages"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "agent-as-product",
@@ -302909,6 +302913,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "책임자가 바뀔 때 권한·모니터링·평가를 넘기는 항목.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "zombie-agent",
+   "label": "좀비 에이전트",
+   "parent": "agent-retirement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운영 중이지만 책임자도 사용자도 모르는 방치된 에이전트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "retirement-signals",
+   "label": "폐기 신호",
+   "parent": "agent-retirement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용량 급감·책임자 부재·정확도 미달 등 폐기를 검토할 징후.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "credential-revocation",
+   "label": "접근 권한 회수",
+   "parent": "agent-retirement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "폐기 때 서비스 계정·API 키를 회수하는 절차.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
