@@ -128190,11 +128190,14 @@
    "label": "오류 메시지 정보량 3단계",
    "parent": "error-context-reporting",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "조건 반복·약한 맥락·적절한 맥락의 차이.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "prompt-hash-reference"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "structured-error-log",
@@ -300664,6 +300667,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 입력의 반복 실패를 해시로 묶어 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fail-fast-principle",
+   "label": "Fail Fast 원칙",
+   "parent": "error-message-levels",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문제가 생긴 곳 가까이에서 일찍 실패시켜 찾기 쉽게 하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "assertion-message-context",
+   "label": "단언 메시지의 맥락",
+   "parent": "error-message-levels",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조건 반복 대신 고치는 데 필요한 값을 넣는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "global-error-handler-batch",
+   "label": "전역 오류 처리기",
+   "parent": "error-message-levels",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예외를 한곳에서 로깅·알림하고 배치는 계속 진행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "llm-pipeline-error-fields",
+   "label": "LLM 파이프라인 오류 필드",
+   "parent": "error-message-levels",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 ID·단계·모델·스키마·재시도 횟수를 오류에 포함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "programmer-vs-user-error-messages",
+   "label": "프로그래머용과 사용자용 메시지",
+   "parent": "error-message-levels",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그용 정보량과 화면용 친절함을 분리.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
