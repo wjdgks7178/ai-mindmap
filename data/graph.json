@@ -131803,11 +131803,14 @@
    "label": "종료 후 스키마 검증",
    "parent": "stop-reason-dashboard",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "정상 종료여도 구조화 출력은 별도로 검증.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "stop-reason-dashboard"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "ab-testing",
@@ -303111,6 +303114,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "빈 응답 뒤 새 user 메시지로 계속하게 하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "schema-enforcement-failed",
+   "label": "schema_enforcement_failed",
+   "parent": "schema-validation-after-stop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마 불일치를 알리는 드문 종료 사유와 폐기 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "validate-before-side-effect",
+   "label": "부작용 전 검증",
+   "parent": "schema-validation-after-stop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 통과 전에는 도구 호출을 실행하지 않는 원칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
