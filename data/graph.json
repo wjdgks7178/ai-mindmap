@@ -178101,12 +178101,15 @@
    "label": "점진적 재색인",
    "parent": "embedding-drift",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "우선순위 문서부터 나눠 다시 임베딩",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "embedding-drift"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-25"
   },
   {
    "id": "cross-model-alignment",
@@ -303814,6 +303817,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 텍스트를 옛·새 모델로 임베딩해 만든 어댑터 학습 데이터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dual-write-migration",
+   "label": "이중 기록 이행",
+   "parent": "incremental-reindexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛·새 인덱스에 함께 쓰며 백필하는 무중단 전환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "index-alias-cutover",
+   "label": "별칭 전환",
+   "parent": "incremental-reindexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 번의 호출로 별칭이 가리키는 인덱스를 바꾸는 원자적 전환.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
