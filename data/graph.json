@@ -131183,11 +131183,14 @@
    "label": "손익분기 부하",
    "parent": "self-host-vs-api-breakeven",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "GPU 시간 비용÷API 시간당 비용.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "self-host-vs-api-breakeven"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "onprem-hidden-costs",
@@ -303153,6 +303156,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "실험 전 데이터로 분산을 줄여 필요한 표본을 줄이는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "ops-factor",
+   "label": "운영 계수",
+   "parent": "breakeven-load",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GPU 순수 비용에 곱해 실제 운영 전체 비용을 만드는 3~5배 계수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "diurnal-traffic-utilization",
+   "label": "낮밤 트래픽과 사용률",
+   "parent": "breakeven-load",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "피크 기준으로 맞춘 클러스터가 대부분의 시간 놀게 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tokens-per-day-threshold",
+   "label": "하루 토큰량 기준",
+   "parent": "breakeven-load",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하루 1억 토큰 안팎을 API와 자체 호스팅의 경험칙 경계로 보는 관점.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
