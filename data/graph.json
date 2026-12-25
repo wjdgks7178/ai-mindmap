@@ -127850,11 +127850,14 @@
    "label": "위험 유형 강한 모델 고정",
    "parent": "routing-eval-by-query-type",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "법률·의료 등은 라우팅 없이 강한 모델로 보내는 규칙.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "conservative-interpretation-rule"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "model-recall-failure",
@@ -300125,6 +300128,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "커밋 규약으로 CHANGELOG를 자동 생성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "risk-type-classifier",
+   "label": "위험 유형 분류기",
+   "parent": "high-risk-pin-to-strong",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질문이 위험 유형인지 판정하는 규칙·경량 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "false-negative-over-false-positive-routing",
+   "label": "미탐 최소화 임계값",
+   "parent": "high-risk-pin-to-strong",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위험을 놓치는 것보다 과잉 분류를 허용하는 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "router-fallback-escalation",
+   "label": "라우터 폴백·에스컬레이션",
+   "parent": "high-risk-pin-to-strong",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약한 모델 응답이 부적합하면 강한 모델로 재시도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "pin-rate-cost-impact",
+   "label": "고정 비율과 비용 영향",
+   "parent": "high-risk-pin-to-strong",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위험 유형 비중이 절감액에 미치는 효과.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "human-review-after-strong-model",
+   "label": "강한 모델 이후 사람 검토",
+   "parent": "high-risk-pin-to-strong",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정만으로 부족한 유형에 사람 검토를 추가.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
