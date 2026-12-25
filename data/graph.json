@@ -131197,11 +131197,15 @@
    "label": "자체 호스팅 숨은 비용",
    "parent": "self-host-vs-api-breakeven",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "전기·냉각·인력·장애 대응.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "self-host-vs-api-breakeven",
+    "breakeven-load"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "api-price-baseline-sensitivity",
@@ -303192,6 +303196,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "하루 1억 토큰 안팎을 API와 자체 호스팅의 경험칙 경계로 보는 관점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "model-churn-cost",
+   "label": "모델 교체 비용",
+   "parent": "onprem-hidden-costs",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델을 바꿀 때마다 재프로비저닝·양자화·품질 재검증이 드는 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "redundancy-idle-capacity",
+   "label": "이중화 여분 용량",
+   "parent": "onprem-hidden-costs",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무중단 배포를 위한 여분이 놀면서도 비용이 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "compliance-reason-self-host",
+   "label": "규정 때문에 자체 호스팅",
+   "parent": "onprem-hidden-costs",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비용이 아니라 데이터 반출 금지 때문에 직접 운영하는 경우.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
