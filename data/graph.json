@@ -128293,11 +128293,15 @@
    "label": "입력 크기 한도",
    "parent": "input-validation-before-llm",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "길이·파일 크기를 호출 전에 제한.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "untrusted-content-segregation",
+    "denial-of-wallet"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "untrusted-content-segregation",
@@ -300549,6 +300553,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "이미지 URL·링크 등 외부 전송 통로를 막는 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rate-limiting-llm-api",
+   "label": "LLM API 속도 제한",
+   "parent": "input-size-limits",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자·키별 요청 빈도 상한과 쿼터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "server-side-enforcement",
+   "label": "서버 측 한도 강제",
+   "parent": "input-size-limits",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클라이언트 제한은 우회되므로 서버에서 막는다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "chunking-for-large-input",
+   "label": "큰 입력의 청킹 경로",
+   "parent": "input-size-limits",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한도를 넘는 정당한 입력을 나눠 처리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tenant-budget-cap",
+   "label": "테넌트 예산 상한",
+   "parent": "input-size-limits",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자·조직별 월 비용 한도.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
