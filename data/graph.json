@@ -72997,11 +72997,15 @@
    "label": "스키마 변경 PR 리뷰",
    "parent": "schema-version-control",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "변경을 코드 리뷰처럼 승인.",
-   "related": [],
-   "added": "2026-11-23"
+   "related": [
+    "schema-version-control",
+    "codeowners-file"
+   ],
+   "added": "2026-11-23",
+   "done": "2026-12-25"
   },
   {
    "id": "schema-change-reason-log",
@@ -300010,6 +300014,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "각 방식에 책임질 프로세스·제품·사업 리더.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "schema-loosening-risk",
+   "label": "스키마 완화의 위험",
+   "parent": "schema-change-pr-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마를 풀어 이상 데이터가 조용히 통과하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "schema-ci-revalidation",
+   "label": "스키마 변경 CI 재검증",
+   "parent": "schema-change-pr-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 스키마로 최근 데이터를 재검증해 영향을 표시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "anomaly-expected-or-error",
+   "label": "이상: 기대된 변화인가 오류인가",
+   "parent": "schema-change-pr-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스키마를 고칠지 데이터를 고칠지 가르는 판단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "schema-rollback-plan",
+   "label": "스키마 롤백 계획",
+   "parent": "schema-change-pr-review",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못된 변경을 되돌리는 절차.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
