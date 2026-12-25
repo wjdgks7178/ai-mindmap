@@ -129317,11 +129317,15 @@
    "label": "마지막 패스키 삭제 경고",
    "parent": "passkey-recovery-design",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "접근 상실을 막는 안내와 대체 수단.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "passkey-risk-tiering",
+    "recovery-as-weakest-link"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "recovery-assurance-level",
@@ -301160,6 +301164,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "복구 시도를 기록하고 정기 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "passkey-management-screen",
+   "label": "패스키 관리 화면",
+   "parent": "last-passkey-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이름·제공자·생성일·마지막 사용일·동기화 여부를 보여 주는 설정 화면.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "multiple-passkeys-per-account",
+   "label": "계정당 다중 패스키",
+   "parent": "last-passkey-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 제공자·기기에 패스키를 등록해 lockout을 예방.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "block-last-passkey-deletion",
+   "label": "마지막 패스키 삭제 차단",
+   "parent": "last-passkey-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다른 인증기 등록 전에는 삭제를 막는 엄격한 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "passkey-signal-api",
+   "label": "패스키 Signal API",
+   "parent": "last-passkey-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버와 자격 증명 제공자의 패스키 상태를 맞추는 API.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "deletion-reason-feedback",
+   "label": "삭제 이유 피드백 수집",
+   "parent": "last-passkey-warning",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삭제 시점에 이유를 물어 UX 문제를 파악.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
