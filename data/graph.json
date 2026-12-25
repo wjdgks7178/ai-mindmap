@@ -94495,11 +94495,15 @@
    "label": "추출 사람 검수",
    "parent": "document-extraction-ai",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "신뢰도 낮은 건 분기.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "document-extraction-ai",
+    "layoutlm"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "ocr-basics",
@@ -304421,6 +304425,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "양식에서 키-값 관계를 추출하는 문서 이해 과제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "activation-conditions-review",
+   "label": "검수 활성화 조건",
+   "parent": "extraction-human-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신뢰도·누락·무작위 표본으로 사람 검수를 시작시키는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "identification-vs-qualification-confidence",
+   "label": "식별·수식 신뢰도",
+   "parent": "extraction-human-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키-값 검출 점수와 텍스트 자체의 점수를 구분.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "review-feedback-loop",
+   "label": "검수 결과 되먹임",
+   "parent": "extraction-human-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람이 고친 오류를 평가 세트·개선에 반영.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
