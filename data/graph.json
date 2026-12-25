@@ -130790,11 +130790,15 @@
    "label": "에스컬레이션 횟수 제한",
    "parent": "strategy-switch-on-plateau",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "maxEscalations로 비용을 묶기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "doom-loop-ladder",
+    "strategy-switch-on-plateau"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "replanner-step",
@@ -130812,11 +130816,15 @@
    "label": "블록은 스톱과 함께",
    "parent": "strategy-switch-on-plateau",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "막기만 하면 재시도 무한 반복 위험.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "doom-loop-ladder",
+    "strategy-switch-on-plateau"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "coe-metrics",
@@ -302521,6 +302529,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "감지 결과를 훅에서 보고 동작을 낮추거나 올리는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "advisor-consult",
+   "label": "advisor 상담",
+   "parent": "escalation-cap",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정체 때 조언자 모델에게 강제로 상담하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "escalation-success-rate",
+   "label": "에스컬레이션 풀림률",
+   "parent": "escalation-cap",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "강한 모델 호출이 실제로 문제를 푼 비율.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "stop-with-valid-conversation",
+   "label": "유효한 대화 상태로 종료",
+   "parent": "block-needs-hard-stop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미완료 호출에 오류를 채워 재개 가능하게 종료하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "block-error-message-design",
+   "label": "차단 오류 메시지 설계",
+   "parent": "block-needs-hard-stop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "반복 이유와 대안을 담은 block 오류 문구.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
