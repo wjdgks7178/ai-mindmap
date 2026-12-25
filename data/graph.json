@@ -96361,11 +96361,15 @@
    "label": "KV 헤드 설정 읽기",
    "parent": "grouped-query-attention",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "모델 설정의 num_key_value_heads.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "grouped-query-attention",
+    "multi-query-attention"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "prompt-caching-api",
@@ -304653,6 +304657,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "변환·업트레이닝 뒤 평가 세트로 품질 손실을 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "kv-cache-size-estimate",
+   "label": "KV 캐시 크기 어림",
+   "parent": "kv-heads-config",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층·헤드·차원·바이트로 토큰당 KV 캐시 용량 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gqa-group-size",
+   "label": "GQA 그룹 크기",
+   "parent": "kv-heads-config",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하나의 K·V 헤드를 몇 개의 쿼리 헤드가 공유하는지.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
