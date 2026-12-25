@@ -276028,12 +276028,17 @@
    "label": "내적 모델의 인기 편향",
    "parent": "norm-as-popularity-signal",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "크기 때문에 생기는 쏠림.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "orthogonal-norm-growth",
+    "mips",
+    "exposure-bias"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "adjusted-cosine",
@@ -297361,6 +297366,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "조건 하나를 깨 효과가 사라지는지 보는 검증법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "popularity-bias-survey-metrics",
+   "label": "인기 편향 측정 지표",
+   "parent": "popularity-bias-dot-product",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ARP·Gini·롱테일 비율 등 인기 편향을 재는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "cold-start-norm-problem",
+   "label": "콜드스타트 노름 문제",
+   "parent": "popularity-bias-dot-product",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 아이템의 작은 노름 때문에 노출이 안 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "feedback-loop-popularity",
+   "label": "인기 피드백 루프",
+   "parent": "popularity-bias-dot-product",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추천→클릭→학습으로 인기가 증폭되는 순환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "long-tail-recommendation-effect",
+   "label": "롱테일 추천의 실제 효과",
+   "parent": "popularity-bias-dot-product",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "롱테일을 늘리는 것이 사용자에게 주는 영향.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
