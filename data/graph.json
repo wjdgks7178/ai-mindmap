@@ -129715,11 +129715,15 @@
    "label": "진척 점수 설계",
    "parent": "min-delta-patience",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
-   "summary": "실제 개선을 반영하는 지표 고르기.",
+   "summary": "멈춤 규칙이 감시할 지표를 목표·방향·노이즈 기준으로 고르는 설계.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "min-delta-patience",
+    "early-stopping"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "warmup-no-stop-period",
@@ -301468,6 +301472,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "예비 키를 안전한 장소에 따로 보관하는 운영.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "metric-direction-mode",
+   "label": "지표 방향(min/max)",
+   "parent": "progress-score-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실은 작을수록, 정확도는 클수록 좋다는 방향을 명시하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "score-cheating-guard",
+   "label": "점수 속이기 방지",
+   "parent": "progress-score-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테스트 삭제처럼 점수만 올리는 편법을 막는 보조 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "stopping-threshold",
+   "label": "목표 도달 종료(stopping_threshold)",
+   "parent": "progress-score-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수가 목표값에 닿으면 즉시 멈추는 임계값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "divergence-threshold",
+   "label": "발산 종료(divergence_threshold)",
+   "parent": "progress-score-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수가 너무 나빠지면 회복 불가로 보고 멈추는 임계값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "noise-aware-delta",
+   "label": "노이즈 고려 min_delta",
+   "parent": "progress-score-design",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지표가 흔들리는 폭보다 큰 눈금으로 개선을 판정하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
