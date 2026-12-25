@@ -287661,12 +287661,17 @@
    "label": "순위 기반 vs 점수 기반 융합",
    "parent": "reciprocal-rank-fusion",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "척도 차이 문제",
    "aka": [],
-   "related": [],
-   "added": "2026-12-23"
+   "related": [
+    "rank-constant-k",
+    "cormack-rrf-origin",
+    "relative-score-fusion"
+   ],
+   "added": "2026-12-23",
+   "done": "2026-12-25"
   },
   {
    "id": "cormack-rrf-origin",
@@ -298576,6 +298581,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "1/(k+r)가 지수 감쇠와 다른 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "min-max-normalization-outlier",
+   "label": "min-max 정규화와 이상치",
+   "parent": "rank-based-vs-score-based-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최대·최소 이상치가 정규화를 왜곡하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hybrid-alpha-tuning",
+   "label": "하이브리드 alpha 튜닝",
+   "parent": "rank-based-vs-score-based-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키워드와 벡터 가중치를 평가 세트로 정하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "combsum",
+   "label": "CombSUM",
+   "parent": "rank-based-vs-score-based-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정규화 없이 점수를 단순 합산하는 융합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "autocut-score-clusters",
+   "label": "AutoCut과 점수 군집",
+   "parent": "rank-based-vs-score-based-fusion",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수 격차로 결과를 자르는 기능과 융합의 상호작용.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
