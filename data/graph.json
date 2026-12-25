@@ -130484,11 +130484,15 @@
    "label": "퇴직급여 비용",
    "parent": "hourly-rate-kr-employer-cost",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "월급의 약 1/12 적립 비용.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "hourly-rate-kr-employer-cost",
+    "kr-social-insurance-rates"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "official-rate-verification",
@@ -303354,6 +303358,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "사업장 규모별로 사업주만 추가 부담하는 고용보험 요율.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "db-vs-dc-pension",
+   "label": "DB형과 DC형 퇴직연금",
+   "parent": "retirement-benefit-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "퇴직 시 확정(DB)과 매년 납입 확정(DC)의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "average-wage-exclusion-period",
+   "label": "평균임금 산정 제외기간",
+   "parent": "retirement-benefit-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "육아휴직 등 평균임금 계산에서 빼는 기간.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "salary-includes-retirement-trap",
+   "label": "연봉에 퇴직금 포함 함정",
+   "parent": "retirement-benefit-cost",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "연봉에 퇴직금이 포함된 계약에서 이중 계산하는 실수.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
