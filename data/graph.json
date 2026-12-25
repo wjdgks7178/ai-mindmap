@@ -94342,11 +94342,14 @@
    "label": "자기 성찰 신뢰도",
    "parent": "self-route",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "모델이 답 가능 여부를 판단.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "self-route"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "poisoned-rag",
@@ -303966,6 +303969,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "채점자가 근거를 쓴 뒤 판정 태그만 파싱하는 형식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "unanswerable-signal",
+   "label": "'답 불가' 신호",
+   "parent": "self-reflection-confidence",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RAG 단계에서 답할 수 없음을 명시하게 하는 지시와 모니터링.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "routing-threshold-tuning",
+   "label": "라우팅 임계값 튜닝",
+   "parent": "self-reflection-confidence",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오라우팅 비용을 보며 RAG·LC 분기 기준을 정하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
