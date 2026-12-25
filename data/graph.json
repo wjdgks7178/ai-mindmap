@@ -278309,12 +278309,16 @@
    "label": "짧은 세션",
    "parent": "anonymous-session-data",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "3~5개 클릭.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "cookie-reidentification",
+    "gru4rec"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "cookie-reidentification",
@@ -297950,6 +297954,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "모든 클래스 확률이 필요할 때 다시 선형이 되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "session-knn",
+   "label": "세션 기반 kNN",
+   "parent": "session-length-short",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비슷한 과거 세션을 찾아 다음 아이템을 추천.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "session-length-stratified-eval",
+   "label": "세션 길이별 평가",
+   "parent": "session-length-short",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "짧은/긴 세션을 나눠 성능을 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "next-item-prediction-noise",
+   "label": "다음 아이템 맞히기의 노이즈",
+   "parent": "session-length-short",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정답 하나뿐이라 평가가 흔들리는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "anonymous-fallback-popularity",
+   "label": "익명 기본값 인기 추천",
+   "parent": "session-length-short",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "세션이 너무 짧을 때 인기·트렌드로 보완.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
