@@ -259120,12 +259120,16 @@
    "label": "헝가리안 매칭 손실",
    "parent": "detr-transformer-detector",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "예측과 정답을 1:1로 짝짓는 손실 설계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "detr-transformer-detector",
+    "set-prediction-no-nms"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-25"
   },
   {
    "id": "object-queries",
@@ -303521,6 +303525,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "남는 query가 배경으로 학습되게 하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "matching-cost-design",
+   "label": "매칭 비용 설계",
+   "parent": "hungarian-matching-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류 확률과 박스 거리를 어떻게 합쳐 비용으로 쓰는지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "permutation-invariant-loss",
+   "label": "순서 불변 손실",
+   "parent": "hungarian-matching-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 순서가 바뀌어도 같은 손실이 나오는 성질.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
