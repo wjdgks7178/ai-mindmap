@@ -275933,12 +275933,15 @@
    "label": "각도 유사도 랭킹",
    "parent": "norm-scaled-cosine",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "크기 무시 랭킹.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "alpha-tuning-norm"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "test-time-embedding-normalization",
@@ -297102,6 +297105,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "TTEN의 p=0~1 손잡이와 트레이드오프.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "cosine-distance-not-metric",
+   "label": "코사인 거리는 엄밀한 거리가 아니다",
+   "parent": "angular-similarity-ranking",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "삼각부등식 위반과 각도 거리와의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "normalized-dot-equals-cosine",
+   "label": "정규화 후 내적=코사인",
+   "parent": "angular-similarity-ranking",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단위 벡터에서 세 척도의 순위가 같은 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "zero-norm-direction-instability",
+   "label": "영벡터 근처 방향 불안정",
+   "parent": "angular-similarity-ranking",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노름이 거의 0이면 방향이 의미 없는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "monotonic-transform-ranking",
+   "label": "단조 변환과 순위 불변",
+   "parent": "angular-similarity-ranking",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "arccos 같은 단조 변환은 순위를 바꾸지 않는다.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
