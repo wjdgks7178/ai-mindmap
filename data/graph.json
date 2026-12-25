@@ -130612,11 +130612,14 @@
    "label": "토큰 가격의 함정",
    "parent": "cost-per-successful-outcome",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "토큰 수 차이·입력·추론 토큰이 가격 비교를 왜곡.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "cost-per-successful-outcome"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "quality-weighted-success",
@@ -302693,6 +302696,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "현장에 안 맞는 표준을 허브에 개선 요청하는 경로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tokenizer-difference",
+   "label": "토크나이저 차이",
+   "parent": "token-price-pitfalls",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 글이 모델마다 다른 토큰 수로 나뉘어 비용이 달라지는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tool-definition-overhead",
+   "label": "도구 정의 오버헤드",
+   "parent": "token-price-pitfalls",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "도구를 줄 때마다 요청에 붙는 시스템 프롬프트·정의 토큰.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "output-token-weight",
+   "label": "출력 토큰 비중",
+   "parent": "token-price-pitfalls",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "출력 단가가 입력의 수 배라 긴 답변이 비용을 좌우.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
