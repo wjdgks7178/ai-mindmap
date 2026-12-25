@@ -275916,12 +275916,17 @@
    "label": "노름 지수 α 튜닝",
    "parent": "norm-scaled-cosine",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검증 데이터로 결정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "test-time-embedding-normalization",
+    "catalog-coverage",
+    "alpha-grid-search"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "angular-similarity-ranking",
@@ -297009,6 +297014,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "분산이 0에 가까워 정보를 안 담는 차원.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "popularity-bias-metrics",
+   "label": "인기 편향 지표",
+   "parent": "alpha-tuning-norm",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균 인기 순위·상위 점유율·커버리지로 편향 측정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "accuracy-popularity-tradeoff",
+   "label": "정확도-인기 편향 트레이드오프",
+   "parent": "alpha-tuning-norm",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인기 신호를 버리면 정확도가 떨어질 수 있다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "query-norm-invariance",
+   "label": "쿼리 노름의 순위 불변성",
+   "parent": "alpha-tuning-norm",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "요청 안에서 공통인 쿼리 노름은 순위에 영향이 없다.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
