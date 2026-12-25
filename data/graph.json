@@ -275854,12 +275854,16 @@
    "label": "갱신 횟수와 노름 성장",
    "parent": "embedding-init-scale",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "자주 갱신되면 커짐.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "xavier-normal-init",
+    "test-time-embedding-normalization"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "regularization-lambda-tuning",
@@ -296779,6 +296783,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "N(0,0.01²)처럼 아이템 수와 무관한 초기화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "norm-damped-similarity",
+   "label": "노름 감쇠 유사도",
+   "parent": "update-count-norm-growth",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "‖q‖^α‖x‖^α cos 형태로 노름 영향 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "dot-vs-cosine-scoring",
+   "label": "내적 대 코사인 점수",
+   "parent": "update-count-norm-growth",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노름 포함 여부가 추천에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "rare-item-init-risk",
+   "label": "희귀 아이템 초기화 위험",
+   "parent": "update-count-norm-growth",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신이 적어 초기 크기가 순위에 남는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "orthogonal-update-norm-growth",
+   "label": "직교 갱신 노름 증가",
+   "parent": "update-count-norm-growth",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코사인 손실에서 갱신이 노름만 키우는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
