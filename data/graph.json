@@ -275870,12 +275870,16 @@
    "label": "정규화 λ 조정",
    "parent": "l2-regularization-embeddings",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "희귀 아이템 성능 확인.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-22"
+   "related": [
+    "update-count-norm-growth",
+    "weight-decay-vs-l2"
+   ],
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "spearman-vs-pearson",
@@ -296831,6 +296835,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "코사인 손실에서 갱신이 노름만 키우는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "frequency-weighted-regularization",
+   "label": "빈도 가중 정규화",
+   "parent": "regularization-lambda-tuning",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "아이템 빈도에 따라 벌점 세기를 달리하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "tail-bucket-evaluation",
+   "label": "롱테일 구간별 평가",
+   "parent": "regularization-lambda-tuning",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인기 구간별로 지표를 따로 보는 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "one-epoch-overfitting",
+   "label": "한 에폭 과적합",
+   "parent": "regularization-lambda-tuning",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "희소 특징 모델이 두 번째 에폭부터 나빠지는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "hyperparameter-log-sweep",
+   "label": "로그 간격 하이퍼파라미터 탐색",
+   "parent": "regularization-lambda-tuning",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "λ 등을 1e-6~1e-2 로그 간격으로 훑기.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
