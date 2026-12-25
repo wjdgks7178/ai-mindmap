@@ -275841,12 +275841,13 @@
    "label": "Xavier 초기화",
    "parent": "embedding-init-scale",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분산 보존 초기화.",
    "aka": [],
    "related": [],
-   "added": "2026-12-22"
+   "added": "2026-12-22",
+   "done": "2026-12-25"
   },
   {
    "id": "update-count-norm-growth",
@@ -296718,6 +296719,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "소수 집단을 오래 기존 방식으로 둬 장기 효과 측정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "he-kaiming-init",
+   "label": "He 초기화",
+   "parent": "xavier-normal-init",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ReLU 계열용 분산 2/fan_in 초기화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "fan-in-fan-out",
+   "label": "fan_in과 fan_out",
+   "parent": "xavier-normal-init",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "층의 입력·출력 노드 수와 초기화에서의 역할.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "gain-calculate",
+   "label": "gain 계수",
+   "parent": "xavier-normal-init",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "활성화 함수별 초기화 보정 계수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "vanishing-exploding-signal",
+   "label": "신호 소멸과 폭발",
+   "parent": "xavier-normal-init",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깊은 망에서 활성·기울기가 사라지거나 커지는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "embedding-fixed-std-init",
+   "label": "임베딩 고정 표준편차 초기화",
+   "parent": "xavier-normal-init",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N(0,0.01²)처럼 아이템 수와 무관한 초기화.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
