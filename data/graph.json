@@ -129792,11 +129792,14 @@
    "label": "정상 폴링 예외",
    "parent": "repeated-tool-call-detection",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "일부러 반복하는 호출을 임계값에서 제외.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "repeated-tool-call-detection"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "inject-failed-attempts",
@@ -301793,6 +301796,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "오류는 사실로 적고 방법 전체를 금지하지 않기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "polling-backoff",
+   "label": "폴링 백오프",
+   "parent": "legit-polling-exception",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "폴링 간격을 점점 늘려 부담을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "polling-allowlist",
+   "label": "폴링 허용 목록",
+   "parent": "legit-polling-exception",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "의도된 반복 도구를 감지에서 면제하는 목록.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "webhook-vs-polling",
+   "label": "웹훅 대 폴링",
+   "parent": "legit-polling-exception",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "알림을 받을지 계속 물어볼지의 선택.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
