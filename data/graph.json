@@ -303673,12 +303673,16 @@
    "label": "Soft-NMS 선형·가우시안 감쇠",
    "parent": "soft-nms",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "점수를 깎는 두 가지 함수 형태와 σ의 역할.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "soft-nms",
+    "non-max-suppression"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-25"
   },
   {
    "id": "crowded-scene-detection",
@@ -305111,6 +305115,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "object query와 인코더 특징을 합쳐 예측을 내는 트랜스포머 디코더.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "soft-nms-sigma",
+   "label": "Soft-NMS의 σ",
+   "parent": "soft-nms-gaussian-linear",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가우시안 감쇠의 폭을 정하는 파라미터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "score-threshold-after-softnms",
+   "label": "Soft-NMS 후 점수 임계값",
+   "parent": "soft-nms-gaussian-linear",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "낮아진 점수의 박스를 최종적으로 걸러내는 기준.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
