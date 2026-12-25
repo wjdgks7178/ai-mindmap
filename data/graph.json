@@ -130726,11 +130726,14 @@
    "label": "restore_best_weights",
    "parent": "best-state-restore",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "최고 에폭의 가중치를 복원하는 Keras 옵션.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "best-state-restore"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "best-so-far-checkpoint",
@@ -302428,6 +302431,18 @@
    "status": "planned",
    "priority": 3,
    "summary": "급여 데이터로 초과근무가 줄었음을 보이는 전환 사례.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "overfit-stop-gap",
+   "label": "멈춤 시점과 최고 시점 격차",
+   "parent": "restore-best-weights",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "patience 동안 지나는 에폭만큼 최고 성능과 멀어지는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
