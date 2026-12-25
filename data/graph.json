@@ -96332,11 +96332,14 @@
    "label": "멀티쿼리 어텐션",
    "parent": "grouped-query-attention",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "KV 헤드 1개 방식.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "grouped-query-attention"
+   ],
+   "done": "2026-12-25"
   },
   {
    "id": "uptraining-attention",
@@ -304570,6 +304573,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "가장 가치 있는 단계만 골라 라벨링해 과정 감독 비용을 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "kv-cache-memory-bandwidth",
+   "label": "KV 캐시와 메모리 대역폭",
+   "parent": "multi-query-attention",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증분 디코딩에서 K·V를 반복해 읽는 비용이 병목인 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-25"
+  },
+  {
+   "id": "mqa-quality-tradeoff",
+   "label": "MQA의 품질 절충",
+   "parent": "multi-query-attention",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속도 이득과 미미한 품질 저하, 그리고 GQA로의 타협.",
    "aka": [],
    "related": [],
    "added": "2026-12-25"
