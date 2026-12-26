@@ -304775,12 +304775,16 @@
    "label": "식별·수식 신뢰도",
    "parent": "extraction-human-review",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "키-값 검출 점수와 텍스트 자체의 점수를 구분.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "extraction-human-review",
+    "activation-conditions-review"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "review-feedback-loop",
@@ -308293,6 +308297,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "영수증·세금계산서처럼 필드가 정해진 문서의 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "key-value-set-block",
+   "label": "KEY_VALUE_SET 블록",
+   "parent": "identification-vs-qualification-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키와 값을 한 쌍으로 묶는 Textract 응답 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "field-importance-thresholds",
+   "label": "필드 중요도별 임계값",
+   "parent": "identification-vs-qualification-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "금액·계좌와 비고란에 다른 기준을 두는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "confidence-score-calibration-engine",
+   "label": "엔진 점수 보정",
+   "parent": "identification-vs-qualification-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "엔진별 신뢰도 분포를 내 문서로 보정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rescan-request-rule",
+   "label": "재스캔 요청 규칙",
+   "parent": "identification-vs-qualification-confidence",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 점수가 모두 낮을 때 원본 재촬영을 요구하는 흐름.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
