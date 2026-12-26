@@ -304619,12 +304619,16 @@
    "label": "구조 기반 청킹",
    "parent": "document-chunking",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "제목·절·표 경계를 따라 나누는 방식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "document-chunking",
+    "chunk-overlap"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "dynamic-programming-edit-distance",
@@ -307837,6 +307841,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "검색 결과에서 겹친 청크를 합치는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "by-title-chunking",
+   "label": "by_title 청킹",
+   "parent": "structure-aware-chunking",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제목이 나오면 새 청크를 시작하는 unstructured 전략.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "table-chunk-isolation",
+   "label": "표 청크 분리",
+   "parent": "structure-aware-chunking",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표를 다른 요소와 합치지 않고 단독으로 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "section-metadata-citation",
+   "label": "절 제목 메타데이터와 인용",
+   "parent": "structure-aware-chunking",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "청크에 절 제목을 붙여 출처 표시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "oversized-section-split",
+   "label": "너무 긴 절의 재분할",
+   "parent": "structure-aware-chunking",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구조 경계를 따르되 크기 한도로 다시 쪼개기.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
