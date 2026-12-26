@@ -303811,12 +303811,15 @@
    "label": "고정 층의 배치 정규화",
    "parent": "feature-extractor-freezing",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "층을 얼려도 BN 통계가 갱신되는지 확인해야 하는 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "feature-extractor-freezing"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "gradual-unfreezing",
@@ -305609,6 +305612,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "기준점 주변 소수 위치만 보는 attention.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "batchnorm-buffers-vs-parameters",
+   "label": "버퍼와 파라미터",
+   "parent": "batchnorm-in-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "state_dict에 들어가지만 학습되지 않는 값들.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "small-batch-batchnorm",
+   "label": "작은 배치에서의 BN 문제",
+   "parent": "batchnorm-in-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치가 작을 때 통계가 불안정한 이유와 GroupNorm 대안.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "groupnorm-layernorm",
+   "label": "GroupNorm과 LayerNorm",
+   "parent": "batchnorm-in-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치 크기에 의존하지 않는 정규화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "freeze-bn-helpers",
+   "label": "BN 고정 헬퍼(timm 등)",
+   "parent": "batchnorm-in-freezing",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "라이브러리가 제공하는 BN 고정 도구.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
