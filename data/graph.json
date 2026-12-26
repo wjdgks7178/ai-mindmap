@@ -95739,11 +95739,16 @@
    "label": "샘플링 파라미터 실무 설정",
    "parent": "top-p-sampling",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "용도별 temperature·top_p.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "top-p-sampling",
+    "greedy-decoding",
+    "nucleus-sampling"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "text-degeneration",
@@ -312737,6 +312742,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "불완전한 시연에서 시연자보다 잘하도록 학습하는 연구 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "llm-temperature",
+   "label": "temperature(온도)",
+   "parent": "sampling-params-practice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "softmax 분포를 재조정해 무작위성을 조절하는 다이얼.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "beam-search-decoding",
+   "label": "빔 탐색",
+   "parent": "sampling-params-practice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 후보를 유지하며 가장 확률 높은 시퀀스를 찾는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "one-sampling-param-at-a-time",
+   "label": "샘플링 파라미터는 하나씩",
+   "parent": "sampling-params-practice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "temperature와 top_p를 동시에 바꾸지 않는 이유와 API 제약.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sampling-repeat-test",
+   "label": "반복 호출로 편차 보기",
+   "parent": "sampling-params-practice",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 프롬프트를 여러 번 돌려 파라미터의 영향을 재는 실험.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
