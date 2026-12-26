@@ -7386,11 +7386,16 @@
    "label": "웹 검색 도구",
    "parent": "server-vs-client-tools",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "Anthropic이 실행하는 서버 도구, 인용 포함.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "server-tools",
+    "tool-use",
+    "prompt-injection"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "code-execution-tool",
@@ -312790,6 +312795,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 프롬프트를 여러 번 돌려 파라미터의 영향을 재는 실험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "web-search-dynamic-filtering",
+   "label": "웹 검색 동적 필터링",
+   "parent": "web-search-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "코드로 검색 결과를 먼저 걸러 컨텍스트 토큰을 줄이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "web-search-encrypted-content",
+   "label": "encrypted_content 되돌려 보내기",
+   "parent": "web-search-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "다중 턴에서 검색 결과 블록을 변조 없이 돌려보내야 하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "web-search-domain-filtering",
+   "label": "검색 도메인 허용·차단",
+   "parent": "web-search-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "allowed_domains와 blocked_domains 중 하나만 쓰는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "web-search-pricing",
+   "label": "웹 검색 요금",
+   "parent": "web-search-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "1,000회당 $10와 검색 결과의 입력 토큰 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "web-search-citations-requirement",
+   "label": "웹 검색 인용 표시 요건",
+   "parent": "web-search-tool",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최종 사용자에게 보일 때 출처 인용을 포함해야 하는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
