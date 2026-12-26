@@ -304262,12 +304262,16 @@
    "label": "라우팅 임계값 튜닝",
    "parent": "self-reflection-confidence",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "오라우팅 비용을 보며 RAG·LC 분기 기준을 정하기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "unanswerable-signal",
+    "rag-vs-long-context"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "hard-negative-mining-compositional",
@@ -306748,6 +306752,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "답 불가 비율로 검색·청크 문제 진단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "top-k-ablation",
+   "label": "top-k 절제 실험",
+   "parent": "routing-threshold-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "k를 바꿔 성능·비용 곡선을 그리는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "misrouting-cost",
+   "label": "오라우팅 비용 계산",
+   "parent": "routing-threshold-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "잘못 보낸 질의의 손해를 금액으로 환산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "model-routing-behavior",
+   "label": "모델별 라우팅 성향",
+   "parent": "routing-threshold-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "OpenAI·Gemini 모델이 거절하는 정도가 다른 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cost-aware-evaluation-table",
+   "label": "비용 인지 평가표",
+   "parent": "routing-threshold-tuning",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도와 토큰을 함께 보는 표 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
