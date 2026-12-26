@@ -303734,12 +303734,16 @@
    "label": "'물체 없음' 클래스",
    "parent": "set-prediction-no-nms",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "남는 query가 배경으로 학습되게 하는 설계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "set-prediction-no-nms",
+    "hungarian-matching-loss"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "matching-cost-design",
@@ -305415,6 +305419,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "박스 쌍·대표 영역으로 군집 상황의 삭제를 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "detr-class-imbalance",
+   "label": "DETR의 클래스 불균형 처리",
+   "parent": "no-object-class",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "∅ 슬롯이 대부분일 때 손실 가중을 조절하는 이유와 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "object-query-slots",
+   "label": "객체 질의 슬롯 N",
+   "parent": "no-object-class",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬롯 수 N을 정하는 기준과 N=100의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "background-class-rcnn",
+   "label": "R-CNN 계열의 배경 클래스",
+   "parent": "no-object-class",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "제안 영역 방식에서 배경을 다루는 전통적 방식과 샘플링.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "inference-score-threshold",
+   "label": "추론 때 ∅ 확률과 점수 임계",
+   "parent": "no-object-class",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과 필터링에서 ∅가 아닌 슬롯을 고르는 법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
