@@ -304542,12 +304542,15 @@
    "label": "ReadingBank",
    "parent": "reading-order-detection",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "Word XML에서 읽는 순서를 뽑아 만든 50만 문서 이미지 데이터셋.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "reading-order-detection"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "header-footer-noise",
@@ -307592,6 +307595,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "분석용 평탄화와 원형 유지 사이의 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "layoutreader",
+   "label": "LayoutReader",
+   "parent": "readingbank",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텍스트와 레이아웃으로 읽기 순서를 예측하는 seq2seq 모델.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "multi-column-reading-order",
+   "label": "다단 문서의 읽기 순서",
+   "parent": "readingbank",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "2단·3단 편집에서 단이 섞이는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "synthetic-vs-real-layout-data",
+   "label": "합성 렌더링 데이터와 실문서의 차이",
+   "parent": "readingbank",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Word 변환 데이터가 스캔 문서에 일반화되는지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dataset-license-check",
+   "label": "데이터셋 라이선스 확인",
+   "parent": "readingbank",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "논문과 데이터의 라이선스가 다를 수 있다는 점.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
