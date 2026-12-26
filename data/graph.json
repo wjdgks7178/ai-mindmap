@@ -178726,12 +178726,16 @@
    "label": "SimPO와 길이 정규화",
    "parent": "ipo-loss",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "참조 모델 없이 길이 편향을 줄이는 방법",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "simpo",
+    "verbosity-bias"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-26"
   },
   {
    "id": "reference-model-in-dpo",
@@ -312364,6 +312368,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "v3 임베딩 모델의 차원 축소 옵션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rlhf-length-bias",
+   "label": "RLHF의 길이 편향",
+   "parent": "simpo-length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보상 상승이 응답 길이 증가에서 많이 온다는 발견.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "length-only-reward-baseline",
+   "label": "길이 전용 보상 기준선",
+   "parent": "simpo-length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이만으로 만든 보상이 RLHF 개선 대부분을 재현한다는 실험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "average-vs-sum-logprob",
+   "label": "평균 vs 합계 로그 확률",
+   "parent": "simpo-length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보상에 평균을 쓰면 길이 효과가 달라지는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "reward-model-length-robustness",
+   "label": "보상 모델의 길이 강건성",
+   "parent": "simpo-length-normalization",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보상 모델이 길이 편향에 약한 문제와 개입 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
