@@ -304122,12 +304122,15 @@
    "label": "원문 해시와 낡음 판단",
    "parent": "embedding-model-metadata",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "원문이 바뀌었는지 해시로 알아 재임베딩 대상을 고르기.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "embedding-model-metadata"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "evaluator-generator-separation",
@@ -306392,6 +306395,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "인덱스 내 모델 태그 분포를 주기적으로 집계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ghost-documents",
+   "label": "유령 문서",
+   "parent": "source-hash-staleness",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "원본에서 삭제됐는데 인덱스에 남아 검색되는 문서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "hash-algorithm-choice",
+   "label": "해시 알고리즘 선택",
+   "parent": "source-hash-staleness",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "sha1의 충돌 약점과 sha256·blake2b 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "document-level-source-id",
+   "label": "문서 단위 source ID",
+   "parent": "source-hash-staleness",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "청크 경계 변화에 흔들리지 않게 문서 단위로 교체하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
