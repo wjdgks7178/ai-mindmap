@@ -104829,11 +104829,17 @@
    "label": "GGUF vs safetensors",
    "parent": "safetensors",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "메타데이터 포함 여부와 용도 차이.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "safetensors",
+    "quantization",
+    "llama-cpp",
+    "ollama"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "model-file-trust",
@@ -312207,6 +312213,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "색인 없이 도구로 탐색해 낡은 색인을 피하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gguf-quant-naming",
+   "label": "GGUF 양자화 이름 읽기",
+   "parent": "gguf-vs-safetensors",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Q4_K, IQ3_S 같은 이름이 뜻하는 비트 수와 블록 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "imatrix-importance-matrix",
+   "label": "중요도 행렬(imatrix) 양자화",
+   "parent": "gguf-vs-safetensors",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IQ 계열이 쓰는 중요도 기반 양자화.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "safetensors-lazy-loading",
+   "label": "safetensors 부분 읽기",
+   "parent": "gguf-vs-safetensors",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요한 텐서만 슬라이스로 읽는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gguf-my-repo-conversion",
+   "label": "GGUF 변환 도구",
+   "parent": "gguf-vs-safetensors",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "gguf-my-repo 등으로 변환·양자화하는 흐름.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
