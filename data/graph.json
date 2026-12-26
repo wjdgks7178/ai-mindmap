@@ -102274,11 +102274,15 @@
    "label": "미분 가능 시뮬레이션",
    "parent": "system-identification",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "경사로 파라미터를 직접 추정하는 시뮬.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "system-identification",
+    "unmodeled-dynamics"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "break-even-utilization",
@@ -311949,6 +311953,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 기계마다 측정을 다시 해야 하는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "finite-difference-check",
+   "label": "유한 차분 기울기 검증",
+   "parent": "differentiable-simulation",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자동 미분 기울기를 수치 차분과 비교해 검증하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "implicit-differentiation-physics",
+   "label": "물리 엔진의 음함수 미분",
+   "parent": "differentiable-simulation",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌·마찰 풀이를 음함수 미분으로 해석적 기울기에 연결.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "contact-gradient-problem",
+   "label": "접촉 기울기 문제",
+   "parent": "differentiable-simulation",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비매끄러운 접촉에서 기울기가 틀리거나 0이 되는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "contact-smoothing-surrogate",
+   "label": "접촉 완화(대리 모델)",
+   "parent": "differentiable-simulation",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기를 부드럽게 하되 기하 정보를 잃는 트레이드오프.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "differentiable-sim-frameworks",
+   "label": "미분 가능 시뮬레이터 비교(Warp·Brax·MJX)",
+   "parent": "differentiable-simulation",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "구현마다 기울기가 달라지는 문제와 비용.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
