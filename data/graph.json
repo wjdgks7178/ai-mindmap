@@ -304402,12 +304402,16 @@
    "label": "공기 그래프",
    "parent": "llm-free-graph-index",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 청크에 함께 나온 개체 쌍을 관계로 보는 그래프.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "llm-free-graph-index",
+    "small-chunk-for-cooccurrence"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "small-chunk-for-cooccurrence",
@@ -307152,6 +307156,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "관련도 순 트리 형태의 결과 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "noun-phrase-extraction",
+   "label": "명사구 추출",
+   "parent": "cooccurrence-graph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "NLTK·spaCy로 개체 후보를 뽑는 NLP 단계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "korean-nlp-for-graphrag",
+   "label": "한국어 문서와 NLP 추출",
+   "parent": "cooccurrence-graph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영어 중심 도구의 한계와 형태소 분석 대안.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "noisy-graph-tradeoff",
+   "label": "노이즈 있는 그래프의 장단",
+   "parent": "cooccurrence-graph",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "저비용 그래프의 정밀도 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
