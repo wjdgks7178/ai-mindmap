@@ -304763,12 +304763,16 @@
    "label": "검수 활성화 조건",
    "parent": "extraction-human-review",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "신뢰도·누락·무작위 표본으로 사람 검수를 시작시키는 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "extraction-human-review",
+    "identification-vs-qualification-confidence"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "identification-vs-qualification-confidence",
@@ -308345,6 +308349,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 점수가 모두 낮을 때 원본 재촬영을 요구하는 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "random-audit-sampling",
+   "label": "무작위 감사 표본",
+   "parent": "activation-conditions-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "점수가 높은 건도 일부를 뽑아 숨은 오류를 찾는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "missing-required-field-rule",
+   "label": "필수 필드 누락 규칙",
+   "parent": "activation-conditions-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "비어 있거나 형식이 틀린 필수 필드를 검수로 보내기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "a2i-service-status",
+   "label": "A2I 서비스 상태",
+   "parent": "activation-conditions-review",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "신규 고객 불가 공지와 대안 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
