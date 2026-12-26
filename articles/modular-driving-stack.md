@@ -43,8 +43,8 @@ flowchart TD
 |---|---|
 | 모듈식 스택 | 역할별 모듈을 직렬 연결 |
 | [엔드투엔드 주행](#end-to-end-driving) | 입력→주행 출력을 한 모델로 학습 |
-| SAE 자율주행 레벨 | 운전 책임 분담의 분류. 구조와는 다른 축 |
-| 센서 융합 | 여러 센서를 합쳐 교차 확인 |
+| [SAE 레벨](#sae-levels) | 운전 책임 분담의 분류. 구조와는 다른 축 |
+| [센서 융합](#sensor-fusion) | 여러 센서를 합쳐 교차 확인 |
 
 ## 더 읽을거리
 - [Self-driving car (Wikipedia)](https://en.wikipedia.org/wiki/Self-driving_car) — 구성·센서·E2E 전환(직접 읽음).
