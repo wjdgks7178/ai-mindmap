@@ -303766,12 +303766,15 @@
    "label": "순서 불변 손실",
    "parent": "hungarian-matching-loss",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "예측 순서가 바뀌어도 같은 손실이 나오는 성질.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "no-object-class"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "deformable-attention",
@@ -305519,6 +305522,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "매칭이 학습 초반에 흔들리는 문제와 후속 개선.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "autoregressive-set-prediction",
+   "label": "자기회귀 집합 예측",
+   "parent": "permutation-invariant-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RNN으로 순서대로 객체를 내는 이전 방식과 DETR의 병렬 디코딩 비교.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "bipartite-matching",
+   "label": "이분 매칭",
+   "parent": "permutation-invariant-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 집합을 일대일로 짝짓는 그래프 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "permutation-invariant-networks",
+   "label": "순열 불변 신경망(Deep Sets)",
+   "parent": "permutation-invariant-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "입력 순서에 무관한 네트워크 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "parallel-decoding",
+   "label": "병렬 디코딩",
+   "parent": "permutation-invariant-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰을 순서대로 안 내고 한꺼번에 내는 디코딩.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
