@@ -130898,11 +130898,15 @@
    "label": "지속 유지 비용",
    "parent": "post-deployment-remeasure",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "초기 개발비의 연 15~25% 경험칙.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "automation-roi",
+    "llm-run-cost-in-tco"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "projected-vs-actual-roi",
@@ -309552,6 +309556,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "문서 처리·고객 서비스·영업·운영의 회수 기간 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "maintenance-rate-by-volatility",
+   "label": "변동성별 유지율",
+   "parent": "ongoing-maintenance-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안정 워크플로 20%, 변동 큰 워크플로 30~40%로 나누는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "model-update-regression",
+   "label": "모델 업데이트 회귀",
+   "parent": "ongoing-maintenance-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델이 바뀐 뒤 프롬프트가 깨지는 문제와 회귀 테스트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "api-drift",
+   "label": "외부 API 변경(드리프트)",
+   "parent": "ongoing-maintenance-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상대 서비스의 응답 형식이 바뀌어 자동화가 고장 나는 일.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "monitoring-vs-maintenance-cost",
+   "label": "모니터링 비용과 유지 비용 구분",
+   "parent": "ongoing-maintenance-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "로그 확인은 운영비, 수정·갱신은 유지 예산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "automation-three-year-tco",
+   "label": "3년 TCO 계산",
+   "parent": "ongoing-maintenance-budget",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초기비·운영비·유지비를 3년으로 합산하는 법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
