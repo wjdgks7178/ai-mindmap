@@ -303982,12 +303982,15 @@
    "label": "벡터 저장 용량 추정",
    "parent": "embedding-dimension-cost",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "개수×차원×바이트로 저장 용량을 어림하는 산술.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "embedding-dimension-cost"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "dimension-quality-curve",
@@ -305964,6 +305967,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "소규모 라벨셋으로 recall@k를 직접 재는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "index-overhead-hnsw",
+   "label": "HNSW 색인 추가 용량",
+   "parent": "vector-storage-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벡터 외에 그래프 색인이 차지하는 메모리·디스크.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "vector-quantization-basics",
+   "label": "벡터 양자화 기초",
+   "parent": "vector-storage-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "float32를 float16·int8·bit로 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "memory-vs-disk-vector-db",
+   "label": "메모리 상주 vs 디스크 벡터DB",
+   "parent": "vector-storage-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "용량에 따라 어디에 올릴지 정하는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "chunk-count-estimate",
+   "label": "문서 조각 수 어림",
+   "parent": "vector-storage-estimate",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 분량과 청크 크기로 조각 수를 계산하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
