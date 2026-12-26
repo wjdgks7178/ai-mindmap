@@ -260456,12 +260456,16 @@
    "label": "타일 분할 추론",
    "parent": "iou-small-object-sensitivity",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "큰 이미지를 잘라 작은 물체를 살리는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "small-object-detection",
+    "non-maximum-suppression"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-26"
   },
   {
    "id": "coco-size-split-metrics",
@@ -312481,6 +312485,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "정책과 참조를 함께 올릴 때의 자원 부담.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sahi-library",
+   "label": "SAHI 라이브러리",
+   "parent": "tiling-slicing-inference",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "슬라이스 추론을 쉽게 쓰는 오픈소스 도구와 사용법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "slice-overlap-ratio",
+   "label": "타일 겹침 비율",
+   "parent": "tiling-slicing-inference",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "경계 누락과 비용 사이의 균형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "slice-merge-postprocess",
+   "label": "슬라이스 병합 후처리",
+   "parent": "tiling-slicing-inference",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GREEDYNMM·NMM·NMS·LSNMS로 중복 박스를 합침.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "slicing-aided-finetuning",
+   "label": "슬라이싱 보조 미세조정",
+   "parent": "tiling-slicing-inference",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "타일 단위로 미세조정해 누적 이득을 얻는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "full-image-plus-slices",
+   "label": "전체 + 타일 병행 추론",
+   "parent": "tiling-slicing-inference",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 물체는 전체 이미지, 작은 물체는 타일로 잡는 조합.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
