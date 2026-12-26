@@ -304481,12 +304481,16 @@
    "label": "단계별 모델 계층",
    "parent": "small-model-extraction",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "추출은 소형, 요약·답변은 중형 이상으로 나누는 구성.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "small-model-extraction",
+    "extraction-recall-precision"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "page-image-token-cost",
@@ -307489,6 +307493,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "잡음과 누락 중 무엇이 더 비싼지 판단.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "model-cascade-escalation",
+   "label": "캐스케이드와 에스컬레이션",
+   "parent": "tiered-model-pipeline",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "싼 모델 먼저 시도하고 실패하면 상위 모델로.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "structured-output-requirement",
+   "label": "구조화 출력 요구",
+   "parent": "tiered-model-pipeline",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 모델·프록시에서 JSON이 깨지는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "per-stage-cost-logging",
+   "label": "단계별 비용·품질 기록",
+   "parent": "tiered-model-pipeline",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 단계 낮춰도 되는지 실험하려는 기록 체계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "error-propagation-pipeline",
+   "label": "파이프라인 오류 전파",
+   "parent": "tiered-model-pipeline",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하위 단계 오류가 상위로 번지는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
