@@ -304841,12 +304841,16 @@
    "label": "색인 전 얼굴 블러",
    "parent": "image-privacy-retrieval",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "얼굴 영역을 가린 뒤 임베딩해 식별 위험을 줄이는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "image-privacy-retrieval",
+    "face-scraping-prohibition"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "early-stop-voting",
@@ -308551,6 +308555,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "백업 안의 데이터를 기한 내 처리하는 정책.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "face-detection-recall",
+   "label": "얼굴 검출 누락 점검",
+   "parent": "face-blur-before-indexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옆모습·작은 얼굴을 놓치지 않는 임계값과 표본 검수.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "blur-vs-mask-strength",
+   "label": "블러 vs 마스킹 강도",
+   "parent": "face-blur-before-indexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약한 블러의 복원 위험과 마스킹 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "other-identifiers-images",
+   "label": "얼굴 외 식별 정보",
+   "parent": "face-blur-before-indexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "번호판·명찰·문서 글자 등을 함께 가리기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "retrieval-recall-after-blur",
+   "label": "블러 후 검색 품질 평가",
+   "parent": "face-blur-before-indexing",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "recall@k로 블러 전후 손실 측정.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
