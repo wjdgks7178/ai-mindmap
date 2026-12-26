@@ -262362,12 +262362,16 @@
    "label": "임베딩 차원과 비용",
    "parent": "sentence-embedding",
    "domain": "nlp",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "차원이 클수록 저장·검색 비용이 늘어남.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "dimension-of-embedding",
+    "matryoshka-embeddings"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-26"
   },
   {
    "id": "snli-dataset",
@@ -312300,6 +312304,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "Batch·긴 컨텍스트·데이터 상주 가격과 배수의 곱.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "embedding-storage-calculation",
+   "label": "임베딩 저장 용량 계산",
+   "parent": "embedding-dimension-tradeoff",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문서 수 × 차원 × 바이트로 저장량을 가늠하는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dimension-truncation-renormalize",
+   "label": "자른 뒤 재정규화",
+   "parent": "embedding-dimension-tradeoff",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원을 자른 뒤 벡터를 다시 정규화해야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "adaptive-retrieval-two-stage",
+   "label": "적응형 2단계 검색",
+   "parent": "embedding-dimension-tradeoff",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 차원 후보 추리기 + 전체 차원 재순위.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "embedding-dimension-recall-test",
+   "label": "차원별 재현율 점검",
+   "parent": "embedding-dimension-tradeoff",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자기 데이터로 차원을 바꿔 가며 재현율을 재는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "openai-dimensions-parameter",
+   "label": "OpenAI dimensions 매개변수",
+   "parent": "embedding-dimension-tradeoff",
+   "domain": "nlp",
+   "status": "planned",
+   "priority": 3,
+   "summary": "v3 임베딩 모델의 차원 축소 옵션.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
