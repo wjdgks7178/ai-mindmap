@@ -116926,11 +116926,17 @@
    "label": "배치 내 부정 예시",
    "parent": "contrastive-loss-symmetric",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "배치 크기와 부정 예시 수.",
    "added": "2026-11-30",
-   "related": []
+   "related": [
+    "hard-negatives",
+    "false-negatives",
+    "simclr",
+    "contrastive-loss-symmetric"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "siglip-sigmoid-loss",
@@ -313976,6 +313982,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "상위 층일수록 문맥 특이적이고 자기 유사도가 줄어드는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "similarity-matrix-diagonal",
+   "label": "유사도 행렬의 대각선 정답",
+   "parent": "in-batch-negatives",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N×N 행렬에서 대각선이 양성, 나머지가 부정 예인 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "large-batch-memory-cost",
+   "label": "큰 배치의 메모리 비용",
+   "parent": "in-batch-negatives",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배치를 키울수록 늘어나는 GPU 메모리와 완화 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gradient-caching",
+   "label": "기울기 캐싱",
+   "parent": "in-batch-negatives",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 메모리로 큰 배치 효과를 내는 대조 학습 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "simclr-three-factors",
+   "label": "SimCLR의 세 요인",
+   "parent": "in-batch-negatives",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "증강 조합·비선형 투영·큰 배치와 긴 학습.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
