@@ -7573,11 +7573,14 @@
    "label": "리프레시 토큰",
    "parent": "jwt-session",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "짧은 access token을 갱신하는 장수 토큰과 회전.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "jwt-session"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "cookie-attributes",
@@ -313092,6 +313095,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "차단 목록이 아닌 허용 목록으로 명령을 거르는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "refresh-token-rotation",
+   "label": "리프레시 토큰 회전",
+   "parent": "refresh-token",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "갱신마다 새 토큰을 주고 이전 토큰을 무효화해 탈취를 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sender-constrained-token",
+   "label": "발신자 제한 토큰",
+   "parent": "refresh-token",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰을 특정 클라이언트에 암호학적으로 묶는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "public-vs-confidential-client",
+   "label": "공개 클라이언트 vs 기밀 클라이언트",
+   "parent": "refresh-token",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "브라우저·앱과 서버 앱의 토큰 보호 요건 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "refresh-token-inactivity-expiry",
+   "label": "비활동 만료",
+   "parent": "refresh-token",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오래 쓰지 않은 리프레시 토큰을 만료하는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "access-token-short-lifetime",
+   "label": "액세스 토큰 짧은 수명",
+   "parent": "refresh-token",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "수명을 짧게 해 탈취 피해를 줄이는 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
