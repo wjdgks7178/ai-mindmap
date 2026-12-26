@@ -104407,11 +104407,16 @@
    "label": "일반 능력 회귀 시험",
    "parent": "catastrophic-forgetting",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "미세조정 후 일반 능력 유지 확인.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "catastrophic-forgetting",
+    "data-mixing-replay",
+    "continual-learning"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "data-mixing-replay",
@@ -313581,6 +313586,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "일반 공개 데이터나 생성 데이터로 복습을 대체하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lm-evaluation-harness",
+   "label": "lm-evaluation-harness",
+   "parent": "general-capability-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "EleutherAI의 few-shot 평가 프레임워크와 사용법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "regression-baseline-before-finetune",
+   "label": "미세조정 전 기준선 기록",
+   "parent": "general-capability-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전후 비교를 위해 같은 설정으로 기준 점수를 남기는 일.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "allowed-regression-threshold",
+   "label": "허용 하락폭 정의",
+   "parent": "general-capability-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "배포 중단 기준이 되는 점수 하락 한도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "internal-golden-set",
+   "label": "사내 골든 질문 세트",
+   "parent": "general-capability-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "벤치마크 오염을 피하는 대표 질문 모음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "safety-behavior-regression",
+   "label": "안전·거절 행동 회귀",
+   "parent": "general-capability-regression-test",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미세조정 후 안전 행동이 약해지는지 확인하는 점검.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
