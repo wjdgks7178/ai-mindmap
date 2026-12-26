@@ -7531,11 +7531,15 @@
    "label": "권한 테스트 계정 2개",
    "parent": "idor",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "서로 다른 계정으로 교차 접근 시험.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "bola-api-security",
+    "idor"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "push-protection",
@@ -313269,6 +313273,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "권한 테스트 실패 시 배포를 막는 CI 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "authorization-matrix",
+   "label": "권한 매트릭스",
+   "parent": "authz-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기능·역할·데이터 조합을 파일로 정리해 테스트의 입력으로 쓰는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "test-with-api-not-ui",
+   "label": "화면이 아닌 API로 시험하기",
+   "parent": "authz-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "숨은 버튼이 아니라 API 요청을 직접 보내 권한을 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "anonymous-request-test",
+   "label": "비로그인 요청 시험",
+   "parent": "authz-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "토큰 없이 보호 자원을 호출해 거부되는지 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "authz-test-per-role",
+   "label": "역할별 테스트 케이스",
+   "parent": "authz-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "역할(관점)마다 테스트를 나눠 실패를 접근 수준별로 묶는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "release-regression-authz",
+   "label": "릴리스 권한 회귀",
+   "parent": "authz-testing",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 기능 추가 때 권한 영향을 잡는 자동 회귀.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
