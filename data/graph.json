@@ -104418,11 +104418,16 @@
    "label": "일반 데이터 혼합",
    "parent": "catastrophic-forgetting",
    "domain": "llm-basics",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "기존 데이터를 섞어 망각을 줄이기.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "catastrophic-forgetting",
+    "continual-learning",
+    "replay-buffer"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "in-context-learning",
@@ -313528,6 +313533,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "LoRA와 전체 미세조정의 학습·망각 교환 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lr-rewarming-redecaying",
+   "label": "학습률 re-warming·re-decaying",
+   "parent": "data-mixing-replay",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "지속 사전학습에서 학습률을 다시 올렸다 내리는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "replay-ratio-tuning",
+   "label": "리플레이 비율 조정",
+   "parent": "data-mixing-replay",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 데이터와 이전 데이터의 비율을 실험으로 정하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "distribution-shift-weak-vs-strong",
+   "label": "약한·강한 분포 이동",
+   "parent": "data-mixing-replay",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영어→영어와 영어→독일어 같은 이동의 크기 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "no-access-to-old-data",
+   "label": "이전 데이터가 없을 때",
+   "parent": "data-mixing-replay",
+   "domain": "llm-basics",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일반 공개 데이터나 생성 데이터로 복습을 대체하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
