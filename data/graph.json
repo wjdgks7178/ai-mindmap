@@ -106719,11 +106719,16 @@
    "label": "참조 모델 KL",
    "parent": "kl-penalty",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "시작 체크포인트와의 분포 거리.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "kl-penalty",
+    "simpo",
+    "dpo"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "beta-coefficient",
@@ -312416,6 +312421,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "보상 모델이 길이 편향에 약한 문제와 개입 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "precompute-reference-logprobs",
+   "label": "참조 로그 확률 사전 계산",
+   "parent": "reference-model-kl",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "학습 전에 참조 모델 확률을 계산해 메모리를 아끼는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tr-dpo-reference-sync",
+   "label": "TR-DPO 참조 모델 동기화",
+   "parent": "reference-model-kl",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "참조 모델을 주기적으로 정책 쪽으로 섞어 갱신하는 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dpo-beta-parameter",
+   "label": "DPO의 β 파라미터",
+   "parent": "reference-model-kl",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "β가 클수록 참조 모델에서 덜 벗어나는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "f-divergence-dpo",
+   "label": "f-발산 DPO",
+   "parent": "reference-model-kl",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "reverse KL 외에 forward KL·JS 등을 정규화로 쓰는 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ref-model-memory-cost",
+   "label": "참조 모델의 메모리 비용",
+   "parent": "reference-model-kl",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정책과 참조를 함께 올릴 때의 자원 부담.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
