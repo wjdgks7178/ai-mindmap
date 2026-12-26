@@ -305369,12 +305369,17 @@
    "label": "query 수 설계",
    "parent": "object-queries",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이미지당 최대 물체 수보다 충분히 큰 query 수를 정하는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "object-queries",
+    "no-object-class",
+    "crowded-scene-detection"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "detr-decoder",
@@ -308603,6 +308608,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "recall@k로 블러 전후 손실 측정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "query-saturation-experiment",
+   "label": "질의 포화 실험",
+   "parent": "query-count-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "물체 수를 늘려 가며 놓치는 비율을 재는 DETR 부록 실험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "objects-per-image-distribution",
+   "label": "이미지당 물체 수 분포",
+   "parent": "query-count-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최댓값·99퍼센타일로 N을 정하는 근거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "null-slot-class-override",
+   "label": "빈 슬롯 클래스 대체",
+   "parent": "query-count-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "물체 없음 슬롯을 2위 클래스로 바꿔 AP를 올리는 기법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "matching-cost-scaling-N",
+   "label": "N 증가와 매칭 비용",
+   "parent": "query-count-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "N×N 매칭 행렬 비용의 증가.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
