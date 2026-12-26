@@ -104455,11 +104455,16 @@
    "label": "few-shot 비용",
    "parent": "zero-shot-vs-few-shot",
    "domain": "literacy",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "예시가 입력 토큰으로 반복 과금되는 문제.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "in-context-learning",
+    "cache-write-multiplier",
+    "cache-ttl"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "imitation-bias",
@@ -313699,6 +313704,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "가중치 불변과 갱신의 차이와 선택 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "example-token-share",
+   "label": "입력 중 예시 비중",
+   "parent": "few-shot-cost",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출 입력에서 예시가 차지하는 토큰 비율 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "few-shot-example-count-test",
+   "label": "예시 수별 정확도 시험",
+   "parent": "few-shot-cost",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예시를 줄였을 때 정확도 변화를 평가 세트로 재는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "few-shot-to-finetune",
+   "label": "few-shot에서 미세조정으로",
+   "parent": "few-shot-cost",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예시가 많아질 때 가중치 학습으로 옮기는 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cache-the-examples",
+   "label": "예시 앞부분 캐시하기",
+   "parent": "few-shot-cost",
+   "domain": "literacy",
+   "status": "planned",
+   "priority": 3,
+   "summary": "공통 예시를 프롬프트 앞에 두고 캐시해 읽기 요금으로 처리.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
