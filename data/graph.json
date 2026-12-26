@@ -304489,12 +304489,15 @@
    "label": "페이지 이미지 토큰 비용",
    "parent": "ocr-llm-vision",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "PDF 한 쪽이 텍스트 1,500~3,000토큰·이미지 최대 1,568토큰이 되는 비용 구조.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "ocr-llm-vision"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "vision-ocr-hallucination",
@@ -307323,6 +307326,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "색인·질의 비용이 상한을 넘으면 중단·알림.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "visual-token-patch-formula",
+   "label": "시각 토큰 패치 계산식",
+   "parent": "page-image-token-cost",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "28×28 패치 수로 이미지 토큰을 세는 식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "high-resolution-tier",
+   "label": "고해상도 구간",
+   "parent": "page-image-token-cost",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "긴 변 2,576px·최대 4,784토큰 구간과 비용 3배 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "pdf-text-vs-image-routing",
+   "label": "PDF 텍스트 vs 이미지 선택",
+   "parent": "page-image-token-cost",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텍스트 추출로 충분한 쪽과 이미지가 필요한 쪽 분리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "token-counting-api",
+   "label": "토큰 카운팅으로 비용 측정",
+   "parent": "page-image-token-cost",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실제 PDF의 토큰을 사전에 세어 보기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "downsample-before-upload",
+   "label": "업로드 전 다운샘플",
+   "parent": "page-image-token-cost",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불필요한 해상도를 줄여 비용·지연 절감.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
