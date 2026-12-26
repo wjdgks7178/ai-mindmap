@@ -304293,12 +304293,16 @@
    "label": "Winoground",
    "parent": "compositional-evaluation",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 단어를 다른 순서로 쓴 두 캡션을 두 이미지에 짝짓는 시험.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "compositional-evaluation",
+    "sugarcrepe-benchmark"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "data-card-documentation",
@@ -306827,6 +306831,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "이미지를 안 보는 모델로 벤치마크 편향 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "winograd-schema",
+   "label": "위노그라드 스키마",
+   "parent": "winoground",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "대명사 지시 대상을 상식으로 푸는 언어 시험, Winoground의 이름 유래.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "group-score-metric",
+   "label": "그룹 점수 지표",
+   "parent": "winoground",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 조합이 맞아야 정답으로 치는 엄격한 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "random-chance-baseline",
+   "label": "무작위 기준선 계산",
+   "parent": "winoground",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "텍스트 25%·그룹 16.67%의 계산 근거.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "small-benchmark-variance",
+   "label": "작은 벤치마크의 변동",
+   "parent": "winoground",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "400개 예시에서 신뢰구간을 봐야 하는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
