@@ -7515,11 +7515,16 @@
    "label": "BOLA (API 객체 수준 권한)",
    "parent": "idor",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "API 환경의 IDOR 변종.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "idor",
+    "row-level-security",
+    "authz-testing"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "authz-testing",
@@ -313204,6 +313209,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "자격 증명을 훔치고 다른 패키지를 감염시킨 공급망 웜.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "owasp-api-top-10-2023",
+   "label": "OWASP API 보안 Top 10 (2023)",
+   "parent": "bola-api-security",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "API 보안 위험 상위 10개 목록과 BOLA의 1위 위치.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "bfla-function-level-authorization",
+   "label": "BFLA(함수 수준 권한)",
+   "parent": "bola-api-security",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "호출하면 안 되는 엔드포인트에 접근 가능한 취약점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "unpredictable-ids-not-authorization",
+   "label": "추측 불가 ID는 권한이 아니다",
+   "parent": "bola-api-security",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GUID가 추측을 줄여도 권한 확인을 대체하지 못하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "per-record-authorization-check",
+   "label": "레코드별 권한 확인",
+   "parent": "bola-api-security",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ID로 조회하는 모든 함수에서 소유자 조건을 검사하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "authorization-test-in-ci",
+   "label": "권한 테스트를 배포 조건으로",
+   "parent": "bola-api-security",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "권한 테스트 실패 시 배포를 막는 CI 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
