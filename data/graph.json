@@ -7868,11 +7868,17 @@
    "label": "출력 인코딩",
    "parent": "xss",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "컨텍스트별 이스케이프 규칙.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "xss",
+    "csp",
+    "dompurify",
+    "input-validation"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "sql-injection",
@@ -313333,6 +313339,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 기능 추가 때 권한 영향을 잡는 자동 회귀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "context-aware-encoding",
+   "label": "컨텍스트 인식 인코딩",
+   "parent": "output-encoding",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "HTML·속성·JS·CSS·URL마다 다른 인코딩 규칙을 쓰는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "safe-dom-sinks",
+   "label": "안전한 DOM 싱크",
+   "parent": "output-encoding",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "textContent·createTextNode 같은 안전한 API와 innerHTML의 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "framework-escape-hatches",
+   "label": "프레임워크 탈출구",
+   "parent": "output-encoding",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "dangerouslySetInnerHTML 등이 자동 이스케이프를 우회하는 위험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "url-scheme-allowlist",
+   "label": "URL 스킴 허용 목록",
+   "parent": "output-encoding",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "href·src에 http·https만 허용해 javascript: 주입을 막는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "trusted-types",
+   "label": "Trusted Types",
+   "parent": "output-encoding",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DOM 싱크에 검증된 값만 넣게 하는 브라우저 기능.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
