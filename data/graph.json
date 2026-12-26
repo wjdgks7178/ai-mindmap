@@ -263534,12 +263534,15 @@
    "label": "재순위 단계의 제약",
    "parent": "recsys-three-stage-pipeline",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "제외·신선도·다양성·공정성 규칙.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "filter-bubble"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-26"
   },
   {
    "id": "score-calibration-across-sources",
@@ -309931,6 +309934,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "후보가 적으니 더 많은 특징과 복잡한 모델을 쓸 수 있음.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rerank-filter-clickbait",
+   "label": "재순위 필터(낚시성 제거)",
+   "parent": "reranking-constraints",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분류기로 낚시성 항목을 목록에서 제거하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rerank-score-adjustment",
+   "label": "점수 조정",
+   "parent": "reranking-constraints",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "영상 나이·길이 등으로 랭커 점수를 수정하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "freshness-in-recsys",
+   "label": "추천의 신선도",
+   "parent": "reranking-constraints",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "자주 재학습·warm start·평균 사용자 임베딩으로 새 항목을 다루는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "diversity-in-recsys",
+   "label": "추천 다양성 확보",
+   "parent": "reranking-constraints",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 후보 생성기·랭커·장르 재배치로 쏠림을 줄이는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "recsys-fairness-groups",
+   "label": "추천 공정성과 집단별 지표",
+   "parent": "reranking-constraints",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인구통계 집단별 정확도·오차로 편향을 추적.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
