@@ -129874,11 +129874,14 @@
    "label": "노이즈와 개선 구분",
    "parent": "min-delta-patience",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "min_delta로 흔들림을 걸러내기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "min-delta-patience"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "ping-pong-pattern",
@@ -308709,6 +308712,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "APS가 낮은 원인 가설과 후속 개선.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "seed-variance-metric",
+   "label": "시드별 지표 변동",
+   "parent": "noise-vs-improvement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 설정으로 시드만 바꿔 검증 지표의 표준편차 재기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "start-from-epoch-warmup",
+   "label": "감시 시작 에폭(워밍업)",
+   "parent": "noise-vs-improvement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "초반 불안정 구간에서 조기 종료를 막는 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "validation-set-size-noise",
+   "label": "검증 세트 크기와 노이즈",
+   "parent": "noise-vs-improvement",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 검증셋에서 지표가 흔들리는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
