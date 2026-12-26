@@ -102106,11 +102106,15 @@
    "label": "보호 분리 거리",
    "parent": "cooperatively-safe-robot",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "사람과 위험 부위 간 최소 허용 거리.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "speed-separation-monitoring",
+    "cooperatively-safe-robot"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "application-risk-assessment",
@@ -311283,6 +311287,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "모서리 둥글게·접촉 면적 확대·부드러운 표면.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "robot-reaction-time",
+   "label": "로봇 반응 시간 Tr",
+   "parent": "protective-separation-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "스캔·지연·감독·작동 시간을 합친 반응 시간 구성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "robot-stopping-distance",
+   "label": "로봇 정지 거리 Ss",
+   "parent": "protective-separation-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속도 제곱을 2×감속도로 나눈 정지 거리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "human-approach-speed-1600",
+   "label": "사람 접근 속도 1.6 m/s",
+   "parent": "protective-separation-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ISO 13855가 쓰는 접근 속도 가정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "intrusion-distance-c",
+   "label": "침입 거리 C",
+   "parent": "protective-separation-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "센서 해상도 이하로 손가락이 닿는 여유 거리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "speed-limit-shrinks-distance",
+   "label": "속도 제한과 분리 거리",
+   "parent": "protective-separation-distance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속도를 낮추면 필요한 보호 분리 거리가 줄어드는 관계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
