@@ -304215,12 +304215,16 @@
    "label": "채점자 검증",
    "parent": "judge-rubric",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사람 라벨 표본과 일치도를 확인해 LLM 채점을 믿을 수 있는지 점검.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "judge-rubric",
+    "rubric-anchors"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "reasoning-before-verdict",
@@ -306653,6 +306657,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "수준별 예시 답안을 프롬프트에 넣기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "agreement-metrics-grader",
+   "label": "채점자 일치 지표",
+   "parent": "grader-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확 일치·±1 허용·상관·정밀도/재현율.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "grader-bias-experiments",
+   "label": "채점자 편향 실험",
+   "parent": "grader-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순서·길이·모델을 바꿔 점수 변화 확인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "periodic-revalidation",
+   "label": "주기적 재검증",
+   "parent": "grader-validation",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 도메인·새 모델이 들어오면 채점자 다시 검증.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
