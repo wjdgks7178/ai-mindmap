@@ -304699,12 +304699,16 @@
    "label": "Whisper",
    "parent": "asr-speech-recognition",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "68만 시간의 약지도 데이터로 학습한 다언어 음성 인식 모델.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "asr-hallucination",
+    "asr-speech-recognition"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "asr-hallucination",
@@ -308085,6 +308089,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "한국어에서 조사·띄어쓰기를 허용하는 일치 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "weak-supervision-asr",
+   "label": "약한 감독 학습(음성)",
+   "parent": "whisper-asr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사람 검수 없는 대규모 전사로 학습하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "whisper-model-size-choice",
+   "label": "Whisper 크기 고르기",
+   "parent": "whisper-asr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정확도·속도·VRAM에 따른 모델 선택.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "whisper-turbo",
+   "label": "Whisper turbo",
+   "parent": "whisper-asr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "large-v3 최적화판의 속도·번역 미지원 특성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "whisper-language-detection",
+   "label": "Whisper 언어 감지와 다과제",
+   "parent": "whisper-asr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전사·번역·언어 감지를 한 모델이 하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "asr-streaming-vs-batch",
+   "label": "스트리밍 vs 일괄 인식",
+   "parent": "whisper-asr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실시간 인식과 파일 전사의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
