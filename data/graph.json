@@ -304107,12 +304107,15 @@
    "label": "혼합 모델 탐지",
    "parent": "embedding-model-metadata",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "질의 모델과 저장 벡터 모델이 다를 때 경고하는 점검.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "embedding-model-metadata"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "source-hash-staleness",
@@ -306341,6 +306344,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "전환 후 롤백 대비 보존하는 기간 설정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "index-per-model-version",
+   "label": "모델 버전별 인덱스 분리",
+   "parent": "mixed-model-detection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "컬렉션 이름에 모델 버전을 넣어 혼합을 구조적으로 막기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "golden-query-monitoring",
+   "label": "골든 질의 모니터링",
+   "parent": "mixed-model-detection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 질의 세트의 recall 추이로 이상 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "same-dimension-trap",
+   "label": "같은 차원의 함정",
+   "parent": "mixed-model-detection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차원이 같아 에러 없이 틀린 결과가 나오는 사고.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "metadata-audit-groupby",
+   "label": "메타데이터 분포 감사",
+   "parent": "mixed-model-detection",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "인덱스 내 모델 태그 분포를 주기적으로 집계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
