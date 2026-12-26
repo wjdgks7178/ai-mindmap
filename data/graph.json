@@ -7434,11 +7434,17 @@
    "label": "도구 실행 보안과 샌드박스",
    "parent": "server-vs-client-tools",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "클라이언트 도구의 권한·승인 설계.",
    "added": "2026-11-05",
-   "related": []
+   "related": [
+    "sandboxing",
+    "least-privilege",
+    "prompt-injection",
+    "bash-text-editor-tools"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "defer-loading",
@@ -313050,6 +313056,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "관계 추적과 유사도 검색의 선택 기준.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sandbox-proxy-domain-rules",
+   "label": "샌드박스 프록시와 도메인 규칙",
+   "parent": "tool-sandbox-security",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "밖의 프록시가 접속 도메인을 통제하는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "credentials-outside-sandbox",
+   "label": "자격 증명은 샌드박스 밖에",
+   "parent": "tool-sandbox-security",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "프록시가 토큰을 붙이게 해 키 유출을 막는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "command-allowlist-validation",
+   "label": "명령 허용 목록 검증",
+   "parent": "tool-sandbox-security",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "차단 목록이 아닌 허용 목록으로 명령을 거르는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
