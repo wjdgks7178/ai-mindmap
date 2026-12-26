@@ -304231,12 +304231,16 @@
    "label": "근거 먼저, 판정 나중",
    "parent": "judge-rubric",
    "domain": "architecture",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "채점자가 근거를 쓴 뒤 판정 태그만 파싱하는 형식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "judge-rubric",
+    "grader-validation"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "unanswerable-signal",
@@ -306693,6 +306697,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "새 도메인·새 모델이 들어오면 채점자 다시 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "structured-output-parsing",
+   "label": "구조화 출력 파싱과 재시도",
+   "parent": "reasoning-before-verdict",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "태그·JSON 파싱 실패 시 재시도 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "quote-evidence-requirement",
+   "label": "근거 문구 인용 요구",
+   "parent": "reasoning-before-verdict",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "채점 근거를 구체 문구로 제한하는 지시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "grading-cost-tokens",
+   "label": "채점 비용과 추론 길이",
+   "parent": "reasoning-before-verdict",
+   "domain": "architecture",
+   "status": "planned",
+   "priority": 3,
+   "summary": "근거 길이와 채점 비용의 균형.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
