@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25",
+ "updated": "2026-12-26",
  "nodes": [
   {
    "id": "ai",
@@ -303701,12 +303701,15 @@
    "label": "DIoU 손실",
    "parent": "diou-nms",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "박스 회귀에서 중심 거리를 더해 수렴을 빠르게 하는 손실.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "giou-ciou"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "giou-ciou",
@@ -305217,6 +305220,78 @@
    "aka": [],
    "related": [],
    "added": "2026-12-25"
+  },
+  {
+   "id": "iou-loss-zero-gradient",
+   "label": "IoU 손실의 기울기 0 문제",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "겹치지 않는 박스에서 IoU 손실이 학습 신호를 못 주는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "enclosing-box-diagonal",
+   "label": "최소 외접 박스와 대각선 정규화",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DIoU가 거리를 감싸는 박스 대각선으로 나누어 스케일을 없애는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "giou-containment-degeneration",
+   "label": "GIoU의 포함 관계 퇴화",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 박스가 다른 박스 안에 있으면 GIoU가 IoU로 돌아가는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ciou-aspect-ratio-term",
+   "label": "CIoU의 가로세로비 항",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "arctan 기반 v와 trade-off α의 설계와 기울기 폭주 우회.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "bbox-regression-simulation",
+   "label": "박스 회귀 시뮬레이션 분석",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실 함수의 약점을 합성 박스 실험으로 찾는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "eiou-siou-variants",
+   "label": "EIoU·SIoU 같은 후속 IoU 손실",
+   "parent": "diou-loss",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DIoU/CIoU 이후 나온 변형 손실들의 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
   }
  ]
 }
