@@ -102095,11 +102095,16 @@
    "label": "속도·분리 감시",
    "parent": "cooperatively-safe-robot",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "거리에 따라 감속·정지하는 방식.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "cooperatively-safe-robot",
+    "power-force-limiting",
+    "protective-separation-distance"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "protective-separation-distance",
@@ -311347,6 +311352,78 @@
    "status": "planned",
    "priority": 3,
    "summary": "속도를 낮추면 필요한 보호 분리 거리가 줄어드는 관계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ssm-zone-design",
+   "label": "SSM 구역 설계(초록·노랑·빨강)",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전속·감속·정지 구역을 나누는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "safety-laser-scanner",
+   "label": "2D 안전 레이저 스캐너",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "고정 구역 감시에 흔한 센서와 PLd 등급.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "safety-3d-sensors",
+   "label": "3D 안전 센서",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "ToF·레이더·비전 센서의 사각 감소와 PLc/PLd 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "variable-size-ssm",
+   "label": "가변 크기·가변 형태 SSM",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "속도에 따라 구역을 바꿔 사이클 타임을 줄이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "performance-level-pl",
+   "label": "성능 수준(PL)",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "안전 기능의 신뢰도 등급 PLc, PLd.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ssm-pfl-hybrid",
+   "label": "SSM과 PFL 혼합",
+   "parent": "speed-separation-monitoring",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평소엔 SSM, 근접 접촉이 필요한 곳엔 PFL.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
