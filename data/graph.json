@@ -263519,12 +263519,15 @@
    "label": "점수화(랭킹) 단계",
    "parent": "recsys-three-stage-pipeline",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "후보에 정밀한 점수를 매기는 단계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "candidate-generation-stage"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-26"
   },
   {
    "id": "reranking-constraints",
@@ -309868,6 +309871,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "사용자 이력·문맥을 벡터로 바꾸는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "recsys-objective-function",
+   "label": "추천 목적 함수 선택",
+   "parent": "scoring-ranking-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클릭·시청 시간·만족 중 무엇을 최대화할지의 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "clickbait-feedback-loop",
+   "label": "낚시성 콘텐츠 되먹임",
+   "parent": "scoring-ranking-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "클릭률 최적화가 낚시 콘텐츠를 키우는 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "position-independent-ranking",
+   "label": "위치 무관 순위",
+   "parent": "scoring-ranking-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모든 후보를 맨 위인 것처럼 순위 매기는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "merged-candidate-pool-scoring",
+   "label": "합쳐진 후보 풀 점수화",
+   "parent": "scoring-ranking-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 출처 후보를 한 모델로 점수화하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rank-model-feature-richness",
+   "label": "랭킹 모델의 풍부한 특징",
+   "parent": "scoring-ranking-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보가 적으니 더 많은 특징과 복잡한 모델을 쓸 수 있음.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
