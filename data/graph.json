@@ -303951,12 +303951,16 @@
    "label": "스피어만 상관 평가",
    "parent": "sts-task",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델 점수와 사람 점수의 순위 일치를 재는 지표.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "sts-task",
+    "task-transfer-embedding"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "task-transfer-embedding",
@@ -305897,6 +305901,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "합치기 단계와 다시 정렬 단계의 역할 분리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "pearson-vs-spearman",
+   "label": "피어슨과 스피어만 비교",
+   "parent": "spearman-correlation-eval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형 관계 대 단조 관계, 언제 어떤 걸 쓰나.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rank-ties-handling",
+   "label": "동점 순위 처리",
+   "parent": "spearman-correlation-eval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 값이 있을 때 평균 순위를 쓰는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sts-benchmark-datasets",
+   "label": "STS 데이터셋 모음",
+   "parent": "spearman-correlation-eval",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "STS12–16·STS-B·SICK-R 구성과 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
