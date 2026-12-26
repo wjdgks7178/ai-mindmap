@@ -314015,12 +314015,16 @@
    "label": "기울기 캐싱",
    "parent": "in-batch-negatives",
    "domain": "ai-data",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "작은 메모리로 큰 배치 효과를 내는 대조 학습 기법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "in-batch-negatives",
+    "contrastive-temperature"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-26"
   },
   {
    "id": "simclr-three-factors",
@@ -314030,6 +314034,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "증강 조합·비선형 투영·큰 배치와 긴 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "decoupled-backprop-contrastive",
+   "label": "손실-인코더 역전파 분리",
+   "parent": "gradient-caching",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전체 배치 손실 기울기를 캐시하고 조각별로 인코더를 역전파하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gradient-accumulation-vs-cache",
+   "label": "기울기 누적 vs 기울기 캐싱",
+   "parent": "gradient-caching",
+   "domain": "ai-data",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작은 배치 누적과 큰 배치 대조 손실의 차이.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
