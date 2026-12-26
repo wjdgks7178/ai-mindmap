@@ -304137,12 +304137,16 @@
    "label": "평가자·생성자 분리",
    "parent": "in-context-reward-hacking",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 모델·맥락을 공유하지 않게 평가자를 분리하는 설계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "in-context-reward-hacking",
+    "judge-human-divergence"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "judge-human-divergence",
@@ -306431,6 +306435,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "청크 경계 변화에 흔들리지 않게 문서 단위로 교체하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "evaluator-optimizer-workflow",
+   "label": "평가자-최적화자 워크플로",
+   "parent": "evaluator-generator-separation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성·평가를 반복하는 Anthropic 워크플로 패턴.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "hidden-rubric",
+   "label": "비공개 채점표",
+   "parent": "evaluator-generator-separation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성자에게 채점 기준 세부를 숨기는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "deterministic-checks-first",
+   "label": "결정적 검사 우선",
+   "parent": "evaluator-generator-separation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "테스트·스키마 검증을 LLM 판정보다 먼저 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "co-evolution-of-judge-generator",
+   "label": "평가자-생성자 공진화",
+   "parent": "evaluator-generator-separation",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서로의 약점을 학습하며 점수만 오르는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
