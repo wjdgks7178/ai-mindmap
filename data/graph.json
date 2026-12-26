@@ -309911,12 +309911,17 @@
    "label": "외부 API 변경(드리프트)",
    "parent": "ongoing-maintenance-budget",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "상대 서비스의 응답 형식이 바뀌어 자동화가 고장 나는 일.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "ongoing-maintenance-budget",
+    "model-update-regression",
+    "data-drift"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-26"
   },
   {
    "id": "monitoring-vs-maintenance-cost",
@@ -314214,6 +314219,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "일부 트래픽으로 새 모델을 먼저 시험하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "contract-test-synthetic-monitor",
+   "label": "계약 테스트·합성 모니터",
+   "parent": "api-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "정기 샘플 호출로 외부 API 형식 변화를 조기에 발견.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "adapter-layer-isolation",
+   "label": "어댑터 계층 격리",
+   "parent": "api-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "외부 API 의존을 한 곳에 모아 변경 영향 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "fail-safe-stop-and-alert",
+   "label": "실패 시 멈춤과 알림",
+   "parent": "api-drift",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조용히 틀린 결과 대신 멈추고 사람에게 알리는 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
