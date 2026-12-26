@@ -304059,12 +304059,16 @@
    "label": "임베딩 쌍 학습 세트",
    "parent": "cross-model-alignment",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "같은 텍스트를 옛·새 모델로 임베딩해 만든 어댑터 학습 데이터.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "cross-model-alignment",
+    "orthogonal-procrustes"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "dual-write-migration",
@@ -306197,6 +306201,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "병렬 데이터 없이 두 공간을 맞추는 연구 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "residual-mlp-adapter",
+   "label": "잔차 MLP 어댑터",
+   "parent": "paired-embedding-training-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "선형으로 부족할 때 쓰는 작은 비선형 어댑터.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sample-size-adapter",
+   "label": "어댑터 학습 표본 크기",
+   "parent": "paired-embedding-training-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "몇 쌍이면 충분한지 실험으로 정하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "adapter-defers-reencoding",
+   "label": "어댑터는 재인코딩을 미룰 뿐인가",
+   "parent": "paired-embedding-training-set",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "옛 인덱스 재사용의 장기 비용 논쟁.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
