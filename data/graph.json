@@ -131015,11 +131015,15 @@
    "label": "재계획 단계",
    "parent": "strategy-switch-on-plateau",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "실행 뒤 계속·새 계획·완료를 고르는 구조.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "strategy-switch-on-plateau",
+    "max-iterations"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "block-needs-hard-stop",
@@ -309424,6 +309428,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "정체 구간에서 소모한 토큰·시간 계산.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "plan-and-execute-agent",
+   "label": "Plan-and-Execute 에이전트",
+   "parent": "replanner-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "플래너·실행기·재계획으로 구성되는 에이전트 구조.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "rewoo",
+   "label": "ReWOO",
+   "parent": "replanner-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변수 참조로 재계획 없이 작업 목록을 실행하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "llmcompiler",
+   "label": "LLMCompiler",
+   "parent": "replanner-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "작업 DAG를 병렬 실행하고 joiner가 완료·재계획을 정하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "replan-structured-output",
+   "label": "재계획의 구조화 출력",
+   "parent": "replanner-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "완료/새 계획 두 선택지로 출력을 제한.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "replan-count-cap",
+   "label": "재계획 횟수 상한",
+   "parent": "replanner-step",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "무한 재계획을 막는 상한 설계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
