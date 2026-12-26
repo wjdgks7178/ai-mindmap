@@ -129987,11 +129987,15 @@
    "label": "상한 재계산",
    "parent": "limit-from-percentile",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델·프롬프트 변경 때 분포를 다시 구하기.",
    "added": "2026-12-02",
-   "related": []
+   "related": [
+    "limit-from-percentile",
+    "per-task-type-limits"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "forecasted-alert",
@@ -308955,6 +308959,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "전체 시간이 아닌 대상 업무 시간에 곱하는 원칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "recalibration-triggers",
+   "label": "재계산 트리거",
+   "parent": "limit-recalibration",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델·프롬프트 변경, 도달률 상승, 정기 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "version-tagged-logs",
+   "label": "버전 태그 로그",
+   "parent": "limit-recalibration",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 전후를 구분하는 로그 태깅.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "interim-generous-limit",
+   "label": "임시 넉넉한 상한",
+   "parent": "limit-recalibration",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본이 쌓일 때까지의 안전한 임시 값.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "limit-change-history",
+   "label": "상한 변경 이력 문서화",
+   "parent": "limit-recalibration",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "날짜·근거·승인자를 남기는 기록.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
