@@ -178013,12 +178013,16 @@
    "label": "백엔드 프록시 패턴",
    "parent": "frontend-secret-exposure",
    "domain": "vibecoding",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "브라우저와 외부 API 사이에 서버를 두는 구조",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "frontend-secret-exposure",
+    "secrets-management"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-26"
   },
   {
    "id": "key-restriction-referrer",
@@ -313399,6 +313403,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "DOM 싱크에 검증된 값만 넣게 하는 브라우저 기능.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "vite-env-prefix-exposure",
+   "label": "VITE_ 접두사 노출",
+   "parent": "backend-proxy-pattern",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "VITE_ 변수가 번들에 박혀 클라이언트에 노출되는 규칙.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "serverless-function-proxy",
+   "label": "서버리스 함수 프록시",
+   "parent": "backend-proxy-pattern",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "서버를 따로 운영하지 않고 함수로 키를 숨기는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "proxy-rate-limit-budget",
+   "label": "프록시의 속도 제한과 예산 상한",
+   "parent": "backend-proxy-pattern",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "키 대신 서버 남용을 막는 사용자별 한도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "api-key-rotation-90days",
+   "label": "API 키 교체 주기",
+   "parent": "backend-proxy-pattern",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약 90일마다 새 키를 만들고 옛 키를 비활성화하는 관행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "secret-scanning-ci",
+   "label": "시크릿 스캔(CI)",
+   "parent": "backend-proxy-pattern",
+   "domain": "vibecoding",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GitHub 시크릿 스캔·Gitleaks로 저장소의 키를 찾는 법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
