@@ -304504,12 +304504,15 @@
    "label": "비전 OCR 환각",
    "parent": "ocr-llm-vision",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "읽을 수 없는 글자를 그럴듯하게 채우는 위험과 검증.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "ocr-llm-vision"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "merged-cell-handling",
@@ -307386,6 +307389,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "불필요한 해상도를 줄여 비용·지연 절감.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "faithc4-benchmark",
+   "label": "FaithC4 벤치마크",
+   "parent": "vision-ocr-hallucination",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "교란된 글자를 충실히 옮기는지 보는 다국어 OCR 평가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "ocr-dual-check",
+   "label": "OCR 이중 확인",
+   "parent": "vision-ocr-hallucination",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전통 OCR과 VLM 결과 비교로 불일치 탐지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "checksum-validation-extraction",
+   "label": "체크섬·형식 검증",
+   "parent": "vision-ocr-hallucination",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합계·사업자번호 등 규칙으로 추출값 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "abstain-on-unreadable",
+   "label": "읽을 수 없으면 기권",
+   "parent": "vision-ocr-hallucination",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "추측 대신 ?로 표시하게 하는 지시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "short-word-rewrite-risk",
+   "label": "짧은 단어 재작성 위험",
+   "parent": "vision-ocr-hallucination",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "약어·코드가 그럴듯한 단어로 바뀌는 현상.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
