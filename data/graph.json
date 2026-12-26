@@ -95939,11 +95939,16 @@
    "label": "대조 학습의 온도",
    "parent": "modality-gap",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 5,
    "summary": "온도가 거리에 주는 영향.",
    "added": "2026-11-26",
-   "related": []
+   "related": [
+    "contrastive-learning",
+    "hard-negatives",
+    "temperature-scaling"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "embedding-cone-effect",
@@ -313817,6 +313822,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "고객마다 컬렉션을 만들지 않고 테넌트 필드로 나누는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "uniformity-tolerance-dilemma",
+   "label": "균일성-관용성 딜레마",
+   "parent": "contrastive-temperature",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "균일성을 지나치게 추구하면 비슷한 샘플까지 밀어내는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "clip-learnable-temperature",
+   "label": "CLIP의 학습 가능한 온도",
+   "parent": "contrastive-temperature",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.07로 초기화하고 로짓 배율을 100 이하로 클리핑한 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "tau-tuning-retrieval",
+   "label": "τ 튜닝과 검색 재현율",
+   "parent": "contrastive-temperature",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "온도 값을 바꿔 가며 검색 성능을 비교하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
