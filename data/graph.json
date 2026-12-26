@@ -197765,11 +197765,14 @@
    "label": "스트리밍 데이터셋",
    "parent": "out-of-core-learning",
    "domain": "ml-fundamentals",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "디스크·네트워크에서 한 조각씩 읽는 데이터 로더.",
    "added": "2026-12-11",
-   "related": []
+   "related": [
+    "out-of-core-learning"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "incremental-pca",
@@ -312545,6 +312548,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 물체는 전체 이미지, 작은 물체는 타일로 잡는 조합.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "shuffle-buffer",
+   "label": "셔플 버퍼",
+   "parent": "streaming-dataset",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "버퍼 크기가 스트리밍 섞기의 질을 정하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "iterable-vs-map-style-dataset",
+   "label": "IterableDataset vs 맵 스타일",
+   "parent": "streaming-dataset",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "순차 접근형과 임의 접근형 데이터셋의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dataset-sharding-workers",
+   "label": "데이터 샤딩과 작업자 분배",
+   "parent": "streaming-dataset",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "샤드를 DataLoader 작업자에 나눠 병렬로 읽는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "streaming-checkpoint-resume",
+   "label": "스트리밍 체크포인트 재개",
+   "parent": "streaming-dataset",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "state_dict로 샤드·위치를 저장해 재개하는 방법과 버퍼 손실.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "parquet-column-filter-streaming",
+   "label": "Parquet 열·조건 스트리밍",
+   "parent": "streaming-dataset",
+   "domain": "ml-fundamentals",
+   "status": "planned",
+   "priority": 3,
+   "summary": "필요한 열과 행만 읽어 I/O를 줄이는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
