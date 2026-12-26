@@ -101995,11 +101995,15 @@
    "label": "로봇 가동률",
    "parent": "humanoid-unit-economics",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "충전·고장을 뺀 실제 작업 비율.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "humanoid-unit-economics",
+    "raas-contract-terms"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "safety-integration-cost",
@@ -311424,6 +311428,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "평소엔 SSM, 근접 접촉이 필요한 곳엔 PFL.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "runtime-to-charge-ratio",
+   "label": "런타임 대 충전 비율",
+   "parent": "robot-uptime",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "운전 시간 ÷ 충전 시간. Digit 4 2:1 → Digit 5 10:1 주장.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "fast-charging-battery-robots",
+   "label": "로봇용 초고속 충전 배터리",
+   "parent": "robot-uptime",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Nyobolt 같은 9분 충전 기술의 의미와 불확실성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "fleet-rotation-coverage",
+   "label": "군집 회전으로 교대 덮기",
+   "parent": "robot-uptime",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "여러 대가 번갈아 충전하며 한 교대를 채우는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "uptime-claim-verification",
+   "label": "가동률 주장 검증",
+   "parent": "robot-uptime",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "회사 주장 20시간/일을 시험 조건과 함께 확인하는 법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
