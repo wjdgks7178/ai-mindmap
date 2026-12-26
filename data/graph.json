@@ -103850,11 +103850,14 @@
    "label": "캐시 쓰기 배수",
    "parent": "cache-ttl",
    "domain": "ai-infra",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "TTL별 쓰기 가격 배수 1.25배·2배.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "cache-ttl"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "cache-read-discount",
@@ -312261,6 +312264,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "gguf-my-repo 등으로 변환·양자화하는 흐름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cache-read-multiplier-by-model",
+   "label": "모델별 캐시 읽기 배수",
+   "parent": "cache-write-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "0.1배 기본과 0.05배·0.025배 예외.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cache-minimum-prompt-length",
+   "label": "캐시 최소 프롬프트 길이",
+   "parent": "cache-write-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "512~4,096토큰 모델별 하한과 미만 시 동작.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cache-stacking-discounts",
+   "label": "캐시와 다른 할인의 누적",
+   "parent": "cache-write-multiplier",
+   "domain": "ai-infra",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Batch·긴 컨텍스트·데이터 상주 가격과 배수의 곱.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
