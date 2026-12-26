@@ -304572,12 +304572,15 @@
    "label": "RAG 저장소 오염",
    "parent": "untrusted-document-input-safety",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검색 대상 문서를 조작해 숨은 지시를 심는 공격.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "untrusted-document-input-safety"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "untrusted-content-labeling",
@@ -307694,6 +307697,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "쪽이 넘어가며 끊긴 문장과 하이픈 정리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "poisonedrag",
+   "label": "PoisonedRAG",
+   "parent": "rag-repository-poisoning",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소수 악성 텍스트로 RAG 답을 조종하는 지식 오염 공격.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "hidden-text-detection",
+   "label": "숨은 텍스트 탐지",
+   "parent": "rag-repository-poisoning",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "흰 글씨 등 보이지 않는 지시를 추출 단계에서 걸러내기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "quarantine-index",
+   "label": "격리 인덱스",
+   "parent": "rag-repository-poisoning",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "미검증 문서를 승인 전까지 별도 인덱스에 두기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "permission-aware-retrieval",
+   "label": "권한 인지 검색",
+   "parent": "rag-repository-poisoning",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자 권한에 맞는 문서만 검색되게 하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "immutable-retrieval-logs",
+   "label": "검색 불변 로그",
+   "parent": "rag-repository-poisoning",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검색 활동을 변조 불가하게 기록해 이상 탐지.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
