@@ -303750,12 +303750,16 @@
    "label": "매칭 비용 설계",
    "parent": "hungarian-matching-loss",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류 확률과 박스 거리를 어떻게 합쳐 비용으로 쓰는지.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "giou-ciou",
+    "no-object-class"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "permutation-invariant-loss",
@@ -305467,6 +305471,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "결과 필터링에서 ∅가 아닌 슬롯을 고르는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lambda-weights-detr",
+   "label": "DETR의 λ 가중치",
+   "parent": "matching-cost-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "L1과 GIoU의 비중 5:2가 학습에 미치는 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cost-matrix-hungarian",
+   "label": "비용 행렬과 scipy 매칭",
+   "parent": "matching-cost-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "linear_sum_assignment로 N×N 비용 행렬을 푸는 실제 코드.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "prob-vs-logprob-matching",
+   "label": "확률과 로그확률 비용 비교",
+   "parent": "matching-cost-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "왜 매칭에선 확률을 쓰는지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "slow-convergence-matching",
+   "label": "DETR 느린 수렴과 매칭 불안정",
+   "parent": "matching-cost-design",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "매칭이 학습 초반에 흔들리는 문제와 후속 개선.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
