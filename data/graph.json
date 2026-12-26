@@ -304433,12 +304433,16 @@
    "label": "대표 표본 추출",
    "parent": "indexing-cost-estimation",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "길이·유형 분포가 코퍼스와 같은 표본으로 비용을 실측하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "indexing-cost-estimation",
+    "nonlinear-cost-growth"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "nonlinear-cost-growth",
@@ -307219,6 +307223,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "큰 청크에서 무관한 개체가 연결되는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "stratified-sampling",
+   "label": "층화 표본 추출",
+   "parent": "representative-sample",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "유형·길이 분포를 전체와 맞추는 표본 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cost-extrapolation-margin",
+   "label": "비용 외삽과 여유 계수",
+   "parent": "representative-sample",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "표본 비용을 전체로 늘릴 때 안전 마진을 두는 법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "lazygraphrag",
+   "label": "LazyGraphRAG",
+   "parent": "representative-sample",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "색인 비용을 벡터 RAG 수준으로 낮추고 LLM 사용을 질의 시점으로 미룬 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "cheap-model-trial-run",
+   "label": "저렴한 모델로 시험 실행",
+   "parent": "representative-sample",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "큰 색인 전에 값싼 모델로 설정을 점검하기.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
