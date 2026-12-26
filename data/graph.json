@@ -176160,12 +176160,15 @@
    "label": "활성값 체크포인팅",
    "parent": "automatic-differentiation-vs-numerical",
    "domain": "ai-math-foundations",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "역방향 AD의 메모리를 계산으로 맞바꿈",
    "aka": [],
-   "related": [],
-   "added": "2026-12-08"
+   "related": [
+    "gradient-caching"
+   ],
+   "added": "2026-12-08",
+   "done": "2026-12-26"
   },
   {
    "id": "romberg-integration",
@@ -314058,6 +314061,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "작은 배치 누적과 큰 배치 대조 손실의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "sublinear-memory-training",
+   "label": "O(√n) 메모리 학습",
+   "parent": "activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "n층 네트워크를 √n 메모리로 학습하는 아이디어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "recompute-vs-store-tradeoff",
+   "label": "재계산 vs 저장 교환",
+   "parent": "activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메모리를 줄이는 대신 순전파를 한 번 더 하는 비용.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "checkpoint-rng-state",
+   "label": "재계산 시 난수 상태",
+   "parent": "activation-checkpointing",
+   "domain": "ai-math-foundations",
+   "status": "planned",
+   "priority": 3,
+   "summary": "드롭아웃 등 난수가 있는 층을 다시 계산할 때의 주의.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
