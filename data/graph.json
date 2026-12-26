@@ -304603,12 +304603,16 @@
    "label": "청크 겹침",
    "parent": "document-chunking",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인접 청크가 일부를 공유해 경계에서 맥락이 끊기지 않게 하는 설정.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "structure-aware-chunking",
+    "document-chunking"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "structure-aware-chunking",
@@ -307797,6 +307801,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "악성 문서를 일부러 넣어 방어 검증.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "chunking-iou-metric",
+   "label": "청킹 IoU 지표",
+   "parent": "chunk-overlap",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검색된 토큰의 중복·불필요 정도를 벌점으로 보는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "separator-tuning",
+   "label": "구분자 조정",
+   "parent": "chunk-overlap",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "문장 끝 부호를 구분자에 추가하는 요령.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "overlap-dedup-postprocess",
+   "label": "겹침 청크 중복 제거 후처리",
+   "parent": "chunk-overlap",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검색 결과에서 겹친 청크를 합치는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
