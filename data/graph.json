@@ -101758,11 +101758,15 @@
    "label": "부정적 전이",
    "parent": "end-to-end-driving",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "함께 학습한 과제가 서로 성능을 깎는 현상.",
    "added": "2026-11-28",
-   "related": []
+   "related": [
+    "transfer-learning",
+    "end-to-end-driving"
+   ],
+   "done": "2026-12-26"
   },
   {
    "id": "open-loop-vs-closed-loop",
@@ -310691,6 +310695,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 도시 데이터로는 다른 환경 성능을 보장 못 함.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "gradient-conflict-mtl",
+   "label": "기울기 충돌",
+   "parent": "negative-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과제별 기울기가 반대 방향을 향하는 현상과 코사인 유사도 정의.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "pcgrad",
+   "label": "PCGrad",
+   "parent": "negative-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌하는 기울기의 성분을 투영해 제거하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "forkmerge",
+   "label": "ForkMerge",
+   "parent": "negative-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델을 가지로 나눠 과제 가중치를 찾고 합치는 NeurIPS 2023 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "auxiliary-task-learning",
+   "label": "보조 과제 학습",
+   "parent": "negative-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "목표 과제를 돕기 위해 관련 과제를 함께 학습하는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "mtl-gradient-magnitude-imbalance",
+   "label": "기울기 크기 불균형",
+   "parent": "negative-transfer",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "한 과제가 학습을 지배하는 크기 차이 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
