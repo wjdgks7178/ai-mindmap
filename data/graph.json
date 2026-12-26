@@ -263503,12 +263503,16 @@
    "label": "후보 생성 단계",
    "parent": "recsys-three-stage-pipeline",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 4,
    "summary": "수십억을 수백으로 줄이는 첫 단계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-20"
+   "related": [
+    "ann-retrieval-serving",
+    "cosine-vs-dot-product"
+   ],
+   "added": "2026-12-20",
+   "done": "2026-12-26"
   },
   {
    "id": "scoring-ranking-stage",
@@ -309804,6 +309808,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "애틀랜타 연은이 당 분기 GDP를 추적하는 나우캐스트.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "dot-product-popularity-bias",
+   "label": "내적의 인기 편향",
+   "parent": "candidate-generation-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "크기가 큰 임베딩이 우대되어 인기 항목이 과추천되는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "norm-exponent-similarity",
+   "label": "크기 지수 α 유사도",
+   "parent": "candidate-generation-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "‖q‖^α‖x‖^α·cos로 크기 영향을 조절하는 변형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "candidate-generator-blending",
+   "label": "여러 후보 생성기 합치기",
+   "parent": "candidate-generation-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "콘텐츠·협업·인기·최신 생성기를 병렬로 두는 설계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "recall-at-k-candidates",
+   "label": "후보 단계 재현율",
+   "parent": "candidate-generation-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보 집합에 좋은 항목이 들어 있는지 재는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "query-embedding",
+   "label": "질의 임베딩",
+   "parent": "candidate-generation-stage",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자 이력·문맥을 벡터로 바꾸는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
