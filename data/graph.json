@@ -304795,12 +304795,16 @@
    "label": "검수 결과 되먹임",
    "parent": "extraction-human-review",
    "domain": "automation",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사람이 고친 오류를 평가 세트·개선에 반영.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "extraction-human-review",
+    "activation-conditions-review"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "face-scraping-prohibition",
@@ -308436,6 +308440,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "수집·보관·재식별 위험과 설계 시 점검.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "correction-audit-trail",
+   "label": "수정 감사 추적",
+   "parent": "review-feedback-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "누가·언제·전후 값·사유를 남기는 로그.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "reviewer-quality-weighting",
+   "label": "검수자 품질 가중",
+   "parent": "review-feedback-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일관되게 틀리는 검수자의 수정 가중치를 낮추기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "train-test-leakage-corrections",
+   "label": "수정 데이터의 누수 방지",
+   "parent": "review-feedback-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평가 데이터가 학습에 섞이지 않게 분리하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "escalation-rate-metric",
+   "label": "에스컬레이션 비율",
+   "parent": "review-feedback-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검수로 넘어가는 비율을 개선 지표로 쓰기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "prompt-update-from-corrections",
+   "label": "수정으로 프롬프트 갱신",
+   "parent": "review-feedback-loop",
+   "domain": "automation",
+   "status": "planned",
+   "priority": 3,
+   "summary": "재학습 없이 추출 프롬프트·규칙을 개선하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
