@@ -303858,12 +303858,16 @@
    "label": "파라미터 그룹별 학습률",
    "parent": "discriminative-learning-rate",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "옵티마이저에서 층 그룹마다 학습률을 지정하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "discriminative-learning-rate",
+    "unfreezing-schedule"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "resnet-depth-variants",
@@ -305660,6 +305664,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "라이브러리가 제공하는 BN 고정 도구.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "no-weight-decay-groups",
+   "label": "편향·정규화 층은 weight decay 제외",
+   "parent": "param-group-lr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "weight_decay를 그룹별로 다르게 주는 관행.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "layerwise-lr-decay",
+   "label": "층별 학습률 감쇠(LLRD)",
+   "parent": "param-group-lr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "깊이에 따라 lr을 기하급수적으로 줄이는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "scheduler-per-group",
+   "label": "그룹별 스케줄러 동작",
+   "parent": "param-group-lr",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "param_groups와 LR 스케줄러의 관계.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
