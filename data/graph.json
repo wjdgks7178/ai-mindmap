@@ -303689,12 +303689,15 @@
    "label": "군집 장면 탐지",
    "parent": "soft-nms",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "붙어 있는 물체가 많은 장면에서의 탐지 어려움.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "set-prediction-no-nms"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "diou-loss",
@@ -305352,6 +305355,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "YOLO·SSD·Faster R-CNN에서 L1 대신 IoU 손실을 꽂는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "crowdhuman-benchmark",
+   "label": "CrowdHuman 벤치마크",
+   "parent": "crowded-scene-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "머리·보이는 영역·전신 3종 박스를 가진 군집 사람 탐지 데이터셋.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "occlusion-handling-detection",
+   "label": "가림(occlusion) 대응 탐지",
+   "parent": "crowded-scene-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보이는 부분만으로 가려진 물체를 찾는 전략들.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "nms-threshold-sensitivity",
+   "label": "NMS 임계값 민감도",
+   "parent": "crowded-scene-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "임계값 하나가 재현율과 중복 수를 바꾸는 현상.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "crowd-counting-density",
+   "label": "군중 계수(밀도 추정)",
+   "parent": "crowded-scene-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "박스 대신 밀도 지도로 인원수를 세는 접근.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "representative-region-nms",
+   "label": "대표 영역 기반 NMS",
+   "parent": "crowded-scene-detection",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "박스 쌍·대표 영역으로 군집 상황의 삭제를 줄이는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
