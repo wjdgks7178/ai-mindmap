@@ -305386,12 +305386,17 @@
    "label": "DETR 디코더",
    "parent": "object-queries",
    "domain": "computer-vision",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "object query와 인코더 특징을 합쳐 예측을 내는 트랜스포머 디코더.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "object-queries",
+    "no-object-class",
+    "multi-scale-feature-detection"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "soft-nms-sigma",
@@ -308656,6 +308661,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "N×N 매칭 행렬 비용의 증가.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "auxiliary-decoding-loss",
+   "label": "보조 디코딩 손실",
+   "parent": "detr-decoder",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "각 디코더 층 뒤에 손실을 붙여 학습을 돕는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "decoder-self-attention-dedup",
+   "label": "질의 간 셀프 어텐션과 중복 억제",
+   "parent": "detr-decoder",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의끼리 관계를 보며 같은 물체를 피하는 역할.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "parallel-vs-autoregressive-decoding",
+   "label": "병렬 vs 자기회귀 디코딩",
+   "parent": "detr-decoder",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "DETR가 N개를 한꺼번에 내는 방식의 의미.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "detr-small-object-weakness",
+   "label": "DETR의 작은 물체 약점",
+   "parent": "detr-decoder",
+   "domain": "computer-vision",
+   "status": "planned",
+   "priority": 3,
+   "summary": "APS가 낮은 원인 가설과 후속 개선.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
