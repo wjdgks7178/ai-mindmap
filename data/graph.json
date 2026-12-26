@@ -304087,12 +304087,16 @@
    "label": "별칭 전환",
    "parent": "incremental-reindexing",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 번의 호출로 별칭이 가리키는 인덱스를 바꾸는 원자적 전환.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "incremental-reindexing",
+    "dual-write-migration"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "mixed-model-detection",
@@ -306237,6 +306241,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "옛 인덱스 재사용의 장기 비용 논쟁.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "blue-green-deployment",
+   "label": "블루-그린 배포",
+   "parent": "index-alias-cutover",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 환경을 준비해 트래픽만 전환하는 배포 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "query-model-version-sync",
+   "label": "질의 모델과 인덱스 버전 동기화",
+   "parent": "index-alias-cutover",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "별칭 전환과 질의 임베딩 모델 변경 순서.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "namespace-alias",
+   "label": "네임스페이스 별칭",
+   "parent": "index-alias-cutover",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "Pinecone에서 코드 변경 없이 가리키는 대상을 바꾸는 이름.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
