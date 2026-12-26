@@ -304075,12 +304075,16 @@
    "label": "이중 기록 이행",
    "parent": "incremental-reindexing",
    "domain": "knowledge-retrieval",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "옛·새 인덱스에 함께 쓰며 백필하는 무중단 전환.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-25"
+   "related": [
+    "incremental-reindexing",
+    "index-alias-cutover"
+   ],
+   "added": "2026-12-25",
+   "done": "2026-12-26"
   },
   {
    "id": "index-alias-cutover",
@@ -306277,6 +306281,66 @@
    "status": "planned",
    "priority": 3,
    "summary": "Pinecone에서 코드 변경 없이 가리키는 대상을 바꾸는 이름.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "shadow-query-comparison",
+   "label": "그림자 질의 비교",
+   "parent": "dual-write-migration",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "실시간 질의를 새 인덱스에도 보내 결과만 비교하기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "resumable-backfill",
+   "label": "재개 가능한 백필",
+   "parent": "dual-write-migration",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "내용 해시로 건너뛰며 속도 제한을 두는 백필.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "transactional-vs-manual-refresh",
+   "label": "동기 vs 주기 임베딩 갱신",
+   "parent": "dual-write-migration",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "쓰기 지연과 드리프트의 맞교환.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "query-cache-model-key",
+   "label": "질의 캐시와 모델 버전 키",
+   "parent": "dual-write-migration",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "캐시 키에 모델 버전을 넣어야 하는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-26"
+  },
+  {
+   "id": "old-index-soak-period",
+   "label": "옛 인덱스 보존 기간",
+   "parent": "dual-write-migration",
+   "domain": "knowledge-retrieval",
+   "status": "planned",
+   "priority": 3,
+   "summary": "전환 후 롤백 대비 보존하는 기간 설정.",
    "aka": [],
    "related": [],
    "added": "2026-12-26"
