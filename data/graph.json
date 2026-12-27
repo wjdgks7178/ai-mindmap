@@ -310426,12 +310426,16 @@
    "label": "학습된 결합 가중치",
    "parent": "score-calibration-across-sources",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "데이터가 쌓인 뒤 질의별 가중치를 학습하는 방식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "relative-score-fusion",
+    "rrf"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "rank-fusion-vs-score-fusion",
@@ -315309,6 +315313,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "결과 상위 N개 안에서만 min-max를 계산하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "convex-combination-fusion",
+   "label": "볼록 결합",
+   "parent": "learned-fusion-weights",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "가중치 합이 1인 가중합으로 점수를 합치는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "alpha-sweep-tuning",
+   "label": "α 탐색 튜닝",
+   "parent": "learned-fusion-weights",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "α를 훑으며 지표가 최대인 값을 고르는 절차.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "per-query-fusion-weights",
+   "label": "질의별 결합 가중치",
+   "parent": "learned-fusion-weights",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "질의 유형마다 가중치를 다르게 예측하는 방식.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
