@@ -311504,12 +311504,15 @@
    "label": "펌웨어 업데이트 조항",
    "parent": "raas-contract-terms",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "사전 공지·시점 통제·롤백을 요구하는 이유.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "model-version-pinning-provider"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "raas-buyout-right",
@@ -316886,6 +316889,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "연속 미달 시 위약금 없이 계약을 끝낼 권리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "update-notice-period",
+   "label": "업데이트 사전 통지 기간",
+   "parent": "raas-firmware-update-clause",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "변경 전 며칠 전에 알려야 하는지 정하는 조항.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "rollback-right",
+   "label": "롤백 권리",
+   "parent": "raas-firmware-update-clause",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "업데이트 문제 시 이전 버전으로 되돌릴 권리.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "staged-rollout-clause",
+   "label": "단계적 배포 조항",
+   "parent": "raas-firmware-update-clause",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "일부 유닛에 먼저 적용해 확인한 뒤 전체 배포.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "backward-compatibility-guarantee",
+   "label": "하위 호환 보장",
+   "parent": "raas-firmware-update-clause",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "업데이트 후에도 기존 연동·동작이 유지되도록 약속.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
