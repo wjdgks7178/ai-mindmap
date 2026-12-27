@@ -310113,12 +310113,15 @@
    "label": "브리지 방정식",
    "parent": "nowcasting",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "빠른 월별 지표를 분기 GDP에 연결하는 회귀.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "linear-regression"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "midas-regression",
@@ -314595,6 +314598,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "코로나 같은 충격에서 요인 모형이 흔들리는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "quarterly-average-transform",
+   "label": "분기 평균 후 성장률",
+   "parent": "bridge-equation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "월 성장률 평균과 분기 평균의 성장률이 다를 수 있다.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "incomplete-quarter-flag",
+   "label": "미완성 분기 처리",
+   "parent": "bridge-equation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "분기 3개월 중 일부만 나왔을 때 평균·보충하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pseudo-real-time-backtest",
+   "label": "가짜 실시간 백테스트",
+   "parent": "bridge-equation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "최종 수정값으로 실시간처럼 평가할 때의 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
