@@ -310298,12 +310298,15 @@
       "label": "합쳐진 후보 풀 점수화",
       "parent": "scoring-ranking-stage",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 출처 후보를 한 모델로 점수화하는 이유.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "reciprocal-rank-fusion"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-27"
     },
     {
       "id": "rank-model-feature-richness",
@@ -318482,6 +318485,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "방향만 학습해도 노름이 커질 수 있다는 연구 결과.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "candidate-dedup-merge",
+      "label": "후보 중복 제거",
+      "parent": "merged-candidate-pool-scoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "여러 생성기가 같은 항목을 내면 하나로 합치는 단계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "generator-score-as-feature",
+      "label": "생성기 점수를 특징으로 넘기기",
+      "parent": "merged-candidate-pool-scoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "생성기 점수를 버리지 않고 랭킹 모델 입력으로 쓰는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "generator-contribution-monitoring",
+      "label": "생성기별 기여 모니터링",
+      "parent": "merged-candidate-pool-scoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "최종 목록에서 각 생성기가 차지하는 비율을 추적.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-27"
+    },
+    {
+      "id": "pointwise-ctr-ranking-model",
+      "label": "클릭 확률 랭킹 모델",
+      "parent": "merged-candidate-pool-scoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "각 후보의 클릭 확률을 예측해 정렬하는 가장 흔한 랭킹 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-27"
