@@ -310997,12 +310997,15 @@
    "label": "FFORMA 메타 학습 결합",
    "parent": "combining-forecasts",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "시계열 특징으로 모델별 가중치를 학습하는 M4 상위 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "hist-gradient-boosting-nan"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "m4-competition",
@@ -316418,6 +316421,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "최적 가중치의 이득이 추정 오차보다 클 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "time-series-features",
+   "label": "시계열 특징",
+   "parent": "fforma-meta-learning",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "길이·추세 강도·자기상관 등 시계열을 요약하는 숫자들.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "fforms-model-selection",
+   "label": "FFORMS 모델 선택",
+   "parent": "fforma-meta-learning",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "특징으로 예측 방법 하나를 고르는 메타 학습.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "owa-error-metric",
+   "label": "OWA 오차",
+   "parent": "fforma-meta-learning",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "M4 대회에서 쓴 sMAPE·MASE를 나이브2 기준으로 합친 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "reference-set-similarity",
+   "label": "참조 집합 유사성 가정",
+   "parent": "fforma-meta-learning",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "메타 모델이 새 시계열이 참조 집합과 비슷하다고 가정하는 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
