@@ -310547,12 +310547,16 @@
    "label": "기준선을 이겨야 쓴다",
    "parent": "knowing-forecast-limits",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "단순 모델보다 나을 때만 복잡한 모델을 채택.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "random-walk-forecast",
+    "baseline-first"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "predictable-vs-unpredictable-targets",
@@ -315548,6 +315552,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "같은 대상도 기간에 따라 예측 난이도가 달라지는 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "naive-forecast-method",
+   "label": "나이브 예측",
+   "parent": "beat-the-baseline-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 관측값을 그대로 미래 예측으로 쓰는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "seasonal-naive-method",
+   "label": "계절 나이브 예측",
+   "parent": "beat-the-baseline-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "같은 계절의 마지막 값으로 예측하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "drift-forecast-method",
+   "label": "표류 방법",
+   "parent": "beat-the-baseline-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "마지막 값에 평균 변화율을 더해 직선을 연장하는 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "improvement-over-baseline-report",
+   "label": "기준선 대비 개선율 보고",
+   "parent": "beat-the-baseline-rule",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "새 모델의 가치를 기준선 대비로 보고하는 양식.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
