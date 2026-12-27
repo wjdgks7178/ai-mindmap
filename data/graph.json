@@ -311221,12 +311221,15 @@
    "label": "기울기 크기 불균형",
    "parent": "negative-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "한 과제가 학습을 지배하는 크기 차이 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "multi-task-loss-conflict"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "refav-benchmark",
@@ -316795,6 +316798,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "모델을 복제해 병렬 탐색하는 학습 틀.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "gradnorm",
+   "label": "GradNorm",
+   "parent": "mtl-gradient-magnitude-imbalance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기울기 크기를 동적으로 조정해 과제 균형을 잡는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "task-loss-scale-normalization",
+   "label": "과제 손실 스케일 정규화",
+   "parent": "mtl-gradient-magnitude-imbalance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "손실 단위가 달라 생기는 지배 문제를 줄이는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "per-task-gradient-norm-logging",
+   "label": "과제별 기울기 노름 기록",
+   "parent": "mtl-gradient-magnitude-imbalance",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "불균형 진단을 위한 로그 항목.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
