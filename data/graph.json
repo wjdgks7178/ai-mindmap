@@ -310200,12 +310200,16 @@
    "label": "여러 후보 생성기 합치기",
    "parent": "candidate-generation-stage",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "콘텐츠·협업·인기·최신 생성기를 병렬로 두는 설계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "multiple-candidate-generators",
+    "reranking"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "recall-at-k-candidates",
@@ -314960,6 +314964,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "과거 로그 지표가 새로움·장기 만족을 못 잡는 한계.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "candidate-dedup-quota",
+   "label": "후보 중복 제거와 쿼터",
+   "parent": "candidate-generator-blending",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합친 풀에서 중복을 지우고 생성기별 몫을 정하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "generator-ablation",
+   "label": "생성기별 기여 분석",
+   "parent": "candidate-generator-blending",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "생성기를 하나씩 빼 보며 쓸모를 평가하는 실험.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "candidate-pool-size-latency",
+   "label": "후보 풀 크기와 지연",
+   "parent": "candidate-generator-blending",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "후보가 늘수록 랭커 지연이 늘어나는 균형.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
