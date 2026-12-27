@@ -311173,12 +311173,17 @@
    "label": "PCGrad",
    "parent": "negative-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "충돌하는 기울기의 성분을 투영해 제거하는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "multi-task-loss-conflict",
+    "cosine-similarity",
+    "optimizer-adam"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "forkmerge",
@@ -316663,6 +316668,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "작은 상향 조정이 정확도를 해치는 경향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "tragic-triad-mtl",
+   "label": "비극의 삼위일체",
+   "parent": "pcgrad",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "충돌·곡률·크기 차이가 겹칠 때 멀티태스크 학습이 막히는 조건.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "gradcosine-conflict-measure",
+   "label": "기울기 코사인 충돌 측정",
+   "parent": "pcgrad",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "두 과제 기울기의 코사인 유사도로 충돌을 재는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "pcgrad-random-order",
+   "label": "PCGrad 무작위 순서",
+   "parent": "pcgrad",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "투영할 상대 과제를 무작위 순서로 훑는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "cagrad-gradnorm-alternatives",
+   "label": "PCGrad의 대안들",
+   "parent": "pcgrad",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "GradNorm·CAGrad 등 다른 기울기 조정 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
