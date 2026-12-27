@@ -311101,12 +311101,17 @@
    "label": "nuScenes 검출 점수(NDS)",
    "parent": "nuscenes-benchmark",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "검출 정확도와 속성 오차를 합친 nuScenes 종합 지표.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "average-precision",
+    "bbox-iou",
+    "mean-average-precision"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "kitti-dataset",
@@ -317212,6 +317217,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "표현이 명시적이라 NeRF보다 메모리가 큰 점.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "center-distance-matching",
+   "label": "중심 거리 매칭",
+   "parent": "nds-metric",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "IoU 대신 중심 거리 임계값으로 검출을 매칭하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "tp-error-metrics",
+   "label": "참 양성 오차 지표",
+   "parent": "nds-metric",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "위치·크기·방향·속도·속성 오차를 원 단위로 재는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "tracking-metrics-tid-lgd",
+   "label": "추적 지표 TID·LGD",
+   "parent": "nds-metric",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "트랙 시작 지연과 가장 긴 검출 공백을 재는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "single-score-limits",
+   "label": "단일 종합 점수의 한계",
+   "parent": "nds-metric",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "하나의 숫자가 개별 안전 실패를 가리는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
