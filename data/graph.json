@@ -310382,12 +310382,16 @@
    "label": "추천 공정성과 집단별 지표",
    "parent": "reranking-constraints",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "인구통계 집단별 정확도·오차로 편향을 추적.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "recommendation-fairness",
+    "fairness-accuracy-tradeoff-recsys"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "score-normalization-outlier",
@@ -315188,6 +315192,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "이력이 없는 사용자를 클러스터 평균으로 표현.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "group-performance-difference",
+   "label": "집단 간 성능 차이",
+   "parent": "recsys-fairness-groups",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "집단별 오차의 차이를 공정성 지표로 쓰는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "two-sided-fairness-metrics",
+   "label": "양쪽 공정성 지표",
+   "parent": "recsys-fairness-groups",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소비자 효과와 제공자 노출을 함께 보는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "gini-coefficient-exposure",
+   "label": "지니 계수로 본 노출 불평등",
+   "parent": "recsys-fairness-groups",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "노출이 소수 항목에 몰린 정도를 재는 지표.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
