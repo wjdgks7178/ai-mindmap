@@ -310580,12 +310580,17 @@
    "label": "시간 순서 검증",
    "parent": "similarity-of-future-to-past",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "학습 기간 밖 성능을 재려고 시간 순으로 데이터를 나누는 법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "walk-forward-validation",
+    "backtesting-time-series",
+    "future-leakage-time-series"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "drift-adaptation-strategies",
@@ -315662,6 +315667,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "관측값 범위와 모수 범위의 차이.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "training-residual-optimism",
+   "label": "훈련 잔차의 낙관성",
+   "parent": "time-ordered-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훈련 오차가 실제 예측 오차보다 낮게 나오는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "horizon-specific-accuracy",
+   "label": "예측 기간별 정확도",
+   "parent": "time-ordered-validation",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "기간이 길수록 오차가 커지는 패턴.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
