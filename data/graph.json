@@ -310171,12 +310171,17 @@
    "label": "내적의 인기 편향",
    "parent": "candidate-generation-stage",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "크기가 큰 임베딩이 우대되어 인기 항목이 과추천되는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "cosine-similarity",
+    "dot-product-similarity",
+    "popularity-bias-loop"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "norm-exponent-similarity",
@@ -314773,6 +314778,30 @@
    "status": "planned",
    "priority": 3,
    "summary": "데이터 개정·오류 수정으로 모형이 바뀔 때의 기록과 영향.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "embedding-norm-monitoring",
+   "label": "임베딩 노름 점검",
+   "parent": "dot-product-popularity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "항목 노름 분포를 보고 인기 편향을 진단하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "unit-norm-equivalence",
+   "label": "정규화 시 동치 관계",
+   "parent": "dot-product-popularity-bias",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "단위 벡터에서 내적·코사인·제곱 유클리드가 같은 순위를 주는 이유.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
