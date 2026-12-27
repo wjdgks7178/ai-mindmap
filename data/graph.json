@@ -311202,12 +311202,16 @@
    "label": "보조 과제 학습",
    "parent": "negative-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "목표 과제를 돕기 위해 관련 과제를 함께 학습하는 설계.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "multi-task-loss-conflict",
+    "pretraining"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "mtl-gradient-magnitude-imbalance",
@@ -316716,6 +316720,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "GradNorm·CAGrad 등 다른 기울기 조정 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "hard-vs-soft-parameter-sharing",
+   "label": "하드·소프트 파라미터 공유",
+   "parent": "auxiliary-task-learning",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "은닉층을 공유하는 방식과 모델별 거리 벌점 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "future-as-auxiliary-target",
+   "label": "미래 정보를 보조 목표로",
+   "parent": "auxiliary-task-learning",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "예측 시점 이후에만 아는 특징을 학습 때만 쓰는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "quantization-smoothing-aux",
+   "label": "양자화 완화 보조 과제",
+   "parent": "auxiliary-task-learning",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이산 라벨 대신 연속 점수를 보조로 예측.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
