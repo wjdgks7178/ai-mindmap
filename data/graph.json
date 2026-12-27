@@ -311190,12 +311190,15 @@
    "label": "ForkMerge",
    "parent": "negative-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델을 가지로 나눠 과제 가중치를 찾고 합치는 NeurIPS 2023 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "negative-transfer"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "auxiliary-task-learning",
@@ -316756,6 +316759,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "이산 라벨 대신 연속 점수를 보조로 예측.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "target-validation-guided-merge",
+   "label": "목표 검증 기반 병합",
+   "parent": "forkmerge",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "검증 오차로 어떤 업데이트를 합칠지 정하는 방식.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "auxiliary-to-target-generalization",
+   "label": "보조에서 목표로의 일반화",
+   "parent": "forkmerge",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "보조 과제 학습이 목표 성능으로 이어지는 정도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "periodic-model-forking",
+   "label": "주기적 모델 분기",
+   "parent": "forkmerge",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델을 복제해 병렬 탐색하는 학습 틀.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
