@@ -310314,12 +310314,16 @@
    "label": "재순위 필터(낚시성 제거)",
    "parent": "reranking-constraints",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "분류기로 낚시성 항목을 목록에서 제거하는 방식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "clickbait-problem",
+    "clickbait-score-model"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "rerank-score-adjustment",
@@ -315000,6 +315004,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "후보가 늘수록 랭커 지연이 늘어나는 균형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "clickbait-classifier-threshold",
+   "label": "낚시성 분류기 임계값",
+   "parent": "rerank-filter-clickbait",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "오분류와 누락 사이에서 제거 기준을 정하는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "filter-audit-log",
+   "label": "필터 제거 로그 점검",
+   "parent": "rerank-filter-clickbait",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "걸러진 항목을 기록해 오탐을 확인하는 습관.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "explicit-dislike-filter",
+   "label": "명시적 싫어요 필터",
+   "parent": "rerank-filter-clickbait",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "사용자가 싫다고 한 항목을 목록에서 빼는 규칙.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
