@@ -311150,12 +311150,15 @@
    "label": "BEV 인지",
    "parent": "nuscenes-benchmark",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "여러 카메라를 위에서 본 지도 좌표로 합치는 방식.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "lidar-vs-camera"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "benchmark-generalization-limits-driving",
@@ -317393,6 +317396,54 @@
    "status": "planned",
    "priority": 3,
    "summary": "두 센서의 좌표를 정확히 맞추는 과정.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "bev-queries",
+   "label": "BEV 질의",
+   "parent": "bev-perception",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "조감도 격자의 각 칸에 대응하는 학습 가능한 질의.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "spatial-cross-attention-bev",
+   "label": "공간 교차 어텐션",
+   "parent": "bev-perception",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BEV 질의가 여러 카메라의 관련 영역을 가져오는 어텐션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "temporal-self-attention-bev",
+   "label": "시간 자기 어텐션",
+   "parent": "bev-perception",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "이전 BEV와 현재 BEV를 합쳐 시간 정보를 쓰는 어텐션.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "camera-only-depth-limit",
+   "label": "카메라 전용 깊이 추정의 한계",
+   "parent": "bev-perception",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "먼 거리·가려진 물체에서 깊이 오차가 커지는 문제.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
