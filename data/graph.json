@@ -310212,12 +310212,15 @@
    "label": "후보 단계 재현율",
    "parent": "candidate-generation-stage",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "후보 집합에 좋은 항목이 들어 있는지 재는 지표.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "candidate-generation-recall"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "query-embedding",
@@ -314921,6 +314924,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "노출이 전체 항목에 고르게 퍼진 정도.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "choosing-k-candidates",
+   "label": "후보 개수 K 정하기",
+   "parent": "recall-at-k-candidates",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "K를 늘릴 때 재현율 이득과 랭커 비용의 균형.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "hybrid-cf-gnn-retrieval",
+   "label": "협업 필터링 + GNN 하이브리드 검색",
+   "parent": "recall-at-k-candidates",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상호작용 많은 항목과 콜드스타트를 각각 맡기는 구성.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "offline-vs-online-recsys-metrics",
+   "label": "오프라인 지표와 온라인 실험",
+   "parent": "recall-at-k-candidates",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "과거 로그 지표가 새로움·장기 만족을 못 잡는 한계.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
