@@ -310755,12 +310755,16 @@
    "label": "모델 영향 측정용 홀드아웃",
    "parent": "performative-prediction",
    "domain": "time-series-forecasting",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "모델을 쓰지 않는 집단을 남겨 배포 영향을 재는 방법.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "ab-testing",
+    "performative-prediction"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "y2k-problem",
@@ -318086,6 +318090,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "우회하기 어려운 신호를 입력에 쓰는 방어.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "permanent-holdout-group",
+   "label": "영구 홀드아웃 집단",
+   "parent": "holdout-for-model-impact",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "소규모 집단을 계속 모델 없이 두어 장기 효과를 감시.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "interference-spillover",
+   "label": "간섭·전파 효과",
+   "parent": "holdout-for-model-impact",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "모델 영향이 홀드아웃 집단으로 새는 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "holdout-sizing-power",
+   "label": "홀드아웃 크기와 검정력",
+   "parent": "holdout-for-model-impact",
+   "domain": "time-series-forecasting",
+   "status": "planned",
+   "priority": 3,
+   "summary": "효과를 검출할 최소 크기를 정하는 일.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
