@@ -310398,12 +310398,16 @@
    "label": "점수 정규화와 이상치",
    "parent": "score-calibration-across-sources",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "이상치 하나가 나머지를 압축하는 문제.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "outlier-handling",
+    "sigma-min-max"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "score-distribution-drift",
@@ -315269,6 +315273,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "RRF로 합친 뒤 의미 재랭커를 쓰는 파이프라인.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "score-clipping",
+   "label": "점수 클리핑",
+   "parent": "score-normalization-outlier",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "상한·하한을 넘는 점수를 잘라 정규화 충격을 줄이기.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "z-score-fusion",
+   "label": "z-점수 결합",
+   "parent": "score-normalization-outlier",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "평균·표준편차로 점수를 환산해 합치는 방법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "top-n-normalization",
+   "label": "상위 N개 내 정규화",
+   "parent": "score-normalization-outlier",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "결과 상위 N개 안에서만 min-max를 계산하는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
