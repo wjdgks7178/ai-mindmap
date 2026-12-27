@@ -311177,12 +311177,16 @@
    "label": "기울기 충돌",
    "parent": "negative-transfer",
    "domain": "physical-ai",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "과제별 기울기가 반대 방향을 향하는 현상과 코사인 유사도 정의.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "multi-task-loss-conflict",
+    "cosine-similarity"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "pcgrad",
@@ -318006,6 +318010,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "인수한 뒤에도 소프트웨어·정비가 이어지는지.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "gradient-cosine-logging",
+   "label": "기울기 코사인 로깅",
+   "parent": "gradient-conflict-mtl",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "훈련 중 과제별 기울기 코사인을 기록하는 진단법.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "curvature-and-conflict",
+   "label": "곡률과 충돌",
+   "parent": "gradient-conflict-mtl",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "높은 곡률이 충돌의 해로움을 키우는 이유.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "task-grouping-mtl",
+   "label": "과제 그룹핑",
+   "parent": "gradient-conflict-mtl",
+   "domain": "physical-ai",
+   "status": "planned",
+   "priority": 3,
+   "summary": "함께 학습해도 되는 과제끼리 묶는 방법.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
