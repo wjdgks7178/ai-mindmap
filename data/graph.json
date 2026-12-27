@@ -310434,12 +310434,17 @@
    "label": "순위 결합 vs 점수 결합",
    "parent": "score-calibration-across-sources",
    "domain": "recommender-systems",
-   "status": "planned",
+   "status": "done",
    "priority": 3,
    "summary": "RRF와 가중합의 장단점 비교.",
    "aka": [],
-   "related": [],
-   "added": "2026-12-26"
+   "related": [
+    "rrf",
+    "hybrid-search",
+    "weighted-rrf"
+   ],
+   "added": "2026-12-26",
+   "done": "2026-12-27"
   },
   {
    "id": "emh-weak-semistrong-strong",
@@ -315228,6 +315233,42 @@
    "status": "planned",
    "priority": 3,
    "summary": "노출이 소수 항목에 몰린 정도를 재는 지표.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "score-range-mismatch",
+   "label": "점수 범위 불일치",
+   "parent": "rank-fusion-vs-score-fusion",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "BM25·벡터·재랭커 점수의 눈금이 서로 다른 문제.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "rrf-query-count-ceiling",
+   "label": "RRF 점수 상한과 질의 수",
+   "parent": "rank-fusion-vs-score-fusion",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "합치는 질의가 많을수록 최대 점수가 커지는 성질.",
+   "aka": [],
+   "related": [],
+   "added": "2026-12-27"
+  },
+  {
+   "id": "fusion-then-rerank",
+   "label": "결합 후 재랭킹 순서",
+   "parent": "rank-fusion-vs-score-fusion",
+   "domain": "recommender-systems",
+   "status": "planned",
+   "priority": 3,
+   "summary": "RRF로 합친 뒤 의미 재랭커를 쓰는 파이프라인.",
    "aka": [],
    "related": [],
    "added": "2026-12-27"
