@@ -311937,12 +311937,16 @@
       "label": "로봇 반응 시간 Tr",
       "parent": "protective-separation-distance",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "스캔·지연·감독·작동 시간을 합친 반응 시간 구성.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "protective-separation-distance",
+        "robot-stopping-distance"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "robot-stopping-distance",
@@ -319815,6 +319819,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "본질 안전 설계 → 안전 기능 → 방호·표시의 우선순위.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "reaction-time-measurement-method",
+      "label": "반응 시간 측정 방법",
+      "parent": "robot-reaction-time",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "물리 아바타·보조 트리거로 감지에서 정지 신호까지 지연을 반복 측정하는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "position-reporting-delay",
+      "label": "위치 보고 지연",
+      "parent": "robot-reaction-time",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "사람·로봇 위치가 늦게 전달돼 실제보다 멀리 있다고 오판하는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sensor-update-rate-and-margin",
+      "label": "센서 갱신율과 안전 여유",
+      "parent": "robot-reaction-time",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "갱신 간격 동안 줄어드는 거리를 분리 거리에 반영하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "safety-controller-processing-time",
+      "label": "안전 컨트롤러 처리 시간",
+      "parent": "robot-reaction-time",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "Tsup 항목. 안전 PLC·릴레이가 신호를 처리하는 시간.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "worst-case-reaction-time-statistics",
+      "label": "최악값 통계 반응 시간",
+      "parent": "robot-reaction-time",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "평균이 아니라 최댓값·신뢰구간으로 Tr을 정하는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
