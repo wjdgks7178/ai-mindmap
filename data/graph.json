@@ -315713,12 +315713,16 @@
       "label": "질의 타워 실시간 서빙",
       "parent": "query-embedding",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자 임베딩을 요청 시 계산하는 구조.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "query-embedding",
+        "softmax-dnn-recommender"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "session-watch-time-objective",
@@ -327008,6 +327012,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "상호작용 항목을 정규화한 정답 분포.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "precomputed-item-embeddings",
+      "label": "항목 임베딩 사전 계산",
+      "parent": "query-tower-serving",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정적 항목 임베딩을 오프라인으로 저장.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "query-time-inference-cost",
+      "label": "질의 시점 추론 비용",
+      "parent": "query-tower-serving",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "요청마다 신경망을 돌리는 지연.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ann-retrieval-after-query",
+      "label": "질의 후 근사 최근접 검색",
+      "parent": "query-tower-serving",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의 임베딩으로 항목 색인을 검색.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cold-start-query-handling",
+      "label": "콜드 스타트 질의 처리",
+      "parent": "query-tower-serving",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특징만으로 임베딩을 만드는 이점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "serving-cost-vs-features",
+      "label": "특징 활용과 서빙 비용",
+      "parent": "query-tower-serving",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의 특징이 많을수록 비싸짐.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
