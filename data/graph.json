@@ -311566,12 +311566,17 @@
       "label": "PACL 청크 비평가",
       "parent": "mixed-quality-data",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "행동 덩어리 단위로 점수를 매겨 품질 조건을 만드는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "action-chunking",
+        "diffusion-policy",
+        "offline-rl"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "quality-conditioned-policy",
@@ -319365,6 +319370,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "모델이 먼저 라벨을 달고 사람이 고치는 어노테이션 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "temporal-difference-learning",
+      "label": "시간차(TD) 학습",
+      "parent": "pacl-chunk-critic",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "다음 단계의 추정값으로 현재 가치를 갱신하는 강화학습의 기본 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "future-latent-prediction-auxiliary",
+      "label": "미래 잠재 예측 보조 과제",
+      "parent": "pacl-chunk-critic",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가치 추정에 더 풍부한 지도 신호를 주려고 미래 상태를 예측시키는 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "chunk-level-q-value",
+      "label": "청크 단위 Q값",
+      "parent": "pacl-chunk-critic",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "행동 하나가 아닌 행동열 전체의 가치를 매기는 Q 함수.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "learning-from-autonomous-rollouts",
+      "label": "자율 롤아웃 기반 정책 개선",
+      "parent": "pacl-chunk-critic",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "사람 교정 없이 배포 중 쌓인 기록만으로 정책을 개선하는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sparse-reward-value-estimation",
+      "label": "희박한 보상과 가치 추정 불안정",
+      "parent": "pacl-chunk-critic",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "보상이 드물 때 오프라인 RL이 흔들리는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
