@@ -314570,12 +314570,17 @@
       "label": "필터 카디널리티와 쿼리 플래너",
       "parent": "pre-vs-post-filter",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "일치 수 추정으로 직접 계산과 그래프 탐색을 고르는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "pre-vs-post-filter",
+        "payload-index",
+        "acorn-filtered-search"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "acorn-filtered-search",
@@ -324493,6 +324498,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "필터 검색 품질을 점검하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "full-scan-threshold",
+      "label": "전체 스캔 임계값",
+      "parent": "filter-cardinality-planner",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "일치 수가 적으면 직접 계산하는 기준.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "per-segment-planning",
+      "label": "세그먼트별 계획",
+      "parent": "filter-cardinality-planner",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세그먼트마다 다른 전략을 고르는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "selectivity-vs-cardinality",
+      "label": "선택도와 카디널리티",
+      "parent": "filter-cardinality-planner",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비율과 개수의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "batch-filter-sharing",
+      "label": "배치 필터 공유",
+      "parent": "filter-cardinality-planner",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 필터의 배치 질의가 중간 결과를 공유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "planner-threshold-config",
+      "label": "플래너 임계값 설정",
+      "parent": "filter-cardinality-planner",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전역·컬렉션별 임계값 조정.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
