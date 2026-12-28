@@ -312029,12 +312029,16 @@
       "label": "2D 안전 레이저 스캐너",
       "parent": "speed-separation-monitoring",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "고정 구역 감시에 흔한 센서와 PLd 등급.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "intrusion-distance-c",
+        "performance-level-pl"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "safety-3d-sensors",
@@ -320198,6 +320202,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "기계 안전 PL과 기능 안전 SIL 등급의 차이와 대응.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "protective-vs-warning-field",
+      "label": "보호 필드 vs 경고 필드",
+      "parent": "safety-laser-scanner",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정지용 안전 영역과 알림·감속용 비안전 영역의 구분.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "scanner-response-time-formula",
+      "label": "스캐너 응답 시간 계산",
+      "parent": "safety-laser-scanner",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "(스캔 주기+간섭 모드)×샘플 수+출력 시간으로 구하는 식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tolerance-zone-and-reflection-addition",
+      "label": "허용 오차 영역과 반사 가산",
+      "parent": "safety-laser-scanner",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "필드 경계에 더해지는 TZ와 재귀 반사면 가산 ZR.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "scanner-type-3-vs-light-curtain-type-4",
+      "label": "Type 3 스캐너 vs Type 4 광 커튼",
+      "parent": "safety-laser-scanner",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "PL d/SIL 2와 PL e/SIL 3 요구 수준에 따른 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "scanner-blind-spot-and-mounting",
+      "label": "스캐너 사각과 설치 높이",
+      "parent": "safety-laser-scanner",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "275° 스캔 사각과 다리 감지용 300 mm 설치 규칙.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
