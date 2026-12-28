@@ -312790,12 +312790,16 @@
       "label": "유한 차분 기울기 검증",
       "parent": "differentiable-simulation",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "자동 미분 기울기를 수치 차분과 비교해 검증하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "differentiable-simulation",
+        "contact-gradient-problem"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "implicit-differentiation-physics",
@@ -323324,6 +323328,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "순방향은 그대로 두고 기울기만 바꾸는 접근.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "complex-step-differentiation",
+      "label": "복소수 스텝 미분",
+      "parent": "finite-difference-check",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보폭 반올림 문제 없이 기계 정밀도에 가까운 기울기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "directional-derivative-check",
+      "label": "방향 도함수 검사",
+      "parent": "finite-difference-check",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무작위 방향 하나로 기울기를 비교하는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "gradient-check-near-discontinuity",
+      "label": "불연속 근처 기울기 검사",
+      "parent": "finite-difference-check",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "접촉 경계에서 검사가 흔들리는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "gradient-check-tolerance",
+      "label": "허용 오차 정하기",
+      "parent": "finite-difference-check",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "손실 크기와 자료형에 따라 정하는 허용 오차.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
