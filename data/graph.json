@@ -311073,12 +311073,16 @@
       "label": "동일 가중 기준선",
       "parent": "combining-forecasts",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "단순 평균을 기준선으로 삼아야 하는 이유.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "forecast-skill-score",
+        "m4-competition"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "probabilistic-forecast-combination",
@@ -318660,6 +318664,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "임계값·임베딩·재순위를 서로 다른 팀이 맡아 회귀를 못 잡는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "comb-benchmark-m4",
+      "label": "M4의 Comb 기준선",
+      "parent": "equal-weight-baseline",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "단순·Holt·감쇠 지수평활 평균. 17개만 이긴 M4의 합격선.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "median-trimmed-mean-combination",
+      "label": "중앙값·절사 평균 결합",
+      "parent": "equal-weight-baseline",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "극단 예측에 덜 민감한 결합 규칙과 평균과의 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "number-of-models-in-average",
+      "label": "평균에 넣을 모형 수",
+      "parent": "equal-weight-baseline",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "모형이 많을수록 선택 변동이 줄지만 한계효용은 줄어드는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "combination-compute-cost",
+      "label": "결합의 연산 비용",
+      "parent": "equal-weight-baseline",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정확도 이득 대비 학습·추론 시간이 수백 배 차이 나는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "model-pruning-before-averaging",
+      "label": "평균 전 나쁜 모형 제거",
+      "parent": "equal-weight-baseline",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "터무니없는 모형을 걸러낸 뒤 평균하는 절사형 접근.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
