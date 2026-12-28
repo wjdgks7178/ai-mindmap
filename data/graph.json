@@ -315403,12 +315403,17 @@
       "label": "뉴스 분해",
       "parent": "dynamic-factor-model",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 발표가 추정을 얼마나 움직였는지 지표별로 나누기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "dynamic-factor-model",
+        "publication-lag",
+        "data-vintage"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "factor-structure-break",
@@ -325990,6 +325995,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "대규모 패널에서 강건한 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "news-definition",
+      "label": "뉴스의 정의",
+      "parent": "nowcast-news-decomposition",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "발표값과 모형 예상의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ragged-edge",
+      "label": "들쭉날쭉한 끝",
+      "parent": "nowcast-news-decomposition",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지표마다 마지막 관측 시점이 다른 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "news-impact-grouping",
+      "label": "뉴스 영향 그룹별 합산",
+      "parent": "nowcast-news-decomposition",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "산출·노동시장 등 그룹으로 영향을 묶어 보기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "nowcast-as-data-flow",
+      "label": "데이터 흐름 읽기로서의 나우캐스트",
+      "parent": "nowcast-news-decomposition",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단일 예측이 아니라 발표 흐름의 해석 틀.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "model-dependent-weights",
+      "label": "모형 의존 가중치",
+      "parent": "nowcast-news-decomposition",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모형에 따라 지표 기여가 달라지는 한계.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
