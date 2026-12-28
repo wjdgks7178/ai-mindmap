@@ -312152,12 +312152,16 @@
       "label": "군집 회전으로 교대 덮기",
       "parent": "robot-uptime",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 대가 번갈아 충전하며 한 교대를 채우는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "fast-charging-battery-robots",
+        "runtime-to-charge-ratio"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "uptime-claim-verification",
@@ -320774,6 +320778,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "급속 충전 배터리의 트레이드오프를 따지는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fleet-size-formula-definition",
+      "label": "군집 대수 식의 정의 주의",
+      "parent": "fleet-rotation-coverage",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "식에 가정(연속 가동 vs 충전 포함 사이클)을 명시해야 하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "runtime-derating-factors",
+      "label": "런타임 감쇠 요인",
+      "parent": "fleet-rotation-coverage",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "적재·온도·배터리 건강도·전장이 명목 런타임을 줄이는 정도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "opportunity-charging-vs-hot-swap",
+      "label": "기회 충전 vs 핫스왑",
+      "parent": "fleet-rotation-coverage",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "짧은 충전을 틈틈이 하는 방식과 배터리 교체 방식의 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "charging-staggering",
+      "label": "충전 시각 엇갈리게 하기",
+      "parent": "fleet-rotation-coverage",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "충전기 대기열을 피하려 로봇별 충전 시점을 분산하는 운영.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "battery-state-of-health-replacement",
+      "label": "배터리 건강도와 교체 시점",
+      "parent": "fleet-rotation-coverage",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "건강도 80~85% 기준과 3~5년차 교체 계획.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
