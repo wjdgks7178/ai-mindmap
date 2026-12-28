@@ -312783,12 +312783,17 @@
       "label": "로봇별 구동기 모델의 한계",
       "parent": "unmodeled-dynamics",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 기계마다 측정을 다시 해야 하는 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "actuator-network",
+        "cross-embodiment-learning",
+        "urdf-only-policy-failure"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "finite-difference-check",
@@ -323572,6 +323577,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "모델·GPU가 달라 수치를 직접 비교하면 안 되는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "generalized-actuator-networks",
+      "label": "일반화 액추에이터 네트워크",
+      "parent": "robot-specific-actuator-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치 궤적만으로 구동기 모델을 학습하는 GenAN.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "torque-sensor-requirement",
+      "label": "토크 센서 요건",
+      "parent": "robot-specific-actuator-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토크 라벨이 필요한 모델의 적용 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "excitation-bandwidth-limit",
+      "label": "가진 대역 한계",
+      "parent": "robot-specific-actuator-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구조적 제약으로 식별에 쓸 주파수가 제한되는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pneumatic-muscle-robot",
+      "label": "공압 인공근육 로봇",
+      "parent": "robot-specific-actuator-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마찰·히스테리시스가 큰 PAMY2 사례.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "per-robot-recalibration-cost",
+      "label": "기계별 재보정 비용",
+      "parent": "robot-specific-actuator-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 로봇마다 측정·식별을 반복하는 비용.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
