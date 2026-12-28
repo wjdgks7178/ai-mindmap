@@ -311985,12 +311985,16 @@
       "label": "침입 거리 C",
       "parent": "protective-separation-distance",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "센서 해상도 이하로 손가락이 닿는 여유 거리.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "human-approach-speed-1600",
+        "protective-separation-distance"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "speed-limit-shrinks-distance",
@@ -320007,6 +320011,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "달리기·미끄러짐 등 가정을 넘는 접근을 다루는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "reaching-distance-dds",
+      "label": "도달 거리 D_DS",
+      "parent": "intrusion-distance-c",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "2024판에서 침입 거리 C를 대체하는 감지 전 도달 거리.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "detection-capability-resolution",
+      "label": "감지 능력(해상도)",
+      "parent": "intrusion-distance-c",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "센서가 감지할 수 있는 가장 작은 물체 크기 d.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "arm-reach-through-wide-grid",
+      "label": "넓은 격자 사이 팔 도달",
+      "parent": "intrusion-distance-c",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "40~70 mm 해상도에서 팔이 깊이 들어올 수 있다는 가정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "horizontal-vs-vertical-field",
+      "label": "수평 vs 수직 감지 영역",
+      "parent": "intrusion-distance-c",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "설치 방향에 따라 달라지는 침입 거리 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "resolution-vs-layout-space",
+      "label": "해상도와 설비 배치 공간",
+      "parent": "intrusion-distance-c",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "높은 해상도가 안전거리와 면적을 줄이는 트레이드오프.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
