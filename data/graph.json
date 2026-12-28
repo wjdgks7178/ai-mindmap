@@ -315452,12 +315452,17 @@
       "label": "미완성 분기 처리",
       "parent": "bridge-equation",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분기 3개월 중 일부만 나왔을 때 평균·보충하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "bridge-equation",
+        "quarterly-average-transform",
+        "ragged-edge-data"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "pseudo-real-time-backtest",
@@ -326763,6 +326768,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "GDP 집계 기준과 월 지표 기준을 맞추기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "auxiliary-ar-bic",
+      "label": "보조 AR(BIC) 채우기",
+      "parent": "incomplete-quarter-flag",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AR 모형과 BIC로 빠진 월을 예측.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "partial-month-information",
+      "label": "부분 월 정보 무시",
+      "parent": "incomplete-quarter-flag",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "일·주 자료를 월평균으로만 쓰는 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "actual-vs-forecast-share",
+      "label": "실제와 예측의 비중 표시",
+      "parent": "incomplete-quarter-flag",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분기 값 중 예측 비중을 함께 보고.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fill-rule-documentation",
+      "label": "채우기 규칙 기록",
+      "parent": "incomplete-quarter-flag",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어떤 규칙을 썼는지 평가에서도 동일 적용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "factor-augmented-ar-monthly",
+      "label": "요인 확장 자기회귀",
+      "parent": "incomplete-quarter-flag",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "요인으로 월별 계열을 예측해 채우기.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
