@@ -312120,12 +312120,16 @@
       "label": "런타임 대 충전 비율",
       "parent": "robot-uptime",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "운전 시간 ÷ 충전 시간. Digit 4 2:1 → Digit 5 10:1 주장.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "fast-charging-battery-robots",
+        "uptime-claim-verification"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "fast-charging-battery-robots",
@@ -320646,6 +320650,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "잔존·이용률 시나리오를 여러 개 두고 비용을 비교하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "theoretical-uptime-formula",
+      "label": "이론 가동률 공식 R/(R+1)",
+      "parent": "runtime-to-charge-ratio",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "런타임 대 충전 비율에서 가동률 상한을 구하는 식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "charger-dock-queueing",
+      "label": "충전 도크 대기",
+      "parent": "runtime-to-charge-ratio",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "충전기 수가 부족할 때 대기 시간이 가동률을 깎는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fast-charge-battery-cycle-life",
+      "label": "급속 충전과 배터리 사이클 수명",
+      "parent": "runtime-to-charge-ratio",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "잦은 급속 충전이 팩 수명에 주는 영향과 미공개 데이터.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cost-per-runtime-hour-vs-productive-hour",
+      "label": "런타임 시간당 비용 vs 유용 시간당 비용",
+      "parent": "runtime-to-charge-ratio",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "런타임 시간이 곧 생산 시간이 아닌 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "battery-spec-disclosure-gap",
+      "label": "배터리 사양 공개 공백",
+      "parent": "runtime-to-charge-ratio",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "kWh·충전 전력이 비공개일 때 주장 검증이 어려운 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
