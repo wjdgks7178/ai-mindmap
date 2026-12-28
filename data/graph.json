@@ -315468,12 +315468,16 @@
       "label": "지수 알몬 가중치",
       "parent": "midas-regression",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모수 2개로 시차 가중치 곡선을 만드는 함수.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "midas-regression",
+        "dynamic-factor-model"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "beta-lag-weights",
@@ -326055,6 +326059,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "모형에 따라 지표 기여가 달라지는 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "almon-lag-polynomial",
+      "label": "알몬 다항식",
+      "parent": "exponential-almon-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지수형이 아닌 기본 알몬 시차 다항식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "nls-estimation-midas",
+      "label": "MIDAS의 NLS 추정",
+      "parent": "exponential-almon-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비선형이라 OLS 대신 NLS가 필요한 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "parameter-proliferation",
+      "label": "모수 증식",
+      "parent": "exponential-almon-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시차마다 계수를 두면 모수가 폭증.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "frequency-ratio-choice",
+      "label": "주기 비율에 따른 선택",
+      "parent": "exponential-almon-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 비율에는 시차 함수, 작은 비율에는 제한 없는 모형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "lutkepohl-1981-almon",
+      "label": "Lütkepohl(1981) 지수 알몬",
+      "parent": "exponential-almon-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "논문이 인용한 지수 알몬 형태.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
