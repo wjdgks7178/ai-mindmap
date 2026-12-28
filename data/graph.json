@@ -311214,12 +311214,16 @@
       "label": "주행 벤치마크의 일반화 한계",
       "parent": "nuscenes-benchmark",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "두 도시 데이터로는 다른 환경 성능을 보장 못 함.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "open-loop-vs-closed-loop-driving-eval",
+        "shortcut-learning"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "gradient-conflict-mtl",
@@ -318917,6 +318921,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "데이터셋 궤적 비교와 시뮬레이터 주행의 평가 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ego-status-shortcut",
+      "label": "자차 상태 지름길",
+      "parent": "benchmark-generalization-limits-driving",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "속도 같은 자차 상태만으로 계획을 맞히는 현상. nuScenes 점수 해석의 함정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "navsim-benchmark",
+      "label": "NAVSIM 벤치마크",
+      "parent": "benchmark-generalization-limits-driving",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "쉬운 장면을 걸러 지름길을 겨냥한 비반응형 시뮬레이션 평가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bench2drive-benchmark",
+      "label": "Bench2Drive 벤치마크",
+      "parent": "benchmark-generalization-limits-driving",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "CARLA 기반 닫힌 고리 엔드투엔드 주행 평가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "on-road-trajectory-metric",
+      "label": "도로 이탈 지표",
+      "parent": "benchmark-generalization-limits-driving",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "예측 궤적이 도로 위에 머무는지 보는 보완 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "driving-distribution-shift-testing",
+      "label": "분포 밖 주행 시험",
+      "parent": "benchmark-generalization-limits-driving",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "다른 도시·기상·희귀 상황에서 모델을 따로 시험하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
