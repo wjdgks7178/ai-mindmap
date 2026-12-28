@@ -312391,12 +312391,16 @@
       "label": "마찰 원뿔과 접촉 힘",
       "parent": "whole-body-control",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "접촉 힘이 마찰 한계 이내여야 하는 제약.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "hierarchical-qp-wbc",
+        "whole-body-control"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "wbc-realtime-budget",
@@ -321481,6 +321485,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "전신 규모 QP를 실시간 제어 주기로 푸는 조건.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "friction-pyramid-approximation",
+      "label": "마찰 피라미드 근사",
+      "parent": "friction-cone-contact",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "원뿔을 다각형으로 바꿔 선형 제약으로 만드는 방법과 보수성.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "contact-wrench-cone",
+      "label": "접촉 렌치 원뿔",
+      "parent": "friction-cone-contact",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "여러 접촉의 합 힘·토크가 이루는 6차원 원뿔.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "unilateral-contact-constraint",
+      "label": "단방향 접촉 제약",
+      "parent": "friction-cone-contact",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "바닥은 밀기만 하고 당기지 못한다는 조건.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "friction-coefficient-uncertainty",
+      "label": "마찰 계수 불확실성",
+      "parent": "friction-cone-contact",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "젖은 바닥 등에서 μ를 보수적으로 잡는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "qp-inverse-dynamics-contact-forces",
+      "label": "QP 역동역학과 접촉력",
+      "parent": "friction-cone-contact",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가속도·토크·접촉력을 변수로 하는 제어 구성.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
