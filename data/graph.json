@@ -314604,12 +314604,16 @@
       "label": "멀티테넌시: 컬렉션 하나 + 테넌트 인덱스",
       "parent": "pre-vs-post-filter",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "고객마다 컬렉션을 만들지 않고 테넌트 필드로 나누는 설계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "payload-index",
+        "filter-cardinality-planner"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "uniformity-tolerance-dilemma",
@@ -324558,6 +324562,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "전역·컬렉션별 임계값 조정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tenant-isolation-by-filter",
+      "label": "필터 기반 테넌트 격리",
+      "parent": "multitenancy-single-collection",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "격리를 필터에 의존할 때의 위험과 require_tenant_filter.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tiered-multitenancy",
+      "label": "계층형 멀티테넌시",
+      "parent": "multitenancy-single-collection",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대체 샤드와 전용 샤드 승격.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "custom-sharding-shard-key",
+      "label": "사용자 정의 샤딩과 shard_key",
+      "parent": "multitenancy-single-collection",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "테넌트별 샤드로 격리를 높이는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tenant-index-colocation",
+      "label": "테넌트 인덱스 동일 위치 배치",
+      "parent": "multitenancy-single-collection",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 테넌트 벡터를 디스크에 모아 읽기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "payload-m-zero-global-index",
+      "label": "payload_m·m=0 설정",
+      "parent": "multitenancy-single-collection",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전역 인덱스를 없애고 테넌트별 연결만 만드는 설정.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
