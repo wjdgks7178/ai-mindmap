@@ -311583,12 +311583,17 @@
       "label": "품질 조건화 정책",
       "parent": "mixed-quality-data",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Q값을 품질 단계로 바꿔 정책을 유도.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "advantage-function",
+        "classifier-free-guidance",
+        "pacl-chunk-critic"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "demo-weighting-filtering",
@@ -319430,6 +319435,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "보상이 드물 때 오프라인 RL이 흔들리는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "decision-transformer",
+      "label": "Decision Transformer",
+      "parent": "quality-conditioned-policy",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "원하는 수익을 입력으로 받아 행동 시퀀스를 생성하는 RL의 시퀀스 모델링 접근.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "recap-advantage-conditioned",
+      "label": "RECAP(어드밴티지 조건화 학습)",
+      "parent": "quality-conditioned-policy",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "경험과 교정을 어드밴티지 조건 정책으로 학습하는 π*0.6의 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "human-correction-as-positive-label",
+      "label": "사람 교정을 양의 라벨로",
+      "parent": "quality-conditioned-policy",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "원격 개입 행동을 어드밴티지 양으로 강제해 학습하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "advantage-threshold-regularization",
+      "label": "어드밴티지 임계값 정규화",
+      "parent": "quality-conditioned-policy",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가이던스 가중 대신 임계값으로 정규화와 최적성을 절충.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "return-conditioned-policy",
+      "label": "수익 조건화 정책",
+      "parent": "quality-conditioned-policy",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "목표 수익을 입력으로 주어 그만한 성능의 행동을 꺼내는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
