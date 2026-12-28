@@ -314652,12 +314652,16 @@
       "label": "τ 튜닝과 검색 재현율",
       "parent": "contrastive-temperature",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "온도 값을 바꿔 가며 검색 성능을 비교하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "contrastive-temperature",
+        "llm-temperature"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "cross-encoder-mining-margin",
@@ -324750,6 +324754,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "중복 검사 모델에서 고정 온도를 쓴 사례.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "simcse-temperature-ablation",
+      "label": "SimCSE 온도 절제",
+      "parent": "tau-tuning-retrieval",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "τ별 STS-B 성능 곡선.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "retriever-temperature-conventions",
+      "label": "검색기 온도 관행",
+      "parent": "tau-tuning-retrieval",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0.01~0.05 범위와 사용 사례.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "temperature-hard-negative-shift",
+      "label": "어려운 부정 예와 최적 τ 이동",
+      "parent": "tau-tuning-retrieval",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어려움이 올라가면 낮은 τ가 최적.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "distillation-teacher-temperature",
+      "label": "증류 교사 온도",
+      "parent": "tau-tuning-retrieval",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학생과 교사에 다른 τ를 쓰는 설정.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
