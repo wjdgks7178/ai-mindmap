@@ -312562,12 +312562,17 @@
       "label": "걷기-구르기 전환 제어",
       "parent": "wheel-legged-hybrid",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "하나의 학습 제어기로 모드를 부드럽게 바꾸는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "cost-of-transport-metric",
+        "learning-based-wbc",
+        "wheel-legged-hybrid"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "privileged-learning-locomotion",
@@ -322384,6 +322389,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "한국·유럽 규정이 달라 사양에 지역을 명시해야 하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "wheel-base-trajectory-decomposition",
+      "label": "바퀴·몸통 궤적 분리",
+      "parent": "walk-drive-transition-control",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "계획 문제를 둘로 나눠 실시간 MPC를 가능하게 하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "terrain-based-mode-selection",
+      "label": "지형 기반 모드 선택",
+      "parent": "walk-drive-transition-control",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "구르기·걷기·혼합을 지형 인식으로 고르는 로직.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "self-locking-wheel-leg-actuator",
+      "label": "자체 잠금 휠-다리 구동기",
+      "parent": "walk-drive-transition-control",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "푸시 로드로 하중 아래에서도 모드 전환을 안정화하는 기구.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "transition-balance-and-contact-change",
+      "label": "전환 순간의 균형과 접촉 변화",
+      "parent": "walk-drive-transition-control",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "바퀴 접촉에서 발 접촉으로 바뀔 때의 무게중심·마찰 조건.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "unified-rl-policy-multi-mode",
+      "label": "다중 모드 통합 RL 정책",
+      "parent": "walk-drive-transition-control",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "하나의 학습 정책이 걷기·구르기·변형을 모두 다루는 접근.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
