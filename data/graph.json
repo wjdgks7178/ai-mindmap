@@ -312717,12 +312717,16 @@
       "label": "액추에이터 네트워크",
       "parent": "unmodeled-dynamics",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "위치·속도 오차 이력으로 구동기 토크를 예측하는 신경망 모델.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "sim-to-real",
+        "anymal-robot"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "series-elastic-actuator",
@@ -323067,6 +323071,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "건물·도구를 로봇에 맞추는 대안.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "system-identification-pd",
+      "label": "PD 모델 식별",
+      "parent": "actuator-network",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "해석적 모터 모델의 파라미터를 측정으로 맞추는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "self-supervised-torque-labels",
+      "label": "토크 라벨 자기지도 수집",
+      "parent": "actuator-network",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실제 로봇 토크 측정으로 라벨을 얻는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "torque-free-actuator-net",
+      "label": "토크 없는 액추에이터 네트워크",
+      "parent": "actuator-network",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토크 센서 없이 쓰는 변형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "hybrid-simulator-speed",
+      "label": "하이브리드 시뮬레이터 속도",
+      "parent": "actuator-network",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "강체 + 신경망 구동기로 초당 50만 스텝.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "actuator-history-vs-lstm",
+      "label": "이력 입력 대 LSTM",
+      "parent": "actuator-network",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "명시적 이력과 순환 신경망 중 무엇이 나은가.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
