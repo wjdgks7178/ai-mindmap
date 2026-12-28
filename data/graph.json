@@ -315685,12 +315685,16 @@
       "label": "소프트맥스 DNN 추천",
       "parent": "query-embedding",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "코퍼스 전체 항목에 대한 확률을 출력해 학습하는 추천 모델.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "query-embedding",
+        "dot-product-popularity-bias"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "dense-vs-sparse-features",
@@ -326956,6 +326960,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "0<α<1로 노름 영향 줄이기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "folding-problem",
+      "label": "폴딩 문제",
+      "parent": "softmax-dnn-recommender",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성만 학습하면 무관한 그룹의 임베딩이 겹침.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "negative-sampling-recsys",
+      "label": "추천의 부정 샘플링",
+      "parent": "softmax-dnn-recommender",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양성 전부 + 부정 일부로 기울기를 근사.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "mf-vs-dnn-tradeoff",
+      "label": "행렬 분해 대 DNN 절충",
+      "parent": "softmax-dnn-recommender",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확장성·콜드 스타트·서빙 비용 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "multi-hot-target",
+      "label": "멀티핫 정답 벡터",
+      "parent": "softmax-dnn-recommender",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상호작용 항목을 정규화한 정답 분포.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
