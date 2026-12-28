@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-27",
+  "updated": "2026-12-28",
   "nodes": [
     {
       "id": "ai",
@@ -310313,12 +310313,15 @@
       "label": "랭킹 모델의 풍부한 특징",
       "parent": "scoring-ranking-stage",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "후보가 적으니 더 많은 특징과 복잡한 모델을 쓸 수 있음.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "generator-score-as-feature"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "rerank-filter-clickbait",
@@ -318536,6 +318539,66 @@
       "aka": [],
       "related": [],
       "added": "2026-12-27"
+    },
+    {
+      "id": "impression-frequency-features",
+      "label": "노출 빈도 특징",
+      "parent": "rank-model-feature-richness",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "최근 보여 줬는데 안 본 항목을 강등해 목록에 변화를 주는 특징.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "user-item-history-features",
+      "label": "사용자×항목 과거 관계 특징",
+      "parent": "rank-model-feature-richness",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "이 채널·주제를 몇 번, 언제 마지막으로 봤는지 같은 연속형 특징.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "embedding-vocabulary-truncation",
+      "label": "임베딩 어휘 상위 N개 자르기",
+      "parent": "rank-model-feature-richness",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "고카디널리티 ID를 빈도 상위 N개만 쓰고 나머지는 0 벡터로 처리.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "shared-id-embeddings",
+      "label": "ID 공간 임베딩 공유",
+      "parent": "rank-model-feature-richness",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "같은 ID 공간의 여러 특징이 하나의 임베딩 표를 공유하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "feature-engineering-serving-cost",
+      "label": "특징 공학과 서빙 비용",
+      "parent": "rank-model-feature-richness",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "특징이 늘수록 지연·메모리·실시간 파이프라인 비용이 커지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
     }
   ]
 }
