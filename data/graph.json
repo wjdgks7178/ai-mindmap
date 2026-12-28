@@ -315701,12 +315701,16 @@
       "label": "밀집·희소 입력 특징",
       "parent": "query-embedding",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "시청 시간 같은 연속값과 시청 이력 같은 범주 특징의 차이.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "query-embedding",
+        "softmax-dnn-recommender"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "query-tower-serving",
@@ -327072,6 +327076,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "질의 특징이 많을수록 비싸짐.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "embedding-layer-for-sparse",
+      "label": "희소 특징 임베딩 층",
+      "parent": "dense-vs-sparse-features",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "범주 값을 저차원 벡터로 바꾸는 층.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "history-embedding-average",
+      "label": "이력 임베딩 평균",
+      "parent": "dense-vs-sparse-features",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 항목 임베딩을 하나로 합치는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dense-feature-normalization",
+      "label": "밀집 특징 정규화",
+      "parent": "dense-vs-sparse-features",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "연속값을 정규화·구간화해 입력.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vocabulary-size-cost",
+      "label": "어휘 크기와 비용",
+      "parent": "dense-vs-sparse-features",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "희소 범주가 많을 때 임베딩 표 크기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "side-features-age",
+      "label": "부가 특징 나이",
+      "parent": "dense-vs-sparse-features",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "행렬 분해가 어려운 부가 특징 활용.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
