@@ -312001,12 +312001,16 @@
       "label": "속도 제한과 분리 거리",
       "parent": "protective-separation-distance",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "속도를 낮추면 필요한 보호 분리 거리가 줄어드는 관계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "robot-reaction-time",
+        "robot-stopping-distance"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "ssm-zone-design",
@@ -320071,6 +320075,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "높은 해상도가 안전거리와 면적을 줄이는 트레이드오프.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dynamic-ssm-speed-inversion",
+      "label": "동적 SSM의 속도 역산",
+      "parent": "speed-limit-shrinks-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "거리에서 허용 최대 속도를 식으로 되풀이해 구하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ssm-minimum-distance-floor",
+      "label": "SSM 최소 거리 하한",
+      "parent": "speed-limit-shrinks-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "속도 0에서도 남는 접근·침입·불확실성 항과 보호 정지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cycle-time-vs-safety-tradeoff",
+      "label": "사이클 타임과 안전의 절충",
+      "parent": "speed-limit-shrinks-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "작업자가 자주 접근할수록 평균 속도가 낮아지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fixed-vs-dynamic-separation",
+      "label": "고정 vs 동적 분리 거리",
+      "parent": "speed-limit-shrinks-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "최악 속도 고정 거리와 속도 연동 거리의 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ssm-parameter-sensitivity",
+      "label": "SSM 매개변수 민감도",
+      "parent": "speed-limit-shrinks-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "vh·Tr·a 등을 바꿨을 때 Sp가 얼마나 변하는지.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
