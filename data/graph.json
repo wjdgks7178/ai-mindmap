@@ -314554,12 +314554,16 @@
       "label": "페이로드 인덱스",
       "parent": "pre-vs-post-filter",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "필터 대상 필드를 미리 색인해 일치 점을 빨리 찾는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "pre-vs-post-filter",
+        "filterable-hnsw"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "filter-cardinality-planner",
@@ -324364,6 +324368,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "페이로드 인덱스를 나중에 만들면 재빌드 필요.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "payload-index-types",
+      "label": "페이로드 인덱스 유형",
+      "parent": "payload-index",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "keyword·integer·float·geo·text 등 유형별 조건.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "payload-memory-tiers",
+      "label": "페이로드 메모리 단계",
+      "parent": "payload-index",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "pinned·cached·cold 단계와 지연 절충.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "index-before-ingest",
+      "label": "적재 전 인덱스 생성",
+      "parent": "payload-index",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "필터 인지 간선을 위해 순서를 지키는 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "strict-mode-unindexed-filter",
+      "label": "strict mode와 인덱스 없는 필터",
+      "parent": "payload-index",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인덱스 없는 필드 필터를 거부하는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "filter-field-pitfalls",
+      "label": "필터 필드 함정",
+      "parent": "payload-index",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "float match·nested·정렬 스크롤 주의.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
