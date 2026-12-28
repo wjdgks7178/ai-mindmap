@@ -312017,12 +312017,16 @@
       "label": "SSM 구역 설계(초록·노랑·빨강)",
       "parent": "speed-separation-monitoring",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전속·감속·정지 구역을 나누는 설계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "protective-separation-distance",
+        "variable-size-ssm"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "safety-laser-scanner",
@@ -320326,6 +320330,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "IEC 61496 형식별 PL c와 PL d 수준 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "speed-scaling-between-fields",
+      "label": "필드 사이 속도 선형 스케일",
+      "parent": "ssm-zone-design",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "경고 필드와 보호 필드 사이에서 속도를 선형으로 줄이는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sensor-sampling-rate-for-ssm",
+      "label": "SSM 센서 샘플링 요건",
+      "parent": "ssm-zone-design",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "1 m/s에서 33 Hz 이상 권장 같은 갱신율 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "off-robot-vs-on-robot-sensor-mounting",
+      "label": "로봇 밖 센서 vs 로봇 부착 센서",
+      "parent": "ssm-zone-design",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "커버리지·재보정·가림의 트레이드오프.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "human-keypoint-distance-computation",
+      "label": "사람 키포인트 거리 계산",
+      "parent": "ssm-zone-design",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "캡슐·실린더·관절점으로 최소 거리를 구하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "ssm-sensor-cost-performance-tradeoff",
+      "label": "SSM 센서 비용·성능 절충",
+      "parent": "ssm-zone-design",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "IR·ToF·레이더·스테레오·열화상의 비용과 성능 비교.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
