@@ -312347,12 +312347,16 @@
       "label": "계층적 QP",
       "parent": "whole-body-control",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "우선순위 단계별로 QP를 풀어 상위 작업을 보존하는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "operational-space-control",
+        "whole-body-control"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "operational-space-control",
@@ -321417,6 +321421,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "Λ·μ·p로 관절 간 결합을 상쇄해 단순한 가속도 제어를 만드는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "slack-variable-inequality-handling",
+      "label": "슬랙 변수로 부등식 다루기",
+      "parent": "hierarchical-qp-wbc",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가능하면 만족, 불가능하면 최소 위반을 만드는 완화 변수.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "strict-vs-weighted-priorities",
+      "label": "엄격한 우선순위 vs 가중합",
+      "parent": "hierarchical-qp-wbc",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "순서 보장과 균형 사이의 선택과 혼합 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "null-space-projection-limits",
+      "label": "영공간 투영 방식의 한계",
+      "parent": "hierarchical-qp-wbc",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "부등식·최상위 제약을 다루기 어려운 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "inverse-dynamics-with-hqp",
+      "label": "HQP를 이용한 역동역학",
+      "parent": "hierarchical-qp-wbc",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가속도와 힘을 변수로 하는 계층적 제어 구성.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "whole-body-control-control-rate",
+      "label": "전신 제어의 제어 주기",
+      "parent": "hierarchical-qp-wbc",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "전신 규모 QP를 실시간 제어 주기로 푸는 조건.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
