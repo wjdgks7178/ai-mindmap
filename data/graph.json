@@ -314582,12 +314582,17 @@
       "label": "ACORN 필터 검색",
       "parent": "pre-vs-post-filter",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "엄격한 복합 필터에서 이웃의 이웃까지 확인하는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "filterable-hnsw",
+        "pre-vs-post-filter",
+        "filter-cardinality-planner"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "multitenancy-single-collection",
@@ -324428,6 +324433,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "float match·nested·정렬 스크롤 주의.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "acorn-max-selectivity",
+      "label": "ACORN max_selectivity",
+      "parent": "acorn-filtered-search",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기본 0.4로 ACORN 사용을 자동 결정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "acorn-1-two-hop",
+      "label": "ACORN-1 두 번째 홉",
+      "parent": "acorn-filtered-search",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이웃의 이웃을 확인하는 단순화 변형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "acorn-latency-tradeoff",
+      "label": "ACORN 지연 절충",
+      "parent": "acorn-filtered-search",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정확도 상승과 지연 증가의 균형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "filtered-ann-benchmark",
+      "label": "필터 ANN 통합 벤치마크",
+      "parent": "acorn-filtered-search",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조건에 따라 최적 방법이 달라진다는 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "exact-vs-filtered-recall-check",
+      "label": "정확 검색과 재현율 비교",
+      "parent": "acorn-filtered-search",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "필터 검색 품질을 점검하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
