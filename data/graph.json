@@ -312806,12 +312806,17 @@
       "label": "물리 엔진의 음함수 미분",
       "parent": "differentiable-simulation",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "충돌·마찰 풀이를 음함수 미분으로 해석적 기울기에 연결.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "differentiable-simulation",
+        "contact-gradient-problem",
+        "finite-difference-check"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "contact-gradient-problem",
@@ -323376,6 +323381,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "손실 크기와 자료형에 따라 정하는 허용 오차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "interior-point-contact-solver",
+      "label": "내점법 접촉 솔버",
+      "parent": "implicit-differentiation-physics",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원-쌍대 내점법으로 접촉 문제를 푸는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "central-path-parameter",
+      "label": "중심 경로 매개변수",
+      "parent": "implicit-differentiation-physics",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "접촉의 매끄러움과 정밀도를 조절하는 손잡이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "lcp-contact-states",
+      "label": "LCP 접촉 세 상태",
+      "parent": "implicit-differentiation-physics",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "누름·떨어짐·애매 상태와 부분기울기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pgs-solver-validity",
+      "label": "PGS 풀이와 미분 유효성",
+      "parent": "implicit-differentiation-physics",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "반복 풀이가 제약을 못 맞추면 음함수 미분이 틀릴 수 있음.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "subgradient-tied-contact",
+      "label": "애매 접촉의 부분기울기",
+      "parent": "implicit-differentiation-physics",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "불연속점에서 둘 중 아무 것이나 쓰는 선택.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
