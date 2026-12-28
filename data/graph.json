@@ -311969,12 +311969,16 @@
       "label": "사람 접근 속도 1.6 m/s",
       "parent": "protective-separation-distance",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "ISO 13855가 쓰는 접근 속도 가정.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "intrusion-distance-c",
+        "protective-separation-distance"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "intrusion-distance-c",
@@ -319943,6 +319947,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "100·66·33% 조건에서 제조사가 제공해야 하는 정지 데이터.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "hand-approach-speed-2000",
+      "label": "손 접근 속도 2,000 mm/s",
+      "parent": "human-approach-speed-1600",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "손·팔이 뻗어 들어오는 속도로 가까운 방호에 쓰는 K값.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "approach-speed-selection-rule-500mm",
+      "label": "접근 속도 선택 규칙(500 mm)",
+      "parent": "human-approach-speed-1600",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "2000으로 계산 후 500 mm 기준으로 1600 재계산하는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "iso-13855-2024-revision",
+      "label": "ISO 13855:2024 개정",
+      "parent": "human-approach-speed-1600",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "식이 K×T+D_DS+Z로 바뀌고 동적 접근 항이 추가된 변화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "light-curtain-safety-distance",
+      "label": "광 커튼 안전거리",
+      "parent": "human-approach-speed-1600",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "감지 능력·응답 시간·정지 시간으로 설치 거리를 계산하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fast-approach-beyond-walking",
+      "label": "걷기보다 빠른 접근",
+      "parent": "human-approach-speed-1600",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "달리기·미끄러짐 등 가정을 넘는 접근을 다루는 법.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
