@@ -314757,12 +314757,16 @@
       "label": "임베딩 후처리(평균 제거·화이트닝)",
       "parent": "embedding-cone-effect",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "원뿔 효과를 줄이는 후처리 기법 소개.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "embedding-cone-effect",
+        "anisotropy-embeddings"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "layerwise-context-specificity",
@@ -324931,6 +324935,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "꺼낼 층에 따라 성격이 달라지는 점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bert-flow",
+      "label": "BERT-flow",
+      "parent": "embedding-whitening-postprocess",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "흐름 모델로 등방 분포에 사상하는 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "whitening-k-algorithm",
+      "label": "Whitening-k 알고리즘",
+      "parent": "embedding-whitening-postprocess",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균·SVD로 변환 행렬 앞 k열을 쓰는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "whitening-dimensionality-reduction",
+      "label": "화이트닝 차원 축소",
+      "parent": "embedding-whitening-postprocess",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작은 고유값 방향을 버려 저장·검색 비용 절감.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "nli-vs-target-whitening",
+      "label": "NLI 대 대상 데이터 추정",
+      "parent": "embedding-whitening-postprocess",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변환 행렬을 어떤 데이터로 추정할지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "apply-same-transform-to-query",
+      "label": "쿼리에도 같은 변환",
+      "parent": "embedding-whitening-postprocess",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "저장한 μ·W를 쿼리와 문서에 모두 적용.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
