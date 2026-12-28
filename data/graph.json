@@ -311617,12 +311617,17 @@
       "label": "자율 롤아웃 학습",
       "parent": "mixed-quality-data",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사람 수정 없이 로봇 실행 기록에서 학습.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "demo-weighting-filtering",
+        "pacl-chunk-critic",
+        "quality-conditioned-policy"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "demo-metadata-labels",
@@ -321868,6 +321873,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "안전 예산을 타당성 단계에 넣는 원칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "rollout-quality-signal",
+      "label": "롤아웃 품질 신호",
+      "parent": "autonomous-rollout-learning",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "성공·실패·부분 진전을 판별하는 보상·비평가·분류기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "no-human-correction-setting",
+      "label": "사람 교정 없는 학습 설정",
+      "parent": "autonomous-rollout-learning",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "추가 교정·탐험 없이 기록만 쓰는 조건의 의미.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "deployment-data-flywheel",
+      "label": "배포 데이터 플라이휠",
+      "parent": "autonomous-rollout-learning",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "배포→기록→학습→재배포의 순환 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "safe-learning-during-deployment",
+      "label": "배포 중 학습의 안전 제한",
+      "parent": "autonomous-rollout-learning",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "실패가 사고가 되는 현장에서 탐험을 제한하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "exploration-limit-self-distribution",
+      "label": "자기 분포 안의 탐험 한계",
+      "parent": "autonomous-rollout-learning",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정책이 자기 데이터만 보며 새 상황을 못 배우는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
