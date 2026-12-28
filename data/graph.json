@@ -310424,12 +310424,16 @@
       "label": "점수 분포 드리프트",
       "parent": "score-calibration-across-sources",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "인덱스 성장·임베딩 교체로 점수 눈금이 흘러가는 현상.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "embedding-model-migration",
+        "psi-population-stability-index"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "learned-fusion-weights",
@@ -318596,6 +318600,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "특징이 늘수록 지연·메모리·실시간 파이프라인 비용이 커지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "percentile-threshold-gating",
+      "label": "백분위 문턱",
+      "parent": "score-distribution-drift",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "고정 점수 대신 상위 X%로 자르고 절대 하한을 함께 두는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "shadow-scoring",
+      "label": "섀도 채점",
+      "parent": "score-distribution-drift",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "새 모델을 운영 옆에서 조용히 돌려 점수·통과율을 비교하는 전환 전 검증.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "score-histogram-monitoring",
+      "label": "점수 히스토그램 모니터링",
+      "parent": "score-distribution-drift",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "문턱 앞 점수 분포와 통과율을 지표로 내보내 기준선과 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bm25-corpus-statistics-dependence",
+      "label": "BM25의 말뭉치 통계 의존",
+      "parent": "score-distribution-drift",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "N·문서 빈도·평균 길이가 바뀌면 같은 문서 점수도 달라지는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pipeline-threshold-ownership",
+      "label": "문턱값 소유권 문제",
+      "parent": "score-distribution-drift",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 4,
+      "summary": "임계값·임베딩·재순위를 서로 다른 팀이 맡아 회귀를 못 잡는 구조.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
