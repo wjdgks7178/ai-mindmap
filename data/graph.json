@@ -315665,12 +315665,16 @@
       "label": "정규화 시 동치 관계",
       "parent": "dot-product-popularity-bias",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "단위 벡터에서 내적·코사인·제곱 유클리드가 같은 순위를 주는 이유.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "dot-product-popularity-bias",
+        "embedding-cone-effect"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "softmax-dnn-recommender",
@@ -326828,6 +326832,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "요인으로 월별 계열을 예측해 채우기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "euclidean-dot-relation",
+      "label": "유클리드와 내적의 관계",
+      "parent": "unit-norm-equivalence",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "½‖q−x‖² = 1 − ⟨q,x⟩.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "normalization-before-index",
+      "label": "색인 전 정규화",
+      "parent": "unit-norm-equivalence",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "내적 인덱스에 단위 벡터를 저장하는 습관.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "norm-exponent-alpha",
+      "label": "노름 지수 α",
+      "parent": "unit-norm-equivalence",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0<α<1로 노름 영향을 줄이는 변형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "one-side-normalization-pitfall",
+      "label": "한쪽만 정규화하는 함정",
+      "parent": "unit-norm-equivalence",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의·항목 중 한쪽만 정규화할 때의 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "rare-item-large-norm",
+      "label": "드문 항목의 큰 노름",
+      "parent": "unit-norm-equivalence",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "갱신이 적어 초기화 노름이 남는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
