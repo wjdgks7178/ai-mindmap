@@ -313610,12 +313610,16 @@
       "label": "샘플링 파라미터는 하나씩",
       "parent": "sampling-params-practice",
       "domain": "llm-basics",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "temperature와 top_p를 동시에 바꾸지 않는 이유와 API 제약.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "llm-temperature",
+        "beam-search-decoding"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "sampling-repeat-test",
@@ -324140,6 +324144,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "스킬을 서브에이전트에서 실행하는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "api-sampling-param-errors",
+      "label": "샘플링 파라미터 API 오류",
+      "parent": "one-sampling-param-at-a-time",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델별로 지원이 다른 파라미터 오류 읽기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "third-party-default-top-p",
+      "label": "서드파티 기본 top_p",
+      "parent": "one-sampling-param-at-a-time",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "도구가 몰래 top_p를 붙여 오류가 나는 경우.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
