@@ -311309,12 +311309,16 @@
       "label": "RefAV 벤치마크",
       "parent": "scenario-mining",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Argoverse 2 로그 1,000개와 자연어 질의 1만 개의 시나리오 마이닝 평가.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "llm-query-to-code-mining",
+        "nuscenes-benchmark"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "behavior-triggered-mining",
@@ -318981,6 +318985,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "다른 도시·기상·희귀 상황에서 모델을 따로 시험하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "argoverse-2-dataset",
+      "label": "Argoverse 2 데이터셋",
+      "parent": "refav-benchmark",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "센서·지도를 담은 주행 데이터셋. RefAV의 원천.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "hota-temporal-metric",
+      "label": "HOTA-Temporal 지표",
+      "parent": "refav-benchmark",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "지칭 행동이 일어난 시점만 세는 추적 평가 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "atomic-function-api",
+      "label": "원자 함수 API",
+      "parent": "refav-benchmark",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "움직임·관계·논리를 조합하는 질의 코드의 부품.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "negative-samples-in-grounding",
+      "label": "음성 표본이 있는 지칭 과제",
+      "parent": "refav-benchmark",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "대상이 없을 수 있어 '없음'을 맞히는 평가 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "llm-generated-benchmark-verification",
+      "label": "LLM 생성 벤치마크의 사람 검수",
+      "parent": "refav-benchmark",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "자동 생성 라벨 70% 통과, 나머지를 사람이 고치는 절차.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
