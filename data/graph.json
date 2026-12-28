@@ -311106,12 +311106,16 @@
       "label": "파이프라인의 오차 전파",
       "parent": "modular-driving-stack",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "앞 모듈 오류가 뒤 모듈로 누적되는 구조적 약점.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "covariate-shift",
+        "end-to-end-driving"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "uniad-unified-driving",
@@ -318789,6 +318793,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "KL 거리 최소화로 확률 예측의 결합 가중치를 구하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "uniad-planning-oriented",
+      "label": "UniAD(계획 지향 통합 모델)",
+      "parent": "error-propagation-in-pipelines",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "인지·예측·계획을 쿼리로 연결해 계획 목표로 함께 학습하는 CVPR 2023 모델.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "query-based-task-interface",
+      "label": "쿼리 기반 과제 인터페이스",
+      "parent": "error-propagation-in-pipelines",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "모듈 사이를 상자 대신 쿼리 벡터로 소통해 정보 손실을 줄이는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "multi-task-shared-backbone",
+      "label": "공유 백본 다중 과제 학습",
+      "parent": "error-propagation-in-pipelines",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "한 특징 추출기에 과제별 헤드를 다는 구조와 조율 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "uncertainty-passing-between-modules",
+      "label": "모듈 간 불확실성 전달",
+      "parent": "error-propagation-in-pipelines",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "하드 결정 대신 확률·분산을 뒤 모듈로 넘겨 전파를 줄이는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "llm-pipeline-error-cascade",
+      "label": "LLM 다단계 파이프라인의 오류 연쇄",
+      "parent": "error-propagation-in-pipelines",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "요약→분석→보고서에서 앞 오류가 쌓이는 문제와 중간 검증.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
