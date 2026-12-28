@@ -313586,12 +313586,16 @@
       "label": "temperature(온도)",
       "parent": "sampling-params-practice",
       "domain": "llm-basics",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "softmax 분포를 재조정해 무작위성을 조절하는 다이얼.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "one-sampling-param-at-a-time",
+        "beam-search-decoding"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "beam-search-decoding",
@@ -324168,6 +324172,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "도구가 몰래 top_p를 붙여 오류가 나는 경우.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "softmax-logit-scaling",
+      "label": "softmax와 logit 스케일",
+      "parent": "llm-temperature",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "점수를 T로 나눈 뒤 확률로 바꾸는 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "temperature-zero-nondeterminism",
+      "label": "온도 0의 비결정성",
+      "parent": "llm-temperature",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배칭·반올림 때문에 T=0도 출력이 달라지는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "temperature-task-guide",
+      "label": "작업별 온도 가이드",
+      "parent": "llm-temperature",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분류·추출·브레인스토밍의 권장 범위.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
