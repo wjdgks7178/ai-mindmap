@@ -312379,12 +312379,17 @@
       "label": "영공간 투영",
       "parent": "whole-body-control",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "남는 자유도를 부차 목표에 쓰는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "hierarchical-qp-wbc",
+        "operational-space-control",
+        "whole-body-control"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "friction-cone-contact",
@@ -321545,6 +321550,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "가속도·토크·접촉력을 변수로 하는 제어 구성.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "moore-penrose-pseudoinverse",
+      "label": "무어-펜로즈 의사역행렬",
+      "parent": "null-space-projection",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "최소 노름 해를 주는 J⁺와 SVD 표현.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "kinematic-redundancy",
+      "label": "운동학적 중복성",
+      "parent": "null-space-projection",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "관절 수가 과제 차원보다 많아 생기는 자유도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "manipulability-measure",
+      "label": "조작성 지표",
+      "parent": "null-space-projection",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "w=√det(JJᵀ)로 특이점과의 거리를 재는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "damped-least-squares",
+      "label": "감쇠 최소제곱",
+      "parent": "null-space-projection",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "특이점 근처에서 속도 증폭을 막는 의사역행렬.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "joint-limit-avoidance-secondary-task",
+      "label": "관절 한계 회피 부차 과제",
+      "parent": "null-space-projection",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "비용 기울기를 영공간에 투영해 한계에서 멀어지는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
