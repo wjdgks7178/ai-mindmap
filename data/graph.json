@@ -312733,12 +312733,16 @@
       "label": "직렬 탄성 구동기",
       "parent": "unmodeled-dynamics",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "해석적 모델링이 어려운 탄성 요소 포함 구동기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "actuator-network",
+        "proprioceptive-actuators"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "urdf-only-policy-failure",
@@ -323131,6 +323135,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "명시적 이력과 순환 신경망 중 무엇이 나은가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sea-stiffness-tradeoff",
+      "label": "SEA 강성 절충",
+      "parent": "series-elastic-actuator",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스프링 강성에 따른 토크 감도와 대역폭의 맞교환.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sea-hysteresis-modeling",
+      "label": "SEA 히스테리시스 모델링",
+      "parent": "series-elastic-actuator",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마찰·사전 압축 비선형을 DGMM 등으로 보정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "torsion-bar-sea",
+      "label": "토션 바 SEA",
+      "parent": "series-elastic-actuator",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "견고성·마모 면에서 유망하다고 평가된 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sea-torque-redundancy",
+      "label": "SEA 토크 이중 추정",
+      "parent": "series-elastic-actuator",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스프링 변형과 모터 전류로 토크를 중복 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sea-spring-placement",
+      "label": "SEA 스프링 위치",
+      "parent": "series-elastic-actuator",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기어 뒤와 전달부 배치의 충격·효율 차이.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
