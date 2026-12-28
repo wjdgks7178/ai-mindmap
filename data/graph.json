@@ -312856,12 +312856,18 @@
       "label": "미분 가능 시뮬레이터 비교(Warp·Brax·MJX)",
       "parent": "differentiable-simulation",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "구현마다 기울기가 달라지는 문제와 비용.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "differentiable-simulation",
+        "contact-gradient-problem",
+        "finite-difference-check",
+        "ppo"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "speckit-specify-plan-tasks-artifacts",
@@ -323506,6 +323512,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "진화 전략으로 병렬 시뮬 오차를 최소화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "mjx-brax-gradient-limits",
+      "label": "MJX·Brax 기울기 한계",
+      "parent": "differentiable-sim-frameworks",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "솔버 반복 미분과 페널티 접촉의 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "mujoco-warp-adjoint",
+      "label": "MuJoCo Warp 수반",
+      "parent": "differentiable-sim-frameworks",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "열린 풀 리퀘스트에만 있는 수반 구현.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tape-based-backprop-memory",
+      "label": "테이프 방식 역전파 메모리",
+      "parent": "differentiable-sim-frameworks",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스텝 수에 선형으로 늘어나는 메모리.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "nablaengine-single-robot",
+      "label": "NablaEngine 단일 로봇 한계",
+      "parent": "differentiable-sim-frameworks",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 로봇·평지에 특화된 정확한 접촉 수반.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "engine-benchmark-comparability",
+      "label": "엔진 벤치마크 비교 주의",
+      "parent": "differentiable-sim-frameworks",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델·GPU가 달라 수치를 직접 비교하면 안 되는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
