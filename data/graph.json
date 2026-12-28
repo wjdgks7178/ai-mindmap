@@ -315594,12 +315594,17 @@
       "label": "GDP 구성요소별 추정",
       "parent": "gdpnow",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "소비·투자·무역 등을 따로 예측해 합치는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "gdpnow",
+        "bridge-equation",
+        "bvar-intro"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "chain-weighting",
@@ -326569,6 +326574,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "GDP 공식에 수입을 마이너스로 넣는 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tracking-model",
+      "label": "추적 모형",
+      "parent": "gdp-subcomponent-nowcast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구성요소 예측으로 GDP를 쌓는 분류.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "two-stage-bridge",
+      "label": "두 단계 브리지",
+      "parent": "gdp-subcomponent-nowcast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세부 구성요소 브리지 후 BVAR와 결합.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "residential-investment-seven-parts",
+      "label": "주거 투자 7분할",
+      "parent": "gdp-subcomponent-nowcast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "주거 투자를 세부 구성요소로 나눠 예측.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "component-correlation-example",
+      "label": "구성요소 상관 예",
+      "parent": "gdp-subcomponent-nowcast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이동식 주택 출하와 투자 상관 0.82 대 0.41.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "gdpnow-vs-bluechip",
+      "label": "GDPNow와 컨센서스 비교",
+      "parent": "gdp-subcomponent-nowcast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실시간에서 Blue Chip보다 약간 못했다는 보고.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
