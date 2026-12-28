@@ -314620,12 +314620,16 @@
       "label": "균일성-관용성 딜레마",
       "parent": "contrastive-temperature",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "균일성을 지나치게 추구하면 비슷한 샘플까지 밀어내는 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "contrastive-temperature",
+        "embedding-cone-effect"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "clip-learnable-temperature",
@@ -324622,6 +324626,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "전역 인덱스를 없애고 테넌트별 연결만 만드는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "hardness-aware-loss",
+      "label": "어려움 인식 손실",
+      "parent": "uniformity-tolerance-dilemma",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어려운 부정 예에 더 큰 벌을 주는 성질.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "uniformity-metric-gaussian-kernel",
+      "label": "가우시안 커널 균일성 지표",
+      "parent": "uniformity-tolerance-dilemma",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "임베딩 균일성을 재는 L_uniformity.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tolerance-metric-same-class",
+      "label": "동일 클래스 관용성 지표",
+      "parent": "uniformity-tolerance-dilemma",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 클래스 쌍의 평균 유사도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "explicit-hard-negative-mining",
+      "label": "명시적 어려운 부정 예 채굴",
+      "parent": "uniformity-tolerance-dilemma",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "온도 효과를 약화시키는 별도 샘플링.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "temperature-range-choice",
+      "label": "온도 구간 선택",
+      "parent": "uniformity-tolerance-dilemma",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "너무 작은 τ의 위험과 합리적 구간.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
