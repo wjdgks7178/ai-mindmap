@@ -312440,12 +312440,17 @@
       "label": "전신 제어의 1 kHz 실시간 예산",
       "parent": "whole-body-control",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "1 ms 안에 풀어야 하는 타이밍과 지터 관리.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "hierarchical-qp-wbc",
+        "operational-space-control",
+        "whole-body-control"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "learning-based-wbc",
@@ -321998,6 +322003,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "메타데이터에 민감 정보를 넣지 않기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "worst-case-execution-time",
+      "label": "최악 실행 시간(WCET)",
+      "parent": "wbc-realtime-budget",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "실시간 마감을 설계하는 기준이 평균이 아니라 최악인 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "control-jitter-management",
+      "label": "제어 지터 관리",
+      "parent": "wbc-realtime-budget",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "실시간 OS·스레드 고정으로 주기 흔들림을 줄이는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "qp-iteration-time-cap",
+      "label": "QP 반복·시간 상한",
+      "parent": "wbc-realtime-budget",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "최대 반복 횟수로 예측 가능한 상한을 만드는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "deadline-miss-fallback",
+      "label": "마감 초과 시 대응",
+      "parent": "wbc-realtime-budget",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "이전 입력 유지 등 마감을 놓쳤을 때의 안전 대책.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "multithreaded-osf-parameters",
+      "label": "OSF 파라미터의 비실시간 계산",
+      "parent": "wbc-realtime-budget",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "무거운 동역학 파라미터를 별도 스레드에서 계산하는 구성.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
