@@ -311357,12 +311357,15 @@
       "label": "LLM 질의-코드 변환 마이닝",
       "parent": "scenario-mining",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "자연어 질의를 실행 가능한 코드로 바꿔 로그에서 찾는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "refav-benchmark"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "triage-bottleneck",
@@ -319173,6 +319176,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "실패 수집→라벨링→재학습→재배포를 되풀이하는 순환 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "execution-feedback-code-refinement",
+      "label": "실행 피드백 코드 개선",
+      "parent": "llm-query-to-code-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "런타임 오류·결과를 LLM에 되먹여 코드를 다시 쓰게 하는 루프.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "prompt-augmentation-semantics-preserving",
+      "label": "의미 보존 프롬프트 증강",
+      "parent": "llm-query-to-code-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "표현이 달라도 같은 코드가 나오도록 질의를 바꿔 쓰는 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "vlm-atomic-functions",
+      "label": "VLM 기반 원자 함수",
+      "parent": "llm-query-to-code-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "궤적으로 못 표현하는 시각 단서를 VLM 호출로 보완.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "spatially-aware-prompting",
+      "label": "공간 인식 프롬프트",
+      "parent": "llm-query-to-code-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "다중 객체 공간 관계 함수 사용법을 프롬프트로 가르치는 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "llm-generated-code-verification",
+      "label": "LLM 생성 코드 검증",
+      "parent": "llm-query-to-code-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "실행되어도 의미가 틀린 코드를 걸러 내는 검토 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
