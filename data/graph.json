@@ -311388,12 +311388,17 @@
       "label": "모델로 라벨 오류 찾기",
       "parent": "scenario-mining",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "현재 모델 예측과 라벨 비교로 누락·오류만 재라벨.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "cleanlab",
+        "confident-learning",
+        "triage-bottleneck"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "waymo-world-model",
@@ -319300,6 +319305,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "선별 단계에서 유형 체계를 갱신하는 운영 작업.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "missing-label-detection",
+      "label": "누락 라벨 탐지",
+      "parent": "label-error-discovery-via-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "모델이 검출했지만 라벨에 없는 물체로 빠진 라벨을 찾는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "label-errors-in-benchmark-test-sets",
+      "label": "벤치마크 테스트 세트의 라벨 오류",
+      "parent": "label-error-discovery-via-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "평균 3.3% 오류가 모델 순위를 뒤집을 수 있다는 연구.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "annotation-guideline-ambiguity",
+      "label": "어노테이션 가이드라인 모호성",
+      "parent": "label-error-discovery-via-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "광고판 속 보행자처럼 불일치가 오류가 아니라 규칙 문제인 경우.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "holdout-predictions-for-label-audit",
+      "label": "홀드아웃 예측으로 라벨 감사",
+      "parent": "label-error-discovery-via-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "학습에 쓴 데이터가 아닌 예측으로 불일치를 계산하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pre-labeling-human-review",
+      "label": "사전 라벨링과 사람 검토",
+      "parent": "label-error-discovery-via-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "모델이 먼저 라벨을 달고 사람이 고치는 어노테이션 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
