@@ -314769,12 +314769,16 @@
       "label": "층별 문맥 특이성",
       "parent": "embedding-cone-effect",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상위 층일수록 문맥 특이적이고 자기 유사도가 줄어드는 현상.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "embedding-cone-effect",
+        "anisotropy-embeddings"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "similarity-matrix-diagonal",
@@ -324867,6 +324871,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "평균·주성분을 빼는 후처리.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "intra-sentence-similarity",
+      "label": "문장 내 유사도",
+      "parent": "layerwise-context-specificity",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 문장 단어들과 문장 평균의 코사인.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "maximum-explainable-variance",
+      "label": "최대 설명 분산 MEV",
+      "parent": "layerwise-context-specificity",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정적 임베딩이 설명할 수 있는 분산의 상한.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stopword-context-specificity",
+      "label": "불용어의 문맥 특이성",
+      "parent": "layerwise-context-specificity",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "불용어가 가장 문맥 특이적인 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "context-diversity-vs-polysemy",
+      "label": "문맥 다양성과 다의성",
+      "parent": "layerwise-context-specificity",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표현 변화는 다의성이 아니라 문맥 다양성에서 온다.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "layer-choice-for-embeddings",
+      "label": "임베딩 층 선택",
+      "parent": "layerwise-context-specificity",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "꺼낼 층에 따라 성격이 달라지는 점.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
