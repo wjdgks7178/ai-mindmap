@@ -311953,12 +311953,16 @@
       "label": "로봇 정지 거리 Ss",
       "parent": "protective-separation-distance",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "속도 제곱을 2×감속도로 나눈 정지 거리.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "protective-separation-distance",
+        "robot-reaction-time"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "human-approach-speed-1600",
@@ -319879,6 +319883,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "평균이 아니라 최댓값·신뢰구간으로 Tr을 정하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stop-categories-0-1-2",
+      "label": "정지 범주 0·1·2",
+      "parent": "robot-stopping-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "전원 차단 시점에 따른 세 가지 정지 방식과 제동 특성.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "overtravel-and-restricted-space",
+      "label": "오버트래블과 제한 공간",
+      "parent": "robot-stopping-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정지 거리를 반영해 제한 공간 경계를 설정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "brake-wear-and-stopping-performance",
+      "label": "브레이크 마모와 정지 성능",
+      "parent": "robot-stopping-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "마모·온도·오염으로 정지 거리가 늘어나는 이유와 주기적 재평가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stopping-distance-measurement-methods",
+      "label": "정지 거리 측정 방법",
+      "parent": "robot-stopping-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "트레이스 기능·레이저 측정기·광 센서와 줄자 등.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stop-data-by-load-speed-extension",
+      "label": "부하·속도·뻗음별 정지 데이터",
+      "parent": "robot-stopping-distance",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "100·66·33% 조건에서 제조사가 제공해야 하는 정지 데이터.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
