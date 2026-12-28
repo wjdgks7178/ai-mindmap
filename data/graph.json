@@ -311089,12 +311089,17 @@
       "label": "확률 예측 결합",
       "parent": "combining-forecasts",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분포·분위수 예측을 합치는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "crps",
+        "forecast-distribution",
+        "proper-scoring-rules"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "error-propagation-in-pipelines",
@@ -318724,6 +318729,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "터무니없는 모형을 걸러낸 뒤 평균하는 절사형 접근.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "linear-opinion-pool",
+      "label": "선형 의견 풀",
+      "parent": "probabilistic-forecast-combination",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "확률 분포를 가중 혼합하는 결합. 분산이 늘고 자신감 부족이 생기기 쉽다.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "quantile-averaging-vincentization",
+      "label": "분위수 평균(Vincentization)",
+      "parent": "probabilistic-forecast-combination",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "같은 분위수끼리 평균해 날카로운 결합 분포를 만드는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "trimmed-opinion-pool",
+      "label": "절사 의견 풀",
+      "parent": "probabilistic-forecast-combination",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "극단 예측을 빼 보정을 맞추는 선형 풀 변형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "calibration-vs-sharpness",
+      "label": "보정과 날카로움",
+      "parent": "probabilistic-forecast-combination",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "확률 예측 품질의 두 축과 둘을 함께 보는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "log-score-weight-optimization",
+      "label": "로그 점수 기반 가중치",
+      "parent": "probabilistic-forecast-combination",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 4,
+      "summary": "KL 거리 최소화로 확률 예측의 결합 가중치를 구하는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
