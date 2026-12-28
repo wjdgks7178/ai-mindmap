@@ -315653,12 +315653,16 @@
       "label": "임베딩 노름 점검",
       "parent": "dot-product-popularity-bias",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "항목 노름 분포를 보고 인기 편향을 진단하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "dot-product-popularity-bias",
+        "anisotropy-embeddings"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "unit-norm-equivalence",
@@ -326892,6 +326896,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "갱신이 적어 초기화 노름이 남는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "norm-distribution-check",
+      "label": "노름 분포 점검",
+      "parent": "embedding-norm-monitoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균·분위수로 노름 분포를 본다.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "norm-popularity-correlation",
+      "label": "노름과 조회수 상관",
+      "parent": "embedding-norm-monitoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "노름이 인기를 반영하는지 확인.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "topn-norm-share",
+      "label": "상위 N의 큰 노름 비율",
+      "parent": "embedding-norm-monitoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추천 결과에서 노름 쏠림을 보는 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "rare-item-norm-init",
+      "label": "드문 항목의 초기화 노름",
+      "parent": "embedding-norm-monitoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "초기 노름이 남는 문제와 대응.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "alpha-norm-dampening",
+      "label": "노름 감쇠 α",
+      "parent": "embedding-norm-monitoring",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0<α<1로 노름 영향 줄이기.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
