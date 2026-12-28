@@ -312185,12 +312185,17 @@
       "label": "유효 시간당 비용",
       "parent": "robots-per-worker-ratio",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "시간당 비용을 사람 대비 생산성으로 나눠 보정한 값.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "humanoid-breakeven-hours",
+        "intervention-rate",
+        "robots-per-worker-ratio"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "humanoid-breakeven-hours",
@@ -321095,6 +321100,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "시간당 토트 수를 공개하지 않을 때 계약에 넣어야 할 항목.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "supervision-cost-per-robot-hour",
+      "label": "로봇 시간당 감독 비용",
+      "parent": "effective-cost-per-useful-hour",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "운영자 시급 ÷ 운영자 1인당 로봇 수로 구하는 감독 비용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "productivity-relative-to-human",
+      "label": "사람 대비 생산성 측정",
+      "parent": "effective-cost-per-useful-hour",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "같은 작업에서 산출을 비교해 0.5~0.8 같은 값을 얻는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pilot-pricing-scenario-a",
+      "label": "파일럿 가격 시나리오 A",
+      "parent": "effective-cost-per-useful-hour",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정보가 없을 때 가장 보수적인 시나리오로 가격을 매기는 원칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "scheduled-hours-vs-autonomous-hours",
+      "label": "예정 시간 vs 자율 가동 시간",
+      "parent": "effective-cost-per-useful-hour",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "교대 시간과 사람 도움 없이 일한 시간의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cost-model-input-disclosure",
+      "label": "비용 모델 입력 공개 요구",
+      "parent": "effective-cost-per-useful-hour",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가동 시간·산출·개입을 서면으로 요구하는 구매자 체크.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
