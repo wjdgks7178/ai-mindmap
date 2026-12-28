@@ -311600,12 +311600,17 @@
       "label": "시연 가중과 필터링",
       "parent": "mixed-quality-data",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "질 좋은 시연에 가중하거나 나쁜 것을 제거.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "deminf-mutual-information",
+        "demonstration-quality",
+        "influence-functions"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "autonomous-rollout-learning",
@@ -319495,6 +319500,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "목표 수익을 입력으로 주어 그만한 성능의 행동을 꺼내는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "demo-score-classifier-filter",
+      "label": "Demo-SCORE 분류기 필터",
+      "parent": "demo-weighting-filtering",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "성공·실패 롤아웃으로 분류기를 학습해 부적합 시연을 거르는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cupid-demo-curation-method",
+      "label": "CUPID 시연 큐레이션 방법",
+      "parent": "demo-weighting-filtering",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "시연이 기대 성과에 미치는 영향을 추정해 해로운 데이터를 거르는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "knn-mutual-information-estimation",
+      "label": "k-최근접 이웃 상호정보량 추정",
+      "parent": "demo-weighting-filtering",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "적은 데이터에서 상호정보량을 추정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "filtering-diversity-loss",
+      "label": "필터링의 다양성 손실",
+      "parent": "demo-weighting-filtering",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "나쁜 시연을 빼다 희귀하지만 필요한 상황까지 잃는 위험.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "demo-collection-metadata",
+      "label": "시연 수집 메타데이터",
+      "parent": "demo-weighting-filtering",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "조작자·성공 여부·재시도를 기록해 나중의 큐레이션을 쉽게 만드는 습관.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
