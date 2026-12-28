@@ -312766,12 +312766,17 @@
       "label": "PMSM 모터 에너지 모델",
       "parent": "unmodeled-dynamics",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전기·기계 손실을 담은 물리 기반 에너지 항.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "cost-of-transport",
+        "actuator-network",
+        "unmodeled-dynamics"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "robot-specific-actuator-model",
@@ -323441,6 +323446,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "불연속점에서 둘 중 아무 것이나 쓰는 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "pace-sysid-chirp",
+      "label": "PACE 처프 시스템 식별",
+      "parent": "pmsm-energy-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정 베이스 처프로 관절 파라미터를 CMA-ES로 맞추는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "regeneration-coefficient",
+      "label": "회생 계수",
+      "parent": "pmsm-energy-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "음의 기계 출력을 얼마나 되돌려 받는다고 볼지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "energy-reward-normalization",
+      "label": "에너지 보상 정규화",
+      "parent": "pmsm-energy-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "속도 명령으로 전력 항을 정규화해 균형 맞추기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "motor-loss-omissions",
+      "label": "생략된 모터 손실",
+      "parent": "pmsm-energy-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "철손·인버터·온도 저항 등 모델이 뺀 항.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "cma-es-sysid",
+      "label": "CMA-ES 식별",
+      "parent": "pmsm-energy-model",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "진화 전략으로 병렬 시뮬 오차를 최소화.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
