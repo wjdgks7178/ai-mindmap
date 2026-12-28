@@ -313634,12 +313634,16 @@
       "label": "반복 호출로 편차 보기",
       "parent": "sampling-params-practice",
       "domain": "llm-basics",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 프롬프트를 여러 번 돌려 파라미터의 영향을 재는 실험.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "llm-temperature",
+        "one-sampling-param-at-a-time"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "web-search-dynamic-filtering",
@@ -324248,6 +324252,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "입력에 묶인 작업에서 빔이 선호되는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bf16-tie-flip",
+      "label": "bf16 동점 뒤집힘",
+      "parent": "sampling-repeat-test",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "저정밀도 반올림으로 1·2위 토큰이 뒤집히는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "clustered-confidence-interval",
+      "label": "군집 반영 신뢰구간",
+      "parent": "sampling-repeat-test",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문제 단위 군집을 반영한 구간.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "variance-ceiling",
+      "label": "분산 상한",
+      "parent": "sampling-repeat-test",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "반복으로 줄일 수 있는 분산의 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "test-without-exact-match",
+      "label": "정확 일치 없는 테스트",
+      "parent": "sampling-repeat-test",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "허용 오차·심사 모델로 비결정성 다루기.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
