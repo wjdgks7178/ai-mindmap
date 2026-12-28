@@ -311337,12 +311337,16 @@
       "label": "임베딩 이상 탐지 마이닝",
       "parent": "scenario-mining",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분포에서 먼 입력을 찾아 아직 실패 안 한 장면까지 확장.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "anomaly-detection",
+        "out-of-distribution-detection"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "llm-query-to-code-mining",
@@ -319045,6 +319049,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "자동 생성 라벨 70% 통과, 나머지를 사람이 고치는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "kth-nearest-neighbor-anomaly-score",
+      "label": "k번째 이웃 거리 이상 점수",
+      "parent": "embedding-anomaly-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "임베딩에서 k번째 이웃까지의 거리를 이상 점수로 쓰는 전역 이상치 탐지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "autoencoder-scenario-embedding",
+      "label": "오토인코더 장면 임베딩",
+      "parent": "embedding-anomaly-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "프레임 압축 후 구간으로 집계해 장면 벡터를 만드는 2단계 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "unknown-unknown-edge-cases",
+      "label": "알려지지 않은 미지의 엣지 케이스",
+      "parent": "embedding-anomaly-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "전문가가 모르는 의미적 이상치를 데이터에서 찾는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "edge-case-prioritization",
+      "label": "엣지 케이스 우선순위화",
+      "parent": "embedding-anomaly-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "노출·심각도·라벨링 비용으로 후보를 순위 매기는 기준.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "curse-of-dimensionality-anomaly",
+      "label": "차원의 저주와 이상 탐지",
+      "parent": "embedding-anomaly-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "고차원에서 군집·이상치가 사라지는 이유와 차원 축소.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
