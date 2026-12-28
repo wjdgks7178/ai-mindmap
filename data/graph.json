@@ -314728,12 +314728,17 @@
       "label": "비등방성(anisotropy)",
       "parent": "embedding-cone-effect",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "임베딩 방향이 고르게 퍼지지 않고 한쪽에 몰린 성질.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "embedding-cone-effect",
+        "modality-gap",
+        "uniformity-tolerance-dilemma"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "random-pair-similarity-baseline",
@@ -324802,6 +324807,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "학생과 교사에 다른 τ를 쓰는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "self-similarity-measure",
+      "label": "자기 유사도 지표",
+      "parent": "anisotropy-embeddings",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 단어의 서로 다른 문맥 표현의 평균 코사인.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "anisotropy-adjusted-baseline",
+      "label": "비등방 보정 기준선",
+      "parent": "anisotropy-embeddings",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무작위 쌍 평균을 빼서 보정한 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "gpt2-last-layer-anisotropy",
+      "label": "GPT-2 마지막 층 비등방",
+      "parent": "anisotropy-embeddings",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마지막 층에서 무작위 쌍 코사인이 거의 1.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "singular-spectrum-flattening",
+      "label": "특이값 스펙트럼 평탄화",
+      "parent": "anisotropy-embeddings",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대조 학습이 지배적 특이값을 줄이는 관점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "dominant-component-removal",
+      "label": "지배적 주성분 제거",
+      "parent": "anisotropy-embeddings",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균·주성분을 빼는 후처리.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
