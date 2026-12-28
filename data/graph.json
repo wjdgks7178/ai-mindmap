@@ -315496,12 +315496,16 @@
       "label": "제한 없는 MIDAS",
       "parent": "midas-regression",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "가중치 모양을 정하지 않고 시차마다 계수를 두는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "midas-regression",
+        "exponential-almon-weights"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "midasr-package",
@@ -326119,6 +326123,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "논문이 인용한 지수 알몬 형태.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bic-lag-selection",
+      "label": "BIC 시차 선택",
+      "parent": "unrestricted-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정보 기준으로 시차 차수를 고르는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "midas-nested-in-umidas",
+      "label": "MIDAS는 U-MIDAS에 내포",
+      "parent": "unrestricted-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시차 함수 제약이 특수한 경우.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "frequency-gap-rule",
+      "label": "주기 차이와 방법 선택",
+      "parent": "unrestricted-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "주기 차이가 작으면 U-MIDAS, 크면 MIDAS.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "umidas-evaluation-sample-dependence",
+      "label": "평가 표본 의존성",
+      "parent": "unrestricted-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표본에 따라 성과가 달라지는 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "aggregation-scheme-known",
+      "label": "집계 방식을 안다는 가정",
+      "parent": "unrestricted-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "U-MIDAS 식별의 전제.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
