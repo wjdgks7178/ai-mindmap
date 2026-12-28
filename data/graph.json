@@ -311325,12 +311325,16 @@
       "label": "행동 기반 마이닝",
       "parent": "scenario-mining",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "급제동·수동 개입 같은 사건으로 어려운 장면을 찾는 법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "shadow-mode",
+        "uncertainty-sampling"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "embedding-anomaly-mining",
@@ -319109,6 +319113,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "고차원에서 군집·이상치가 사라지는 이유와 차원 축소.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "trigger-classifier-fleet",
+      "label": "트리거 분류기",
+      "parent": "behavior-triggered-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "신경망 중간 결과에 붙은 분류기로 차 안에서 데이터 전송 여부를 정하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "disengagement-analysis",
+      "label": "자율 해제(디스인게이지먼트) 분석",
+      "parent": "behavior-triggered-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "운전자 개입 사건을 모아 원인별로 분류하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "fleet-data-upload-budget",
+      "label": "플릿 데이터 전송 예산",
+      "parent": "behavior-triggered-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "원천 필터링으로 업로드 전송량·저장 비용을 통제하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "failure-cause-triage",
+      "label": "실패 원인 분류(인지·예측·계획)",
+      "parent": "behavior-triggered-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "개입 장면이 어느 모듈 탓인지 가르는 선별 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "data-engine-loop",
+      "label": "데이터 엔진 루프",
+      "parent": "behavior-triggered-mining",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "실패 수집→라벨링→재학습→재배포를 되풀이하는 순환 구조.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
