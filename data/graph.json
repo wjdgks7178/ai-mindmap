@@ -312096,12 +312096,17 @@
       "label": "SSM과 PFL 혼합",
       "parent": "speed-separation-monitoring",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "평소엔 SSM, 근접 접촉이 필요한 곳엔 PFL.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "power-force-limiting",
+        "speed-separation-monitoring",
+        "variable-size-ssm"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "runtime-to-charge-ratio",
@@ -320454,6 +320459,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "도출한 구역을 위험 평가로 검토할지 컨트롤러에 자동 적용할지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "collaboration-as-application-property",
+      "label": "협동은 응용의 속성",
+      "parent": "ssm-pfl-hybrid",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "로봇이 아니라 공구·작업물·배치를 포함한 응용 단위로 협동 여부를 판단하는 원칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "control-barrier-function-ssm",
+      "label": "제어 장벽 함수(CBF)로 SSM 구현",
+      "parent": "ssm-pfl-hybrid",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정지 궤적의 최소 거리 예측을 제약으로 넣는 SSM 제어.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "mode-switching-safety-validation",
+      "label": "모드 전환 안전 검증",
+      "parent": "ssm-pfl-hybrid",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "SSM↔PFL 전환 로직과 전환 직후 한계를 검증하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "iso-10218-transition-2027",
+      "label": "ISO 10218 전환기(2027-01-20)",
+      "parent": "ssm-pfl-hybrid",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "2011판과 2025판이 EU에서 병행되는 기간과 영향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "tool-change-revalidation",
+      "label": "공구 변경 후 재검증",
+      "parent": "ssm-pfl-hybrid",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "PFL 응용에서 공구가 바뀌면 부분 재검증이 필요한 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
