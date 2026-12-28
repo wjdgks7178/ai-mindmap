@@ -312506,12 +312506,16 @@
       "label": "계단 기하와 극복 한계",
       "parent": "stair-climbing",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "표준 계단 치수와 최대 단차·경사 범위.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "tracked-stair-climber",
+        "wheel-cluster-stair-climber"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "x2n-wheel-legged-humanoid",
@@ -322320,6 +322324,66 @@
       "status": "planned",
       "priority": 4,
       "summary": "구르기가 보행보다 CoT가 낮은 이유와 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "riser-tread-uniformity-tolerance",
+      "label": "챌판·디딤판 균일도 허용 편차",
+      "parent": "stair-geometry-limits",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "한 계단 안에서 3/8인치 이내 오차를 로봇이 견뎌야 하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stair-nosing-geometry",
+      "label": "계단 코끝(nosing) 형상",
+      "parent": "stair-geometry-limits",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "코끝 곡률·돌출이 바퀴·궤도 걸림에 주는 영향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "stair-slope-angle-from-geometry",
+      "label": "챌판·디딤판으로 구하는 경사각",
+      "parent": "stair-geometry-limits",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "atan(a/b)로 경사를 계산하고 설계 범위에 반영하는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "commercial-vs-residential-stair-codes",
+      "label": "상업용 vs 주택 계단 기준",
+      "parent": "stair-geometry-limits",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "IBC 7인치·11인치와 주택 7¾인치·10인치의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "country-specific-stair-standards",
+      "label": "나라별 계단 기준 확인",
+      "parent": "stair-geometry-limits",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 4,
+      "summary": "한국·유럽 규정이 달라 사양에 지역을 명시해야 하는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
