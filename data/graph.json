@@ -314636,12 +314636,16 @@
       "label": "CLIP의 학습 가능한 온도",
       "parent": "contrastive-temperature",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "0.07로 초기화하고 로짓 배율을 100 이하로 클리핑한 설계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "contrastive-temperature",
+        "uniformity-tolerance-dilemma"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "tau-tuning-retrieval",
@@ -324686,6 +324690,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "너무 작은 τ의 위험과 합리적 구간.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "symmetric-cross-entropy-clip",
+      "label": "CLIP 대칭 교차 엔트로피",
+      "parent": "clip-learnable-temperature",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이미지→텍스트·텍스트→이미지 두 방향 손실.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "logit-scale-clipping",
+      "label": "로짓 스케일 클리핑",
+      "parent": "clip-learnable-temperature",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배율이 100을 넘지 않게 제한해 안정화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "log-parameterized-scalar",
+      "label": "로그 매개변수화 스칼라",
+      "parent": "clip-learnable-temperature",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양수 값을 로그 공간에서 학습하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "clip-large-batch-32768",
+      "label": "CLIP 대형 배치",
+      "parent": "clip-learnable-temperature",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "32,768 배치가 부정 예 수에 미치는 영향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "clip-fixed-temp-dedup",
+      "label": "고정 온도 0.07 사용처",
+      "parent": "clip-learnable-temperature",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중복 검사 모델에서 고정 온도를 쓴 사례.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
