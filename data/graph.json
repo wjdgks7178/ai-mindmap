@@ -312749,12 +312749,17 @@
       "label": "URDF만 쓴 정책의 실패",
       "parent": "unmodeled-dynamics",
       "domain": "physical-ai",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "로봇 모델 파일만으로 학습한 정책이 실제에서 실패하는 이유.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-26"
+      "related": [
+        "sim-to-real",
+        "actuator-network",
+        "system-identification"
+      ],
+      "added": "2026-12-26",
+      "done": "2026-12-28"
     },
     {
       "id": "pmsm-energy-model",
@@ -323195,6 +323200,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "기어 뒤와 전달부 배치의 충격·효율 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "actuation-latency-modeling",
+      "label": "구동 지연 모델링",
+      "parent": "urdf-only-policy-failure",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "제어 루프 지연을 시뮬에 넣는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "sim-real-diagnosis-checklist",
+      "label": "시뮬-현실 실패 진단 순서",
+      "parent": "urdf-only-policy-failure",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "관측·추종·접촉 순으로 원인을 좁히는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "joint-command-replay-test",
+      "label": "관절 명령 재생 시험",
+      "parent": "urdf-only-policy-failure",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정책 없이 명령만 재생해 추종 오차를 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "latency-randomization",
+      "label": "지연 랜덤화",
+      "parent": "urdf-only-policy-failure",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0~20 ms 센서-구동기 지연을 흔들어 학습.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "over-randomization-conservatism",
+      "label": "과도한 랜덤화의 보수성",
+      "parent": "urdf-only-policy-failure",
+      "domain": "physical-ai",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모두 흔들면 더 보수적이고 나쁜 정책이 되는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
