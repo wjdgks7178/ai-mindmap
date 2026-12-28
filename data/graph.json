@@ -315436,12 +315436,16 @@
       "label": "분기 평균 후 성장률",
       "parent": "bridge-equation",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "월 성장률 평균과 분기 평균의 성장률이 다를 수 있다.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "bridge-equation",
+        "mariano-murasawa-approximation"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "incomplete-quarter-flag",
@@ -326699,6 +326703,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "사무실 구조물 세분화에 따른 가격지수 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "flow-vs-stock-aggregation",
+      "label": "흐름과 스톡의 집계",
+      "parent": "quarterly-average-transform",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균과 마지막 값 중 무엇을 쓸지.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "last-month-vs-average",
+      "label": "마지막 달 대 분기 평균",
+      "parent": "quarterly-average-transform",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "두 방식의 성장률 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "log-change-approximation",
+      "label": "로그 변화 근사",
+      "parent": "quarterly-average-transform",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그 성장률로 집계 오차를 줄이는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "monthly-growth-simple-average",
+      "label": "월 성장률 단순 평균",
+      "parent": "quarterly-average-transform",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분모가 달라 어긋나는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "bridge-input-consistency",
+      "label": "브리지 입력의 기준 통일",
+      "parent": "quarterly-average-transform",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "GDP 집계 기준과 월 지표 기준을 맞추기.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
