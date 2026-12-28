@@ -315769,12 +315769,15 @@
       "label": "위치 특징 기본값 처리",
       "parent": "position-independent-ranking",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "학습엔 위치를 쓰고 서빙엔 기본값으로 고정하는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "position-independent-ranking"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-28"
     },
     {
       "id": "inverse-propensity-weighting-recsys",
@@ -327136,6 +327139,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "행렬 분해가 어려운 부가 특징 활용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "shallow-tower-bias",
+      "label": "얕은 타워 편향 항",
+      "parent": "position-feature-default",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "편향 성분을 로짓에 더하는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "feature-dropout-10",
+      "label": "10% 특징 드롭아웃",
+      "parent": "position-feature-default",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치에 과의존하지 않게 하는 학습 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "position-device-cross",
+      "label": "위치×기기 교차",
+      "parent": "position-feature-default",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기기마다 위치 편향이 달라서 교차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "serve-position-fixed-or-missing",
+      "label": "서빙 위치 고정·결측",
+      "parent": "position-feature-default",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치를 1이나 결측으로 두는 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-28"
+    },
+    {
+      "id": "chapelle-position-one-ctr",
+      "label": "위치 1 CTR 가정",
+      "parent": "position-feature-default",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치 편향 없는 평가 가정.",
       "aka": [],
       "related": [],
       "added": "2026-12-28"
