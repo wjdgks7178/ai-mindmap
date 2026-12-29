@@ -317902,12 +317902,17 @@
       "label": "할당량과 예측의 충돌",
       "parent": "sales-force-composite",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예측이 목표가 되면 낮게 예측하려는 유인이 생기는 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "forecast-goal-plan-distinction",
+        "forecaster-bias-tracking",
+        "sales-force-composite"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "forecaster-bias-tracking",
@@ -335812,6 +335817,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "후보 2~3개를 직접 평가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "commit-upside-gap",
+      "label": "확정-상향 격차",
+      "parent": "quota-forecast-conflict",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확정치와 상향 수치의 차이를 추적.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "comp-design-separation",
+      "label": "보상·예측 분리",
+      "parent": "quota-forecast-conflict",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예측 정확도와 할당량 달성을 분리.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "signed-vs-absolute-bias",
+      "label": "부호 있는 편향",
+      "parent": "quota-forecast-conflict",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "절대 오차가 가리는 체계적 편향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "structural-segment-bias",
+      "label": "세그먼트 구조적 편향",
+      "parent": "quota-forecast-conflict",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모든 담당자에 같은 편향이면 단계 가중치 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
