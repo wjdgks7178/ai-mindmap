@@ -317773,24 +317773,33 @@
       "label": "베이츠-그레인저 최적 가중치",
       "parent": "forecast-combination-puzzle",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예측 오차 분산·공분산으로 최적 결합 가중치를 유도한 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "estimation-error-vs-gain",
+        "forecast-combination-puzzle",
+        "nonstationary-combination-weights"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "forecast-trimming",
       "label": "예측 트리밍",
       "parent": "forecast-combination-puzzle",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "성과가 나쁜 예측을 버리고 나머지를 평균하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "estimation-error-vs-gain",
+        "forecast-combination-puzzle"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "nonstationary-combination-weights",
@@ -317809,12 +317818,17 @@
       "label": "추정 오차와 이득의 균형",
       "parent": "forecast-combination-puzzle",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "최적 가중치의 이득이 추정 오차보다 클 조건.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "bates-granger-weights",
+        "forecast-combination-puzzle",
+        "forecast-trimming"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "time-series-features",
@@ -335407,6 +335421,162 @@
       "status": "planned",
       "priority": 3,
       "summary": "데이터가 풍부한 환경에서 순수 ML이 우세.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "newbold-granger-1974",
+      "label": "Newbold & Granger 1974",
+      "parent": "bates-granger-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "3개 이상 예측으로 확장한 최적 결합.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "inverse-variance-weights",
+      "label": "역분산 가중",
+      "parent": "bates-granger-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과거 오차 분산에 반비례하는 가중.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "granger-ramanathan-regression",
+      "label": "Granger–Ramanathan 회귀 결합",
+      "parent": "bates-granger-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OLS로 가중치를 구하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "error-covariance-estimation",
+      "label": "오차 공분산 추정",
+      "parent": "bates-granger-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적 가중에 필요한 어려운 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "diversification-gain-combination",
+      "label": "결합의 분산 감소 이득",
+      "parent": "bates-granger-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오차가 다를수록 이득이 큼.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "smith-wallis-2009",
+      "label": "Smith & Wallis 2009",
+      "parent": "estimation-error-vs-gain",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단순 평균 우세를 추정 오차로 설명.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "claeskens-2016",
+      "label": "Claeskens 등 2016",
+      "parent": "estimation-error-vs-gain",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치를 확률변수로 본 이론적 설명.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "blanc-setzer-bias-variance",
+      "label": "Blanc & Setzer: 편향-분산",
+      "parent": "estimation-error-vs-gain",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동일 가중은 편향·가중 추정은 분산 위험.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "elliott-2011-gain-bound",
+      "label": "Elliott 2011 이득 상한",
+      "parent": "estimation-error-vs-gain",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적 가중 이득의 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "model-quality-gap-rule",
+      "label": "모델 품질 격차 규칙",
+      "parent": "estimation-error-vs-gain",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "격차가 크면 추정 가중, 작으면 동일 가중.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "winsorized-mean",
+      "label": "윈저화 평균",
+      "parent": "forecast-trimming",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양끝을 경계값으로 대체.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "galton-vox-populi",
+      "label": "Galton의 소 무게",
+      "parent": "forecast-trimming",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "787개 추정의 중앙값이 9파운드 이내.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "time-varying-subset-selection",
+      "label": "시간 가변 부분집합 선택",
+      "parent": "forecast-trimming",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "임계값으로 예측 부분집합을 고름.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
