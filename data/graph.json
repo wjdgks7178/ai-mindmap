@@ -316259,12 +316259,15 @@
       "label": "z-점수 결합",
       "parent": "score-normalization-outlier",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "평균·표준편차로 점수를 환산해 합치는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "convex-combination-fusion"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "top-n-normalization",
@@ -328766,6 +328769,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "창작자의 공정성 정의가 표준 지표와 다른 점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "theoretical-min-max",
+      "label": "이론적 최솟값 min-max",
+      "parent": "z-score-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "점수 집합의 최솟값 대신 함수의 이론적 하한(BM25는 0, 코사인은 −1)을 쓰는 정규화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "min-max-z-rank-equivalence",
+      "label": "min-max와 z-점수의 순위 동등성",
+      "parent": "z-score-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의별로 α와 α′를 대응시키면 두 정규화가 같은 순위를 낸다는 결과.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "zero-variance-score-skip",
+      "label": "분산 0 점수의 결합 생략",
+      "parent": "z-score-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "후보 점수 분산이 0이면 그 점수는 순위에 영향이 없다는 점.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
