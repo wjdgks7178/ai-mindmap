@@ -315926,12 +315926,15 @@
       "label": "후보 풀 크기와 지연",
       "parent": "candidate-generator-blending",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "후보가 늘수록 랭커 지연이 늘어나는 균형.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "choosing-k-candidates"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "clickbait-classifier-threshold",
@@ -328001,6 +328004,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "랭커가 모든 출처 후보를 학습 때 충분히 봐야 하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pre-ranker",
+      "label": "사전 랭커",
+      "parent": "candidate-pool-size-latency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "본 랭커 앞에서 후보 풀을 줄이는 가벼운 모델.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "slowest-path-latency",
+      "label": "가장 느린 출처가 지연을 정한다",
+      "parent": "candidate-pool-size-latency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "병렬 검색에서 최장 경로가 전체 지연이 되는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pixie-graph-walk",
+      "label": "Pixie 그래프 워크",
+      "parent": "candidate-pool-size-latency",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "메모리 내 그래프에서 실시간으로 후보를 뽑는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
