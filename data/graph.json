@@ -316205,12 +316205,16 @@
       "label": "RRF 점수 상한과 질의 수",
       "parent": "rank-fusion-vs-score-fusion",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "합치는 질의가 많을수록 최대 점수가 커지는 성질.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "score-range-mismatch",
+        "rrf-k-constant"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "fusion-then-rerank",
@@ -328544,6 +328548,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "debug 모드로 하위 점수를 나눠 가중치·임계값을 정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rrf-weighted-queries",
+      "label": "RRF 질의 가중",
+      "parent": "rrf-query-count-ceiling",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "벡터 질의에 배수를 곱해 중요도를 조절하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "parallel-query-count",
+      "label": "병렬 질의 수 세기",
+      "parent": "rrf-query-count-ceiling",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "벡터 필드·질의 조합이 실행 개수를 늘리는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rrf-threshold-pitfall",
+      "label": "RRF 점수 임계값 함정",
+      "parent": "rrf-query-count-ceiling",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정 임계값이 질의 구성에 따라 의미가 달라지는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
