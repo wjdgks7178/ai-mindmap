@@ -315872,12 +315872,16 @@
       "label": "오프라인 지표와 온라인 실험",
       "parent": "recall-at-k-candidates",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "과거 로그 지표가 새로움·장기 만족을 못 잡는 한계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "guardrail-metrics-recsys",
+        "long-term-holdout"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "candidate-dedup-quota",
@@ -327755,6 +327759,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "랭커가 상위 항목을 후보에 얼마나 포함하는지 재는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "mnar-feedback-bias",
+      "label": "MNAR 관측 편향",
+      "parent": "offline-vs-online-recsys-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그에 기록된 것이 이전 추천이 보여 준 것뿐이라서 생기는 편향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "popularity-stratified-recall",
+      "label": "인기도 계층별 재현율",
+      "parent": "offline-vs-online-recsys-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인기 항목 쏠림을 줄여 재현율을 계산하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "reclab-simulation",
+      "label": "RecLab 시뮬레이션",
+      "parent": "offline-vs-online-recsys-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추천기의 온라인 성능을 통제된 환경에서 비교하는 프레임워크.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "segment-heterogeneous-effects",
+      "label": "사용자 집단별 효과",
+      "parent": "offline-vs-online-recsys-metrics",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전체 지표가 중립이어도 집단별로 이득과 손해가 갈리는 현상.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
