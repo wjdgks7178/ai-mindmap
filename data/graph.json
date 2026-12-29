@@ -257182,11 +257182,15 @@
       "label": "컨텍스트에서 .env 제외",
       "parent": "prompt-no-secrets",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "AI 도구가 비밀 파일을 읽지 못하게 막는 설정.",
       "added": "2026-12-19",
-      "related": []
+      "related": [
+        "frontend-secret-exposure",
+        "config-per-deploy"
+      ],
+      "done": "2026-12-29"
     },
     {
       "id": "mcp-config-secrets",
@@ -329327,6 +329331,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "빌드 타임 치환 때문에 운영이 스테이징을 가리키는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "claude-permissions-deny-rules",
+      "label": "permissions.deny 규칙",
+      "parent": "context-ignore-env",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "Read(...) 패턴으로 AI의 파일 접근을 거부하는 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "settings-scope-user-project-local",
+      "label": "설정 파일 범위: 사용자·프로젝트·로컬",
+      "parent": "context-ignore-env",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "개인·팀·프로젝트 개인용 설정 파일의 적용 범위와 우선순위.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "bash-sandbox-filesystem-isolation",
+      "label": "Bash 샌드박스 파일시스템 격리",
+      "parent": "context-ignore-env",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "셸 명령의 파일·네트워크 접근을 OS 수준에서 제한하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cloud-session-settings-limits",
+      "label": "클라우드 세션의 설정 적용 범위",
+      "parent": "context-ignore-env",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "클라우드에서는 개인 설정을 읽지 않고 공용 설정만 적용되는 점.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
