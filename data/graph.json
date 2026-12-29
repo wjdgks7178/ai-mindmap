@@ -315860,12 +315860,15 @@
       "label": "협업 필터링 + GNN 하이브리드 검색",
       "parent": "recall-at-k-candidates",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상호작용 많은 항목과 콜드스타트를 각각 맡기는 구성.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "choosing-k-candidates"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "offline-vs-online-recsys-metrics",
@@ -327807,6 +327810,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "전체 지표가 중립이어도 집단별로 이득과 손해가 갈리는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ibknn-item-knn",
+      "label": "항목 기반 KNN (IBKNN)",
+      "parent": "hybrid-cf-gnn-retrieval",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 사용자가 본 항목의 자카드 유사도로 대안을 찾는 협업 필터링.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "multi-source-candidate-merger",
+      "label": "다중 검색원 병합",
+      "parent": "hybrid-cf-gnn-retrieval",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 후보원을 중복 제거·점수 정규화로 합치는 단계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rank-normalized-max-fusion",
+      "label": "순위 정규화 최대값 융합",
+      "parent": "hybrid-cf-gnn-retrieval",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서로 다른 점수 척도를 순위로 맞춰 합치는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "recall-conversion-gap",
+      "label": "재현율-전환 격차",
+      "parent": "hybrid-cf-gnn-retrieval",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "후보 재현율 개선이 하류 전환 개선으로 이어지는 정도의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "gnn-message-passing",
+      "label": "GNN 메시지 전달",
+      "parent": "hybrid-cf-gnn-retrieval",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이웃 노드 정보를 모아 임베딩을 만드는 계산.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
