@@ -95975,11 +95975,15 @@
       "label": "모달 간 유사도 스케일",
       "parent": "modality-gap",
       "domain": "knowledge-retrieval",
-      "status": "planned",
+      "status": "done",
       "priority": 5,
       "summary": "임계값 설정 시 주의.",
       "added": "2026-11-26",
-      "related": []
+      "related": [
+        "modality-gap",
+        "score-range-mismatch"
+      ],
+      "done": "2026-12-29"
     },
     {
       "id": "c4-corpus",
@@ -329678,6 +329682,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "속성 결합 질의에서 재랭킹으로 보완하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cross-modal-threshold-calibration",
+      "label": "모달 간 임계값 보정",
+      "parent": "cross-modal-similarity-scale",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 5,
+      "summary": "이미지↔글 점수 임계값을 모델·데이터로 직접 정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "contrastive-temperature-gap",
+      "label": "대조 학습 온도와 간극",
+      "parent": "cross-modal-similarity-scale",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 5,
+      "summary": "온도 매개변수가 모달리티 간극 크기를 바꾸는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "narrow-cone-effect",
+      "label": "좁은 원뿔 효과",
+      "parent": "cross-modal-similarity-scale",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 5,
+      "summary": "깊은 네트워크 표현이 좁은 영역에 갇히는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "modality-wise-rank-fusion",
+      "label": "모달리티별 순위 결합",
+      "parent": "cross-modal-similarity-scale",
+      "domain": "knowledge-retrieval",
+      "status": "planned",
+      "priority": 5,
+      "summary": "이미지·글 질의 점수를 RRF처럼 순위로 합치는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
