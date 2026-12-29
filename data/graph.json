@@ -209262,11 +209262,15 @@
       "label": "체크포인트 누적과 정리",
       "parent": "checkpointer",
       "domain": "architecture",
-      "status": "planned",
+      "status": "done",
       "priority": 5,
       "summary": "긴 대화에서 저장소가 커지는 문제.",
-      "related": [],
-      "added": "2026-12-12"
+      "related": [
+        "checkpointer",
+        "async-checkpointer"
+      ],
+      "added": "2026-12-12",
+      "done": "2026-12-29"
     },
     {
       "id": "thread-vs-store-memory",
@@ -329781,6 +329785,54 @@
       "status": "planned",
       "priority": 5,
       "summary": "허용 이동 목적지를 선언해 라우팅 오류를 막는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "delete-thread-api",
+      "label": "delete_thread로 스레드 삭제",
+      "parent": "checkpoint-growth-pruning",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 5,
+      "summary": "완료된 스레드의 체크포인트를 일괄 제거하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "state-reference-not-payload",
+      "label": "상태에는 참조만 두기",
+      "parent": "checkpoint-growth-pruning",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 5,
+      "summary": "큰 데이터를 상태에 쌓지 않고 키·경로만 저장하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "checkpoint-ttl-policy",
+      "label": "체크포인트 수명 정책",
+      "parent": "checkpoint-growth-pruning",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 5,
+      "summary": "스레드 보관 기간을 정해 자동 삭제하는 운영 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "time-travel-vs-pruning",
+      "label": "시간 여행과 이력 축소의 상충",
+      "parent": "checkpoint-growth-pruning",
+      "domain": "architecture",
+      "status": "planned",
+      "priority": 5,
+      "summary": "과거 시점 되돌리기를 위해 이력을 남겨야 하는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
