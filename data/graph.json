@@ -316189,12 +316189,16 @@
       "label": "점수 범위 불일치",
       "parent": "rank-fusion-vs-score-fusion",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "BM25·벡터·재랭커 점수의 눈금이 서로 다른 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "fusion-then-rerank",
+        "min-max-normalization"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "rrf-query-count-ceiling",
@@ -328504,6 +328508,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "상호작용이 쌓이면 개인 프로필로 교체하는 시점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "z-score-normalization-fusion",
+      "label": "z-점수 정규화 결합",
+      "parent": "score-range-mismatch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균·표준편차로 점수 분포를 표준화한 뒤 합치는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "convex-score-fusion",
+      "label": "볼록 결합",
+      "parent": "score-range-mismatch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정규화된 점수를 α로 가중합해 튜닝하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "score-subscores-debug",
+      "label": "점수 하위 점수 디버깅",
+      "parent": "score-range-mismatch",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "debug 모드로 하위 점수를 나눠 가중치·임계값을 정하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
