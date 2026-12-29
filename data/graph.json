@@ -284131,12 +284131,16 @@
       "label": "상위 k% 노출 몫",
       "parent": "degree-inequality-gini",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "꼭대기 집중 지표",
       "aka": [],
-      "related": [],
-      "added": "2026-12-23"
+      "related": [
+        "lorenz-curve-exposure",
+        "gini-coefficient-exposure"
+      ],
+      "added": "2026-12-23",
+      "done": "2026-12-29"
     },
     {
       "id": "hard-vs-soft-news-classifier",
@@ -330769,6 +330773,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "로렌츠 곡선 아래 면적으로 계산하는 방식과 문헌별 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "share-target-policy",
+      "label": "점유율 목표 설정",
+      "parent": "top-k-share-exposure",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상위 5% 점유율을 몇 % 미만으로 둘지 정하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "tail-provider-exposure-floor",
+      "label": "롱테일 제공자 노출 하한",
+      "parent": "top-k-share-exposure",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "하위 제공자에게 최소 노출을 보장하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "share-before-after-rerank",
+      "label": "재순위 전후 점유율 비교",
+      "parent": "top-k-share-exposure",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "다양성 재순위가 쏠림을 줄였는지 확인하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
