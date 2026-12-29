@@ -315896,12 +315896,15 @@
       "label": "후보 중복 제거와 쿼터",
       "parent": "candidate-generator-blending",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "합친 풀에서 중복을 지우고 생성기별 몫을 정하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "candidate-pool-size-latency"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "generator-ablation",
@@ -327911,6 +327914,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "논문마다 정의·구현이 달라 결과 비교가 어려운 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "source-tag-feature",
+      "label": "출처 태그 특징",
+      "parent": "candidate-dedup-quota",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어떤 생성기가 후보를 냈는지를 랭커 입력으로 넘기는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "learned-quota-bandit",
+      "label": "학습형 쿼터와 밴딧",
+      "parent": "candidate-dedup-quota",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출처별 자리를 사용자별로 학습·온라인 조정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "score-normalization-sources",
+      "label": "출처별 점수 정규화",
+      "parent": "candidate-dedup-quota",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "코사인·방문수·인기도 같은 서로 다른 점수를 맞추는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "union-with-light-caps",
+      "label": "상한을 둔 합집합 패턴",
+      "parent": "candidate-dedup-quota",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "넉넉히 합치고 출처별 상한으로 비용을 묶는 대형 시스템 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
