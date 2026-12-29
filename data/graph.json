@@ -260565,12 +260565,15 @@
       "label": "BERT의 ## 표기",
       "parent": "wordpiece-likelihood-merge",
       "domain": "nlp",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "접두 ## 의미와 복원 규칙.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-20"
+      "related": [
+        "wordpiece-likelihood-merge"
+      ],
+      "added": "2026-12-20",
+      "done": "2026-12-29"
     },
     {
       "id": "tokenizer-comparison-lab",
@@ -330140,6 +330143,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "동의어 답을 틀린 것으로 세는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "wordpiece-continuation-prefix",
+      "label": "WordPiece 이어짐 접두사",
+      "parent": "bert-tokenizer-hash-hash",
+      "domain": "nlp",
+      "status": "planned",
+      "priority": 4,
+      "summary": "##가 붙은 조각이 어휘에 별도 ID로 존재하는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "korean-in-english-bert",
+      "label": "영어 BERT의 한국어 분해",
+      "parent": "bert-tokenizer-hash-hash",
+      "domain": "nlp",
+      "status": "planned",
+      "priority": 4,
+      "summary": "한글이 자모 단위로 쪼개져 토큰이 늘어나는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sentencepiece-underscore-prefix",
+      "label": "SentencePiece의 ▁ 표기",
+      "parent": "bert-tokenizer-hash-hash",
+      "domain": "nlp",
+      "status": "planned",
+      "priority": 4,
+      "summary": "단어 시작을 접두 기호로 표시하는 다른 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "convert-tokens-to-string",
+      "label": "토큰을 문자열로 복원",
+      "parent": "bert-tokenizer-hash-hash",
+      "domain": "nlp",
+      "status": "planned",
+      "priority": 4,
+      "summary": "## 제거 후 이어 붙여 원문으로 되돌리기.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
