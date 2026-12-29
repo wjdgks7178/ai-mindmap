@@ -329431,12 +329431,16 @@
       "label": "permissions.deny 규칙",
       "parent": "context-ignore-env",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "Read(...) 패턴으로 AI의 파일 접근을 거부하는 규칙.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-29"
+      "related": [
+        "context-ignore-env",
+        "settings-scope-user-project-local"
+      ],
+      "added": "2026-12-29",
+      "done": "2026-12-29"
     },
     {
       "id": "settings-scope-user-project-local",
@@ -330518,6 +330522,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "커밋된 allow 규칙이 신뢰 후에 적용되는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "deny-ask-allow-order",
+      "label": "deny → ask → allow 평가 순서",
+      "parent": "claude-permissions-deny-rules",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "먼저 맞는 규칙이 결과를 정하고 deny는 allow가 못 뒤집는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "read-edit-path-anchors",
+      "label": "Read·Edit 경로 앵커",
+      "parent": "claude-permissions-deny-rules",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "//절대, ~/홈, /설정 기준, ./현재 디렉터리의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "bash-rule-bypass-limits",
+      "label": "Bash 규칙의 우회 한계",
+      "parent": "claude-permissions-deny-rules",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "/usr/bin/curl, sh -c, 스크립트 직접 읽기 등으로 규칙이 피해지는 경우.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "mcp-file-tools-deny",
+      "label": "MCP 파일 도구 차단",
+      "parent": "claude-permissions-deny-rules",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "MCP 서버가 직접 여는 파일은 Read 규칙이 적용되지 않는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"

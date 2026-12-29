@@ -9,7 +9,7 @@
 (확인: Claude Code 공식 문서 "Settings files and precedence"와 "Security" 페이지를 직접 읽음, 2026-12-29. 다른 AI 코딩 도구의 방식은 확인하지 않았다.)
 - **Claude Code 설정 예(문서 그대로)**: `~/.claude/settings.json`의 `permissions.deny`에 `"Read(./.env)"`와 `"Read(./.env.*)"`를 넣는다. 문서는 이 예를 "Claude Code가 `.env` 파일을 읽지 못하게 한다"는 설정으로 제시한다. 같은 파일의 `allow`에는 `Bash(npm run lint)` 같은 안전한 명령을 넣어 허용한다.
 - **어느 파일에 둘까**: 개인용 `~/.claude/settings.json`(내 모든 프로젝트), 팀 공용 `.claude/settings.json`(저장소에 커밋, 동료도 적용), 개인 프로젝트용 `.claude/settings.local.json`. 문서에 따르면 `deny`와 `ask` 규칙은 **신뢰 확인 없이 바로 적용**되고, `allow` 규칙은 폴더 신뢰 후 적용된다.
-- **한계(문서)**: 보안 문서는 작업 폴더 경계가 "권한 프롬프트일 뿐이라서, 사용자가 승인한 Bash 명령은 사용자 계정이 쓸 수 있는 곳 어디든 쓸 수 있다"고 밝힌다. OS 수준 제한은 샌드박스로 건다. `Read(...)` 거부 규칙이 셸 명령(`cat .env`)에도 적용되는지는 이 두 페이지에서 확인하지 못했다. 권한 문서를 따로 확인하고 샌드박스·Bash 거부 규칙을 함께 쓰는 것이 안전하다(해석).
+- **한계(문서)**: 보안 문서는 작업 폴더 경계가 "권한 프롬프트일 뿐이라서, 사용자가 승인한 Bash 명령은 사용자 계정이 쓸 수 있는 곳 어디든 쓸 수 있다"고 밝힌다. OS 수준 제한은 샌드박스로 건다. 권한 문서("Configure permissions")에 따르면 `Read` 거부 규칙은 내장 파일 도구에 적용되고, Bash에서는 `cat`·`head`·`tail`처럼 분석 가능한 명령에만 적용된다. `grep -r`처럼 파일 이름을 안 쓰는 명령이나 스크립트가 직접 여는 경우는 읽힐 수 있다([permissions.deny 규칙](#claude-permissions-deny-rules)). 샌드박스를 함께 쓰는 것이 안전하다.
 - **관련 습관**: 프롬프트에 키를 붙여 넣지 않고([프롬프트에 비밀 넣지 않기](#prompt-no-secrets)), 키가 든 `.env`는 `.gitignore`에 넣으며, 필요한 변수 이름만 `.env.example`에 둔다([.env.example 파일](#env-example-file)).
 - **더 근본적 방법**: 비밀을 파일이 아닌 비밀 관리 서비스·런타임 주입으로 두면 AI가 읽을 파일 자체가 없다([배포별 설정 분리](#config-per-deploy)).
 - **클라우드 세션 주의**: 클라우드 세션에서는 개인 `~/.claude/settings.json`과 `.claude/settings.local.json`을 읽지 않는다(문서). 팀 공용 `.claude/settings.json`을 커밋해 두어야 적용된다.
