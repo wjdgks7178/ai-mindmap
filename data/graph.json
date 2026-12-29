@@ -330609,12 +330609,16 @@
       "label": "와일드카드는 하위 명령 뒤에",
       "parent": "bash-rule-bypass-limits",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "Bash(git log *)와 Bash(git *)의 허용 범위 차이.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-29"
+      "related": [
+        "bash-rule-bypass-limits",
+        "deny-ask-allow-order"
+      ],
+      "added": "2026-12-29",
+      "done": "2026-12-29"
     },
     {
       "id": "sandbox-over-string-rules",
@@ -330660,6 +330664,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "ask 규칙이 allow보다 먼저 평가되는 효과.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "trailing-space-star-semantics",
+      "label": "끝 공백+별표의 의미",
+      "parent": "wildcard-after-subcommand",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "Bash(ls *)가 ls와 맞고 lsof와 안 맞는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "audit-permissions-regularly",
+      "label": "권한 설정 정기 점검",
+      "parent": "wildcard-after-subcommand",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "/permissions로 넓은 allow 규칙을 찾아내는 습관.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "broad-allow-risk",
+      "label": "넓은 allow의 위험",
+      "parent": "wildcard-after-subcommand",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "git *, npm * 같은 규칙이 위험한 하위 명령을 포함하는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
