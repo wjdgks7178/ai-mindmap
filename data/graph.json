@@ -315785,12 +315785,17 @@
       "label": "추천 보조 지표",
       "parent": "recsys-objective-function",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "주 목적을 올릴 때 나빠지지 않아야 할 지표.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "multi-objective-recsys",
+        "sample-ratio-mismatch",
+        "minimum-detectable-effect"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "position-feature-default",
@@ -327663,6 +327668,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "여러 이해관계자 효용을 공정성을 고려해 합치는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "non-inferiority-test",
+      "label": "비열등성 검정",
+      "parent": "guardrail-metrics-recsys",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 방식이 기존보다 허용 폭 이상 나쁘지 않음을 보이는 검정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "latency-guardrail",
+      "label": "지연시간 가드레일",
+      "parent": "guardrail-metrics-recsys",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "응답이 느려지는 것을 막는 대표 가드레일.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "deterioration-metrics",
+      "label": "악화 지표",
+      "parent": "guardrail-metrics-recsys",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "주 목적이 아니어도 나빠지면 안 되는 지표를 열등성 검정으로 보는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
