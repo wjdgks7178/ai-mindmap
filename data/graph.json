@@ -317841,12 +317841,16 @@
       "label": "시계열 특징",
       "parent": "fforma-meta-learning",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "길이·추세 강도·자기상관 등 시계열을 요약하는 숫자들.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "fforma-meta-learning",
+        "fforms-model-selection"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "fforms-model-selection",
@@ -335643,6 +335647,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "탐지기와 결합해 변화 시점에 초기화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "trend-strength-ft",
+      "label": "추세 강도 F_T",
+      "parent": "time-series-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "1 − Var(R)/Var(T+R)로 추세의 세기를 잼.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "acf-features",
+      "label": "ACF 특징",
+      "parent": "time-series-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자기상관을 요약한 특징들.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "stl-decomposition-features",
+      "label": "STL 분해 특징",
+      "parent": "time-series-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추세·계절·잔차에서 파생되는 특징.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "stochastic-vs-deterministic-trend",
+      "label": "확률적 vs 결정론적 추세",
+      "parent": "time-series-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특징 숫자만으로 구분하기 어려움.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
