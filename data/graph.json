@@ -316849,12 +316849,16 @@
       "label": "예측 구간과 신뢰구간",
       "parent": "forecast-communication",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "관측값 범위와 모수 범위의 차이.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "fan-chart",
+        "forecast-communication"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "training-residual-optimism",
@@ -332167,6 +332171,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "오차 개선이 실제 비용 절감으로 이어지는가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "prediction-interval-multiplier",
+      "label": "예측 구간 승수 c",
+      "parent": "interval-vs-confidence-interval",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "포괄 확률별 배수(1.28·1.64·1.96).",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "residual-sigma-estimate",
+      "label": "잔차 표준편차 추정",
+      "parent": "interval-vs-confidence-interval",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 단계 예측 구간의 σ를 구하는 식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "point-forecast-without-interval",
+      "label": "구간 없는 점예측의 문제",
+      "parent": "interval-vs-confidence-interval",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "불확실성이 숨겨져 의사결정이 틀어짐.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "bayesian-credible-interval",
+      "label": "베이즈 신용구간",
+      "parent": "interval-vs-confidence-interval",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사후 분포로 만든 구간과 해석 차이.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
