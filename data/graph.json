@@ -176798,12 +176798,17 @@
       "label": "Adam 옵티마이저 상태",
       "parent": "gpu-memory-budget-training",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모멘텀과 분산이 메모리를 두 배로 쓰는 이유",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "vram-rule-of-thumb",
+        "8bit-optimizers",
+        "fp32-master-weights"
+      ],
+      "added": "2026-12-08",
+      "done": "2026-12-29"
     },
     {
       "id": "zero-fsdp-sharding",
@@ -329904,6 +329909,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "정확도와 별도로 위험한 오류는 0건 허용으로 두는 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "mixed-precision-16-bytes",
+      "label": "혼합 정밀도 16바이트/파라미터",
+      "parent": "adam-optimizer-states",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "2Ψ+2Ψ+12Ψ로 이루어진 학습 메모리 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "zero-partitioning",
+      "label": "ZeRO 상태 분할",
+      "parent": "adam-optimizer-states",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "옵티마이저 상태·기울기·파라미터를 GPU들에 나눠 담는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "adam-momentum-variance",
+      "label": "Adam의 모멘텀과 분산",
+      "parent": "adam-optimizer-states",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "1차·2차 이동평균이 업데이트를 안정시키는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
