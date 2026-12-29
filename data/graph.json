@@ -315911,12 +315911,15 @@
       "label": "생성기별 기여 분석",
       "parent": "candidate-generator-blending",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "생성기를 하나씩 빼 보며 쓸모를 평가하는 실험.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "candidate-dedup-quota"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "candidate-pool-size-latency",
@@ -327962,6 +327965,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "넉넉히 합치고 출처별 상한으로 비용을 묶는 대형 시스템 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "unique-contribution-metric",
+      "label": "고유 기여 지표",
+      "parent": "generator-ablation",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최종 상위 N에 그 출처만 낸 항목 수를 세는 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "impression-share-monitoring",
+      "label": "출처 노출 점유율 모니터링",
+      "parent": "generator-ablation",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출처 비중의 시간 추이로 고장난 출처를 찾는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ranker-training-coverage",
+      "label": "랭커 학습 후보 커버리지",
+      "parent": "generator-ablation",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "랭커가 모든 출처 후보를 학습 때 충분히 봐야 하는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
