@@ -315957,12 +315957,15 @@
       "label": "필터 제거 로그 점검",
       "parent": "rerank-filter-clickbait",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "걸러진 항목을 기록해 오탐을 확인하는 습관.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "clickbait-classifier-threshold"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "explicit-dislike-filter",
@@ -328080,6 +328083,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "낚시성 강도를 예측한 공개 대회.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "filter-removal-rate-trend",
+      "label": "제거 비율 추이",
+      "parent": "filter-audit-log",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "필터 제거율 급변으로 분류기·데이터 변화를 감지하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "false-positive-sampling-review",
+      "label": "오탐 표본 검수",
+      "parent": "filter-audit-log",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "제거 로그에서 무작위 표본을 사람이 확인하는 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "creator-skew-in-filtering",
+      "label": "제작자별 제거 쏠림 점검",
+      "parent": "filter-audit-log",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특정 제작자·주제에 제거가 몰리는지 보는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
