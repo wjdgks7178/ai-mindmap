@@ -315972,12 +315972,15 @@
       "label": "명시적 싫어요 필터",
       "parent": "rerank-filter-clickbait",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자가 싫다고 한 항목을 목록에서 빼는 규칙.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "filter-audit-log"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "freshness-boost",
@@ -328119,6 +328122,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "특정 제작자·주제에 제거가 몰리는지 보는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "block-scope-item-creator-topic",
+      "label": "차단 범위: 항목·제작자·주제",
+      "parent": "explicit-dislike-filter",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "거부의 범위를 어디까지 적용할지 정하는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "negative-feedback-training-signal",
+      "label": "부정 피드백의 학습 신호",
+      "parent": "explicit-dislike-filter",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "싫어요를 모델 훈련 신호로 쓸 때와 규칙으로 쓸 때의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "blocklist-serving-latency",
+      "label": "차단 목록 조회 지연",
+      "parent": "explicit-dislike-filter",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "차단 목록이 커져도 서빙 지연을 지키는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
