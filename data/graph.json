@@ -178321,12 +178321,17 @@
       "label": "에이전트 체크포인트",
       "parent": "compounding-errors",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "실패 지점에서 재개하는 설계",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "compounding-errors",
+        "checkpoint-growth-pruning",
+        "idempotent-side-effects"
+      ],
+      "added": "2026-12-08",
+      "done": "2026-12-29"
     },
     {
       "id": "idempotency-keys",
@@ -329833,6 +329838,42 @@
       "status": "planned",
       "priority": 5,
       "summary": "과거 시점 되돌리기를 위해 이력을 남겨야 하는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "expected-steps-restart-vs-resume",
+      "label": "기대 실행 단계: 재시작 vs 재개",
+      "parent": "checkpointing-agents",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 4,
+      "summary": "(1−pⁿ)/((1−p)pⁿ)와 n/p 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "poisoned-state-resume",
+      "label": "오염된 상태에서 재개하기",
+      "parent": "checkpointing-agents",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 4,
+      "summary": "저장된 상태가 틀렸을 때 재개해도 같은 오류가 반복되는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "what-to-save-agent-state",
+      "label": "에이전트가 저장할 상태",
+      "parent": "checkpointing-agents",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 4,
+      "summary": "단계 번호·산출물 참조·계획·부작용 기록.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
