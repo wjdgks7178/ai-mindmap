@@ -316874,12 +316874,17 @@
       "label": "훈련 잔차의 낙관성",
       "parent": "time-ordered-validation",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "훈련 오차가 실제 예측 오차보다 낮게 나오는 이유.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "improvement-over-baseline-report",
+        "naive-forecast-method",
+        "time-ordered-validation"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "horizon-specific-accuracy",
@@ -332348,6 +332353,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "의사결정 비용으로 임계를 정하는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "overfitting-complexity-gap",
+      "label": "복잡도와 훈련-시험 격차",
+      "parent": "training-residual-optimism",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모수가 많을수록 낙관성이 커짐.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "residual-diagnostics",
+      "label": "잔차 진단",
+      "parent": "training-residual-optimism",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잔차로 모델 가정을 점검하는 용도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "model-selection-by-cv",
+      "label": "교차검증으로 모델 고르기",
+      "parent": "training-residual-optimism",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시험 RMSE가 가장 작은 모형 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "report-train-vs-test",
+      "label": "훈련·시험 오차 보고 규칙",
+      "parent": "training-residual-optimism",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "성능 주장은 시험 오차로.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
