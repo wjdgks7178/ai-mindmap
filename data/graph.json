@@ -315845,12 +315845,15 @@
       "label": "후보 개수 K 정하기",
       "parent": "recall-at-k-candidates",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "K를 늘릴 때 재현율 이득과 랭커 비용의 균형.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "recall-at-k-candidates"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "hybrid-cf-gnn-retrieval",
@@ -327704,6 +327707,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "주 목적이 아니어도 나빠지면 안 되는 지표를 열등성 검정으로 보는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ann-search-parameters",
+      "label": "ANN 탐색 깊이 설정",
+      "parent": "choosing-k-candidates",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "nprobe·ef_search가 재현율과 지연에 미치는 영향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "generate-rank-framework",
+      "label": "생성-랭크 프레임워크",
+      "parent": "choosing-k-candidates",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "후보 생성기가 높은 재현율 상한을 만들고 랭커가 세밀하게 구분하는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "recall-latency-launch-gate",
+      "label": "재현율·지연 출시 관문",
+      "parent": "choosing-k-candidates",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "recall@K와 p95 지연으로 출시 여부를 정하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "candidate-pool-coverage",
+      "label": "후보 풀 포함 범위",
+      "parent": "choosing-k-candidates",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "랭커가 상위 항목을 후보에 얼마나 포함하는지 재는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
