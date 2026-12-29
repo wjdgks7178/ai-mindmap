@@ -178174,12 +178174,16 @@
       "label": "배포별 설정 분리",
       "parent": "env-example-file",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "같은 코드를 여러 환경에 배포하는 방식",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "build-time-vs-runtime-env",
+        "env-example-file"
+      ],
+      "added": "2026-12-08",
+      "done": "2026-12-29"
     },
     {
       "id": "exponential-backoff",
@@ -329275,6 +329279,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "비밀은 서버 프로세스 환경에서만 읽는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "env-file-priority-modes",
+      "label": "모드별 env 파일 우선순위",
+      "parent": "config-per-deploy",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "기본 파일, 모드별 파일, 셸 변수의 덮어쓰기 순서.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ci-injected-env",
+      "label": "CI에서 환경 변수 주입",
+      "parent": "config-per-deploy",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "배포 파이프라인이 환경별 값을 넘기는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "secret-manager-injection",
+      "label": "비밀 관리 서비스 주입",
+      "parent": "config-per-deploy",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "키를 암호화해 보관하고 런타임에 넣어 주는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "staging-build-in-prod-pitfall",
+      "label": "스테이징 빌드를 운영에 올리는 함정",
+      "parent": "config-per-deploy",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "빌드 타임 치환 때문에 운영이 스테이징을 가리키는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
