@@ -178446,12 +178446,18 @@
       "label": "합격선 설정",
       "parent": "llm-call-evaluation-gate",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "정확도·위험 오류 허용 기준",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "llm-call-evaluation-gate",
+        "compounding-errors",
+        "wilson-confidence-interval",
+        "rule-of-three"
+      ],
+      "added": "2026-12-08",
+      "done": "2026-12-29"
     },
     {
       "id": "in-context-examples-first",
@@ -329874,6 +329880,30 @@
       "status": "planned",
       "priority": 4,
       "summary": "단계 번호·산출물 참조·계획·부작용 기록.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "required-eval-sample-size",
+      "label": "필요한 평가 표본 수",
+      "parent": "acceptance-threshold",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 4,
+      "summary": "±오차 허용폭에 따른 문항 수 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "critical-error-zero-tolerance",
+      "label": "치명 오류 0건 기준",
+      "parent": "acceptance-threshold",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 4,
+      "summary": "정확도와 별도로 위험한 오류는 0건 허용으로 두는 규칙.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
