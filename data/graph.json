@@ -316153,12 +316153,15 @@
       "label": "집단 간 성능 차이",
       "parent": "recsys-fairness-groups",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "집단별 오차의 차이를 공정성 지표로 쓰는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "two-sided-fairness-metrics"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "two-sided-fairness-metrics",
@@ -328623,6 +328626,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "결합 단계의 top 수가 재랭커가 볼 후보를 제한하는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "value-unfairness-metric",
+      "label": "값 불균형(Value Unfairness)",
+      "parent": "group-performance-difference",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "집단별 평균 (예측−실제) 오차의 항목별 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "absolute-unfairness-metric",
+      "label": "절대 불균형(Absolute Unfairness)",
+      "parent": "group-performance-difference",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오차의 절댓값으로 집단 간 크기 차이를 보는 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "over-under-estimation-unfairness",
+      "label": "과대·과소 추정 불균형",
+      "parent": "group-performance-difference",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 집단에만 과대 또는 과소 예측이 몰리는 정도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "fairness-loss-term",
+      "label": "공정성 손실 항",
+      "parent": "group-performance-difference",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공정성 지표를 학습 손실에 넣어 최적화하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
