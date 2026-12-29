@@ -316105,12 +316105,18 @@
       "label": "불확실성 가산 랭킹",
       "parent": "freshness-in-recsys",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "노출이 적어 불확실한 항목에 탐색 점수를 더하는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "multi-funnel-fresh-content",
+        "thompson-sampling",
+        "beta-bernoulli-bandit",
+        "ucb-exploration-bonus"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "continuous-cold-start",
@@ -328396,6 +328402,18 @@
       "status": "planned",
       "priority": 3,
       "summary": "항목 특징으로 일반화해 무이력 콘텐츠를 지명하는 모델.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "prior-estimation-mle",
+      "label": "사전분포 최대우도 추정",
+      "parent": "uncertainty-boost-ranking",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전역 사전 모수를 충분히 노출된 항목으로 추정하는 방법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
