@@ -317127,12 +317127,17 @@
       "label": "재학습 주기와 비용",
       "parent": "periodic-retraining",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "짧은 주기의 낡음 방지 이득과 비용·위험의 균형.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "continuous-training-triggers",
+        "model-validation-gate",
+        "periodic-retraining"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "contraction-evaluation",
@@ -333213,6 +333218,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "문맥 변수 후 탐지기로 진짜 변화 감시.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "error-cost-estimation",
+      "label": "오류 1%p의 손실액 추정",
+      "parent": "retraining-cost-tradeoff",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재학습 주기 결정의 첫 입력값.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "retrain-deployment-risk",
+      "label": "재학습 배포 위험",
+      "parent": "retraining-cost-tradeoff",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 모델이 회귀·장애를 낼 위험.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "metric-comparability-loss",
+      "label": "지표 비교 가능성 상실",
+      "parent": "retraining-cost-tradeoff",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델이 자주 바뀌면 추세 해석이 어려운 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "breakeven-period",
+      "label": "손익분기 주기",
+      "parent": "retraining-cost-tradeoff",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 비용과 재학습 비용이 같아지는 주기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "emergency-retrain-rule",
+      "label": "긴급 재학습 규칙",
+      "parent": "retraining-cost-tradeoff",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "급변 시 정기 주기를 건너뛰고 재학습.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
