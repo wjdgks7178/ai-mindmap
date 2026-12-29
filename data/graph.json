@@ -330555,12 +330555,15 @@
       "label": "Bash 규칙의 우회 한계",
       "parent": "claude-permissions-deny-rules",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "/usr/bin/curl, sh -c, 스크립트 직접 읽기 등으로 규칙이 피해지는 경우.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-29"
+      "related": [
+        "claude-permissions-deny-rules"
+      ],
+      "added": "2026-12-29",
+      "done": "2026-12-29"
     },
     {
       "id": "mcp-file-tools-deny",
@@ -330570,6 +330573,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "MCP 서버가 직접 여는 파일은 Read 규칙이 적용되지 않는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "compound-command-splitting",
+      "label": "복합 명령 분할 검사",
+      "parent": "bash-rule-bypass-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "&&·;·| 로 이어진 명령을 각각 검사하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "wrapper-stripping-rules",
+      "label": "래퍼 제거 규칙",
+      "parent": "bash-rule-bypass-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "timeout·nice는 벗기고 npx·docker exec는 안 벗기는 매칭 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "wildcard-after-subcommand",
+      "label": "와일드카드는 하위 명령 뒤에",
+      "parent": "bash-rule-bypass-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "Bash(git log *)와 Bash(git *)의 허용 범위 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sandbox-over-string-rules",
+      "label": "문자열 규칙보다 샌드박스",
+      "parent": "bash-rule-bypass-limits",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "명령 모양과 무관하게 OS 수준에서 제한하는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
