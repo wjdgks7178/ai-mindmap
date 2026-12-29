@@ -315754,12 +315754,15 @@
       "label": "세션 시청 시간 목적",
       "parent": "recsys-objective-function",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한 번의 방문 전체에서 머문 시간을 최대화하는 목적.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "recsys-objective-function"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "multi-objective-recsys",
@@ -327560,6 +327563,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "당시 발표된 그대로의 자료로 추정·평가하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "weighted-logistic-watch-time",
+      "label": "시청 시간 가중 로지스틱 회귀",
+      "parent": "session-watch-time-objective",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클릭 노출을 시청 시간으로 가중해 기대 시청 시간을 근사하는 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "watch-time-duration-bias",
+      "label": "시청 시간 길이 편향",
+      "parent": "session-watch-time-objective",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "긴 영상이 시청 시간 목적에서 유리해지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "discounted-session-reward",
+      "label": "할인된 세션 보상",
+      "parent": "session-watch-time-objective",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션 보상을 γ로 할인해 더하는 강화학습식 정식화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "clickbait-ctr-problem",
+      "label": "클릭률 최적화의 낚시 문제",
+      "parent": "session-watch-time-objective",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클릭률만 올리면 낚시성 콘텐츠가 오르는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
