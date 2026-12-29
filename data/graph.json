@@ -315559,12 +315559,16 @@
       "label": "엇갈린 결합 MIDAS",
       "parent": "ragged-edge-data",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "지표별 MIDAS 신호를 발표 시점에 맞춰 합치는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "midas-regression",
+        "unrestricted-midas"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "hard-vs-soft-indicators",
@@ -327496,6 +327500,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "오차가 구형이 아닐 때 sandwich로 보정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "hard-vs-soft-data",
+      "label": "실물 데이터 vs 설문 데이터",
+      "parent": "staggered-combination-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "hard와 soft 지표의 속도·잡음 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rmse-weighted-combination",
+      "label": "RMSE 기반 가중 결합",
+      "parent": "staggered-combination-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예측 오차 크기의 역수로 가중하는 견고한 결합.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "granger-ramanathan-combination",
+      "label": "그레인저-라마나탄 결합",
+      "parent": "staggered-combination-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예측들을 OLS로 가중해 합치는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "monthly-gdp-time-aggregation",
+      "label": "월별 GDP 시간 집계",
+      "parent": "staggered-combination-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "월 GDP와 분기 GDP가 합산으로 이어지는 관계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "real-time-vintage-data",
+      "label": "실시간 빈티지 자료",
+      "parent": "staggered-combination-midas",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "당시 발표된 그대로의 자료로 추정·평가하기.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
