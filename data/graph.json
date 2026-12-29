@@ -317806,12 +317806,18 @@
       "label": "비정상 결합 가중치",
       "parent": "forecast-combination-puzzle",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "시간에 따라 변하는 최적 가중치를 다루는 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "bates-granger-weights",
+        "drift-adaptation-strategies",
+        "estimation-error-vs-gain",
+        "forecast-combination-puzzle"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "estimation-error-vs-gain",
@@ -335577,6 +335583,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "임계값으로 예측 부분집합을 고름.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rolling-weights",
+      "label": "롤링 결합 가중치",
+      "parent": "nonstationary-combination-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최근 창으로 가중치를 갱신.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "forgetting-factor-weights",
+      "label": "망각 인자 가중치",
+      "parent": "nonstationary-combination-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지수 감쇠로 최근을 더 중시.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "kalman-time-varying-weights",
+      "label": "칼만 시변 가중치",
+      "parent": "nonstationary-combination-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치를 랜덤워크로 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pcr-combination",
+      "label": "주성분 회귀 결합",
+      "parent": "nonstationary-combination-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "N이 클 때 요인으로 압축.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "weight-reset-on-drift",
+      "label": "변화 시 가중치 리셋",
+      "parent": "nonstationary-combination-weights",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐지기와 결합해 변화 시점에 초기화.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
