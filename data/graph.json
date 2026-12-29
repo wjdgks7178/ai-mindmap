@@ -103877,11 +103877,17 @@
       "label": "자동 캐싱",
       "parent": "cache-breakpoint",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "최상위 cache_control 한 줄로 중단점을 자동 이동.",
       "added": "2026-11-28",
-      "related": []
+      "related": [
+        "cache-breakpoint",
+        "cache-usage-fields",
+        "cache-ttl-5m-vs-1h",
+        "cache-write-read-multipliers"
+      ],
+      "done": "2026-12-29"
     },
     {
       "id": "lookback-window-20",
@@ -330345,6 +330351,18 @@
       "status": "planned",
       "priority": 4,
       "summary": "1024 기반 단위와 1000 기반 단위를 혼동하지 않기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "timestamp-breaks-cache",
+      "label": "타임스탬프가 캐시를 깨는 이유",
+      "parent": "automatic-caching",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 4,
+      "summary": "매 요청 바뀌는 마지막 블록에 자동 캐싱이 무력해지는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
