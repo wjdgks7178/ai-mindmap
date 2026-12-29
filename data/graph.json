@@ -316274,12 +316274,16 @@
       "label": "상위 N개 내 정규화",
       "parent": "score-normalization-outlier",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "결과 상위 N개 안에서만 min-max를 계산하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "z-score-fusion",
+        "score-clipping"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "convex-combination-fusion",
@@ -328896,6 +328900,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "결합 결과를 NDCG@k·Recall@k로 평가하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "l2-normalization-fusion",
+      "label": "L2 정규화",
+      "parent": "top-n-normalization",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "점수를 제곱합의 제곱근으로 나눠 이상치 영향을 줄이는 정규화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "candidate-union-set",
+      "label": "후보 합집합 U_k(q)",
+      "parent": "top-n-normalization",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "각 검색기의 상위 k를 합친 집합 위에서 정규화하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "single-retriever-only-doc-score",
+      "label": "한쪽 검색기에만 나온 문서 처리",
+      "parent": "top-n-normalization",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "다른 쪽 정규화 점수를 0으로 두는 관행.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "min-score-floor",
+      "label": "최소 점수 하한",
+      "parent": "top-n-normalization",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0점이 match_none으로 해석되지 않게 두는 바닥값.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
