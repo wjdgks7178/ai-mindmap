@@ -316302,12 +316302,15 @@
       "label": "α 탐색 튜닝",
       "parent": "learned-fusion-weights",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "α를 훑으며 지표가 최대인 값을 고르는 절차.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "convex-combination-fusion"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "per-query-fusion-weights",
@@ -328857,6 +328860,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "학습 도메인 밖 데이터에서 하이브리드가 더 가치가 큰 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "tuning-sample-efficiency",
+      "label": "튜닝 표본 효율",
+      "parent": "alpha-sweep-tuning",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "소수의 라벨 질의로 α가 수렴하는 정도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "labeled-query-set-for-fusion",
+      "label": "결합 튜닝용 라벨 질의 집합",
+      "parent": "alpha-sweep-tuning",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "α 탐색에 쓰는 관련 문서 라벨 질의 구성.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ndcg-at-k-fusion-eval",
+      "label": "결합 평가 지표 NDCG@k",
+      "parent": "alpha-sweep-tuning",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결합 결과를 NDCG@k·Recall@k로 평가하기.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
