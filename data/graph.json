@@ -316286,12 +316286,16 @@
       "label": "볼록 결합",
       "parent": "learned-fusion-weights",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "가중치 합이 1인 가중합으로 점수를 합치는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "alpha-sweep-tuning",
+        "score-range-mismatch"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "alpha-sweep-tuning",
@@ -328805,6 +328809,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "후보 점수 분산이 0이면 그 점수는 순위에 영향이 없다는 점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "tm2c2-fusion",
+      "label": "TM2C2",
+      "parent": "convex-combination-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이론적 최솟값 min-max를 쓴 볼록 결합의 약칭.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cc-vs-rrf-sensitivity",
+      "label": "CC와 RRF의 매개변수 민감도",
+      "parent": "convex-combination-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "RRF의 상수와 CC의 α가 각각 성능에 미치는 영향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "zero-shot-hybrid-fusion",
+      "label": "영점(zero-shot) 하이브리드 결합",
+      "parent": "convex-combination-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습 없이 쓰는 결합 방식의 장단점.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "domain-shift-hybrid",
+      "label": "도메인 이동과 하이브리드 검색",
+      "parent": "convex-combination-fusion",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습 도메인 밖 데이터에서 하이브리드가 더 가치가 큰 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
