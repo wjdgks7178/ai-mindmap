@@ -317194,36 +317194,51 @@
       "label": "Jury-Contestant 게임",
       "parent": "strategic-classification",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분류기가 먼저 정해지고 대상이 반응하는 순차 게임.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "manipulation-cost-function",
+        "performative-prediction",
+        "strategic-classification"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "manipulation-cost-function",
       "label": "조작 비용 함수",
       "parent": "strategic-classification",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "특징을 바꾸는 데 드는 비용을 모형화하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "causal-features-robustness",
+        "jury-contestant-game",
+        "strategic-classification"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "causal-features-robustness",
       "label": "인과적 특징으로 게이밍 방어",
       "parent": "strategic-classification",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "조작하기 어려운 특징에 의존하는 설계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "jury-contestant-game",
+        "manipulation-cost-function",
+        "strategic-classification"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "performative-optimality",
@@ -333460,6 +333475,162 @@
       "status": "planned",
       "priority": 3,
       "summary": "비용과 정보량의 균형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "stackelberg-game",
+      "label": "슈타켈베르크 게임",
+      "parent": "jury-contestant-game",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "먼저 약속하는 쪽이 있는 순차 게임.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "strategic-maximum",
+      "label": "전략적 최대",
+      "parent": "jury-contestant-game",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "응시자의 최선 반응 하에서 Jury의 최적 보상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "statistical-classification-game",
+      "label": "통계적 분류 게임",
+      "parent": "jury-contestant-game",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Jury가 라벨 예제만 보고 분류기를 만드는 버전.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "secrecy-vs-transparency",
+      "label": "비밀 vs 투명성",
+      "parent": "jury-contestant-game",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분류기를 숨기는 것의 한계와 규제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "separable-cost-function",
+      "label": "분리 가능 비용함수",
+      "parent": "manipulation-cost-function",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "c(x,y)=max(0,c2(y)−c1(x)) 형태.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cost-heterogeneity",
+      "label": "비용의 이질성",
+      "parent": "manipulation-cost-function",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "응시자마다 조작 비용이 달라 생기는 오류 하한.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cost-misspecification",
+      "label": "비용 오지정",
+      "parent": "manipulation-cost-function",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비용 계수를 틀리게 가정할 때의 정확도 하락.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "np-hard-general-cost",
+      "label": "일반 비용의 NP-난해성",
+      "parent": "manipulation-cost-function",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비용이 거리여도 근사가 어려움.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "gaming-inequality",
+      "label": "조작 비용 격차와 불평등",
+      "parent": "manipulation-cost-function",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자원 적은 집단이 더 불리해질 위험.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "causal-inference-for-incentives",
+      "label": "인센티브의 인과 추론",
+      "parent": "causal-features-robustness",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "개선을 보상하려면 필요한 인과 모형.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "books-at-home-example",
+      "label": "집의 책 권수 예",
+      "parent": "causal-features-robustness",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상관 지표 선발이 조작되는 고전적 예.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "proxy-measure-risk",
+      "label": "대리 지표의 위험",
+      "parent": "causal-features-robustness",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지표가 목표를 대신할 때 생기는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "process-based-assessment",
+      "label": "과정 기반 평가",
+      "parent": "causal-features-robustness",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결과물이 아니라 과정을 평가해 조작을 어렵게 함.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
