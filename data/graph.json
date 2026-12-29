@@ -259357,12 +259357,15 @@
       "label": "클래스별 NMS",
       "parent": "non-max-suppression",
       "domain": "computer-vision",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "클래스마다 따로 NMS를 돌리는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-20"
+      "related": [
+        "non-max-suppression"
+      ],
+      "added": "2026-12-20",
+      "done": "2026-12-29"
     },
     {
       "id": "nms-threshold-tuning",
@@ -330191,6 +330194,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "## 제거 후 이어 붙여 원문으로 되돌리기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "batched-nms-offset-trick",
+      "label": "batched_nms 오프셋 기법",
+      "parent": "class-wise-nms",
+      "domain": "computer-vision",
+      "status": "planned",
+      "priority": 4,
+      "summary": "클래스 ID로 상자를 이동시켜 한 번의 NMS로 클래스별 처리하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "class-agnostic-nms-use-case",
+      "label": "클래스 무관 NMS가 필요한 경우",
+      "parent": "class-wise-nms",
+      "domain": "computer-vision",
+      "status": "planned",
+      "priority": 4,
+      "summary": "같은 물체에 다른 클래스 라벨이 겹쳐 나올 때의 중복 제거.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "nms-iou-threshold-tuning",
+      "label": "NMS IoU 임계값 조정",
+      "parent": "class-wise-nms",
+      "domain": "computer-vision",
+      "status": "planned",
+      "priority": 4,
+      "summary": "임계값이 낮을수록 억제가 강해지는 효과와 선택 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "overlapping-objects-scenes",
+      "label": "겹친 물체 장면",
+      "parent": "class-wise-nms",
+      "domain": "computer-vision",
+      "status": "planned",
+      "priority": 4,
+      "summary": "사람과 자전거처럼 서로 다른 물체가 겹치는 상황.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
