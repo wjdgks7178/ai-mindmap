@@ -172743,11 +172743,14 @@
       "label": "동적·정적 엣지 혼용 주의",
       "parent": "command-goto-update",
       "domain": "langgraph",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "Command와 add_edge 중복",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "command-goto-update"
+      ],
+      "done": "2026-12-29"
     },
     {
       "id": "sqlite-saver",
@@ -329054,6 +329057,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "END 후 부모 엣지를 따르는 것과 PARENT로 점프하는 것의 차이.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "command-destinations-arg",
+      "label": "destinations 인자",
+      "parent": "dynamic-vs-static-edges",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 4,
+      "summary": "동적 엣지를 시각화에 알려 주는 add_node의 destinations.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "graph-mermaid-debugging",
+      "label": "draw_mermaid로 엣지 점검",
+      "parent": "dynamic-vs-static-edges",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 4,
+      "summary": "그래프 그림으로 남은 정적 엣지를 찾는 디버깅.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "edge-style-consistency",
+      "label": "엣지 방식 일관성",
+      "parent": "dynamic-vs-static-edges",
+      "domain": "langgraph",
+      "status": "planned",
+      "priority": 4,
+      "summary": "노드별로 정적·조건부·Command 중 하나만 쓰는 규칙.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
