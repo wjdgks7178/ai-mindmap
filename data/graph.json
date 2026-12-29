@@ -178222,12 +178222,16 @@
       "label": "토큰 버킷",
       "parent": "pagination-rate-limit",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "속도 제한의 대표 알고리즘",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "cursor-vs-offset-pagination",
+        "fixed-window-boundary-burst"
+      ],
+      "added": "2026-12-08",
+      "done": "2026-12-29"
     },
     {
       "id": "consumer-driven-contracts",
@@ -329184,6 +329188,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "데이터 변동으로 항목이 밀려 중복되거나 빠지는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "leaky-bucket",
+      "label": "누수 버킷",
+      "parent": "api-quota-token-bucket",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "일정 속도로 요청을 흘려보내 출력을 매끈하게 하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "retry-after-backoff",
+      "label": "Retry-After와 지수 백오프",
+      "parent": "api-quota-token-bucket",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "429를 받은 클라이언트의 재시도 규칙.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "burst-capacity-tuning",
+      "label": "버스트 용량 튜닝",
+      "parent": "api-quota-token-bucket",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 4,
+      "summary": "용량과 채움 속도를 서비스 부하에 맞춰 정하는 법.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
