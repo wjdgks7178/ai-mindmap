@@ -316138,12 +316138,15 @@
       "label": "새 사용자 평균 프로필",
       "parent": "freshness-in-recsys",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "이력이 없는 사용자를 클러스터 평균으로 표현.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "continuous-cold-start"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "group-performance-difference",
@@ -328465,6 +328468,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "위치·시간·날씨·기기 맥락으로 추천하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "user-cluster-profile",
+      "label": "사용자 클러스터 프로필",
+      "parent": "new-user-average-profile",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특징으로 묶은 집단의 평균 임베딩을 쓰는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "onboarding-preference-questions",
+      "label": "온보딩 취향 질문",
+      "parent": "new-user-average-profile",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가입 때 직접 취향을 물어 초기 신호를 확보하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "profile-handoff-to-personal",
+      "label": "평균에서 개인 임베딩으로 전환",
+      "parent": "new-user-average-profile",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상호작용이 쌓이면 개인 프로필로 교체하는 시점.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
