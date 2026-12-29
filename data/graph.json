@@ -316247,12 +316247,16 @@
       "label": "점수 클리핑",
       "parent": "score-normalization-outlier",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상한·하한을 넘는 점수를 잘라 정규화 충격을 줄이기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "top-n-normalization",
+        "winsorizing"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "z-score-fusion",
@@ -328987,6 +328991,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "질의를 분류해 유형별 결합 설정을 쓰는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "quantile-clip-threshold",
+      "label": "분위수 클리핑 한계",
+      "parent": "score-clipping",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의별 95~99분위수로 상한을 정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "tie-handling-after-clipping",
+      "label": "클리핑 후 동점 처리",
+      "parent": "score-clipping",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잘린 점수끼리 같아졌을 때 순서를 정하는 규칙.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
