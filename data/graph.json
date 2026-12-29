@@ -316205,12 +316205,17 @@
       "label": "장르별 상한 규칙",
       "parent": "diversity-in-recsys",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한 목록에서 같은 장르를 일정 개수까지만 허용.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "diversity-in-recsys",
+        "mmr-reranking",
+        "top-k-share-exposure"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "multi-funnel-fresh-content",
@@ -330861,6 +330866,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "봇은 항상 따라가지만 사람은 선택적으로 클릭한다는 한계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cap-infeasibility",
+      "label": "상한 불가능성(풀 부족)",
+      "parent": "genre-cap-rule",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "후보 풀의 장르 수가 N보다 적을 때 목록이 안 차는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cap-relaxation-fallback",
+      "label": "상한 점진 완화",
+      "parent": "genre-cap-rule",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "목록이 안 차면 cap을 한 칸씩 올려 채우는 대비책.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "xquad-reranking",
+      "label": "xQuAD 재순위",
+      "parent": "genre-cap-rule",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "못 채운 측면(장르)을 가산해 커버리지를 높이는 재순위.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "hierarchical-genre-cap",
+      "label": "계층형 장르 상한",
+      "parent": "genre-cap-rule",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대분류·소분류에 서로 다른 상한을 두는 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
