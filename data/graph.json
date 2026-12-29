@@ -315941,12 +315941,16 @@
       "label": "낚시성 분류기 임계값",
       "parent": "rerank-filter-clickbait",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "오분류와 누락 사이에서 제거 기준을 정하는 방법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "filter-audit-log",
+        "class-imbalance-threshold"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "filter-audit-log",
@@ -328040,6 +328044,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "메모리 내 그래프에서 실시간으로 후보를 뽑는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "precision-recall-curve-threshold",
+      "label": "정밀도-재현율 곡선으로 임계값 고르기",
+      "parent": "clickbait-classifier-threshold",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "임계값별 정밀도·재현율을 그려 기준선을 정하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "threshold-near-boundary-review",
+      "label": "경계 점수 항목 점검",
+      "parent": "clickbait-classifier-threshold",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "임계값 근처 항목을 사람이 검수하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "clickbait-challenge-2017",
+      "label": "Clickbait Challenge 2017",
+      "parent": "clickbait-classifier-threshold",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "낚시성 강도를 예측한 공개 대회.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
