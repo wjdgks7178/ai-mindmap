@@ -38,7 +38,7 @@ flowchart TD
 | 심적 회계 | 돈을 계좌별로 다르게 취급 |
 | 프레이밍 효과 | 같은 정보를 어떻게 표현하느냐가 선택을 바꿈 |
 | [손실 회피](#loss-aversion) | 손실을 이득보다 크게 느낌, 심적 회계의 바탕 |
-| [처분 효과](#disposition-effect) | 계좌별로 이익은 빨리 실현, 손실은 미룸 |
+| 처분 효과 | 계좌별로 이익은 빨리 실현, 손실은 미룸 |
 
 ## 더 읽을거리
 - [Mental accounting (Wikipedia)](https://en.wikipedia.org/wiki/Mental_accounting) — 정의·예시·정책 증거·참고문헌(직접 읽음).
