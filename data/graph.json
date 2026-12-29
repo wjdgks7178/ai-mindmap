@@ -315987,12 +315987,17 @@
       "label": "신선도 가산",
       "parent": "rerank-score-adjustment",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "새 항목 점수를 올려 초기 노출을 확보하는 규칙.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "item-age-feature",
+        "adjustment-size-ab-test",
+        "viral-bootstrapping"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "item-age-feature",
@@ -328197,6 +328202,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "예측 시점을 학습 끝 시점으로 맞추는 설정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "new-item-exposure-quota",
+      "label": "새 항목 노출 쿼터",
+      "parent": "freshness-boost",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신규 항목에 일정 자리를 보장하는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "boost-decay-function",
+      "label": "가산 감소 함수",
+      "parent": "freshness-boost",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "나이가 늘수록 가산이 줄어드는 함수 모양.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
