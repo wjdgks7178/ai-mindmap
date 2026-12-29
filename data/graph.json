@@ -316606,12 +316606,17 @@
       "label": "조합 대칭 교차검증(CSCV)",
       "parent": "backtest-overfitting-finance",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "학습·시험 구간 조합 전체로 PBO를 추정하는 절차.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "backtest-overfitting-finance",
+        "performance-degradation-is-oos",
+        "sharpe-ratio-intro"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "performance-degradation-is-oos",
@@ -331420,6 +331425,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "샤프의 대안 위험조정 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pbo-metric",
+      "label": "과최적화 확률(PBO)",
+      "parent": "cscv-method",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "IS 최고 전략이 OOS 중앙값 아래로 떨어질 확률.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "logit-rank-lambda",
+      "label": "상대순위 로짓 λ",
+      "parent": "cscv-method",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OOS 순위를 로그 오즈로 바꾼 일관성 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cscv-choose-s",
+      "label": "CSCV의 S 선택",
+      "parent": "cscv-method",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조각 수에 따른 조합 폭증과 정밀도 사이의 절충.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "probability-of-loss-oos",
+      "label": "OOS 손실 확률",
+      "parent": "cscv-method",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "IS 최고 전략이 OOS에서 손실일 확률.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "stochastic-dominance-selection",
+      "label": "선택 절차의 확률적 우위",
+      "parent": "cscv-method",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "IS 선택이 무작위 선택보다 나은지 확인.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
