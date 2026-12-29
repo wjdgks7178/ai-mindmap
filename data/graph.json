@@ -317685,24 +317685,32 @@
       "label": "신문팔이 문제",
       "parent": "quantile-forecast-for-decisions",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "부족·과잉 비용 비율로 최적 주문량을 정하는 모형.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "quantile-forecast-for-decisions",
+        "service-level-critical-ratio"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "service-level-critical-ratio",
       "label": "서비스 수준과 임계 비율",
       "parent": "quantile-forecast-for-decisions",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "부족 비용 비율로 정하는 목표 분위수.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "newsvendor-problem",
+        "quantile-forecast-for-decisions"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "fixed-incident-cost-limit",
@@ -335187,6 +335195,102 @@
       "status": "planned",
       "priority": 3,
       "summary": "관찰이 투자 목표가 되는 과정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "underage-overage-cost",
+      "label": "부족·과잉 비용",
+      "parent": "newsvendor-problem",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Cu와 Co 정의와 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pull-to-center-bias",
+      "label": "중심 쏠림 편향",
+      "parent": "newsvendor-problem",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "의사결정자가 평균 수요 쪽으로 주문하는 경향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "newsvendor-extensions",
+      "label": "신문팔이 모형 확장",
+      "parent": "newsvendor-problem",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정비·품절 벌금·보유비 포함.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "cycle-service-level",
+      "label": "사이클 서비스 수준",
+      "parent": "service-level-critical-ratio",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 주기 품절 없을 확률.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "fill-rate",
+      "label": "충족률",
+      "parent": "service-level-critical-ratio",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "수요 중 실제 채운 비율.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "safety-stock-z",
+      "label": "안전재고 zσ",
+      "parent": "service-level-critical-ratio",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서비스 수준을 안전재고로 환산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "margin-based-service-target",
+      "label": "마진 기반 서비스 목표",
+      "parent": "service-level-critical-ratio",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상품별로 목표 분위수를 다르게.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "uniform-99-percent-waste",
+      "label": "일괄 99% 목표의 낭비",
+      "parent": "service-level-critical-ratio",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "저마진 상품의 과잉 재고.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
