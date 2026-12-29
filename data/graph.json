@@ -316891,12 +316891,17 @@
       "label": "예측 기간별 정확도",
       "parent": "time-ordered-validation",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "기간이 길수록 오차가 커지는 패턴.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "fan-chart",
+        "short-vs-long-horizon-predictability",
+        "time-ordered-validation"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "self-defeating-prophecy",
@@ -332401,6 +332406,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "성능 주장은 시험 오차로.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "multi-step-cv",
+      "label": "다단계 교차검증",
+      "parent": "horizon-specific-accuracy",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "h단계 오차를 쓰도록 롤링 오리진을 바꾸는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "decision-horizon-first",
+      "label": "의사결정 지평 먼저 정하기",
+      "parent": "horizon-specific-accuracy",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보고할 지평을 쓰임에 맞춰 결정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "error-growth-sqrt-h",
+      "label": "오차의 √h 증가",
+      "parent": "horizon-specific-accuracy",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "랜덤워크에서 오차가 √h로 커지는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "horizon-wise-baseline",
+      "label": "지평별 기준선 비교",
+      "parent": "horizon-specific-accuracy",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "각 h에서 나이브와 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "short-term-vs-long-term-model",
+      "label": "단기·장기 모형 구분",
+      "parent": "horizon-specific-accuracy",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지평에 따라 다른 모형을 쓰는 설계.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
