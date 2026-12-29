@@ -316221,12 +316221,15 @@
       "label": "결합 후 재랭킹 순서",
       "parent": "rank-fusion-vs-score-fusion",
       "domain": "recommender-systems",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "RRF로 합친 뒤 의미 재랭커를 쓰는 파이프라인.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "choosing-k-candidates"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "score-clipping",
@@ -328584,6 +328587,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "고정 임계값이 질의 구성에 따라 의미가 달라지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "semantic-reranker-score",
+      "label": "의미 재랭커 점수",
+      "parent": "fusion-then-rerank",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0~4 범위로 따로 보고되는 재랭커 점수.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "recall-precision-division-of-labor",
+      "label": "재현율·정밀도 분업",
+      "parent": "fusion-then-rerank",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "앞 단계는 재현율, 뒤 단계는 정밀도를 맡는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "rerank-input-window",
+      "label": "재랭커 입력 범위",
+      "parent": "fusion-then-rerank",
+      "domain": "recommender-systems",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결합 단계의 top 수가 재랭커가 볼 후보를 제한하는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
