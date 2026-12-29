@@ -198037,11 +198037,15 @@
       "label": "accelerate estimate-memory",
       "parent": "vram-rule-of-thumb",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "meta 디바이스로 모델 메모리를 계산하는 CLI.",
       "added": "2026-12-11",
-      "related": []
+      "related": [
+        "vram-rule-of-thumb",
+        "adam-optimizer-states"
+      ],
+      "done": "2026-12-29"
     },
     {
       "id": "adam-optimizer-memory",
@@ -329986,6 +329990,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "시퀀스 길이 제곱에 비례하는 어텐션 점수 행렬의 비용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "meta-device-model-init",
+      "label": "meta 디바이스로 빈 모델 만들기",
+      "parent": "accelerate-estimate-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가중치를 할당하지 않고 구조만 만들어 크기를 세는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "largest-layer-offloading",
+      "label": "가장 큰 층과 오프로딩",
+      "parent": "accelerate-estimate-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "한 층 단위로 오가는 오프로딩의 최소 메모리 지표.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "estimate-vs-measured-memory",
+      "label": "추정값과 실제 사용량 비교",
+      "parent": "accelerate-estimate-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "도구 추정과 nvidia-smi 실측을 맞춰 보는 습관.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "quantized-training-na",
+      "label": "양자화 정밀도의 학습량은 N/A",
+      "parent": "accelerate-estimate-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "int8·int4에서 Adam 학습 열이 제공되지 않는 이유.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
