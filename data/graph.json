@@ -317348,36 +317348,49 @@
       "label": "날짜 윈도잉",
       "parent": "y2k-problem",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "두 자리 연도를 기준 범위로 해석하는 Y2K 수정 기법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "technical-debt-legacy-systems",
+        "y2k-problem"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "technical-debt-legacy-systems",
       "label": "기술 부채와 레거시 시스템",
       "parent": "y2k-problem",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "오래된 설계가 훗날 큰 수정 비용을 낳는 구조.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "date-windowing",
+        "model-switching-cost",
+        "y2k-problem"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "prevention-paradox",
       "label": "예방의 역설",
       "parent": "y2k-problem",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예방이 성공할수록 필요성이 의심받는 현상.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "self-defeating-prophecy",
+        "y2k-problem"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "product-preannouncement-strategy",
@@ -333986,6 +333999,174 @@
       "status": "planned",
       "priority": 3,
       "summary": "Wisconsin DEWS 등 사례.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "pivot-year",
+      "label": "pivot 연도",
+      "parent": "date-windowing",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "2자리 연도를 세기로 나누는 기준값.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "sliding-window-date",
+      "label": "슬라이딩 윈도",
+      "parent": "date-windowing",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "현재 연도 기준 상대 범위로 세기를 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "date-expansion",
+      "label": "날짜 확장",
+      "parent": "date-windowing",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "4자리 연도 저장, 가장 근본적인 수정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "y2020-windowing-bug",
+      "label": "2020년 윈도잉 버그",
+      "parent": "date-windowing",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "pivot 20이 2020년을 1920으로 읽는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "year-2038-problem",
+      "label": "2038년 문제",
+      "parent": "date-windowing",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "32비트 유닉스 시간 롤오버.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ward-cunningham-1992",
+      "label": "Ward Cunningham 1992",
+      "parent": "technical-debt-legacy-systems",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기술 부채 비유를 만든 사람과 맥락.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "debt-interest",
+      "label": "부채의 이자",
+      "parent": "technical-debt-legacy-systems",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "미해결 품질이 변경마다 추가로 드는 비용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "deliberate-vs-inadvertent-debt",
+      "label": "의도적 vs 비의도적 부채",
+      "parent": "technical-debt-legacy-systems",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "알고 감수한 부채와 모르고 쌓인 부채.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "debt-backlog-management",
+      "label": "부채 백로그 관리",
+      "parent": "technical-debt-legacy-systems",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기록·평가·우선순위·용량 확보.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "boy-scout-rule",
+      "label": "보이스카우트 규칙",
+      "parent": "technical-debt-legacy-systems",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "만질 때마다 조금씩 개선.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "geoffrey-rose-1981",
+      "label": "Geoffrey Rose 1981",
+      "parent": "prevention-paradox",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예방의 역설을 정식화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "population-vs-high-risk-strategy",
+      "label": "인구 전략 vs 고위험군 전략",
+      "parent": "prevention-paradox",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "두 접근의 비교.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "near-miss-recording",
+      "label": "근접사고 기록",
+      "parent": "prevention-paradox",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "막은 사고를 가시화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "y2k-prevention-debate",
+      "label": "Y2K 예방 논쟁",
+      "parent": "prevention-paradox",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "성공인지 과장인지 갈린 평가.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
