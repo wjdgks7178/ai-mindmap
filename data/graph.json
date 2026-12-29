@@ -317024,12 +317024,17 @@
       "label": "DDM·EDDM 탐지기",
       "parent": "drift-adaptation-strategies",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "오류율·오류 간 거리로 드리프트를 감지.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "adwin-detector",
+        "drift-adaptation-strategies",
+        "label-free-performance-estimation"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-29"
     },
     {
       "id": "label-free-performance-estimation",
@@ -332846,6 +332851,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "온라인 학습·드리프트 탐지 파이썬 도구.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "ddm-warning-zone",
+      "label": "DDM 경고 구간",
+      "parent": "ddm-eddm-detectors",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경고 중 데이터를 따로 모아 재학습에 쓰는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "gradual-vs-abrupt-drift",
+      "label": "점진 vs 급변 드리프트",
+      "parent": "ddm-eddm-detectors",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변화 속도에 따른 탐지기 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "detector-false-alarm-rate",
+      "label": "탐지기 오탐률",
+      "parent": "ddm-eddm-detectors",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "안정 스트림에서 거짓 경보 세기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "eddm-alpha-beta",
+      "label": "EDDM α·β",
+      "parent": "ddm-eddm-detectors",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "거리 비율 임계값 조정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-29"
+    },
+    {
+      "id": "error-bit-label-delay",
+      "label": "오류 비트와 라벨 지연",
+      "parent": "ddm-eddm-detectors",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정답이 늦게 올 때 오류 스트림 사용의 한계.",
       "aka": [],
       "related": [],
       "added": "2026-12-29"
