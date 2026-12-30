@@ -143975,12 +143975,15 @@
       "label": "제한 단위(IP·사용자·키)",
       "parent": "rate-limiting-429",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "누구를 기준으로 속도를 제한할지.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-infra"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "problem-details-rfc9457",
@@ -340589,6 +340592,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "PR 수와 토큰으로 월 비용을 추정하는 표.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "nat-shared-ip-problem",
+      "label": "NAT 공유 IP 문제",
+      "parent": "rate-limit-key-scope",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 사용자가 한 IP로 보여 한도를 나눠 쓰는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "secondary-rate-limit",
+      "label": "2차 속도 제한",
+      "parent": "rate-limit-key-scope",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동시 요청·점수 기반으로 남용을 막는 비공개 제한.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "api-key-per-service-split",
+      "label": "서비스별 API 키 분리",
+      "parent": "rate-limit-key-scope",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키 하나를 공유해 한도를 갉아먹는 문제 해결.",
       "related": [],
       "added": "2026-12-30"
     }
