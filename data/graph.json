@@ -142199,12 +142199,15 @@
       "label": "고객 관리 암호화 키(CMEK)",
       "parent": "secrets-manager",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Cloud KMS로 암호화 키를 직접 통제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "env-var-vs-secret-manager",
@@ -339836,6 +339839,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "누가 언제 어떤 비밀을 읽었는지 추적.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "crypto-shredding",
+      "label": "키 파기를 통한 데이터 삭제",
+      "parent": "cmek",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키를 파기해 암호문을 읽을 수 없게 만드는 삭제 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cloud-kms-autokey",
+      "label": "Cloud KMS Autokey",
+      "parent": "cmek",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키 링과 키를 자원 생성 시 자동으로 만들어 주는 기능.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cmek-key-loss-risk",
+      "label": "CMEK 키 손실 위험",
+      "parent": "cmek",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키를 비활성·파기하면 데이터가 영구 손실될 수 있다.",
       "related": [],
       "added": "2026-12-30"
     }
