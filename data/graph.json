@@ -155389,12 +155389,15 @@
       "label": "도구 출력 속 지시",
       "parent": "privileged-vs-untrusted-instructions",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "웹·API 결과 안의 명령문을 정보로만 처리하기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "confirm-before-risky-action",
@@ -341027,6 +341030,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "신뢰할 수 없는 데이터를 구분해 넣는 입력 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "flag-suspicious-instruction",
+      "label": "수상한 지시를 사용자에게 알리기",
+      "parent": "instructions-in-tool-output",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "따르지 않고 발견 사실을 보고하는 습관.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tool-trust-level",
+      "label": "도구 신뢰 수준",
+      "parent": "instructions-in-tool-output",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "도구마다 출력의 신뢰도를 다르게 보는 기준.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "sensitive-data-in-url",
+      "label": "URL에 민감 정보 넣기 금지",
+      "parent": "instructions-in-tool-output",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질의 문자열에 개인정보를 실어 보내는 요구를 거부.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "task-relevance-check",
+      "label": "작업 관련성 검사",
+      "parent": "instructions-in-tool-output",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지시가 현재 작업과 관련 있는지 보는 1차 필터.",
       "related": [],
       "added": "2026-12-30"
     }
