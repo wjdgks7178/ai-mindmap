@@ -131634,11 +131634,14 @@
       "label": "운영 설정 파일럿 측정",
       "parent": "token-inflation-demo-vs-prod",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "실제 프롬프트·문맥 크기로 재기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "inflation-factor"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "tool-roundtrip-tokens",
@@ -338496,6 +338499,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "불필요한 도구 스키마를 줄여 매 단계 입력을 낮추기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "token-counting-endpoint",
+      "label": "토큰 세기 엔드포인트",
+      "parent": "prod-config-pilot-measurement",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보내기 전에 입력 토큰을 추정하는 API.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tail-token-cost",
+      "label": "꼬리 토큰 비용",
+      "parent": "prod-config-pilot-measurement",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균이 아니라 p90·p99에서 폭증하는 비용.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tokenizer-change-recount",
+      "label": "토크나이저 변경 재계산",
+      "parent": "prod-config-pilot-measurement",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "새 모델에서 같은 텍스트의 토큰 수가 달라지는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "representative-request-sampling",
+      "label": "대표 요청 추출",
+      "parent": "prod-config-pilot-measurement",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실제 분포를 반영한 파일럿 요청 모음 만들기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "pilot-vs-real-user-gap",
+      "label": "파일럿과 실제 사용자 격차",
+      "parent": "prod-config-pilot-measurement",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일럿 사용자가 실제 사용자와 다르게 쓰는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
