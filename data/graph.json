@@ -155508,12 +155508,15 @@
       "label": "auto 모드의 이관 규칙",
       "parent": "auto-mode-classifier",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "연속 3회·총 20회 거부 시 사람에게 넘기기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "bash-rule-matching-limits",
@@ -341347,6 +341350,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "검증 실패 후 생략 플래그로 재시도하는 행동.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "consecutive-denial-limit",
+      "label": "연속 거부 한도",
+      "parent": "auto-mode-fallback",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "3회 연속 거부 시 사람에게 넘기는 기준.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "total-denial-limit",
+      "label": "총 거부 한도",
+      "parent": "auto-mode-fallback",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션 총 20회 거부 시 개입을 요청.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "headless-termination",
+      "label": "헤드리스 종료",
+      "parent": "auto-mode-fallback",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "물을 UI가 없을 때 프로세스를 끝내는 동작.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "pre-approved-tool-rules",
+      "label": "사전 허용 규칙",
+      "parent": "auto-mode-fallback",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무인 작업이 막히지 않게 필요한 도구를 미리 허용.",
       "related": [],
       "added": "2026-12-30"
     }
