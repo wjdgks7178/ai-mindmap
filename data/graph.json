@@ -168111,11 +168111,14 @@
       "label": "행렬 곱셈 유닛 MXU",
       "parent": "systolic-array",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "TPU 안의 시스톨릭 배열 블록",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-infra"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "weight-stationary",
@@ -343024,6 +343027,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "2×(적용 행렬 수)×d×r로 규모 추정.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tensorcore",
+      "label": "TensorCore",
+      "parent": "mxu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MXU·벡터·스칼라 유닛을 묶은 TPU 연산 블록.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "bfloat16-fp32-accumulation",
+      "label": "bfloat16 입력과 FP32 누산",
+      "parent": "mxu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "낮은 정밀도 곱셈과 높은 정밀도 합산의 조합.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tpu-hbm-infeed-outfeed",
+      "label": "TPU의 HBM·infeed·outfeed",
+      "parent": "mxu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "데이터가 호스트와 칩 사이를 오가는 경로.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "mxu-size-generations",
+      "label": "MXU 크기와 세대",
+      "parent": "mxu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "128×128에서 256×256으로 커진 이유와 영향.",
       "related": [],
       "added": "2026-12-30"
     }
