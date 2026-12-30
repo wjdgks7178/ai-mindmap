@@ -132351,11 +132351,14 @@
       "label": "트윈 모델 드리프트",
       "parent": "scenario-simulation-business",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모델이 현실과 어긋나는 현상과 갱신 주기.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "simulation-baseline-calibration"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "bottleneck-removal-scenario",
@@ -338763,6 +338766,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "성공당 비용에 실패 작업의 토큰도 넣기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "data-assimilation",
+      "label": "데이터 동화",
+      "parent": "model-drift-in-twin",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "관측으로 모델 상태와 모수를 계속 갱신하는 베이즈 틀.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ensemble-kalman-filter",
+      "label": "앙상블 칼만 필터",
+      "parent": "model-drift-in-twin",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "앙상블로 오차 통계를 표현하는 대규모 순차 동화.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "trigger-based-model-update",
+      "label": "성능 저하 촉발 갱신",
+      "parent": "model-drift-in-twin",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "주기가 아니라 지표 악화로 재보정을 시작하는 방식.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "model-version-in-decision-log",
+      "label": "결정 기록의 모델 버전",
+      "parent": "model-drift-in-twin",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어떤 모델 버전으로 결정했는지 남기기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "process-input-distribution-shift",
+      "label": "프로세스 입력 분포 이동",
+      "parent": "model-drift-in-twin",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "처리 시간·도착률 분포가 달라지는 첫 신호.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
