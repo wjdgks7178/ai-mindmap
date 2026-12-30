@@ -143869,12 +143869,15 @@
       "label": "AI 리뷰 비용 관리",
       "parent": "ai-pr-review",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "max-turns·타임아웃·동시 실행 제한.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-infra"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "dependabot-alerts",
@@ -340542,6 +340545,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "신뢰된 환경에서 AI 리뷰를 켜는 경우.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "actions-concurrency-group",
+      "label": "Actions 동시성 그룹",
+      "parent": "ai-review-cost-control",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 그룹의 실행을 하나로 제한·이전 실행 취소.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "max-turns-flag",
+      "label": "--max-turns",
+      "parent": "ai-review-cost-control",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대화 반복 횟수를 제한하는 CLI 인자.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "workflow-timeout-minutes",
+      "label": "워크플로 타임아웃",
+      "parent": "ai-review-cost-control",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잡 실행 시간 상한으로 폭주 막기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ai-review-budget-table",
+      "label": "AI 리뷰 예산표",
+      "parent": "ai-review-cost-control",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "PR 수와 토큰으로 월 비용을 추정하는 표.",
       "related": [],
       "added": "2026-12-30"
     }
