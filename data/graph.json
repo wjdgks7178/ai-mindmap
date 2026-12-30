@@ -155749,12 +155749,15 @@
       "label": "safety_identifier",
       "parent": "repeat-offender-response",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사용자별 해시 ID로 위반을 특정 사용자에게 귀속시키는 값.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "moderation-api",
@@ -342034,6 +342037,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "확인 없이 허용되는 읽기 전용 Bash 명령.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "salted-user-hash",
+      "label": "솔트 해시 사용자 ID",
+      "parent": "safety-identifier",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이메일 대신 솔트 해시로 사용자를 일관되게 식별.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "org-level-access-restriction",
+      "label": "조직 단위 접근 제한",
+      "parent": "safety-identifier",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 사용자의 위반이 조직 전체 제한으로 번지는 위험.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "session-id-fallback",
+      "label": "세션 ID 대체",
+      "parent": "safety-identifier",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그인 전 사용자에게 세션 ID를 식별자로 쓰기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "know-your-customer-ai",
+      "label": "AI 서비스의 사용자 확인",
+      "parent": "safety-identifier",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그인·결제 정보로 오용 위험을 낮추기.",
       "related": [],
       "added": "2026-12-30"
     }
