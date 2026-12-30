@@ -143812,12 +143812,16 @@
       "label": "claude-code-action",
       "parent": "ai-pr-review",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Claude Code를 GitHub Actions에서 실행하는 공식 액션.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "per-job-least-privilege",
+        "workflow-dispatch"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "review-comment-inline",
@@ -340357,6 +340361,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "외부 시스템이 API로 일으키는 사용자 정의 트리거.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "claude-code-interactive-vs-automation",
+      "label": "대화형 모드와 자동화 모드",
+      "parent": "claude-code-action",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "prompt 입력 유무로 갈리는 두 실행 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "claude-action-auth-options",
+      "label": "claude-code-action 인증 방식",
+      "parent": "claude-code-action",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "API 키, 구독 토큰, OIDC 연합.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "claude-github-app-permissions",
+      "label": "Claude GitHub App 권한 묶음",
+      "parent": "claude-code-action",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공식 앱 전체 권한과 커스텀 앱 대안.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ci-not-triggered-by-token-commits",
+      "label": "토큰 커밋이 CI를 못 깨우는 문제",
+      "parent": "claude-code-action",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "GITHUB_TOKEN 커밋이 워크플로를 일으키지 않는 규칙.",
       "related": [],
       "added": "2026-12-30"
     }
