@@ -155734,12 +155734,15 @@
       "label": "plan 모드의 권한 처리",
       "parent": "protected-paths",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "계획 단계에서 쓰기를 어떻게 다루는지.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "safety-identifier",
@@ -341987,6 +341990,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "신뢰되지 않은 폴더에서 커밋된 승인 설정이 무시되는 규칙.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "use-auto-mode-during-plan",
+      "label": "useAutoModeDuringPlan",
+      "parent": "plan-mode-permissions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "계획 중 셸 명령을 분류기가 검토하게 하는 옵션.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "plan-mode-shell-gap",
+      "label": "plan 모드의 셸 틈",
+      "parent": "plan-mode-permissions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일 도구는 막혀도 셸이 파일을 바꿀 수 있는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "read-only-session-design",
+      "label": "읽기 전용 세션 설계",
+      "parent": "plan-mode-permissions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "plan 모드 대신 도구 deny로 읽기 전용 만들기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "builtin-read-only-commands",
+      "label": "내장 읽기 전용 명령 목록",
+      "parent": "plan-mode-permissions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확인 없이 허용되는 읽기 전용 Bash 명령.",
       "related": [],
       "added": "2026-12-30"
     }
