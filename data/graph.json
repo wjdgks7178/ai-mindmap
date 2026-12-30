@@ -155538,12 +155538,15 @@
       "label": "도구 전체 deny",
       "parent": "permission-rule-precedence",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "도구 이름만 deny하면 컨텍스트에서 사라짐.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "gitignore-negation-rules",
@@ -341419,6 +341422,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "실행 환경 격리와 문자열 규칙의 역할 차이.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "read-only-review-session",
+      "label": "읽기 전용 리뷰 세션",
+      "parent": "deny-whole-tool",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "쓰기·실행 도구를 deny해 구성하는 안전한 검토 모드.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "endconversation-exception",
+      "label": "EndConversation 예외",
+      "parent": "deny-whole-tool",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "다른 도구가 있는 동안 제거할 수 없는 도구.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tool-removal-and-prompt-cache",
+      "label": "도구 제거와 프롬프트 캐시",
+      "parent": "deny-whole-tool",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션 중 도구 정의를 바꾸면 캐시에 미치는 영향.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "deny-vs-ask-vs-allow",
+      "label": "deny·ask·allow 정리",
+      "parent": "deny-whole-tool",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세 규칙의 의미와 평가 순서.",
       "related": [],
       "added": "2026-12-30"
     }
