@@ -155613,12 +155613,16 @@
       "label": "에이전트 격리 환경",
       "parent": "bypass-permissions-risk",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "컨테이너·VM·네트워크 차단으로 피해 범위 제한.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-infra",
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "block-writes-outside-working-dir",
@@ -341621,6 +341625,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "bypass 가능 세션에서 plan 모드의 차단을 믿지 말 것.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "devcontainer-for-agents",
+      "label": "에이전트용 개발 컨테이너",
+      "parent": "isolated-agent-environment",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비루트 사용자로 도는 개발 컨테이너 구성.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "network-egress-control",
+      "label": "외부 통신 통제",
+      "parent": "isolated-agent-environment",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "허용 도메인만 열거나 완전 차단하는 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ephemeral-agent-sandbox",
+      "label": "일회용 에이전트 샌드박스",
+      "parent": "isolated-agent-environment",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "끝나면 폐기하는 격리 환경.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "non-root-agent-user",
+      "label": "비루트 에이전트 사용자",
+      "parent": "isolated-agent-environment",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "루트 권한 없이 실행해야 하는 이유.",
       "related": [],
       "added": "2026-12-30"
     }
