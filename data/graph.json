@@ -142214,12 +142214,15 @@
       "label": "환경 변수 vs 시크릿 매니저",
       "parent": "secrets-manager",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "간단함과 관리 기능의 트레이드오프.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "regex-output-filter",
@@ -339872,6 +339875,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "키를 비활성·파기하면 데이터가 영구 손실될 수 있다.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "env-file-hygiene",
+      "label": "환경 변수 파일 관리",
+      "parent": "env-var-vs-secret-manager",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "`.env`를 커밋하지 않고 예시 파일만 공유하기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "sidecar-secret-injection",
+      "label": "사이드카 비밀 주입",
+      "parent": "env-var-vs-secret-manager",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시크릿 매니저에서 가져와 컨테이너에 메모리로 전달.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "secret-sprawl",
+      "label": "비밀 난립",
+      "parent": "env-var-vs-secret-manager",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 곳에 흩어진 비밀이 만드는 관리 문제.",
       "related": [],
       "added": "2026-12-30"
     }
