@@ -132449,11 +132449,14 @@
       "label": "문턱 미달 재평가",
       "parent": "automation-potential-score",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "점수가 낮은 후보를 폐기하지 않고 대기시키는 규칙.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "automation-suitability-index"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "scoring-criteria-count",
@@ -339069,6 +339072,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "관점이 다양한 이해관계자를 고르는 기준.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "hold-list-management",
+      "label": "보류 목록 관리",
+      "parent": "hold-for-reevaluation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사유·촉발 조건·재검토일을 적어 보류 후보를 추적하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "near-threshold-improvement",
+      "label": "문턱 근처 개선 작업",
+      "parent": "hold-for-reevaluation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "낮은 기준 한두 개를 올려 문턱을 넘기는 선행 작업.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "reevaluation-trigger-events",
+      "label": "재평가 촉발 사건",
+      "parent": "hold-for-reevaluation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상류 개편·물량 증가 등 다시 채점할 계기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "drop-after-repeated-low",
+      "label": "반복 저점수 폐기 규칙",
+      "parent": "hold-for-reevaluation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재평가에서도 낮으면 폐기하고 이유를 남기기.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
