@@ -132561,11 +132561,14 @@
       "label": "실패 시 닫힘 원칙",
       "parent": "llm-risk-penalty",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "기준을 못 맞추면 자율 처리를 하지 않는 설계.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "ai-safety"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "field-level-calibration",
@@ -339540,6 +339543,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "데이터가 바뀌면 보정이 깨지는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "fail-open-with-floor",
+      "label": "바닥 있는 열림",
+      "parent": "fail-closed-automation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실패 시 열되 로컬 한도로 피해 상한을 두는 중간 길.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "silent-fail-open",
+      "label": "조용한 fail-open",
+      "parent": "fail-closed-automation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경보 없이 보호가 풀려 있는 상태.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "default-deny-routing",
+      "label": "기본 거부 라우팅",
+      "parent": "fail-closed-automation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "명시적으로 승인되지 않은 경로는 사람 검토로 보내기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "fail-safe-vs-fail-secure",
+      "label": "fail-safe와 fail-secure",
+      "parent": "fail-closed-automation",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "안전과 보안 중 무엇이 기본값인지의 차이.",
       "related": [],
       "added": "2026-12-30"
     }
