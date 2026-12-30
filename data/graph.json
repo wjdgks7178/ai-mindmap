@@ -144094,12 +144094,15 @@
       "label": "CORS와 CSRF",
       "parent": "csrf-xss",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "응답을 읽는 권한 제어와 요청 위조는 다른 문제.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "token-storage-tradeoff",
@@ -340625,6 +340628,28 @@
       "status": "planned",
       "priority": 3,
       "summary": "키 하나를 공유해 한도를 갉아먹는 문제 해결.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cors-preflight",
+      "label": "CORS 사전 요청 preflight",
+      "parent": "cors-vs-csrf",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OPTIONS로 허락을 먼저 확인하는 절차.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "csrf-synchronizer-token",
+      "label": "동기화 토큰",
+      "parent": "cors-vs-csrf",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "세션별 비밀 토큰으로 위조 요청 막기.",
       "related": [],
       "added": "2026-12-30"
     }
