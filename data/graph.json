@@ -318074,12 +318074,15 @@
       "label": "불충분 조정",
       "parent": "anchoring-in-forecasts",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "기준점에서 충분히 멀리 조정하지 못하는 경향.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "consider-the-opposite"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-30"
     },
     {
       "id": "two-round-consensus-adjustment",
@@ -336572,6 +336575,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "최근 자료만 보고 먼 과거를 버리는 경향.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "self-generated-anchor",
+      "label": "자기 생성 기준점",
+      "parent": "insufficient-adjustment",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스스로 떠올린 틀린 값에서 조정해 출발하는 추정.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "selective-accessibility-model",
+      "label": "선택적 접근성 모델",
+      "parent": "insufficient-adjustment",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "외부 기준점에 맞는 정보가 더 잘 떠올라 생기는 앵커링.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "adjustment-stopping-rule",
+      "label": "조정 멈춤 규칙",
+      "parent": "insufficient-adjustment",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "그럴듯한 값에서 조정이 끝나는 이유.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "last-year-baseline-trap",
+      "label": "작년 값 함정",
+      "parent": "insufficient-adjustment",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전년 실적을 기준점으로 삼아 구조 변화를 놓치는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "incentive-and-warning-effects",
+      "label": "보상과 경고의 효과",
+      "parent": "insufficient-adjustment",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정확성 보상·경고가 자기 기준점 조정을 늘린다.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
