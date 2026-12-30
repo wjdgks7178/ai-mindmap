@@ -143773,12 +143773,13 @@
       "label": "정각 지연 회피",
       "parent": "actions-schedule-cron",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "매 시 정각을 피해 분을 어긋나게.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "schedule-60-day-inactivity",
@@ -340222,6 +340223,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "cron 옆에 사람이 읽는 시각과 기준을 적기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "catch-up-last-success",
+      "label": "마지막 성공 이후 따라잡기",
+      "parent": "schedule-delay-avoid-hour",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "누락된 예약을 다음 실행에서 보충하는 설계.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "workflow-dispatch-fallback",
+      "label": "workflow_dispatch 보조 실행",
+      "parent": "schedule-delay-avoid-hour",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "수동 실행 경로를 함께 두기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "schedule-minute-staggering",
+      "label": "분 분산 규칙",
+      "parent": "schedule-delay-avoid-hour",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 워크플로의 실행 분을 겹치지 않게 정하기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "schedule-health-monitoring",
+      "label": "예약 실행 건강 감시",
+      "parent": "schedule-delay-avoid-hour",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마지막 실행 시각을 확인해 누락을 알리기.",
       "related": [],
       "added": "2026-12-30"
     }
