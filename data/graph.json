@@ -168086,11 +168086,15 @@
       "label": "멀티 테넌트 LLM 서빙",
       "parent": "lora-adapter-swapping",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 고객이 한 모델 서버 공유",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-infra",
+        "ai-safety"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "lora-rank-selection",
@@ -343071,6 +343075,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "128×128에서 256×256으로 커진 이유와 영향.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "mixed-adapter-batch",
+      "label": "혼합 어댑터 배치",
+      "parent": "multi-tenant-llm",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플마다 다른 어댑터를 한 추론 배치에서 쓰는 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "tenant-data-isolation",
+      "label": "테넌트 데이터 분리",
+      "parent": "multi-tenant-llm",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "프롬프트·캐시·로그가 고객 간에 섞이지 않게 하기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "per-tenant-rate-limits",
+      "label": "테넌트별 사용 한도",
+      "parent": "multi-tenant-llm",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고객마다 요청·토큰 한도를 두는 공정성 설계.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "lorax-punica-serving",
+      "label": "LoRAX와 punica",
+      "parent": "multi-tenant-llm",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "많은 어댑터를 서비스하는 오픈소스 시스템.",
       "related": [],
       "added": "2026-12-30"
     }
