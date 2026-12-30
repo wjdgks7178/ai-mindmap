@@ -143717,12 +143717,15 @@
       "label": "액션을 커밋 SHA로 고정",
       "parent": "actions-secrets-permissions",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "제3자 액션의 변조·갱신 위험을 줄이기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "github-app-token",
@@ -340009,17 +340012,6 @@
       "added": "2026-12-30"
     },
     {
-      "id": "sha-pinning-actions",
-      "label": "액션을 SHA로 고정",
-      "parent": "per-job-least-privilege",
-      "domain": "vibecoding",
-      "status": "planned",
-      "priority": 3,
-      "summary": "태그 대신 전체 커밋 SHA로 서드파티 액션을 고정.",
-      "related": [],
-      "added": "2026-12-30"
-    },
-    {
       "id": "environment-required-reviewers",
       "label": "환경 필수 검토자",
       "parent": "per-job-least-privilege",
@@ -340049,6 +340041,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "잡들이 파일·환경 변수·소켓으로 서로 영향을 주는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "workflow-dependency-lockfile",
+      "label": "워크플로 의존성 잠금 파일",
+      "parent": "pin-actions-to-sha",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전이 의존성까지 정확한 커밋을 기록하고 검증.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "dependabot-for-actions",
+      "label": "Dependabot으로 액션 갱신",
+      "parent": "pin-actions-to-sha",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SHA 고정 후 PR로 새 버전을 반영하는 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "action-source-audit",
+      "label": "액션 소스 감사",
+      "parent": "pin-actions-to-sha",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정해도 코드가 안전한지 직접 읽어 확인.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "verified-creator-badge",
+      "label": "Verified creator 배지",
+      "parent": "pin-actions-to-sha",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "마켓플레이스 신뢰 신호와 그 한계.",
       "related": [],
       "added": "2026-12-30"
     }
