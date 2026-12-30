@@ -142154,12 +142154,15 @@
       "label": "시크릿 버전",
       "parent": "secrets-manager",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "값을 버전으로 관리해 롤백·교체.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "secret-iam-separation",
@@ -339695,6 +339698,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "보호 규칙을 임시로 풀고 복원하는 절차.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "staging-labels",
+      "label": "스테이징 라벨",
+      "parent": "secret-versions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AWSCURRENT 같은 이름표로 버전의 역할을 표시.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "secret-rollback",
+      "label": "시크릿 롤백",
+      "parent": "secret-versions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "직전 버전으로 되돌려 장애를 복구하는 법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "secret-version-pinning",
+      "label": "버전 고정과 현재 라벨 읽기",
+      "parent": "secret-versions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정하면 교체가 반영 안 되는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "deprecated-secret-versions",
+      "label": "폐기 예정 버전 정리",
+      "parent": "secret-versions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "라벨 없는 옛 버전이 쌓이고 지워지는 규칙.",
       "related": [],
       "added": "2026-12-30"
     }
