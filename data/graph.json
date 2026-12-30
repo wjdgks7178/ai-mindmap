@@ -155404,12 +155404,15 @@
       "label": "위험 행동 전 사용자 확인",
       "parent": "privileged-vs-untrusted-instructions",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "의심스러운 지시를 만나면 실행 대신 되묻기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "spam-classifier-injection",
@@ -341074,6 +341077,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "지시가 현재 작업과 관련 있는지 보는 1차 필터.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "irreversible-action-list",
+      "label": "되돌릴 수 없는 행동 목록",
+      "parent": "confirm-before-risky-action",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "삭제·결제·외부 발송 등 확인 대상 분류.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "enforced-approval-gate",
+      "label": "실행 환경의 승인 강제",
+      "parent": "confirm-before-risky-action",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 판단이 아닌 도구 권한으로 승인 단계를 강제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "confirmation-prompt-design",
+      "label": "확인 메시지 설계",
+      "parent": "confirm-before-risky-action",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무엇을·누구에게·왜·되돌릴 수 있나를 담는 문구.",
       "related": [],
       "added": "2026-12-30"
     }
