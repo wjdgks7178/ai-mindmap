@@ -168058,11 +168058,14 @@
       "label": "S-LoRA",
       "parent": "lora-adapter-swapping",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "수천 어댑터를 한 GPU에서 서비스하는 시스템",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-infra"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "unified-paging",
@@ -342916,6 +342919,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "스파이크 간격 구별처럼 시간 측정이 필요한 과제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "adapter-clustering",
+      "label": "어댑터 클러스터링",
+      "parent": "s-lora",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배치에 이미 있는 어댑터의 요청을 우선해 활성 어댑터 수를 제한.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "mbgmm-mbgmv-kernels",
+      "label": "MBGMM·MBGMV 커널",
+      "parent": "s-lora",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "랭크가 다른 어댑터를 패딩 없이 배치 계산.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "adapter-prefetching",
+      "label": "어댑터 프리페치",
+      "parent": "s-lora",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "다음 배치의 어댑터를 미리 GPU로 올려 I/O 숨기기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "early-abort-admission-control",
+      "label": "조기 중단과 수용 제어",
+      "parent": "s-lora",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SLO를 못 맞출 요청을 일찍 포기하는 정책.",
       "related": [],
       "added": "2026-12-30"
     }
