@@ -319421,12 +319421,15 @@
       "label": "재학습 데이터 오염",
       "parent": "adversarial-drift",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "공격자가 학습 데이터에 섞여 모델을 왜곡하는 위험.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "arms-race-retraining"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-30"
     },
     {
       "id": "costly-to-fake-features",
@@ -336863,6 +336866,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "점진적 공격 변화와 갑작스러운 서비스 변경을 가르는 법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "backdoor-trigger-attack",
+      "label": "백도어 트리거 공격",
+      "parent": "poisoning-via-retraining-data",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습 때 트리거를 심고 테스트 때 발동하는 공격.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "spam-filter-poisoning",
+      "label": "스팸 필터 포이즈닝",
+      "parent": "poisoning-via-retraining-data",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정상 메일 단어를 스팸으로 학습시키는 공격.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "recommender-poisoning-fake-users",
+      "label": "추천 시스템 가짜 사용자 공격",
+      "parent": "poisoning-via-retraining-data",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가짜 계정 평점으로 추천을 왜곡.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "retraining-data-gate",
+      "label": "재학습 데이터 게이트",
+      "parent": "poisoning-via-retraining-data",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출처 검사·격리·성능 게이트·롤백을 갖춘 재학습 절차.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
