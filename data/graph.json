@@ -319436,12 +319436,15 @@
       "label": "조작 비용이 큰 특징",
       "parent": "adversarial-drift",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "우회하기 어려운 신호를 입력에 쓰는 방어.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "arms-race-retraining"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-30"
     },
     {
       "id": "permanent-holdout-group",
@@ -336914,6 +336917,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "출처 검사·격리·성능 게이트·롤백을 갖춘 재학습 절차.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "outcome-monotonic-cost",
+      "label": "결과 단조 비용 함수",
+      "parent": "costly-to-fake-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "목표를 더 크게 바꿀수록 비용이 큰 비용 함수.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "signal-combination-defense",
+      "label": "약한 신호 조합 방어",
+      "parent": "costly-to-fake-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "하나만 조작해서는 점수가 안 오르게 신호를 섞는 방법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "model-disclosure-management",
+      "label": "모델 공개 범위 관리",
+      "parent": "costly-to-fake-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "규칙을 얼마나 알릴지에 따른 게임 위험.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "unfair-burden-of-costly-signals",
+      "label": "비싼 신호의 불공정 부담",
+      "parent": "costly-to-fake-features",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조작이 비싼 신호가 소수자에게 더 큰 비용이 되는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
