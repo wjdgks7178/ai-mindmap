@@ -143760,12 +143760,13 @@
       "label": "예약 시간대 UTC와 timezone",
       "parent": "actions-schedule-cron",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "UTC 기본, IANA 시간대 지정.",
       "aka": [],
       "related": [],
-      "added": "2026-12-03"
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "schedule-delay-avoid-hour",
@@ -340177,6 +340178,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "일정을 말로 적고 cron과 UTC로 변환하는 연습.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "kst-to-utc-conversion",
+      "label": "KST를 UTC로 환산",
+      "parent": "schedule-utc-timezone",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "UTC+9를 빼고 날짜가 바뀔 때 요일을 보정.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "iana-time-zone",
+      "label": "IANA 시간대 이름",
+      "parent": "schedule-utc-timezone",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Asia/Seoul 같은 이름과 서머타임 규칙 데이터베이스.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "dst-skipped-hour",
+      "label": "서머타임 건너뛴 시각",
+      "parent": "schedule-utc-timezone",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "존재하지 않는 시각의 스케줄이 다음 유효 시각으로 이동.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "schedule-comment-convention",
+      "label": "스케줄 주석 관례",
+      "parent": "schedule-utc-timezone",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "cron 옆에 사람이 읽는 시각과 기준을 적기.",
       "related": [],
       "added": "2026-12-30"
     }
