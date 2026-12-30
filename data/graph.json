@@ -155329,12 +155329,15 @@
       "label": "정렬 vs 비정렬 지시",
       "parent": "selective-ignore-training",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상위 지시와 어긋나는지에 따라 따를지 정하는 기준.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "system-prompt-extraction",
@@ -340850,6 +340853,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "훈련에 없던 탈옥·도구 주입에서의 효과.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "orthogonal-instruction",
+      "label": "무관한 지시",
+      "parent": "aligned-vs-misaligned-instructions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상위 지시와 충돌은 없지만 범위 밖인 요청의 처리.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "scope-statement-in-system-message",
+      "label": "시스템 메시지의 허용 범위 명시",
+      "parent": "aligned-vs-misaligned-instructions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정렬 판단을 쉽게 하는 범위 정의 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "task-data-separation",
+      "label": "작업 지시와 데이터 분리",
+      "parent": "aligned-vs-misaligned-instructions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업은 시스템 메시지에, 제3자 입력은 사용자 메시지에.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "browsing-instruction-assumption",
+      "label": "브라우징 지시는 비정렬이라는 가정",
+      "parent": "aligned-vs-misaligned-instructions",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "현재 버전이 사이트 속 모든 지시를 무시하는 단순화.",
       "related": [],
       "added": "2026-12-30"
     }
