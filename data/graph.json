@@ -168072,11 +168072,14 @@
       "label": "통합 페이징",
       "parent": "lora-adapter-swapping",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "어댑터와 KV 캐시를 한 메모리 풀로 관리",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-infra"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "multi-tenant-llm",
@@ -342963,6 +342966,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "SLO를 못 맞출 요청을 일찍 포기하는 정책.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "memory-fragmentation",
+      "label": "메모리 단편화",
+      "parent": "unified-paging",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "크기가 다른 객체의 할당·해제로 생기는 낭비.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "page-size-design",
+      "label": "페이지 크기 설계",
+      "parent": "unified-paging",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "은닉 크기 H 벡터를 한 페이지로 두는 선택.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "gpu-memory-pool",
+      "label": "GPU 메모리 풀",
+      "parent": "unified-paging",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기본 가중치 외 남는 메모리를 풀로 관리.",
       "related": [],
       "added": "2026-12-30"
     }
