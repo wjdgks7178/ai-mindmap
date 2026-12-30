@@ -319617,12 +319617,15 @@
       "label": "할당량 때문에 낮게 예측",
       "parent": "goal-masquerading-as-forecast",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "예측이 목표가 될 때 낮게 잡는 유인.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "target-contamination"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-30"
     },
     {
       "id": "forecast-team-independence",
@@ -337686,6 +337689,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "평가를 학습에 쓰고 처벌로 쓰지 않는 설계.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "ratchet-effect",
+      "label": "래칫 효과",
+      "parent": "quota-driven-underforecast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과거 실적이 미래 목표의 기준이 되어 능력을 숨기게 되는 현상.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "multi-period-target-rule",
+      "label": "다기간 목표 산정",
+      "parent": "quota-driven-underforecast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 기간 실적이 아니라 여러 기간·외부 기준으로 목표를 정하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "quarter-end-deal-bunching",
+      "label": "분기 말 몰아넣기",
+      "parent": "quota-driven-underforecast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "딜을 미뤘다가 분기 말에 몰아 마감하는 패턴.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "capacity-understatement",
+      "label": "능력 과소 신고",
+      "parent": "quota-driven-underforecast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "설비·인력 능력을 실제보다 낮게 신고하는 행동.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "time-varying-incentive",
+      "label": "시간에 따라 바뀌는 유인",
+      "parent": "quota-driven-underforecast",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유인 계수를 바꿔 래칫을 약화하는 설계.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
