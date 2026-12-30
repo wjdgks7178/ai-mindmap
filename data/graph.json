@@ -143854,12 +143854,15 @@
       "label": "포크 PR과 리뷰 한계",
       "parent": "ai-pr-review",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "공개 저장소에서 포크 PR에는 시크릿이 없어 리뷰가 안 돎.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "ai-review-cost-control",
@@ -340495,6 +340498,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "cron을 마지막으로 수정한 사용자가 actor가 되는 규칙.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "maintainer-relay-review",
+      "label": "관리자 중계 리뷰",
+      "parent": "fork-pr-no-secrets-review",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "포크 PR을 신뢰된 브랜치로 옮겨 리뷰하는 절차.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "trust-boundary-ci",
+      "label": "CI의 신뢰 경계",
+      "parent": "fork-pr-no-secrets-review",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비밀이 있는 단계와 외부 입력 단계를 분리.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "prompt-injection-in-pr",
+      "label": "PR 내용을 통한 프롬프트 주입",
+      "parent": "fork-pr-no-secrets-review",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "남이 쓴 코드·설명이 AI에게 지시처럼 읽히는 위험.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "private-fork-review",
+      "label": "비공개·사내 포크 리뷰",
+      "parent": "fork-pr-no-secrets-review",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신뢰된 환경에서 AI 리뷰를 켜는 경우.",
       "related": [],
       "added": "2026-12-30"
     }
