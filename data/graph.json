@@ -155553,12 +155553,15 @@
       "label": "부정(!) 규칙으로 예외 만들기",
       "parent": "permission-rule-precedence",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "deny 패턴에서 특정 경로만 제외하는 문법.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "managed-settings-permissions",
@@ -341466,6 +341469,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "세 규칙의 의미와 평가 순서.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "path-pattern-anchors",
+      "label": "경로 패턴 기준점",
+      "parent": "gitignore-negation-rules",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "// ~/ / ./ 접두사가 가리키는 기준.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "env-sample-file-pattern",
+      "label": "샘플 파일만 허용하기",
+      "parent": "gitignore-negation-rules",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비밀 파일은 막고 샘플만 읽게 하는 패턴.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "read-deny-covers-edit",
+      "label": "Read deny는 Edit·Write도 차단",
+      "parent": "gitignore-negation-rules",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "읽기 deny가 같은 경로의 쓰기에도 적용.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "carve-out-limits",
+      "label": "예외 규칙의 한계",
+      "parent": "gitignore-negation-rules",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 출처·디렉터리 전체 차단과의 관계.",
       "related": [],
       "added": "2026-12-30"
     }
