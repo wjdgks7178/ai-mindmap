@@ -142181,12 +142181,15 @@
       "label": "시크릿 정기 교체",
       "parent": "secrets-manager",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "주기 교체로 유출 위험 낮추기.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "cmek",
@@ -339742,6 +339745,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "라벨 없는 옛 버전이 쌓이고 지워지는 규칙.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "single-vs-alternating-user-rotation",
+      "label": "단일·교대 사용자 순환",
+      "parent": "secret-rotation-schedule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 계정을 바꾸나 두 계정을 번갈아 바꾸나의 무중단 차이.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "rotation-window",
+      "label": "순환 창",
+      "parent": "secret-rotation-schedule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정해진 시간대 안에서 교체가 일어나도록 하는 유지보수 창.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "nist-no-periodic-password-change",
+      "label": "NIST의 정기 변경 금지 권고",
+      "parent": "secret-rotation-schedule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 비밀번호에는 주기 변경을 요구하지 않는 이유.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "client-secret-cache-refresh",
+      "label": "클라이언트 비밀 캐시 갱신",
+      "parent": "secret-rotation-schedule",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "교체 후 인증 오류 시 다시 읽고 재시도하기.",
       "related": [],
       "added": "2026-12-30"
     }
