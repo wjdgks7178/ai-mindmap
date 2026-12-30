@@ -131662,11 +131662,14 @@
       "label": "작업당 총 토큰",
       "parent": "token-inflation-demo-vs-prod",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 호출을 합산한 에이전트 작업 단위 측정.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "inflation-factor"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "breakeven-load",
@@ -338724,6 +338727,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "무작위 요소 때문에 시나리오당 여러 번 돌리기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "trace-id-grouping",
+      "label": "작업 ID로 호출 묶기",
+      "parent": "per-task-token-total",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 호출을 한 작업으로 합산하는 식별자.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "max-steps-guardrail",
+      "label": "최대 단계 수 가드레일",
+      "parent": "per-task-token-total",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업당 토큰 상한을 위해 단계를 제한하는 장치.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "failed-task-cost-inclusion",
+      "label": "실패 작업 비용 포함",
+      "parent": "per-task-token-total",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "성공당 비용에 실패 작업의 토큰도 넣기.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
