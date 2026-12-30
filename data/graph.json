@@ -155689,12 +155689,15 @@
       "label": "셸 시작 파일 위험",
       "parent": "protected-paths",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "`.bashrc` 등을 바꿔 매 세션 코드를 실행하게 하는 방식.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "symlink-write-checks",
@@ -341857,6 +341860,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "pull·체크아웃 후 자동 실행되는 훅.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "path-hijack-via-profile",
+      "label": "PATH 조작",
+      "parent": "shell-startup-file-risk",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시작 파일에서 PATH 앞에 가짜 명령을 두는 공격.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "alias-override-risk",
+      "label": "alias 덮어쓰기 위험",
+      "parent": "shell-startup-file-risk",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "익숙한 명령이 다른 명령으로 바뀌는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "envrc-direnv-autoload",
+      "label": "direnv와 .envrc 자동 로드",
+      "parent": "shell-startup-file-risk",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "폴더 진입 시 환경이 자동으로 바뀌는 구조.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "dotfile-diff-review",
+      "label": "도트파일 변경 리뷰",
+      "parent": "shell-startup-file-risk",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "에이전트가 고친 설정 파일을 diff로 확인하는 습관.",
       "related": [],
       "added": "2026-12-30"
     }
