@@ -155523,12 +155523,15 @@
       "label": "Bash 규칙 매칭의 한계",
       "parent": "permission-rule-precedence",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "명령 텍스트 기준이라 다른 형태 호출은 못 막을 수 있음.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "deny-whole-tool",
@@ -341394,6 +341397,28 @@
       "status": "planned",
       "priority": 3,
       "summary": "무인 작업이 막히지 않게 필요한 도구를 미리 허용.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "wrapper-stripping",
+      "label": "래퍼 제거",
+      "parent": "bash-rule-matching-limits",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "환경 변수 대입은 벗기고 npx 같은 실행기는 벗기지 않음.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "sandbox-vs-permission-rules",
+      "label": "샌드박스와 권한 규칙",
+      "parent": "bash-rule-matching-limits",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실행 환경 격리와 문자열 규칙의 역할 차이.",
       "related": [],
       "added": "2026-12-30"
     }
