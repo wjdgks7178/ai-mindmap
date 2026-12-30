@@ -155463,12 +155463,15 @@
       "label": "2단계 분류기",
       "parent": "auto-mode-classifier",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "빠른 필터와 추론 재평가를 직렬로 쓰는 구조.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-evaluation"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "transcript-classifier-blindness",
@@ -341217,6 +341220,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "사용자 프롬프트를 후속 단계에서 제거.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "prompt-cache-reuse",
+      "label": "프롬프트 캐시 재사용",
+      "parent": "two-stage-classifier",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "2단계가 1단계와 거의 같은 입력을 쓰는 이유.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "err-on-the-side-of-blocking",
+      "label": "의심되면 차단 쪽 지시",
+      "parent": "two-stage-classifier",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "1단계 필터의 보수적 튜닝.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cascade-classifier",
+      "label": "캐스케이드 분류기",
+      "parent": "two-stage-classifier",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값싼 필터 뒤에 비싼 판단을 두는 일반 구조.",
       "related": [],
       "added": "2026-12-30"
     }
