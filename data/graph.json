@@ -155314,12 +155314,15 @@
       "label": "Context Ignorance",
       "parent": "selective-ignore-training",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "낮은 층 지시를 보지 않은 것처럼 응답하도록 학습.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "aligned-vs-misaligned-instructions",
@@ -340803,6 +340806,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "낮은 권한 지시가 상위 지시와 어긋나는지 결정하는 기준.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "closed-domain-injection-training",
+      "label": "폐쇄형 도메인 주입 훈련",
+      "parent": "context-ignorance",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "요약·번역 같은 작업에서 입력 속 지시를 데이터로만 취급하는 훈련.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "red-team-llm-injection-generation",
+      "label": "레드팀 LLM이 만든 주입",
+      "parent": "context-ignorance",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "강화학습으로 주입 문구를 자동 생성해 훈련 데이터로 쓰기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "indirect-injection-via-browsing",
+      "label": "브라우징을 통한 간접 주입",
+      "parent": "context-ignorance",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검색 결과 속 지시를 어긋난 지시로 가정하는 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "generalization-to-unseen-attacks",
+      "label": "보지 못한 공격으로의 일반화",
+      "parent": "context-ignorance",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "훈련에 없던 탈옥·도구 주입에서의 효과.",
       "related": [],
       "added": "2026-12-30"
     }
