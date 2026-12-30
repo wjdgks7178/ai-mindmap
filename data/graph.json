@@ -132583,11 +132583,15 @@
       "label": "오류 0건의 상한",
       "parent": "llm-risk-penalty",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "관측 오류가 0이어도 위험 상한은 0이 아니다.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "ai-evaluation",
+        "evaluation-sample-size"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "hard-vs-soft-actionability",
@@ -339478,6 +339482,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "오류 종류마다 심각도를 미리 정해 두는 가정과 민감도.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "binomial-confidence-interval",
+      "label": "이항 신뢰구간",
+      "parent": "zero-error-upper-bound",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "성공·실패 비율의 불확실한 범위를 구하는 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "zero-failure-sample-size",
+      "label": "무오류 입증에 필요한 건수",
+      "parent": "zero-error-upper-bound",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원하는 오류율 상한을 주장하려면 몇 건이 필요한가.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "iid-assumption-in-evaluation",
+      "label": "평가의 독립·동일 분포 가정",
+      "parent": "zero-error-upper-bound",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플이 운영 데이터를 대표해야 상한이 의미 있다.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "severity-weighted-error",
+      "label": "심각도 가중 오류",
+      "parent": "zero-error-upper-bound",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 개수가 아니라 피해 크기로 세는 법.",
       "related": [],
       "added": "2026-12-30"
     }
