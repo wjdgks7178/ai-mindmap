@@ -168129,11 +168129,14 @@
       "label": "가중치 고정 데이터플로",
       "parent": "systolic-array",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "가중치를 칸에 두고 입력만 흘리는 방식",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-infra"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "int8-inference",
@@ -343202,6 +343205,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "매개변수 수 × 비트 수로 크기 추정.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "output-stationary",
+      "label": "출력 고정 데이터플로",
+      "parent": "weight-stationary",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "부분합을 칸에 두고 입력·가중치를 흘리는 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "weight-fifo",
+      "label": "Weight FIFO",
+      "parent": "weight-stationary",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치를 격자에 올리기 전에 쌓아 두는 대기열.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "partial-sum-accumulator",
+      "label": "부분합 누산기",
+      "parent": "weight-stationary",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배열 아래에서 부분합을 모으는 저장소.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "weight-reload-cost",
+      "label": "가중치 적재 비용",
+      "parent": "weight-stationary",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치를 바꿀 때 드는 시간과 배치 크기의 영향.",
       "related": [],
       "added": "2026-12-30"
     }
