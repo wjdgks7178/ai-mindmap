@@ -155764,12 +155764,15 @@
       "label": "Moderation API",
       "parent": "repeat-offender-response",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "무료 콘텐츠 분류 API로 입력·출력의 위험을 점수화.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "graduated-enforcement",
@@ -342081,6 +342084,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "로그인·결제 정보로 오용 위험을 낮추기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "moderation-category-scores",
+      "label": "범주별 점수 읽기",
+      "parent": "moderation-api",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "category_scores와 임계값 설정 방법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "input-output-moderation",
+      "label": "입력·출력 양쪽 검열",
+      "parent": "moderation-api",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사용자 입력과 모델 출력을 모두 점검하는 구조.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "inline-moderation-responses",
+      "label": "Responses API 인라인 검열",
+      "parent": "moderation-api",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "생성 요청에서 검열 결과를 함께 받기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "score-threshold-recalibration",
+      "label": "점수 임계값 재보정",
+      "parent": "moderation-api",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 업데이트 후 기준을 다시 맞추는 일.",
       "related": [],
       "added": "2026-12-30"
     }
