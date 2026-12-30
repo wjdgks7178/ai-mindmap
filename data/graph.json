@@ -131564,11 +131564,14 @@
       "label": "싼 검사는 전체에",
       "parent": "eval-sampling-budget",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전수 규칙 검사와 소량 강한 평가의 분업.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "eval-sampling-budget"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "risk-slice-sampling",
@@ -338217,6 +338220,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "모든 에이전트의 영역·책임자를 한 목록으로 보기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "deterministic-code-evaluators",
+      "label": "결정적 코드 평가자",
+      "parent": "cheap-check-everywhere",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정규식·스키마·도구 호출 단언 같은 코드 기반 평가.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "inline-vs-async-evals",
+      "label": "동기 평가와 비동기 평가",
+      "parent": "cheap-check-everywhere",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "응답을 막는 평가와 뒤에서 도는 평가의 선택.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "judge-human-agreement-gate",
+      "label": "판정자-사람 일치 관문",
+      "parent": "cheap-check-everywhere",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 라벨 50~100개로 일치율을 재고 판정자를 관문으로 쓰기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "idempotent-eval-keys",
+      "label": "멱등 평가 키",
+      "parent": "cheap-check-everywhere",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 출력을 중복 채점·청구하지 않게 키를 붙이기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "fail-open-evaluator",
+      "label": "평가기 장애 시 열린 통과",
+      "parent": "cheap-check-everywhere",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동기 평가기가 죽으면 통과시키고 나중에 배치로 채점.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
