@@ -143687,12 +143687,15 @@
       "label": "GITHUB_TOKEN permissions",
       "parent": "actions-secrets-permissions",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "워크플로·잡 단위로 토큰 권한을 줄이는 키.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "per-job-least-privilege",
@@ -339955,6 +339958,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "값이 분리돼 오는지 로그에서 점검하는 법.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "permissions-unlisted-none",
+      "label": "나열하지 않으면 none",
+      "parent": "github-token-permissions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "하나라도 지정하면 나머지 권한이 모두 사라지는 규칙.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "id-token-write",
+      "label": "id-token: write",
+      "parent": "github-token-permissions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OIDC로 클라우드에 비밀 없이 로그인하는 데 필요한 권한.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "pull-request-target-risk",
+      "label": "pull_request_target 위험",
+      "parent": "github-token-permissions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "포크 PR에서 쓰기 권한 토큰이 실행되는 위험.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "token-triggered-workflow-limit",
+      "label": "토큰이 일으킨 워크플로 제한",
+      "parent": "github-token-permissions",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재귀를 막는 규칙과 예외.",
       "related": [],
       "added": "2026-12-30"
     }
