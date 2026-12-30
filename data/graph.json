@@ -318013,12 +318013,15 @@
       "label": "사전 예약 신호",
       "parent": "customer-intention-survey",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "설문보다 행동에 가까운 수요 신호.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-27"
+      "related": [
+        "intention-behavior-gap"
+      ],
+      "added": "2026-12-27",
+      "done": "2026-12-30"
     },
     {
       "id": "calibration-by-past-survey",
@@ -336331,6 +336334,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "설문 시점과 구매 시점 사이 의향이 바뀌는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "signal-strength-ladder",
+      "label": "신호 강도 사다리",
+      "parent": "pre-order-signal",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가입·알림·사전 주문·선결제 등 행동 비용에 따른 신호 강도.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "waitlist-conversion-funnel",
+      "label": "대기자 전환 깔때기",
+      "parent": "pre-order-signal",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "방문에서 구매까지 단계별 전환율을 추적하는 구조.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "diagonal-feeding",
+      "label": "Diagonal Feeding",
+      "parent": "pre-order-signal",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사전 주문의 시차 구조를 학습 자료로 바꾸는 변환 기법.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "early-adopter-selection-bias",
+      "label": "열성 고객 선택 편향",
+      "parent": "pre-order-signal",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사전 주문자가 일반 고객과 다르다는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "preorder-cancellation-rate",
+      "label": "사전 주문 취소율",
+      "parent": "pre-order-signal",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지연·배송 기간에 따른 취소를 예측에 넣는 법.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
