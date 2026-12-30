@@ -155719,12 +155719,15 @@
       "label": "프로젝트 .mcp.json 신뢰",
       "parent": "protected-paths",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "저장소가 도구 서버를 자동 등록하는 위험.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "plan-mode-permissions",
@@ -341940,6 +341943,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "두 링크의 차이와 보안 영향.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "mcp-project-approval-prompt",
+      "label": "MCP 프로젝트 서버 승인 프롬프트",
+      "parent": "mcp-json-trust",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대화형 세션에서 사용 전에 묻는 절차.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "disabled-mcpjson-servers",
+      "label": "disabledMcpjsonServers",
+      "parent": "mcp-json-trust",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특정 서버를 모든 모드에서 거부하는 설정.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "strict-mcp-config",
+      "label": "--strict-mcp-config",
+      "parent": "mcp-json-trust",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "명시한 MCP 서버만 쓰게 하는 시작 옵션.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "untrusted-folder-self-approval",
+      "label": "저장소의 자기 승인 금지",
+      "parent": "mcp-json-trust",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신뢰되지 않은 폴더에서 커밋된 승인 설정이 무시되는 규칙.",
       "related": [],
       "added": "2026-12-30"
     }
