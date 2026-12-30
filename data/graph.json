@@ -132533,11 +132533,14 @@
       "label": "기대손실 검토 규칙",
       "parent": "llm-risk-penalty",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "q < 1 − r_H − c/L 로 검토 여부를 정하는 식.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "ai-evaluation"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "review-value-ranking",
@@ -339384,6 +339387,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "규제 준수·기술 부채·보안 수정 같은 예외.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "calibrated-confidence",
+      "label": "보정된 신뢰도",
+      "parent": "expected-loss-review-rule",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델이 말한 확신이 실제 정답률과 맞는 정도.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "fail-closed-autonomy",
+      "label": "자율 처리 자격 fail-closed",
+      "parent": "expected-loss-review-rule",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문턱을 못 넘으면 자동 처리하지 않는 기본값.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "residual-error-after-review",
+      "label": "검토 후 잔여 오류",
+      "parent": "expected-loss-review-rule",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검토자도 틀리므로 r_H가 0이 아니라는 점.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "loss-cost-estimation-policy",
+      "label": "손실·검토비 추정 정책",
+      "parent": "expected-loss-review-rule",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "L·c·r_H 숫자를 문서화된 절차로 정하는 법.",
       "related": [],
       "added": "2026-12-30"
     }
