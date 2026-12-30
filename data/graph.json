@@ -143702,12 +143702,15 @@
       "label": "잡별 최소 권한",
       "parent": "actions-secrets-permissions",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "빌드는 읽기, 배포만 쓰기로 나누는 설계.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "pin-actions-to-sha",
@@ -340002,6 +340005,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "재귀를 막는 규칙과 예외.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "sha-pinning-actions",
+      "label": "액션을 SHA로 고정",
+      "parent": "per-job-least-privilege",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "태그 대신 전체 커밋 SHA로 서드파티 액션을 고정.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "environment-required-reviewers",
+      "label": "환경 필수 검토자",
+      "parent": "per-job-least-privilege",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "승인 전에는 환경 시크릿 접근을 막는 보호.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "oidc-cloud-login",
+      "label": "OIDC로 클라우드 로그인",
+      "parent": "per-job-least-privilege",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "장기 키 없이 단기 토큰으로 인증.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "workflow-job-isolation",
+      "label": "잡 간 침해 전파",
+      "parent": "per-job-least-privilege",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잡들이 파일·환경 변수·소켓으로 서로 영향을 주는 문제.",
       "related": [],
       "added": "2026-12-30"
     }
