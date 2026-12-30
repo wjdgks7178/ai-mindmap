@@ -143476,12 +143476,15 @@
       "label": "서버 측 매개변수화",
       "parent": "orm-raw-query",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "클라이언트 라이브러리가 문자열 연결하는 위험.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "config-vs-code-separation",
@@ -339908,6 +339911,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "여러 곳에 흩어진 비밀이 만드는 관리 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "emulated-prepared-statements",
+      "label": "에뮬레이션된 준비 문장",
+      "parent": "server-side-parameterization",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "드라이버가 클라이언트에서 값을 끼워 넣는 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "identifier-allowlist-binding",
+      "label": "식별자·ORDER BY 허용 목록",
+      "parent": "server-side-parameterization",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "바인드할 수 없는 부분을 허용 목록으로 검증.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "connection-charset-mismatch",
+      "label": "연결 문자셋 불일치",
+      "parent": "server-side-parameterization",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "클라이언트와 서버의 문자셋이 달라 이스케이프가 뚫리는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "sql-log-review",
+      "label": "쿼리 로그로 바인딩 확인",
+      "parent": "server-side-parameterization",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값이 분리돼 오는지 로그에서 점검하는 법.",
       "related": [],
       "added": "2026-12-30"
     }
