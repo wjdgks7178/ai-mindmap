@@ -155598,12 +155598,15 @@
       "label": "어떤 모드도 자동 승인하지 않는 행동",
       "parent": "bypass-permissions-risk",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "ask 규칙·치명 경로 rm 등 항상 확인되는 항목.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "isolated-agent-environment",
@@ -341585,6 +341588,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "차단은 훅, 허용은 규칙으로 나누는 설계.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "critical-path-removal-prompt",
+      "label": "치명적 경로 삭제 확인",
+      "parent": "actions-no-mode-auto-approves",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "rm -rf / 같은 삭제는 allow·훅으로도 승인되지 않음.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "first-file-transfer-connector",
+      "label": "커넥터 첫 파일 전송 확인",
+      "parent": "actions-no-mode-auto-approves",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "외부 커넥터로 처음 파일을 보낼 때의 안전장치.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "plan-mode-bypass-caveat",
+      "label": "plan 모드와 bypass의 주의",
+      "parent": "actions-no-mode-auto-approves",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "bypass 가능 세션에서 plan 모드의 차단을 믿지 말 것.",
       "related": [],
       "added": "2026-12-30"
     }
