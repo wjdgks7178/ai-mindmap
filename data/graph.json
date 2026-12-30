@@ -131592,11 +131592,14 @@
       "label": "싼 경로 무작위 감사",
       "parent": "eval-sampling-budget",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "놓친 실패를 소량 표본으로 확인.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "risk-slice-sampling"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "human-review-cost-share",
@@ -338319,6 +338322,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "새 문제를 잡기 위해 무작위 표본을 계속 유지하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "miss-rate-confidence-interval",
+      "label": "놓침률 신뢰구간",
+      "parent": "random-audit-of-cheap-path",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "감사에서 놓친 실패율의 신뢰구간 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cheap-path-rule-feedback",
+      "label": "싼 경로 규칙 환류",
+      "parent": "random-audit-of-cheap-path",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "감사에서 찾은 실패를 새 규칙으로 추가하기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "audit-sample-size-planning",
+      "label": "감사 표본 크기 계획",
+      "parent": "random-audit-of-cheap-path",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "허용 놓침률에서 필요한 감사 건수 계산.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "non-random-audit-bias",
+      "label": "비무작위 감사의 편향",
+      "parent": "random-audit-of-cheap-path",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "무작위가 아닌 표본이 놓침률을 왜곡하는 문제.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
