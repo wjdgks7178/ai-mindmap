@@ -131606,11 +131606,14 @@
       "label": "사람 검수 비용 비중",
       "parent": "eval-sampling-budget",
       "domain": "automation",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "판정 비용보다 클 수 있는 사람 비용.",
       "added": "2026-12-02",
-      "related": []
+      "related": [
+        "eval-sampling-budget"
+      ],
+      "done": "2026-12-30"
     },
     {
       "id": "inflation-factor",
@@ -338370,6 +338373,66 @@
       "status": "planned",
       "priority": 3,
       "summary": "무작위가 아닌 표본이 놓침률을 왜곡하는 문제.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "human-review-triage",
+      "label": "사람 검수 대상 선별",
+      "parent": "human-review-cost-share",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "불일치·저신뢰·고위험 사례만 사람에게 넘기는 기준.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "multi-judge-disagreement-routing",
+      "label": "판정자 불일치 라우팅",
+      "parent": "human-review-cost-share",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 판정자가 갈릴 때만 사람에게 보내기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "review-feedback-reuse",
+      "label": "검수 결과 재활용",
+      "parent": "human-review-cost-share",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 라벨을 테스트 케이스와 루브릭 개선에 쓰기.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "expert-vs-crowd-annotators",
+      "label": "전문가와 크라우드 라벨러",
+      "parent": "human-review-cost-share",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단가와 품질이 다른 두 사람 자원.",
+      "aka": [],
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "human-review-hour-budget",
+      "label": "검수 시간 예산",
+      "parent": "human-review-cost-share",
+      "domain": "automation",
+      "status": "planned",
+      "priority": 3,
+      "summary": "월 검수 시간을 먼저 정하는 예산 방식.",
       "aka": [],
       "related": [],
       "added": "2026-12-30"
