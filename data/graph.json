@@ -144109,12 +144109,15 @@
       "label": "토큰 저장 위치 트레이드오프",
       "parent": "csrf-xss",
       "domain": "vibecoding",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "localStorage는 XSS, 쿠키는 CSRF 노출.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-03"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-03",
+      "done": "2026-12-30"
     },
     {
       "id": "xss-defeats-csrf-defenses",
@@ -340650,6 +340653,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "세션별 비밀 토큰으로 위조 요청 막기.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "httponly-cookie",
+      "label": "HttpOnly 쿠키",
+      "parent": "token-storage-tradeoff",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스크립트가 읽지 못하게 하는 쿠키 속성.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "cookie-prefix-host",
+      "label": "__Host- 쿠키 접두사",
+      "parent": "token-storage-tradeoff",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Secure·Path=/·Domain 없음을 브라우저가 강제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "in-memory-token",
+      "label": "메모리 토큰",
+      "parent": "token-storage-tradeoff",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변수에만 두어 새로고침 시 사라지는 저장 방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "api-key-in-frontend",
+      "label": "프런트엔드에 API 키 두기",
+      "parent": "token-storage-tradeoff",
+      "domain": "vibecoding",
+      "status": "planned",
+      "priority": 3,
+      "summary": "브라우저에 넣은 키는 누구나 꺼낼 수 있다는 문제.",
       "related": [],
       "added": "2026-12-30"
     }
