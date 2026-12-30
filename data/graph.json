@@ -155419,12 +155419,16 @@
       "label": "분류기 대상 주입",
       "parent": "privileged-vs-untrusted-instructions",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분류 대상 텍스트가 분류기에게 말을 거는 공격.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-evaluation",
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "red-team-agent-workflow",
@@ -341110,6 +341114,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "무엇을·누구에게·왜·되돌릴 수 있나를 담는 문구.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "llm-as-a-judge-vulnerability",
+      "label": "LLM 심판의 취약성",
+      "parent": "spam-classifier-injection",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "심사 LLM이 대상 텍스트에 조종당하는 문제.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "judgedeceiver",
+      "label": "JudgeDeceiver",
+      "parent": "spam-classifier-injection",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적화 기반으로 LLM 심판을 속이는 공격.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "justification-manipulation-attack",
+      "label": "판정 이유 조작 공격",
+      "parent": "spam-classifier-injection",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "판정 이유를 바꾸어 결과를 조작하는 공격.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "classification-output-gating",
+      "label": "분류 결과의 자동 실행 제한",
+      "parent": "spam-classifier-injection",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분류만으로 위험 행동을 실행하지 않는 설계.",
       "related": [],
       "added": "2026-12-30"
     }
