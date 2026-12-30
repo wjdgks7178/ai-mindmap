@@ -155344,12 +155344,15 @@
       "label": "시스템 프롬프트 추출 공격",
       "parent": "selective-ignore-training",
       "domain": "ai-safety",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "시스템 메시지 내용을 캐내려는 공격과 방어.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-05"
+      "related": [
+        "ai-safety"
+      ],
+      "added": "2026-12-05",
+      "done": "2026-12-30"
     },
     {
       "id": "hierarchy-over-refusal",
@@ -340897,6 +340900,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "현재 버전이 사이트 속 모든 지시를 무시하는 단순화.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "prompt-leakage-assumption",
+      "label": "프롬프트는 샌다고 가정하기",
+      "parent": "system-prompt-extraction",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유출돼도 안전하도록 프롬프트를 설계하는 사고방식.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "external-output-guardrail",
+      "label": "외부 출력 가드레일",
+      "parent": "system-prompt-extraction",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 밖에서 응답을 검사하는 정책 필터.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "secrets-outside-prompt",
+      "label": "비밀을 프롬프트 밖에 두기",
+      "parent": "system-prompt-extraction",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "키·자격 증명을 모델이 직접 닿지 못하는 곳에 보관.",
+      "related": [],
+      "added": "2026-12-30"
+    },
+    {
+      "id": "owasp-llm07-prompt-leakage",
+      "label": "OWASP LLM07 시스템 프롬프트 유출",
+      "parent": "system-prompt-extraction",
+      "domain": "ai-safety",
+      "status": "planned",
+      "priority": 3,
+      "summary": "2025 OWASP LLM 위험 목록 항목.",
       "related": [],
       "added": "2026-12-30"
     }
