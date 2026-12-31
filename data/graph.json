@@ -170558,11 +170558,14 @@
       "label": "기능적 정확성 평가",
       "parent": "task-completion-eval",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "결과 상태가 목표를 만족하는지 검사",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "task-completion-eval"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "agent-reliability",
@@ -170663,22 +170666,30 @@
       "label": "업무 노출도",
       "parent": "labor-substitution-metric",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "직업의 업무가 LLM 능력과 맞는 정도",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "faol-full-automation-of-labor",
+        "labor-substitution-metric"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "blind-expert-grading",
       "label": "블라인드 전문가 채점",
       "parent": "labor-substitution-metric",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "작성자를 모르고 전문가가 비교 채점",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "labor-substitution-metric",
+        "llm-as-judge"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "inference-cost-vs-workplace-cost",
@@ -352189,6 +352200,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "흉내 내도록 훈련된 AI에 속는 문제",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "exposure-vs-replacement",
+      "label": "노출과 대체의 구분",
+      "parent": "task-exposure-score",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AI가 돕는 것과 사람을 대체하는 것",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "gpt-4-as-annotator-exposure",
+      "label": "GPT-4 분류 평가",
+      "parent": "task-exposure-score",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 평가와 GPT-4 분류를 병용한 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "general-purpose-technology",
+      "label": "범용 기술",
+      "parent": "task-exposure-score",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전 산업에 퍼지는 기술의 특성",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "task-level-job-analysis",
+      "label": "업무 단위 직무 분석",
+      "parent": "task-exposure-score",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "직무를 업무로 쪼개 AI 적합도를 평가",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "blind-comparison-design",
+      "label": "블라인드 비교 설계",
+      "parent": "blind-expert-grading",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출처를 가리고 섞어 제시하는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "presentation-bias",
+      "label": "겉모습 편향",
+      "parent": "blind-expert-grading",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "서식·레이아웃이 품질 판단에 미치는 영향",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "internal-ai-vs-human-test",
+      "label": "사내 AI 대 사람 비교 실험",
+      "parent": "blind-expert-grading",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "블라인드 비교를 팀 안에서 해 보는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "trajectory-evaluation",
+      "label": "궤적 평가",
+      "parent": "functional-correctness-eval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과정과 도구 호출 순서를 평가",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "side-effect-checks",
+      "label": "부작용 검사",
+      "parent": "functional-correctness-eval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결과가 맞아도 금지 행동이 없었는지 확인",
       "added": "2026-12-31",
       "related": []
     }
