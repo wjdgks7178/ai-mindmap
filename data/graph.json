@@ -169587,11 +169587,15 @@
       "label": "소프트 정렬",
       "parent": "bahdanau-attention",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정렬을 확률 가중치로 계산",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "bahdanau-attention",
+        "self-attention"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "bidirectional-rnn",
@@ -169625,11 +169629,16 @@
       "label": "RNNsearch",
       "parent": "bahdanau-attention",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "Bahdanau 논문의 모델 이름",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "bahdanau-attention",
+        "neural-machine-translation",
+        "seq2seq"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "task-prefix",
@@ -169791,11 +169800,17 @@
       "label": "후회 지표",
       "parent": "bandit-ab-testing",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "항상 최선을 골랐을 때와의 보상 차이",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "bandit-ab-testing",
+        "multi-armed-bandit",
+        "thompson-sampling",
+        "upper-confidence-bound"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "sentinel-token",
@@ -350363,6 +350378,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "두 통계 철학의 비교",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "rnnencdec",
+      "label": "RNNencdec",
+      "parent": "rnnsearch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어텐션 없는 기본 인코더-디코더",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "phrase-based-smt",
+      "label": "구문 기반 통계 번역",
+      "parent": "rnnsearch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신경 번역 이전의 주류 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "jointly-learn-align-translate",
+      "label": "정렬·번역 동시 학습",
+      "parent": "rnnsearch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "두 과제를 하나의 손실로 학습",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "attention-weights",
+      "label": "어텐션 가중치",
+      "parent": "soft-alignment",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "위치별 주목 비율",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "hard-attention",
+      "label": "하드 어텐션",
+      "parent": "soft-alignment",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 위치만 선택하는 어텐션",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "softmax-weights",
+      "label": "소프트맥스 가중치",
+      "parent": "soft-alignment",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "점수를 합이 1인 비율로 바꾸는 함수",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "zero-regret-strategy",
+      "label": "영-후회 전략",
+      "parent": "regret-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평균 후회가 0으로 수렴하는 전략",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "lai-robbins-bound",
+      "label": "Lai-Robbins 하한",
+      "parent": "regret-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "밴딧 후회의 이론적 하한",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "minimax-regret",
+      "label": "최소최대 후회",
+      "parent": "regret-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최악의 후회를 최소화하는 결정 기준",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "regret-theory-decision",
+      "label": "결정이론의 후회 이론",
+      "parent": "regret-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람이 느낄 후회를 모형화",
       "added": "2026-12-31",
       "related": []
     }
