@@ -169823,11 +169823,15 @@
       "label": "최선의 팔 찾기",
       "parent": "bandit-ab-testing",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정해진 횟수에서 최고 선택지를 찾는 순수 탐색",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "bandit-ab-testing",
+        "thompson-sampling"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "sticky-bucketing",
@@ -169873,11 +169877,15 @@
       "label": "센티넬 토큰",
       "parent": "denoising-objective",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "지워진 구간을 대신하는 고유 표지",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "denoising-objective",
+        "span-corruption"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "corruption-rate",
@@ -170006,11 +170014,15 @@
       "label": "제로샷 분류",
       "parent": "unified-nlp-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "본 적 없는 과제를 예시 없이 수행",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "text-to-text-framework",
+        "unified-nlp-framework"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "hlmi-vs-faol-gap",
@@ -351309,6 +351321,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "평가 전에 규칙을 고정·공개",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "natural-language-inference",
+      "label": "자연어 추론 NLI",
+      "parent": "zero-shot-classification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "전제가 가설을 함의하는지 판정하는 과제",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "candidate-labels",
+      "label": "후보 라벨",
+      "parent": "zero-shot-classification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "제로샷에서 실행 시 지정하는 클래스 목록",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "few-shot-classification",
+      "label": "퓨샷 분류",
+      "parent": "zero-shot-classification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "라벨당 소수 예시로 분류",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "label-wording-sensitivity",
+      "label": "라벨 표현 민감도",
+      "parent": "zero-shot-classification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "라벨 이름에 따라 점수가 달라지는 문제",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "pure-exploration",
+      "label": "순수 탐색",
+      "parent": "best-arm-identification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보상이 아니라 식별이 목표인 탐색",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "fixed-budget-bai",
+      "label": "고정 예산 BAI",
+      "parent": "best-arm-identification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "횟수가 정해진 상태에서 오류 최소화",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "fixed-confidence-bai",
+      "label": "고정 신뢰도 BAI",
+      "parent": "best-arm-identification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신뢰수준을 만족하는 최소 시행",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "stopping-rule-sequential",
+      "label": "순차 중단 규칙",
+      "parent": "best-arm-identification",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확신이 서면 실험을 일찍 멈추는 규칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "extra-id-tokens",
+      "label": "extra_id 토큰",
+      "parent": "sentinel-token",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "T5 어휘에 들어 있는 센티넬 토큰 이름",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "mask-token",
+      "label": "마스크 토큰",
+      "parent": "sentinel-token",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BERT의 공통 마스크 표지",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "drop-vs-replace-corruption",
+      "label": "삭제 대 대체 손상",
+      "parent": "sentinel-token",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토큰을 지울지 센티넬로 바꿀지의 비교",
       "added": "2026-12-31",
       "related": []
     }
