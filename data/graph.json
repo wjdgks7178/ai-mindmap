@@ -168254,11 +168254,12 @@
       "label": "누적 정밀도",
       "parent": "bfloat16",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "곱은 낮게 합은 높게 하는 이유",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "autocast",
@@ -343424,6 +343425,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "실패한 공격 기록을 모델 교체 때마다 다시 돌리기.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "swamping",
+      "label": "스왐핑",
+      "parent": "accumulation-precision",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 합계 옆에서 작은 값이 사라지는 현상.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "chunk-accumulation",
+      "label": "청크 누적",
+      "parent": "accumulation-precision",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "합을 조각으로 나눠 더해 오차를 줄이는 방법.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "tensor-core-accumulator",
+      "label": "Tensor Core 누적기",
+      "parent": "accumulation-precision",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Tensor Core가 FP32 레지스터에 합을 누적하는 구조.",
       "related": [],
       "added": "2026-12-31"
     }
