@@ -169557,22 +169557,30 @@
       "label": "ExtractBench",
       "parent": "extraction-eval-set",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "PDF에서 JSON을 뽑는 능력의 벤치마크",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "extraction-eval-set",
+        "json-schema"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "luong-attention",
       "label": "Luong 어텐션",
       "parent": "bahdanau-attention",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "2015년 곱셈형 어텐션 변형",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "neural-machine-translation",
+        "self-attention"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "soft-alignment",
@@ -169590,11 +169598,16 @@
       "label": "양방향 RNN",
       "parent": "bahdanau-attention",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "앞뒤 양쪽 문맥을 보는 순환망",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "encoder-decoder",
+        "lstm",
+        "named-entity-recognition"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "alignment-visualization",
@@ -347825,6 +347838,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "에이전트가 학습된 모델의 오류를 이용하는 현상",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "global-attention",
+      "label": "Global 어텐션",
+      "parent": "luong-attention",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모든 원문 위치를 참조하는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "local-attention",
+      "label": "Local 어텐션",
+      "parent": "luong-attention",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원문의 일부 창만 참조하는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "multiplicative-attention",
+      "label": "곱셈형 어텐션",
+      "parent": "luong-attention",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "dot·general 점수를 쓰는 어텐션",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "additive-vs-multiplicative-attention",
+      "label": "덧셈형 대 곱셈형 어텐션",
+      "parent": "luong-attention",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Bahdanau와 Luong 점수 함수의 차이",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bilstm",
+      "label": "BiLSTM",
+      "parent": "bidirectional-rnn",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "LSTM을 양방향으로 쓴 구조",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "elmo",
+      "label": "ELMo",
+      "parent": "bidirectional-rnn",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "양방향 언어 모델로 문맥 단어 표현을 만든 모델",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "unidirectional-vs-bidirectional",
+      "label": "단방향 대 양방향",
+      "parent": "bidirectional-rnn",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "생성과 이해에서 방향이 갖는 의미",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "extractbench-pro",
+      "label": "ExtractBench Pro",
+      "parent": "extractbench",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문서 규칙·계산·시각 해석까지 요구하는 후속 벤치마크",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "schema-size-degradation",
+      "label": "스키마 크기와 성능 저하",
+      "parent": "extractbench",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "필드 수가 늘수록 추출 성능이 떨어지는 현상",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "pdf-to-json-extraction",
+      "label": "PDF→JSON 추출",
+      "parent": "extractbench",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문서에서 구조화 데이터를 만드는 작업",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "llmstructbench",
+      "label": "LLMStructBench",
+      "parent": "extractbench",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "LLM 구조화 추출을 재는 또 다른 벤치마크",
       "added": "2026-12-31",
       "related": []
     }
