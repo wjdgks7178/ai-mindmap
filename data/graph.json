@@ -169647,22 +169647,29 @@
       "label": "SuperGLUE",
       "parent": "text-to-text-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "사람에겐 쉽고 모델엔 어려운 언어 이해 벤치마크",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-evaluation",
+        "benchmark-saturation"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "glue-benchmark",
       "label": "GLUE 벤치마크",
       "parent": "text-to-text-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 언어 이해 과제 묶음",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-evaluation"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "regression-as-text",
@@ -169680,11 +169687,15 @@
       "label": "스팬 오염 사전학습",
       "parent": "text-to-text-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "T5의 빈칸 채우기 사전학습 목표",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "masked-language-model",
+        "pretraining"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "beta-bernoulli-bandit",
@@ -347959,6 +347970,72 @@
       "status": "planned",
       "priority": 3,
       "summary": "LLM 구조화 추출을 재는 또 다른 벤치마크",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "ul2",
+      "label": "UL2",
+      "parent": "span-corruption",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 사전학습 목표를 섞는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "glue-diagnostic-dataset",
+      "label": "GLUE 진단 데이터셋",
+      "parent": "glue-benchmark",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "언어 현상별 약점을 분석하는 테스트",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "natural-language-understanding",
+      "label": "자연어 이해 NLU",
+      "parent": "glue-benchmark",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문장의 의미를 이해하는 과제 영역",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "multi-task-learning",
+      "label": "멀티태스크 학습",
+      "parent": "glue-benchmark",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 과제를 함께 학습해 지식을 공유",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "superglue-tasks",
+      "label": "SuperGLUE 과제 구성",
+      "parent": "superglue",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SuperGLUE에 포함된 개별 과제들",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "leaderboard",
+      "label": "리더보드",
+      "parent": "superglue",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 점수 공개 순위표",
       "added": "2026-12-31",
       "related": []
     }
