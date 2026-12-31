@@ -169037,11 +169037,12 @@
       "label": "후보 재현율",
       "parent": "candidate-generation",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정답이 후보 안에 들어 있는 비율",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "zero-shot-entity-linking",
@@ -346469,6 +346470,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "바이·크로스 인코더의 절충 구조.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "recall-at-k-metric",
+      "label": "Recall@k",
+      "parent": "candidate-recall",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "상위 k개 후보 안에 정답이 있는 비율.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "candidate-k-selection",
+      "label": "후보 수 k 선택",
+      "parent": "candidate-recall",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재현율과 2단계 정확도·속도 사이에서 k를 정하는 일.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "retrieval-upper-bound",
+      "label": "검색 정확도 상한",
+      "parent": "candidate-recall",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "후보에 정답이 없으면 최종 정확도가 그 아래로 제한되는 성질.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "hybrid-retrieval",
+      "label": "하이브리드 검색",
+      "parent": "candidate-recall",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BM25와 임베딩 검색을 함께 쓰는 방법.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "hard-negative-training",
+      "label": "어려운 부정 예 학습",
+      "parent": "candidate-recall",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "헷갈리는 오답 후보를 일부러 학습에 넣는 방법.",
       "related": [],
       "added": "2026-12-31"
     }
