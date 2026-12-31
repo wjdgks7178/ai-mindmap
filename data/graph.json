@@ -170655,11 +170655,17 @@
       "label": "에이전트 종료 조건",
       "parent": "ai-as-agent",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "최대 반복·체크포인트로 폭주를 막는 장치",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "guardrails",
+        "human-in-the-loop",
+        "max-iterations",
+        "workflow-vs-agent"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "sandboxed-agent-testing",
@@ -170995,11 +171001,16 @@
       "label": "Tversky·Kahneman 틀 효과",
       "parent": "framing-effect-survey",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "1981년 표현 방식이 선택을 바꾼다는 고전 연구",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "framing-effect",
+        "prospect-theory",
+        "question-wording-effect"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "karger-existential-risk-framing",
@@ -306330,12 +306341,17 @@
       "label": "손실 회피",
       "parent": "prospect-theory",
       "domain": "llm-basics",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 크기의 손실을 이득보다 크게 느끼는 경향.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-25"
+      "related": [
+        "framing-effect",
+        "prospect-theory",
+        "tversky-kahneman-framing"
+      ],
+      "added": "2026-12-25",
+      "done": "2026-12-31"
     },
     {
       "id": "reference-dependence",
@@ -349632,6 +349648,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "실제 사용 환경에서 AI를 평가하는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "risk-aversion-vs-seeking",
+      "label": "위험 회피와 위험 추구",
+      "parent": "tversky-kahneman-framing",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이득·손실 틀에서 달라지는 선택",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "prompt-framing-effects",
+      "label": "프롬프트 틀 효과",
+      "parent": "tversky-kahneman-framing",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질문 틀이 LLM 답에 미치는 영향",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "budget-limits-agent",
+      "label": "에이전트 예산 한도",
+      "parent": "agent-stopping-conditions",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토큰·비용·시간 상한 설정",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "agent-run-logging",
+      "label": "에이전트 실행 로그",
+      "parent": "agent-stopping-conditions",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "종료 사유를 남겨 인수인계",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "building-effective-agents",
+      "label": "Building effective agents",
+      "parent": "agent-stopping-conditions",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Anthropic의 에이전트 설계 가이드",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "endowment-effect",
+      "label": "소유 효과",
+      "parent": "loss-aversion",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가진 것을 더 높게 평가하는 경향",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "status-quo-bias",
+      "label": "현상 유지 편향",
+      "parent": "loss-aversion",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변화보다 현재를 선호하는 경향",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "ai-adoption-resistance",
+      "label": "AI 도입 저항",
+      "parent": "loss-aversion",
+      "domain": "llm-basics",
+      "status": "planned",
+      "priority": 3,
+      "summary": "손실로 느끼는 변화에 대한 반응",
       "added": "2026-12-31",
       "related": []
     }
