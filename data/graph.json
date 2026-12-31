@@ -169205,11 +169205,17 @@
       "label": "알파-베타 가지치기",
       "parent": "stockfish",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "미니맥스에서 볼 필요 없는 가지를 쳐내는 방법",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "branch-and-bound",
+        "minimax",
+        "monte-carlo-tree-search",
+        "nnue"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "fishtest",
@@ -347145,6 +347151,61 @@
       "summary": "KB에 없는 대상끼리 묶은 묶음의 고유 번호.",
       "related": [],
       "added": "2026-12-31"
+    },
+    {
+      "id": "null-move-pruning",
+      "label": "널 무브 가지치기",
+      "parent": "alpha-beta-pruning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 수를 쉬어도 이득이면 그 가지를 쳐내는 휴리스틱",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "late-move-reduction",
+      "label": "후반 수 축소(LMR)",
+      "parent": "alpha-beta-pruning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순서가 뒤인 수는 얕게만 탐색하는 기법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "principal-variation-search",
+      "label": "PVS 탐색",
+      "parent": "alpha-beta-pruning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "첫 수만 전체 창, 나머지는 영 창으로 확인하는 알파-베타 변형",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "alpha-beta-optimality",
+      "label": "알파-베타의 최적성 증명",
+      "parent": "alpha-beta-pruning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Knuth·Moore와 Pearl의 분석",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "fail-soft-fail-hard",
+      "label": "fail-soft와 fail-hard",
+      "parent": "alpha-beta-pruning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경계 밖 값을 돌려주느냐 자르느냐",
+      "added": "2026-12-31",
+      "related": []
     }
   ]
 }
