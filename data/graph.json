@@ -169857,33 +169857,44 @@
       "label": "decaNLP",
       "parent": "unified-nlp-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "10개 NLP 과제를 질문 답하기로 통일한 벤치마크",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "glue-benchmark",
+        "text-to-text-framework"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "mqan",
       "label": "MQAN",
       "parent": "unified-nlp-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "과제별 모듈 없이 10개를 함께 학습한 모델",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "pointer-generator"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "flan-t5",
       "label": "Flan-T5",
       "parent": "unified-nlp-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "지시 미세조정을 한 공개 T5 계열",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "instruction-tuning",
+        "text-to-text-framework"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "multitask-learning",
@@ -348169,6 +348180,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "연속 보상용 Thompson 샘플링",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "pointer-generator",
+      "label": "포인터-생성기",
+      "parent": "decanlp",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "복사와 생성을 섞는 디코더",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "wikisql",
+      "label": "WikiSQL",
+      "parent": "decanlp",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "질문을 SQL로 바꾸는 의미 파싱 데이터셋",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "question-answering-as-universal-format",
+      "label": "QA 통일 형식",
+      "parent": "decanlp",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모든 과제를 질문 답하기로 보는 관점",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "anti-curriculum-learning",
+      "label": "반커리큘럼 학습",
+      "parent": "decanlp",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어려운 과제부터 섞는 학습 전략",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "multi-pointer-generator-decoder",
+      "label": "다중 포인터-생성기 디코더",
+      "parent": "mqan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 출처에서 복사·생성하는 디코더",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "zero-shot-transfer",
+      "label": "제로샷 전이",
+      "parent": "mqan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습 안 한 과제에 그대로 적용",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "task-specific-heads",
+      "label": "과제별 헤드",
+      "parent": "mqan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BERT처럼 과제마다 붙이는 출력층",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "instruction-finetuning-scaling",
+      "label": "지시 미세조정의 확장 축",
+      "parent": "flan-t5",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과제 수·모델 크기·CoT 데이터",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "flan-palm",
+      "label": "Flan-PaLM",
+      "parent": "flan-t5",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "PaLM에 Flan 방식을 적용한 모델",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "running-flan-t5-locally",
+      "label": "Flan-T5 로컬 실습",
+      "parent": "flan-t5",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "CPU에서 Flan-T5를 돌려 보는 방법",
       "added": "2026-12-31",
       "related": []
     }
