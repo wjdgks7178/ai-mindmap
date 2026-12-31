@@ -172192,11 +172192,16 @@
       "label": "디리클레 잡음",
       "parent": "policy-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "탐험을 위한 사전 확률 잡음",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "alphazero",
+        "exploration-exploitation",
+        "self-play"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "policy-loss-cross-entropy",
@@ -172225,11 +172230,16 @@
       "label": "상태 가치 함수",
       "parent": "value-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "강화학습 V(s)",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "advantage-function",
+        "bellman-equation",
+        "value-network"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "hand-crafted-evaluation",
@@ -172258,11 +172268,16 @@
       "label": "공유 몸통",
       "parent": "multi-head-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 머리가 쓰는 표현",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "alphazero",
+        "multi-head-network",
+        "multitask-learning"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "hipify",
@@ -349976,6 +349991,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "검출에서 맞춤을 판정하는 기준",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "root-prior-noise",
+      "label": "뿌리 사전확률 잡음",
+      "parent": "dirichlet-noise",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색 시작 국면의 확률에 잡음을 섞는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "temperature-visit-count",
+      "label": "방문 횟수 온도",
+      "parent": "dirichlet-noise",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "방문 횟수로 수를 뽑을 때의 온도",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "alpha-selection-by-branching",
+      "label": "α와 분기 수",
+      "parent": "dirichlet-noise",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "수의 개수에 반비례하게 α를 정하는 규칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "action-value-function",
+      "label": "행동 가치 함수",
+      "parent": "state-value-function",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Q(s,a), 행동 후 기대 누적 보상",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "optimal-value-function",
+      "label": "최적 가치 함수",
+      "parent": "state-value-function",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최적 정책을 따를 때의 가치",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "discounted-return",
+      "label": "할인 누적 보상",
+      "parent": "state-value-function",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "미래 보상을 할인해 합한 값",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bellman-backup",
+      "label": "벨만 백업",
+      "parent": "state-value-function",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보상 + 다음 상태 가치 계산",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "loss-weighting",
+      "label": "손실 가중치",
+      "parent": "shared-trunk",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 손실을 합칠 때의 비중",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "residual-blocks-alphazero",
+      "label": "AlphaZero의 잔차 블록",
+      "parent": "shared-trunk",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "몸통을 이루는 잔차 구조",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "shared-encoder-multitask",
+      "label": "공유 인코더 멀티태스크",
+      "parent": "shared-trunk",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "공통 인코더와 과제별 출력층",
       "added": "2026-12-31",
       "related": []
     }
