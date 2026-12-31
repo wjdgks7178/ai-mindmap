@@ -169487,33 +169487,48 @@
       "label": "주석 파일럿 연구",
       "parent": "labeling-guideline-iteration",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "소규모로 과정을 검증하는 초기 반복",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "cohens-kappa",
+        "inter-annotator-agreement",
+        "labeling-guideline-iteration"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "edge-case-catalog",
       "label": "경계 사례 목록",
       "parent": "labeling-guideline-iteration",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "지침이 다루지 못한 예외를 모은 표",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "adjudication",
+        "data-labeling",
+        "labeling-guideline-iteration"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "gold-standard-set",
       "label": "골드 스탠더드 세트",
       "parent": "labeling-guideline-iteration",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "주석자 숙련도를 재는 정답 표본",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "adjudication",
+        "data-contamination",
+        "inter-annotator-agreement"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "annotation-validation",
@@ -350720,6 +350735,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "고고학 자료로 규칙을 추정하는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "annotator-training",
+      "label": "주석자 교육",
+      "parent": "annotation-pilot-study",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파일럿을 겸한 훈련 세션",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "llm-annotation-guidelines",
+      "label": "LLM 주석 지침",
+      "parent": "annotation-pilot-study",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "LLM에게 라벨링을 시킬 때의 지침 재사용",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "kappa-interpretation",
+      "label": "kappa 해석",
+      "parent": "annotation-pilot-study",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "fair·moderate 등 구간의 의미와 한계",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "annotation-guidelines",
+      "label": "주석 지침",
+      "parent": "edge-case-catalog",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "라벨링 규칙을 적은 문서",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "decision-rule-from-case",
+      "label": "사례에서 규칙 뽑기",
+      "parent": "edge-case-catalog",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "판정을 일반 규칙으로 묶기",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "few-shot-edge-cases",
+      "label": "경계 사례를 퓨샷 예시로",
+      "parent": "edge-case-catalog",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "LLM 프롬프트에 판례를 넣는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "gold-standard",
+      "label": "골드 스탠더드",
+      "parent": "gold-standard-set",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정답으로 쓰는 검증된 라벨",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "rater-drift",
+      "label": "평가자 표류",
+      "parent": "gold-standard-set",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시간이 지나며 주석 기준이 흐려지는 현상",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "hidden-gold-questions",
+      "label": "숨은 골드 문항",
+      "parent": "gold-standard-set",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업 중에 몰래 섞는 점검 문항",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "llm-labeler-evaluation",
+      "label": "LLM 라벨러 평가",
+      "parent": "gold-standard-set",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "골드로 자동 라벨러 정확도를 재는 방법",
       "added": "2026-12-31",
       "related": []
     }
