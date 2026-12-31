@@ -170345,22 +170345,31 @@
       "label": "WebArena",
       "parent": "task-completion-eval",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "웹 에이전트의 과제 완수 벤치마크",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "browser-agent",
+        "osworld",
+        "swe-bench"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "time-horizon-metric",
       "label": "시간 지평 지표",
       "parent": "task-completion-eval",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모델이 50% 성공하는 과제의 사람 소요 시간",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "swe-bench",
+        "task-completion-eval"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "functional-correctness-eval",
@@ -170433,11 +170442,16 @@
       "label": "GDPval",
       "parent": "labor-substitution-metric",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전문가 산출물과 모델 산출물을 블라인드로 비교한 평가",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ai-evaluation",
+        "labor-substitution-metric",
+        "swe-bench"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "task-exposure-score",
@@ -348701,6 +348715,138 @@
       "status": "planned",
       "priority": 3,
       "summary": "모든 튜링 기계를 흉내 내는 기계",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "web-agent",
+      "label": "웹 에이전트",
+      "parent": "webarena",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "브라우저를 직접 조작해 일을 처리하는 에이전트",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "mind2web",
+      "label": "Mind2Web",
+      "parent": "webarena",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실제 웹사이트 기반 에이전트 데이터셋",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "self-hosted-benchmark-environment",
+      "label": "자체 호스팅 평가 환경",
+      "parent": "webarena",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재현 가능한 웹 환경을 직접 띄우는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "webarena-human-vs-agent",
+      "label": "WebArena 사람 대 에이전트",
+      "parent": "webarena",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "성공률 격차와 개선 추이",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "gdpval-limitations",
+      "label": "GDPval의 한계",
+      "parent": "gdpval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 번에 답하기·소통 미반영",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "aesthetic-vs-accuracy-strengths",
+      "label": "미적 강점 대 정확성 강점",
+      "parent": "gdpval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델별 강점의 차이",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "occupation-selection-gdp",
+      "label": "GDP 기여 기반 직업 선정",
+      "parent": "gdpval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평가 직업을 고르는 기준",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "automated-grader-vs-expert",
+      "label": "자동 채점기 대 전문가",
+      "parent": "gdpval",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "채점기를 믿어도 되는가",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "metr",
+      "label": "METR",
+      "parent": "time-horizon-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AI 능력과 위험을 평가하는 연구 조직",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "hcast",
+      "label": "HCAST",
+      "parent": "time-horizon-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 소요 시간이 측정된 과제 모음",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "re-bench",
+      "label": "RE-Bench",
+      "parent": "time-horizon-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AI 연구 엔지니어링 과제 벤치마크",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "doubling-time-trend",
+      "label": "배증 시간 추세",
+      "parent": "time-horizon-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "능력이 몇 개월마다 두 배가 되는가",
       "added": "2026-12-31",
       "related": []
     }
