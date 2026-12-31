@@ -169702,33 +169702,45 @@
       "label": "베타-베르누이 밴딧",
       "parent": "thompson-sampling",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "성공·실패 보상을 beta 분포로 갱신하는 설정",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "ab-testing",
+        "thompson-sampling"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "posterior-sampling",
       "label": "사후 분포 샘플링",
       "parent": "thompson-sampling",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "믿음에서 값을 뽑아 결정하는 방식",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "thompson-sampling"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "upper-confidence-bound",
       "label": "UCB",
       "parent": "thompson-sampling",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "신뢰 상한이 큰 선택지를 고르는 방법",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "multi-armed-bandit",
+        "thompson-sampling",
+        "uct-algorithm"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "bayesian-regret",
@@ -348036,6 +348048,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "모델 점수 공개 순위표",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "optimism-under-uncertainty",
+      "label": "불확실할 땐 낙관",
+      "parent": "upper-confidence-bound",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "UCB의 설계 원칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "sliding-window-ucb",
+      "label": "Sliding-Window UCB",
+      "parent": "upper-confidence-bound",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "환경 변화에 대응하는 UCB 변형",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "ucb-regret-bound",
+      "label": "UCB의 후회 한계",
+      "parent": "upper-confidence-bound",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시간에 로그로 느는 후회 보장",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "psrl",
+      "label": "사후 샘플링 강화학습",
+      "parent": "posterior-sampling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "강화학습에 사후 샘플링을 쓰는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bayesian-control-rule",
+      "label": "베이즈 제어 규칙",
+      "parent": "posterior-sampling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Thompson 샘플링의 일반화",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "approximate-posterior",
+      "label": "근사 사후 분포",
+      "parent": "posterior-sampling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정확한 사후를 대신하는 근사 기법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bayesian-inference",
+      "label": "베이즈 추론",
+      "parent": "posterior-sampling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "데이터로 믿음을 갱신하는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "beta-distribution",
+      "label": "베타 분포",
+      "parent": "beta-bernoulli-bandit",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0~1 확률에 대한 믿음을 표현하는 분포",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "conjugate-prior-update",
+      "label": "켤레 사전분포 갱신",
+      "parent": "beta-bernoulli-bandit",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "관측으로 사전분포 모수를 더하는 갱신",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bandit-simulation-lab",
+      "label": "밴딧 시뮬레이션 실습",
+      "parent": "beta-bernoulli-bandit",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "직접 돌려 보며 배우는 밴딧 코드",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "gaussian-thompson",
+      "label": "가우시안 Thompson",
+      "parent": "beta-bernoulli-bandit",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "연속 보상용 Thompson 샘플링",
       "added": "2026-12-31",
       "related": []
     }
