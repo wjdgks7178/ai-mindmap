@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "nodes": [
     {
       "id": "ai",
@@ -168241,11 +168241,12 @@
       "label": "비정규 수 0 처리",
       "parent": "bfloat16",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "아주 작은 수를 0으로 버리는 동작",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "accumulation-precision",
@@ -343314,6 +343315,61 @@
       "summary": "부동소수점과 정수 8비트의 장단점.",
       "related": [],
       "added": "2026-12-30"
+    },
+    {
+      "id": "gradual-underflow",
+      "label": "점진적 언더플로",
+      "parent": "denormal-flush",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "IEEE 754가 비정규 수로 작아짐을 완만하게 만드는 방식.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "ftz-daz-flags",
+      "label": "FTZ·DAZ 플래그",
+      "parent": "denormal-flush",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "CPU에서 결과·입력의 비정규 수를 0으로 취급하는 설정.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "subnormal-number",
+      "label": "비정규 수",
+      "parent": "denormal-flush",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "지수 최솟값에서 가수 앞자리를 0으로 채워 만든 아주 작은 수.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "torch-set-flush-denormal",
+      "label": "PyTorch 비정규 수 설정",
+      "parent": "denormal-flush",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "CPU에서 비정규 수를 0으로 처리해 속도를 지키는 함수.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "denormal-performance-penalty",
+      "label": "비정규 수 성능 저하",
+      "parent": "denormal-flush",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "비정규 수 연산이 정규 수보다 느려지는 현상.",
+      "related": [],
+      "added": "2026-12-31"
     }
   ]
 }
