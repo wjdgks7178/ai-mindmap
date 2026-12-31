@@ -169379,11 +169379,16 @@
       "label": "모델 기반 강화학습",
       "parent": "general-game-playing",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "환경 모델을 배워 계획하는 강화학습",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "alphazero",
+        "model-predictive-control",
+        "world-model"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "stopping-criteria",
@@ -169432,22 +169437,32 @@
       "label": "오차 누적",
       "parent": "autoregressive-generation",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "앞선 잘못된 토큰이 뒤 예측을 흔드는 현상",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "exposure-bias",
+        "hallucination",
+        "scheduled-sampling",
+        "teacher-forcing"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "generation-config",
       "label": "생성 설정 GenerationConfig",
       "parent": "autoregressive-generation",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "max_new_tokens 같은 생성 옵션 묶음",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "temperature-sampling",
+        "top-k-sampling"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "annotation-pilot-study",
@@ -347689,6 +347704,127 @@
       "status": "planned",
       "priority": 3,
       "summary": "마스크를 여러 단계로 채워 문장을 만드는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "generation-config-json",
+      "label": "generation_config.json",
+      "parent": "generation-config",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 저장소에 들어 있는 생성 기본값 파일",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "beam-search-vs-sampling",
+      "label": "빔 탐색 대 샘플링",
+      "parent": "generation-config",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업별로 디코딩을 고르는 기준",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "streaming-generation",
+      "label": "스트리밍 생성",
+      "parent": "generation-config",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토큰을 만들어지는 대로 흘려 보내는 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "step-by-step-verification",
+      "label": "단계별 검증",
+      "parent": "error-accumulation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중간 결과를 확인해 오류 확산을 막는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "error-propagation-agents",
+      "label": "에이전트의 오류 전파",
+      "parent": "error-accumulation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "도구 호출 결과 오독이 뒤 단계를 망치는 현상",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "mihaylova-scheduled-sampling-transformers",
+      "label": "트랜스포머용 예약 샘플링",
+      "parent": "error-accumulation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "병렬 학습에 맞춘 예약 샘플링 변형",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "sample-efficiency",
+      "label": "샘플 효율",
+      "parent": "model-based-rl",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "적은 경험으로 배우는 정도",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "model-free-rl",
+      "label": "모델 프리 강화학습",
+      "parent": "model-based-rl",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "환경 모델 없이 경험에서 직접 학습",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "expert-iteration",
+      "label": "Expert Iteration",
+      "parent": "model-based-rl",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색이 만든 행동을 정책이 모방하는 반복 학습",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "dreamer",
+      "label": "Dreamer",
+      "parent": "model-based-rl",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잠재 공간 상상으로 학습하는 월드 모델 에이전트",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "model-exploitation-problem",
+      "label": "모델 악용 문제",
+      "parent": "model-based-rl",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "에이전트가 학습된 모델의 오류를 이용하는 현상",
       "added": "2026-12-31",
       "related": []
     }
