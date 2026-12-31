@@ -120841,11 +120841,16 @@
       "label": "SRM 표본 비율 불일치",
       "parent": "assignment-ratio-check",
       "domain": "ai-data",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "처리·대조군 크기가 의도한 비율과 유의하게 다른 현상.",
       "added": "2026-11-30",
-      "related": []
+      "related": [
+        "ab-testing",
+        "bandit-ab-testing",
+        "sticky-bucketing"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "chi-square-goodness-of-fit",
@@ -169535,11 +169540,15 @@
       "label": "주석 검증",
       "parent": "labeling-guideline-iteration",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "주석 결과의 정확성을 확인하는 단계",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "adjudication",
+        "labeling-guideline-iteration"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "field-level-f1",
@@ -352008,6 +352017,83 @@
       "status": "planned",
       "priority": 3,
       "summary": "트랜스포머 어텐션을 보여 주는 도구들",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "indirect-validation",
+      "label": "간접 검증",
+      "parent": "annotation-validation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "순차 하위 과제의 불일치로 오류를 찾는 검증",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "annotation-error-rate",
+      "label": "주석 오류율",
+      "parent": "annotation-validation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "검증 표본으로 오류 비율을 추정",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "annotation-quality-management-taxonomy",
+      "label": "주석 품질 관리 체계",
+      "parent": "annotation-validation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과정·주석자·추정·개선·판정",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "validation-vs-more-annotation",
+      "label": "검증 대 추가 주석",
+      "parent": "annotation-validation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예산을 어디에 쓸지의 균형",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "srm-root-causes",
+      "label": "SRM 원인 분류",
+      "parent": "sample-ratio-mismatch",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "배정·실행·로그 단계별 원인",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "experiment-pre-checks",
+      "label": "실험 사전·사후 점검",
+      "parent": "sample-ratio-mismatch",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SRM 등 실험 건전성 점검 목록",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bot-filtering-bias",
+      "label": "봇 필터링 편향",
+      "parent": "sample-ratio-mismatch",
+      "domain": "ai-data",
+      "status": "planned",
+      "priority": 3,
+      "summary": "봇 분류가 한쪽 그룹을 더 걸러 내는 문제",
       "added": "2026-12-31",
       "related": []
     }
