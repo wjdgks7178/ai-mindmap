@@ -169546,33 +169546,44 @@
       "label": "필드 단위 F1",
       "parent": "extraction-eval-set",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "추출 값마다 TP·FP·FN을 세어 계산",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "f1-score",
+        "llm-as-judge"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "object-level-accuracy",
       "label": "객체 단위 정확도",
       "parent": "extraction-eval-set",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "객체의 모든 필드가 맞아야 정답",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "pass-hat-k"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "null-vs-missing-errors",
       "label": "null과 누락 오류",
       "parent": "extraction-eval-set",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "생략과 환각을 구분하는 오류 범주",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "hallucination",
+        "precision-recall"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "value-normalization",
@@ -350845,6 +350856,138 @@
       "status": "planned",
       "priority": 3,
       "summary": "골드로 자동 라벨러 정확도를 재는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "omission-error",
+      "label": "누락 오류",
+      "parent": "null-vs-missing-errors",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "있는 값을 못 뽑는 오류",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "nullable-schema-design",
+      "label": "nullable 스키마 설계",
+      "parent": "null-vs-missing-errors",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값이 없을 수 있음을 스키마에 명시",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "three-state-values",
+      "label": "present·null·MISSING",
+      "parent": "null-vs-missing-errors",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값의 세 가지 상태",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "invalid-output-scoring",
+      "label": "무효 출력 채점",
+      "parent": "null-vs-missing-errors",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파싱 불가 출력을 분모에 포함하는 규칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "number-tolerance",
+      "label": "수량 허용 오차",
+      "parent": "field-level-f1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "숫자를 오차 범위로 비교",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "semantic-equivalence",
+      "label": "의미적 동등성",
+      "parent": "field-level-f1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표현이 달라도 같은 뜻인지 판정",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "array-alignment",
+      "label": "배열 항목 정렬",
+      "parent": "field-level-f1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예측과 정답 배열 항목을 짝짓기",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "evaluation-config-per-field",
+      "label": "필드별 채점 설정",
+      "parent": "field-level-f1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "스키마에 채점 방식을 선언",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "all-or-nothing-metric",
+      "label": "전부 아니면 0 지표",
+      "parent": "object-level-accuracy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "엄격한 집계 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "weighted-required-fields",
+      "label": "필수 필드 가중",
+      "parent": "object-level-accuracy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "중요한 필드만 필수로 묶는 규칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "split-schema-extraction",
+      "label": "스키마 분할 추출",
+      "parent": "object-level-accuracy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "큰 스키마를 나눠 호출",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "compound-error-probability",
+      "label": "오류 확률의 곱",
+      "parent": "object-level-accuracy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "필드 수가 늘수록 전부 맞을 확률이 줄어듦",
       "added": "2026-12-31",
       "related": []
     }
