@@ -168462,11 +168462,12 @@
       "label": "최적 일치 길이",
       "parent": "brevity-penalty",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "후보와 가장 가까운 참조 문장 길이",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "corpus-level-bleu",
@@ -344222,6 +344223,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "문장 수·정답 수·번역자 구성을 정하는 일.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "candidate-reference-length-sum",
+      "label": "후보·정답 길이 합",
+      "parent": "best-match-length",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "c와 r을 말뭉치 전체에서 합산하는 방식.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "brevity-penalty-formula",
+      "label": "길이 벌점 수식",
+      "parent": "best-match-length",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "c>r이면 1, 아니면 exp(1-r/c).",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "telegraphic-translation",
+      "label": "짧은 번역 문제",
+      "parent": "best-match-length",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정답 단어만 짧게 나열해 정밀도를 올리는 꼼수.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "reference-length-selection",
+      "label": "정답 길이 선택 방식",
+      "parent": "best-match-length",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "closest·shortest 등 구현별 길이 선택 차이.",
       "related": [],
       "added": "2026-12-31"
     }
