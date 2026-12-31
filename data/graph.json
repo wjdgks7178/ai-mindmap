@@ -168318,11 +168318,12 @@
       "label": "사후 양자화",
       "parent": "edge-tpu",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "학습 후 대표 데이터로 8비트 변환",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "on-device-ai",
@@ -343627,6 +343628,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "앞뒤 민감한 층은 양자화하지 않고 두는 전략.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "dynamic-range-quantization",
+      "label": "동적 범위 양자화",
+      "parent": "post-training-quantization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치만 8비트로 바꾸고 활성값은 실행 중 양자화.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "full-integer-quantization",
+      "label": "완전 정수 양자화",
+      "parent": "post-training-quantization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치·활성값·연산을 모두 정수로 바꾸는 방식.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "quantization-calibration",
+      "label": "양자화 보정",
+      "parent": "post-training-quantization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "대표 데이터로 활성값 범위를 재는 단계.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "float16-quantization",
+      "label": "float16 양자화",
+      "parent": "post-training-quantization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치를 16비트 부동소수점으로 줄이는 방식.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "representative-dataset",
+      "label": "대표 데이터셋",
+      "parent": "post-training-quantization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보정에 쓰는 100~500개 정도의 입력 표본.",
       "related": [],
       "added": "2026-12-31"
     }
