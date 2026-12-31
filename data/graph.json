@@ -170387,11 +170387,17 @@
       "label": "에이전트 신뢰성",
       "parent": "task-completion-eval",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "반복 시행에서 일관되게 성공하는 정도",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "error-accumulation",
+        "pass-at-k",
+        "pass-hat-k",
+        "task-completion-eval"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "stop-and-assist-clause",
@@ -170644,11 +170650,15 @@
       "label": "도움 요청 메타인지",
       "parent": "ai-as-agent",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "언제 사람에게 물을지 아는 능력",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "human-in-the-loop",
+        "uncertainty-estimation"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "agent-stopping-conditions",
@@ -170672,11 +170682,17 @@
       "label": "샌드박스 에이전트 시험",
       "parent": "ai-as-agent",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "격리 환경에서 충분히 시험하기",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "approval-fatigue",
+        "guardrails",
+        "least-privilege",
+        "prompt-injection"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "parasocial-ai-relationships",
@@ -349736,6 +349752,94 @@
       "status": "planned",
       "priority": 3,
       "summary": "손실로 느끼는 변화에 대한 반응",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "policy-adherence",
+      "label": "정책 준수",
+      "parent": "agent-reliability",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "규정을 일관되게 지키는지",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "database-state-evaluation",
+      "label": "DB 상태 기반 채점",
+      "parent": "agent-reliability",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "최종 DB 상태를 목표와 비교하는 평가",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "network-isolation",
+      "label": "네트워크 격리",
+      "parent": "sandboxed-agent-testing",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "승인된 서버에만 연결 허용",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "permission-prompts",
+      "label": "권한 프롬프트",
+      "parent": "sandboxed-agent-testing",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "행동 전 사용자 승인 요청",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "knowno",
+      "label": "KnowNo",
+      "parent": "metacognition-ask-for-help",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "불확실할 때만 도움을 요청하는 LLM 플래너",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "conformal-prediction",
+      "label": "컨포멀 예측",
+      "parent": "metacognition-ask-for-help",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "예측 집합으로 통계적 보장을 주는 방법",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "clarifying-questions",
+      "label": "되묻기",
+      "parent": "metacognition-ask-for-help",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모호한 요청에 질문으로 확인하는 행동",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "ask-or-act-threshold",
+      "label": "묻기·행동 임계",
+      "parent": "metacognition-ask-for-help",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "언제 묻고 언제 진행할지의 기준",
       "added": "2026-12-31",
       "related": []
     }
