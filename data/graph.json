@@ -168438,11 +168438,12 @@
       "label": "기하평균 지표",
       "parent": "ngram-precision",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "하나라도 낮으면 전체가 낮아지는 결합 방식",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "multi-reference-evaluation",
@@ -344143,6 +344144,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "두 번역 시스템의 점수 차가 우연인지 검정.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "smoothed-bleu",
+      "label": "평활 BLEU",
+      "parent": "geometric-mean-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "4-gram이 0이어도 점수가 0이 되지 않게 하는 보정.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "arithmetic-vs-geometric-mean",
+      "label": "산술평균과 기하평균 비교",
+      "parent": "geometric-mean-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "낮은 항목을 만회해 주느냐의 차이.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "sentence-level-bleu-limit",
+      "label": "문장 단위 BLEU 한계",
+      "parent": "geometric-mean-metric",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "짧은 문장에서 자주 0이 되는 문제.",
       "related": [],
       "added": "2026-12-31"
     }
