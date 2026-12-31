@@ -168474,11 +168474,12 @@
       "label": "말뭉치 단위 BLEU",
       "parent": "brevity-penalty",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "문장 평균 대신 전체에서 계산",
       "added": "2026-12-06",
-      "related": []
+      "related": [],
+      "done": "2026-12-31"
     },
     {
       "id": "length-bias-metrics",
@@ -344267,6 +344268,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "closest·shortest 등 구현별 길이 선택 차이.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "sentence-bleu",
+      "label": "문장 단위 BLEU",
+      "parent": "corpus-level-bleu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문장 하나씩 계산하는 BLEU, 0점이 잦아 평활 필요.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "bleu-variance",
+      "label": "BLEU 분산",
+      "parent": "corpus-level-bleu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평가 세트 크기에 따라 BLEU가 흔들리는 정도.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "bleu-limitations",
+      "label": "번역 평가 한계",
+      "parent": "corpus-level-bleu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BLEU가 의미·유창성을 직접 재지 못하는 문제.",
+      "related": [],
+      "added": "2026-12-31"
+    },
+    {
+      "id": "comet",
+      "label": "COMET",
+      "parent": "corpus-level-bleu",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사람 평가와 더 잘 맞도록 학습한 신경망 번역 평가 지표.",
       "related": [],
       "added": "2026-12-31"
     }
