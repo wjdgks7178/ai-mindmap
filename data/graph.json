@@ -169590,11 +169590,15 @@
       "label": "값 정규화",
       "parent": "extraction-eval-set",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "단위·날짜·공백을 맞춘 뒤 비교",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "extraction-eval-set",
+        "number-tolerance"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "extractbench",
@@ -169927,11 +169931,15 @@
       "label": "잡음 제거 오토인코더",
       "parent": "denoising-objective",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "훼손된 입력에서 원본을 복원하는 모델",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "denoising-objective",
+        "span-corruption"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "decanlp",
@@ -169982,11 +169990,16 @@
       "label": "멀티태스크 학습",
       "parent": "unified-nlp-framework",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "여러 과제를 한 모델에 함께 학습",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "adapter-fusion",
+        "negative-transfer",
+        "shared-trunk"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "zero-shot-classification",
@@ -351186,6 +351199,116 @@
       "status": "planned",
       "priority": 3,
       "summary": "인코더-디코더·언어 모델·prefix LM 구조 비교",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "masking-noise",
+      "label": "마스킹 잡음",
+      "parent": "denoising-autoencoder",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "입력 일부를 지워 복원하게 하는 잡음",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "variational-autoencoder",
+      "label": "변분 오토인코더",
+      "parent": "denoising-autoencoder",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잠재 분포를 학습하는 생성형 오토인코더",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "robust-representation",
+      "label": "견고한 표현",
+      "parent": "denoising-autoencoder",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "잡음에도 안정적인 표현",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "caruana-1997-mtl",
+      "label": "Caruana 1997",
+      "parent": "multitask-learning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "멀티태스크 학습의 고전 정의",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "gradient-conflict",
+      "label": "기울기 충돌",
+      "parent": "multitask-learning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과제별 기울기 방향이 달라 생기는 문제",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "auxiliary-task",
+      "label": "보조 과제",
+      "parent": "multitask-learning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "주 과제를 돕기 위해 함께 학습하는 과제",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "iso-8601-dates",
+      "label": "ISO 8601 날짜",
+      "parent": "value-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표준 날짜·시간 표기",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "unit-conversion-eval",
+      "label": "단위 환산 평가",
+      "parent": "value-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단위를 맞춘 뒤 비교하는 규칙",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "enum-canonicalization",
+      "label": "열거형 표준화",
+      "parent": "value-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "표기를 허용 값으로 통일",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "normalization-rules-disclosure",
+      "label": "정규화 규칙 공개",
+      "parent": "value-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평가 전에 규칙을 고정·공개",
       "added": "2026-12-31",
       "related": []
     }
