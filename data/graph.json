@@ -169880,33 +169880,47 @@
       "label": "손상 비율",
       "parent": "denoising-objective",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "입력의 몇 %를 가릴지 정하는 값",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "bert",
+        "denoising-objective",
+        "span-corruption"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "deshuffling-objective",
       "label": "deshuffling 목표",
       "parent": "denoising-objective",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "섞인 순서를 원래로 복원하는 학습",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "denoising-objective",
+        "span-corruption"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "prefix-language-modeling",
       "label": "접두어 언어 모델링",
       "parent": "denoising-objective",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "앞부분을 입력, 뒷부분을 타깃으로 두는 학습",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "denoising-objective",
+        "pretraining",
+        "span-corruption"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "denoising-autoencoder",
@@ -351073,6 +351087,105 @@
       "status": "planned",
       "priority": 3,
       "summary": "정밀한 수치는 계산기·코드에 맡기기",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "mean-span-length",
+      "label": "평균 스팬 길이",
+      "parent": "corruption-rate",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가린 구간의 평균 토큰 수(T5는 3)",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "hyperparameter-sensitivity",
+      "label": "하이퍼파라미터 민감도",
+      "parent": "corruption-rate",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값을 바꿔도 성능이 안정적인 구간",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bert-masking-recipe",
+      "label": "BERT 마스킹 비율",
+      "parent": "corruption-rate",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "15% 중 90% 마스크·10% 무작위 토큰",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "pretraining-objective-comparison",
+      "label": "사전학습 목표 비교",
+      "parent": "deshuffling-objective",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "T5가 비교한 목표들의 성능표",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "sequence-reordering-task",
+      "label": "순서 재배열 과제",
+      "parent": "deshuffling-objective",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "섞인 입력을 원래 순서로 복원",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "denoising-sequential-autoencoder",
+      "label": "잡음 제거 순차 오토인코더",
+      "parent": "deshuffling-objective",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "섞기·삭제 등으로 훼손한 입력 복원",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "causal-language-modeling",
+      "label": "인과적 언어 모델링",
+      "parent": "prefix-language-modeling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "왼쪽에서 오른쪽으로 다음 토큰 예측",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "encoder-only-vs-decoder-only",
+      "label": "인코더 전용 대 디코더 전용",
+      "parent": "prefix-language-modeling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "구조에 따른 사전학습 방식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "t5-architecture-comparison",
+      "label": "T5 구조 비교",
+      "parent": "prefix-language-modeling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인코더-디코더·언어 모델·prefix LM 구조 비교",
       "added": "2026-12-31",
       "related": []
     }
