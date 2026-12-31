@@ -194271,11 +194271,16 @@
       "label": "벨만 방정식",
       "parent": "value-function",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "가치의 자기 일관성.",
-      "related": [],
-      "added": "2026-12-10"
+      "related": [
+        "dynamic-programming",
+        "q-learning",
+        "state-value-function"
+      ],
+      "added": "2026-12-10",
+      "done": "2026-12-31"
     },
     {
       "id": "optimal-value-functions",
@@ -296972,12 +296977,17 @@
       "label": "Dirichlet 분포 기초",
       "parent": "dirichlet-weights",
       "domain": "time-series-forecasting",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "단체 위의 확률분포.",
       "aka": [],
-      "related": [],
-      "added": "2026-12-24"
+      "related": [
+        "beta-distribution",
+        "conjugate-prior",
+        "dirichlet-noise"
+      ],
+      "added": "2026-12-24",
+      "done": "2026-12-31"
     },
     {
       "id": "series-scaling-before-mixing",
@@ -347824,11 +347834,17 @@
       "label": "PUCT",
       "parent": "uct-algorithm",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "신경망 정책 확률을 넣은 UCT 변형",
       "added": "2026-12-31",
-      "related": []
+      "related": [
+        "alphazero",
+        "dirichlet-noise",
+        "self-play",
+        "uct-algorithm"
+      ],
+      "done": "2026-12-31"
     },
     {
       "id": "exploration-exploitation",
@@ -350101,6 +350117,138 @@
       "status": "planned",
       "priority": 3,
       "summary": "공통 인코더와 과제별 출력층",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "bellman-optimality-equation",
+      "label": "벨만 최적 방정식",
+      "parent": "bellman-equation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "max로 표현한 최적 가치의 재귀식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "principle-of-optimality",
+      "label": "최적성 원리",
+      "parent": "bellman-equation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "나머지 결정도 최적이어야 한다는 원리",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "approximate-dynamic-programming",
+      "label": "근사 동적 계획법",
+      "parent": "bellman-equation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신경망으로 차원의 저주를 완화",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "hjb-equation",
+      "label": "HJB 방정식",
+      "parent": "bellman-equation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "연속 시간 벨만 방정식",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "value-iteration",
+      "label": "가치 반복",
+      "parent": "bellman-equation",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 3,
+      "summary": "벨만 방정식을 반복 적용해 푸는 알고리즘",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "categorical-distribution",
+      "label": "범주형 분포",
+      "parent": "dirichlet-distribution",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 번 뽑을 때 K개 중 하나가 나오는 분포",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "multinomial-distribution",
+      "label": "다항분포",
+      "parent": "dirichlet-distribution",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "범주별 횟수의 분포",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "probability-simplex",
+      "label": "확률 심플렉스",
+      "parent": "dirichlet-distribution",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "합이 1인 확률 벡터의 공간",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "latent-dirichlet-allocation",
+      "label": "LDA 토픽 모델",
+      "parent": "dirichlet-distribution",
+      "domain": "time-series-forecasting",
+      "status": "planned",
+      "priority": 3,
+      "summary": "디리클레 사전을 쓰는 토픽 모델링",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "prior-guided-search",
+      "label": "사전확률 유도 탐색",
+      "parent": "puct",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "신경망 확률로 탐색을 안내",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "mcts-visit-count-policy",
+      "label": "방문 횟수 정책 π",
+      "parent": "puct",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색 결과로 만든 수 확률 분포",
+      "added": "2026-12-31",
+      "related": []
+    },
+    {
+      "id": "search-policy-distillation",
+      "label": "탐색 정책 증류",
+      "parent": "puct",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색 결과를 신경망이 모방",
       "added": "2026-12-31",
       "related": []
     }
