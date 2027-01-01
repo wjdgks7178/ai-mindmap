@@ -173022,11 +173022,14 @@
       "label": "행동 공간 인코딩",
       "parent": "policy-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "8×8×73 평면 같은 행동 표현",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "alphago-mcts"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "state-value-function",
@@ -358162,6 +358165,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "시뮬레이션 수와 시간 제한을 정하는 문제",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "illegal-move-masking",
+      "label": "불법 수 마스킹",
+      "parent": "action-space-encoding",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "규칙상 불가능한 행동의 확률을 0으로 만드는 처리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "alphazero-input-planes",
+      "label": "AlphaZero 입력 평면",
+      "parent": "action-space-encoding",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "N×N×(MT+L) 이미지 스택으로 보드 상태를 인코딩",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "shogi-action-space",
+      "label": "장기 행동 공간",
+      "parent": "action-space-encoding",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "9×9×139 평면과 잡은 말 놓기 표현",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "continuous-action-encoding",
+      "label": "연속 행동 인코딩",
+      "parent": "action-space-encoding",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로봇처럼 연속 행동을 분포 파라미터로 출력하는 방식",
       "related": [],
       "added": "2027-01-01"
     }
