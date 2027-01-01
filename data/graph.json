@@ -173257,11 +173257,15 @@
       "label": "PYTORCH_ROCM_ARCH",
       "parent": "framework-backend-support",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "GPU 아키텍처 지정 빌드",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "gfx-target",
+        "rocm-compatibility-matrix"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "rocm-compatibility-matrix",
@@ -358996,6 +359000,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "AMD GPU에서 LLM 서빙 엔진 vLLM 사용하기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "rocminfo",
+      "label": "rocminfo",
+      "parent": "pytorch-rocm-arch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시스템의 AMD GPU와 gfx 타깃을 출력하는 ROCm 도구",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "torch-cuda-arch-list",
+      "label": "TORCH_CUDA_ARCH_LIST",
+      "parent": "pytorch-rocm-arch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "NVIDIA용 대응 빌드 변수",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "fat-binary-multi-arch",
+      "label": "멀티 아키텍처 빌드",
+      "parent": "pytorch-rocm-arch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 GPU용 코드를 한 바이너리에 담는 트레이드오프",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "vllm-source-build-rocm",
+      "label": "vLLM ROCm 소스 빌드",
+      "parent": "pytorch-rocm-arch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AMD GPU에서 vLLM을 소스에서 빌드하는 절차",
       "related": [],
       "added": "2027-01-01"
     }
