@@ -173318,11 +173318,15 @@
       "label": "SYCLomatic",
       "parent": "switching-cost",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "CUDA→SYCL 이전 도구",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "hipify",
+        "uxl-foundation"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "pilot-porting",
@@ -359152,6 +359156,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "라이브러리·도구가 만든 CUDA의 종속 효과",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "dpct-warnings",
+      "label": "DPCT 경고",
+      "parent": "syclomatic",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SYCLomatic이 변환 중 수작업을 요청하는 경고 코드 체계",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "sycl-exception-error-handling",
+      "label": "SYCL 예외 기반 오류 처리",
+      "parent": "syclomatic",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 코드 대신 예외를 쓰는 SYCL의 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "compilation-database",
+      "label": "컴파일 데이터베이스",
+      "parent": "syclomatic",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "빌드 명령을 JSON으로 기록해 도구가 읽게 하는 파일",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "icpx-fsycl",
+      "label": "icpx -fsycl",
+      "parent": "syclomatic",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "인텔 DPC++ 컴파일러로 SYCL 코드를 빌드하는 명령",
       "related": [],
       "added": "2027-01-01"
     }
