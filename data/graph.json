@@ -176598,12 +176598,17 @@
       "label": "지표 기반 학습률 감소",
       "parent": "learning-rate-schedule",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "검증 지표가 멈추면 줄이기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "gradient-noise",
+        "mini-batch-size-choice",
+        "early-stopping"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-01"
     },
     {
       "id": "learning-rate-sweep",
@@ -360168,6 +360173,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "전용 최적화 비율을 제한하는 조직 규칙",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "patience-parameter",
+      "label": "patience",
+      "parent": "reduce-lr-on-plateau",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "개선 없는 에폭을 몇 번까지 참을지 정하는 값",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "lr-scheduler-types",
+      "label": "학습률 스케줄 종류",
+      "parent": "reduce-lr-on-plateau",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "계단식·코사인·지표 기반 스케줄 비교",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "metric-smoothing",
+      "label": "지표 이동 평균",
+      "parent": "reduce-lr-on-plateau",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "흔들리는 검증 지표를 매끄럽게 해 오판을 줄임",
       "related": [],
       "added": "2027-01-01"
     }
