@@ -171841,11 +171841,16 @@
       "label": "주제 이상치 처리",
       "parent": "bertopic",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "어느 주제에도 안 속한 문서를 다루는 방법",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "hdbscan",
+        "c-tf-idf",
+        "bertopic"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "lda-topic-model",
@@ -355023,6 +355028,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "n_neighbors 15, n_components 5, min_dist 0, cosine",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "reduce-outliers-strategies",
+      "label": "이상치 재배정 전략 4가지",
+      "parent": "topic-outlier-handling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "c-TF-IDF·확률·분포·임베딩 기반 재배정",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "outlier-threshold-tuning",
+      "label": "이상치 임계값 조정",
+      "parent": "topic-outlier-handling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "재배정 기준 유사도를 바꿔 재배정 비율을 조절",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "update-topics-after-reduction",
+      "label": "재배정 후 주제 갱신",
+      "parent": "topic-outlier-handling",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "update_topics로 주제 표현과 빈도를 다시 계산하기",
       "related": [],
       "added": "2027-01-01"
     }
