@@ -172489,11 +172489,14 @@
       "label": "UCB1-Tuned",
       "parent": "exploration-constant-c",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분산을 쓰는 UCB 변형",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "reward-normalization"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "markov-decision-process-mcts",
@@ -356804,6 +356807,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "MuZero가 트리 탐색에서 쓰는 running min-max",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "sample-variance-bound",
+      "label": "표본 분산 상한 1/4",
+      "parent": "ucb1-tuned",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "[0,1] 보상에서 분산 최댓값이 0.25인 이유",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "ucb2",
+      "label": "UCB2",
+      "parent": "ucb1-tuned",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "선택지를 에포크 단위로 반복해 시도하는 UCB 변형",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "kl-ucb",
+      "label": "KL-UCB",
+      "parent": "ucb1-tuned",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "쿨백-라이블러 거리로 신뢰 상한을 구하는 밴딧 알고리즘",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "bernoulli-bandit",
+      "label": "베르누이 밴딧",
+      "parent": "ucb1-tuned",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "결과가 성공/실패 두 가지뿐인 밴딧 문제",
       "related": [],
       "added": "2027-01-01"
     }
