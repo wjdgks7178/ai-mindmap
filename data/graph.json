@@ -172466,11 +172466,12 @@
       "label": "보상 정규화",
       "parent": "exploration-constant-c",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "보상 크기를 0~1로 맞추기",
       "added": "2026-12-07",
-      "related": []
+      "related": [],
+      "done": "2027-01-01"
     },
     {
       "id": "uct-parameter-tuning",
@@ -356759,6 +356760,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "%와 N명 중 몇 명처럼 단위가 답을 바꾸는 현상",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "minmax-reward-scaling",
+      "label": "min-max 보상 스케일링",
+      "parent": "reward-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "관측된 최소·최대로 보상을 0~1에 환산하는 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "scale-invariant-uct",
+      "label": "스케일 불변 UCT",
+      "parent": "reward-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보상 크기와 무관하게 동작하도록 C를 σ로 정하는 전략",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "reward-clipping",
+      "label": "보상 클리핑",
+      "parent": "reward-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "보상을 일정 범위로 잘라 학습을 안정시키는 기법",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "muzero-value-normalization",
+      "label": "MuZero 가치 정규화",
+      "parent": "reward-normalization",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MuZero가 트리 탐색에서 쓰는 running min-max",
       "related": [],
       "added": "2027-01-01"
     }
