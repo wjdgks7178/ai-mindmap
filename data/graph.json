@@ -173137,11 +173137,15 @@
       "label": "CUDA→HIP 이식 절차",
       "parent": "hip",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "변환·검증·튜닝 순서",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "cdna-architecture",
+        "hipify"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "gpu-kernel-launch",
@@ -358724,6 +358728,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "AMD GPU 커널 병목을 계층별로 분석하는 도구",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hipexamine",
+      "label": "hipexamine",
+      "parent": "cuda-to-hip-porting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자동 변환 가능 비율을 미리 보는 스캔 스크립트",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "warp-size-assumption",
+      "label": "워프 크기 가정",
+      "parent": "cuda-to-hip-porting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "32 하드코딩이 AMD 64와 충돌하는 문제",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hip-platform-macro",
+      "label": "HIP 플랫폼 매크로",
+      "parent": "cuda-to-hip-porting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "__HIP_PLATFORM_AMD__ 등 플랫폼 분기 매크로",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "roc-vs-hip-libraries",
+      "label": "roc* 대 hip* 라이브러리",
+      "parent": "cuda-to-hip-porting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AMD 전용 roc 라이브러리와 이식형 hip 래퍼의 선택",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "launch-bounds",
+      "label": "런치 바운드",
+      "parent": "cuda-to-hip-porting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "블록당 스레드 수와 최소 블록 수로 레지스터를 제한하는 힌트",
       "related": [],
       "added": "2027-01-01"
     }
