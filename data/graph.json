@@ -172277,11 +172277,15 @@
       "label": "엔드투엔드 ABSA",
       "parent": "compound-absa-tasks",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "측면 추출+극성 동시",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "sequence-labeling",
+        "aspect-sentiment-triplet-extraction"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "iso-17100",
@@ -356196,6 +356200,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "같은 쌍을 여러 번 생성하는 문제를 막는 규칙",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "unified-collapsed-tagging",
+      "label": "통합(collapsed) 태깅",
+      "parent": "end-to-end-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토큰 태그 하나에 경계와 극성을 함께 담는 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "joint-multitask-absa",
+      "label": "조인트 멀티태스크 ABSA",
+      "parent": "end-to-end-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경계와 극성을 멀티태스크로 함께 학습",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "acsa-category-sentiment",
+      "label": "ACSA 범주 감성 분석",
+      "parent": "end-to-end-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "(범주, 극성)을 찾아 암시적 측면도 다루는 과제",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "bert-linear-layer-tagger",
+      "label": "BERT + 선형 층 태거",
+      "parent": "end-to-end-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "복잡한 설계 없이 사전학습 모델 위에 선형 층만 얹은 방법",
       "related": [],
       "added": "2027-01-01"
     }
