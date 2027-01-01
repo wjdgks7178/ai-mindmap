@@ -173076,11 +173076,16 @@
       "label": "멀티태스크 손실 가중치",
       "parent": "multi-head-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "머리별 손실 균형",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "policy-loss-cross-entropy",
+        "semantic-vs-instance-segmentation",
+        "gradnorm"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "shared-trunk",
@@ -358354,6 +358359,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "GPU에서 스레드 다수가 같은 명령을 실행하는 모델",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "homoscedastic-uncertainty",
+      "label": "동분산 불확실성",
+      "parent": "multi-task-loss-weighting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "과제마다 일정한 잡음 수준을 나타내는 불확실성",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "task-interference",
+      "label": "과제 간섭",
+      "parent": "multi-task-loss-weighting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "멀티태스크에서 과제들의 기울기가 충돌하는 현상",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "shared-backbone-multi-head",
+      "label": "공유 몸통과 다중 머리",
+      "parent": "multi-task-loss-weighting",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "하나의 특징 추출기에 과제별 출력층을 다는 구조",
       "related": [],
       "added": "2027-01-01"
     }
