@@ -172484,11 +172484,14 @@
       "label": "UCT 매개변수 튜닝",
       "parent": "exploration-constant-c",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "C·깊이 튜닝과 교차검증",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "reward-normalization"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "ucb1-tuned",
@@ -358115,6 +358118,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "UCT를 바둑에 적용한 초기 강한 프로그램",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "self-play-tuning",
+      "label": "자기 대국 튜닝",
+      "parent": "uct-parameter-tuning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자기 자신과 대국시켜 매개변수 후보의 승률을 비교",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "evolving-mcts-policies",
+      "label": "진화로 MCTS 정책 찾기",
+      "parent": "uct-parameter-tuning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "트리 정책·롤아웃 정책을 진화 알고리즘으로 탐색",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "mcts-minimax-hybrid",
+      "label": "MCTS-미니맥스 혼합",
+      "parent": "uct-parameter-tuning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "얕은 미니맥스를 MCTS 단계에 넣어 전술 함정을 피함",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "computational-budget-mcts",
+      "label": "MCTS 계산 예산",
+      "parent": "uct-parameter-tuning",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "시뮬레이션 수와 시간 제한을 정하는 문제",
       "related": [],
       "added": "2027-01-01"
     }
