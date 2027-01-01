@@ -173159,11 +173159,15 @@
       "label": "MI300X",
       "parent": "amd-instinct",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "192GiB 메모리 CDNA3 GPU",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "hipblas",
+        "tops-metric"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "mi355x",
@@ -358498,6 +358502,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "경량 GEMM 중심의 AMD 라이브러리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "xcd-chiplet",
+      "label": "XCD 칩렛",
+      "parent": "mi300x",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MI300에서 CU를 나눠 담는 가속기 복합 다이",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hbm3",
+      "label": "HBM3",
+      "parent": "mi300x",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "GPU 옆에 쌓는 고대역폭 메모리 3세대",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "mi300a",
+      "label": "MI300A",
+      "parent": "mi300x",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "CPU와 GPU를 한 패키지에 합친 AMD APU",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "llm-memory-footprint",
+      "label": "LLM 메모리 계산",
+      "parent": "mi300x",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파라미터 수와 정밀도로 필요한 VRAM 추정하기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "oam-module",
+      "label": "OAM 모듈",
+      "parent": "mi300x",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가속기 카드를 서버에 꽂는 개방형 규격",
       "related": [],
       "added": "2027-01-01"
     }
