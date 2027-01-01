@@ -172250,11 +172250,16 @@
       "label": "패러프레이즈 생성 방식 ABSA",
       "parent": "compound-absa-tasks",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "튜플을 문장으로 생성",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "aspect-sentiment-quad-prediction",
+        "sequence-labeling",
+        "hallucination"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "aspect-opinion-pair-extraction",
@@ -356158,6 +356163,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "ASQP가 찾는 네 가지 감성 요소",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "generation-template-parsing",
+      "label": "생성 템플릿과 역파싱",
+      "parent": "paraphrase-generation-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출력 문장 틀을 고정해 네 요소를 복원하는 방법",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "task-unification-generation",
+      "label": "생성으로 과제 통합",
+      "parent": "paraphrase-generation-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "출력 틀만 바꿔 여러 ABSA 과제를 같은 모델로",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "duplicate-output-control",
+      "label": "중복 출력 제어",
+      "parent": "paraphrase-generation-absa",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 쌍을 여러 번 생성하는 문제를 막는 규칙",
       "related": [],
       "added": "2027-01-01"
     }
