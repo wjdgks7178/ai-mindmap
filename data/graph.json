@@ -173011,11 +173011,15 @@
       "label": "정책 손실(교차엔트로피)",
       "parent": "policy-network",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "탐색 확률에 맞추는 손실",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "action-space-encoding",
+        "kl-divergence"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "action-space-encoding",
@@ -358209,6 +358213,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "로봇처럼 연속 행동을 분포 파라미터로 출력하는 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "soft-label",
+      "label": "소프트 라벨",
+      "parent": "policy-loss-cross-entropy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원-핫이 아닌 확률분포를 정답으로 쓰는 학습",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "dirichlet-noise-root",
+      "label": "루트 디리클레 노이즈",
+      "parent": "policy-loss-cross-entropy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "자기 대국 탐험을 위해 우선 확률에 잡음을 더함",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "policy-improvement-operator",
+      "label": "정책 개선 연산자",
+      "parent": "policy-loss-cross-entropy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "탐색이 현재 정책보다 나은 분포를 만드는 원리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "l2-regularization-weight-decay",
+      "label": "L2 정규화",
+      "parent": "policy-loss-cross-entropy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "가중치 크기에 벌점을 줘 과적합을 줄임",
       "related": [],
       "added": "2027-01-01"
     }
