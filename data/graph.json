@@ -172640,11 +172640,16 @@
       "label": "누수 적분 유닛",
       "parent": "update-gate",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "이전 값을 비율로 유지",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "gating-mechanism",
+        "exponential-moving-average",
+        "gradient-clipping"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "gating-mechanism",
@@ -357368,6 +357373,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "양의 준정부호 행렬의 아다마르 곱 성질",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "skip-connection-through-time",
+      "label": "시간 건너뛰기 연결",
+      "parent": "leaky-integration",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "먼 과거에서 현재로 직접 잇는 순환 연결",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "echo-state-network",
+      "label": "에코 스테이트 네트워크",
+      "parent": "leaky-integration",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "고정된 순환층과 학습되는 출력층의 RNN",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "multiple-time-scales",
+      "label": "다중 시간 척도",
+      "parent": "leaky-integration",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "유닛마다 다른 시간 상수로 장단기 의존성 잡기",
       "related": [],
       "added": "2027-01-01"
     }
