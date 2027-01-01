@@ -173152,11 +173152,15 @@
       "label": "GPU 커널 실행",
       "parent": "hip",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "호스트가 커널을 띄우는 법",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "cuda-to-hip-porting",
+        "kernel-fusion"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "mi300x",
@@ -358783,6 +358787,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "블록당 스레드 수와 최소 블록 수로 레지스터를 제한하는 힌트",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "grid-block-thread",
+      "label": "격자·블록·스레드",
+      "parent": "gpu-kernel-launch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "GPU 병렬 작업의 3단계 계층과 인덱스 계산",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "gpu-stream",
+      "label": "GPU 스트림",
+      "parent": "gpu-kernel-launch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작업 순서를 보장하고 동시 실행을 가능하게 하는 큐",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "async-execution",
+      "label": "비동기 실행",
+      "parent": "gpu-kernel-launch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "런치가 즉시 반환되어 CPU와 GPU가 겹쳐 일하는 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hip-graph",
+      "label": "HIP 그래프",
+      "parent": "gpu-kernel-launch",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "여러 커널 런치를 묶어 한 번에 실행하는 기능",
       "related": [],
       "added": "2027-01-01"
     }
