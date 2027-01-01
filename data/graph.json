@@ -172071,11 +172071,16 @@
       "label": "측면 용어 극성",
       "parent": "aspect-term-extraction",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "측면 용어에 대한 긍정·부정·충돌·중립 판정",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "aspect-term-extraction",
+        "conflict-polarity",
+        "semeval-absa-2014"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "conflict-polarity",
@@ -355865,6 +355870,28 @@
       "status": "planned",
       "priority": 3,
       "summary": "감성 없음과 양쪽 감성을 구분하기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "sentiment-lexicon-features",
+      "label": "감성 사전 특징",
+      "parent": "aspect-term-polarity",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MPQA·SentiWordNet 등에서 만든 특징이 가장 유용했다는 결과",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "domain-specific-polarity-lexicon",
+      "label": "분야별 극성 사전",
+      "parent": "aspect-term-polarity",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "YELP·Amazon 데이터로 자동 구축한 분야 특화 사전",
       "related": [],
       "added": "2027-01-01"
     }
