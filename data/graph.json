@@ -171903,11 +171903,16 @@
       "label": "리뷰 측면 분리",
       "parent": "opinion-unit",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "한 문장의 칭찬과 불만을 따로 다루기",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "semeval-absa-2014",
+        "opinion-unit",
+        "few-shot-extraction-prompt"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "excerpt-context-loss",
@@ -355365,6 +355370,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "새 범주를 만든 뒤 과거 항목 일부를 다시 분류하기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "implicit-aspect-detection",
+      "label": "암시적 측면 탐지",
+      "parent": "review-aspect-separation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "명시적 용어 없이 배고픔 같은 표현에서 측면을 추론",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "comparative-opinion-handling",
+      "label": "비교 의견 처리",
+      "parent": "review-aspect-separation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "'A보다 낫다' 같은 비교 문장을 측면별로 분리하는 문제",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "multi-topic-review-assignment",
+      "label": "한 리뷰의 다중 주제 배정",
+      "parent": "review-aspect-separation",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "의견 단위 군집화로 한 리뷰가 여러 주제에 속하게 하기",
       "related": [],
       "added": "2027-01-01"
     }
