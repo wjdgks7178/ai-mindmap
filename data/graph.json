@@ -172906,11 +172906,16 @@
       "label": "TPU v1",
       "parent": "mac-unit",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "구글 첫 추론 전용 칩",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "low-precision-inference",
+        "systolic-array",
+        "roofline-model"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "low-precision-inference",
@@ -357864,6 +357869,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "튜닝 예산이 작을 때 방법 순위가 바뀌는 현상",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "unified-buffer-tpu",
+      "label": "통합 버퍼",
+      "parent": "tpu-v1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "TPU v1의 24 MiB 온칩 중간 결과 메모리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "domain-specific-architecture",
+      "label": "도메인 특화 아키텍처",
+      "parent": "tpu-v1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특정 작업만 빠르게 하도록 설계한 하드웨어 접근",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "deterministic-latency",
+      "label": "결정적 지연 시간",
+      "parent": "tpu-v1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "99번째 백분위 응답시간을 맞추기 위한 단순 실행 모델",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "tpu-v2-training",
+      "label": "TPU v2 이후",
+      "parent": "tpu-v1",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "추론 전용 v1 이후 훈련까지 지원하도록 진화한 TPU",
       "related": [],
       "added": "2027-01-01"
     }
