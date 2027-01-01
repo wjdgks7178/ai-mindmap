@@ -171078,11 +171078,15 @@
       "label": "배치 자율성 정책",
       "parent": "autonomy-risk-profile",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "업무별로 허용 자율 수준을 정하는 규칙",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "human-in-the-loop-approval",
+        "autonomy-level-choice"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "alphafold",
@@ -354739,6 +354743,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "분포를 중앙값과 구간으로 요약해 집단을 비교",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "permission-rules-allow-ask-deny",
+      "label": "허용·확인·거부 규칙",
+      "parent": "deployment-autonomy-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "평가 순서가 거부, 확인, 허용인 권한 규칙 구조",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "permission-modes",
+      "label": "권한 모드",
+      "parent": "deployment-autonomy-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "default·acceptEdits·plan·auto·dontAsk·bypassPermissions 같은 자율성 스위치",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "system-enforced-vs-prompted-rules",
+      "label": "시스템 강제 대 프롬프트 지시",
+      "parent": "deployment-autonomy-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델에게 부탁하는 규칙과 도구가 강제하는 규칙의 차이",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "managed-settings-policy",
+      "label": "관리자 설정 정책",
+      "parent": "deployment-autonomy-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "조직이 사용자 설정보다 우선하는 권한 규칙을 배포하는 방식",
       "related": [],
       "added": "2027-01-01"
     }
