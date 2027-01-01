@@ -173122,11 +173122,15 @@
       "label": "hipBLAS",
       "parent": "hip",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "CUDA cuBLAS 호환 라이브러리",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "hipify",
+        "gemm"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "cuda-to-hip-porting",
@@ -358450,6 +358454,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "CUDA 의존을 줄이는 이식성 전략",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "rocblas",
+      "label": "rocBLAS",
+      "parent": "hipblas",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "AMD GPU용 BLAS 구현, hipBLAS의 AMD 백엔드",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "cublas",
+      "label": "cuBLAS",
+      "parent": "hipblas",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "NVIDIA GPU용 BLAS 라이브러리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "blas-levels",
+      "label": "BLAS 레벨 1·2·3",
+      "parent": "hipblas",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "벡터·행렬-벡터·행렬-행렬 연산의 세 단계",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hipblaslt",
+      "label": "hipBLASLt",
+      "parent": "hipblas",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경량 GEMM 중심의 AMD 라이브러리",
       "related": [],
       "added": "2027-01-01"
     }
