@@ -173287,11 +173287,15 @@
       "label": "Triton의 AMD 백엔드",
       "parent": "framework-backend-support",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "커널 컴파일러의 AMD 지원",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "cuda-to-hip-porting",
+        "gpu-kernel-launch"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "uxl-foundation",
@@ -359044,6 +359048,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "AMD GPU에서 vLLM을 소스에서 빌드하는 절차",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "triton-language",
+      "label": "Triton 언어",
+      "parent": "triton-amd-backend",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "파이썬으로 GPU 커널을 쓰는 오픈소스 DSL",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "triton-autotune",
+      "label": "Triton 자동 튜닝",
+      "parent": "triton-amd-backend",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BLOCK_SIZE·num_warps 등 설정을 자동 탐색",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "online-softmax",
+      "label": "온라인 softmax",
+      "parent": "triton-amd-backend",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "메모리 패스를 줄이는 한 번에 계산하는 softmax",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "torchinductor",
+      "label": "TorchInductor",
+      "parent": "triton-amd-backend",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "PyTorch 컴파일러 백엔드로 Triton 커널을 생성",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "masked-load-store",
+      "label": "마스크 로드·스토어",
+      "parent": "triton-amd-backend",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "경계 밖 접근을 막는 Triton 패턴",
       "related": [],
       "added": "2027-01-01"
     }
