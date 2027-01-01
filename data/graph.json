@@ -173243,11 +173243,14 @@
       "label": "ROCm Docker 환경 구성",
       "parent": "framework-backend-support",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "rocm/pytorch 이미지로 시작",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "cuda-to-hip-porting"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "pytorch-rocm-arch",
@@ -358890,6 +358893,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "그래픽 카드에 쓰는 고속 평면형 메모리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "dev-kfd-dri",
+      "label": "/dev/kfd·/dev/dri",
+      "parent": "rocm-docker-setup",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "컨테이너에 AMD GPU를 연결하는 두 장치 파일",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "container-gpu-passthrough",
+      "label": "컨테이너 GPU 연결",
+      "parent": "rocm-docker-setup",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "장치 노출 방식으로 컨테이너가 GPU를 쓰게 하는 원리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "hip-visible-devices",
+      "label": "HIP_VISIBLE_DEVICES",
+      "parent": "rocm-docker-setup",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "프로세스가 보는 GPU를 제한하는 환경변수",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "reproducible-ai-environment",
+      "label": "재현 가능한 AI 환경",
+      "parent": "rocm-docker-setup",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이미지 태그로 실험 환경을 고정하는 방법",
       "related": [],
       "added": "2027-01-01"
     }
