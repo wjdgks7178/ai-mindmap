@@ -171809,11 +171809,17 @@
       "label": "HDBSCAN",
       "parent": "bertopic",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "모양이 다른 밀도 군집을 찾는 알고리즘",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "dbscan",
+        "k-means",
+        "clustering",
+        "bertopic"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "umap",
@@ -354925,6 +354931,50 @@
       "status": "planned",
       "priority": 3,
       "summary": "KeyBERT·MMR·LLM으로 대표 단어를 읽기 좋은 라벨로 바꾸기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "mutual-reachability-distance",
+      "label": "상호 도달 거리",
+      "parent": "hdbscan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "core distance로 희박한 점을 밀어내 밀도 변화를 반영하는 거리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "condensed-cluster-tree",
+      "label": "압축된 군집 트리",
+      "parent": "hdbscan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "min_cluster_size로 작은 분할을 걸러 낸 군집 계층",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "cluster-stability-selection",
+      "label": "군집 안정도 선택",
+      "parent": "hdbscan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "λ 기반 안정도로 계층에서 최종 군집을 고르는 방법",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "min-cluster-size-tuning",
+      "label": "min_cluster_size 조정",
+      "parent": "hdbscan",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값에 따라 주제 수와 노이즈 비율이 달라지는 관계",
       "related": [],
       "added": "2027-01-01"
     }
