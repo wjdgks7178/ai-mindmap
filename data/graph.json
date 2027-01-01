@@ -172520,11 +172520,14 @@
       "label": "롤아웃 정책",
       "parent": "kocsis-szepesvari-2006",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "시뮬레이션 기본 행동 규칙",
       "added": "2026-12-07",
-      "related": []
+      "related": [
+        "reward-normalization"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "alphago-mcts",
@@ -356967,6 +356970,61 @@
       "status": "planned",
       "priority": 3,
       "summary": "번역자를 후편집자로 훈련하는 방법",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "default-policy-mcts",
+      "label": "기본 정책",
+      "parent": "rollout-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "MCTS 문헌에서 롤아웃 정책을 부르는 이름",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "random-rollout",
+      "label": "무작위 롤아웃",
+      "parent": "rollout-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "합법 수를 균등 무작위로 골라 끝까지 두는 방식",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "heuristic-rollout",
+      "label": "휴리스틱 롤아웃",
+      "parent": "rollout-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "패턴·규칙으로 수를 고르는 정확하지만 느린 롤아웃",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "truncated-rollout",
+      "label": "잘린 롤아웃",
+      "parent": "rollout-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "끝까지 안 두고 중간에서 평가 함수로 대체",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "linear-softmax-policy",
+      "label": "선형 softmax 정책",
+      "parent": "rollout-policy",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "특징의 선형 결합을 확률로 바꾸는 단순 정책",
       "related": [],
       "added": "2027-01-01"
     }
