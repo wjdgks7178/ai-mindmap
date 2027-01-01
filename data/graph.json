@@ -172082,11 +172082,16 @@
       "label": "충돌 극성",
       "parent": "aspect-term-extraction",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "같은 측면에 긍정과 부정이 함께 나온 경우",
       "added": "2026-12-06",
-      "related": []
+      "related": [
+        "conflict-polarity-label",
+        "semeval-absa-2014",
+        "review-aspect-separation"
+      ],
+      "done": "2027-01-01"
     },
     {
       "id": "aspect-term-aggregation",
@@ -355827,6 +355832,39 @@
       "status": "planned",
       "priority": 3,
       "summary": "측면 없이 제품 전체를 평가한 문장의 처리",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "conflict-rate-as-signal",
+      "label": "충돌 비율 신호",
+      "parent": "conflict-polarity",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "충돌 극성이 많은 측면을 개선 단서로 보기",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "polarity-accuracy-metric",
+      "label": "극성 정확도 지표",
+      "parent": "conflict-polarity",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "극성 과제를 정답 비율로 평가할 때 드문 라벨의 영향",
+      "related": [],
+      "added": "2027-01-01"
+    },
+    {
+      "id": "neutral-vs-conflict",
+      "label": "중립과 충돌의 구분",
+      "parent": "conflict-polarity",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 3,
+      "summary": "감성 없음과 양쪽 감성을 구분하기",
       "related": [],
       "added": "2027-01-01"
     }
