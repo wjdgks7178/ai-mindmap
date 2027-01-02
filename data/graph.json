@@ -177511,12 +177511,17 @@
       "label": "슬라이딩 윈도 평가",
       "parent": "tokenization-effect-on-perplexity",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "컨텍스트 제한 모델의 공정한 평가",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "log-probability-sum",
+        "perplexity",
+        "tokenizer-fertility-korean"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "tokenizer-fertility-korean",
@@ -362579,6 +362584,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "문자 수가 아니라 실제 토크나이저로 계산",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stride-context-tradeoff",
+      "label": "stride와 문맥 길이의 절충",
+      "parent": "sliding-window-evaluation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "stride가 작을수록 점수는 좋아지나 계산이 비싸다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "masked-lm-pseudo-perplexity",
+      "label": "마스크 언어 모델의 pseudo-perplexity",
+      "parent": "sliding-window-evaluation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "BERT류에서 퍼플렉시티 대신 쓰는 지표",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "fair-perplexity-comparison",
+      "label": "공정한 퍼플렉시티 비교 조건",
+      "parent": "sliding-window-evaluation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 데이터·토크나이저·stride를 쓴다",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
