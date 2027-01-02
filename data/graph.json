@@ -179109,12 +179109,16 @@
       "label": "배치 정규화와 작은 배치",
       "parent": "gradient-accumulation-microbatch",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "배치 통계가 마이크로배치에 흔들리는 문제",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "batch-gradient-accumulation",
+        "token-normalized-loss"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "large-batch-learning-rate-scaling",
@@ -365513,6 +365517,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "긴 문서가 더 많이 반영되는 문제",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "sync-batchnorm",
+      "label": "SyncBN",
+      "parent": "batchnorm-and-microbatch",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "GPU 간 배치 통계 동기화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "running-statistics-train-eval",
+      "label": "이동 통계와 train/eval 불일치",
+      "parent": "batchnorm-and-microbatch",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "추론 때 쓰는 BN 통계",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "group-norm",
+      "label": "GroupNorm",
+      "parent": "batchnorm-and-microbatch",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "채널 그룹 정규화",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
