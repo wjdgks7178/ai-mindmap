@@ -179093,12 +179093,16 @@
       "label": "토큰 단위 손실 정규화",
       "parent": "gradient-accumulation-microbatch",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "길이가 다른 마이크로배치의 가중 문제",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "batch-gradient-accumulation",
+        "large-batch-learning-rate-scaling"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "batchnorm-and-microbatch",
@@ -365461,6 +365465,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "읽을 바이트를 줄여 생성 속도 높이기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "loss-reduction-sum-vs-mean",
+      "label": "reduction sum과 mean",
+      "parent": "token-normalized-loss",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "손실 집계 방식이 기울기에 미치는 영향",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "padding-mask-in-loss",
+      "label": "손실에서 패딩 제외하기",
+      "parent": "token-normalized-loss",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "ignore_index와 마스크 사용",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "distributed-token-count-normalization",
+      "label": "분산 학습의 토큰 수 정규화",
+      "parent": "token-normalized-loss",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "GPU 전체 토큰 수로 나누기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "sample-vs-token-weighting",
+      "label": "샘플 가중과 토큰 가중",
+      "parent": "token-normalized-loss",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "긴 문서가 더 많이 반영되는 문제",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
