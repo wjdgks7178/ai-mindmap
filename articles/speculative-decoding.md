@@ -15,6 +15,20 @@ Hugging Face "Assisted Generation" 글(2026-11 확인):
 - 호출: `model.generate(**inputs, assistant_model=assistant_model)`(예: Pythia-1.4B + Pythia-160M).
 - 같은 아이디어: Blockwise Parallel Decoding(Google Brain), Speculative Sampling(DeepMind).
 
+## 더하기: 논문 주장과 기대 속도 공식 (2027-01-02 보강)
+- **논문**(Leviathan 등, arXiv 2211.17192): 큰 모델을 토큰마다 직렬로 통과하는 대신 **근사 모델**이 초안을 만들고 큰 모델이 **병렬 검증**한다. **특별한 샘플링**으로 큰 모델의 분포를 바꾸지 않고(출력 동일), 재학습·구조 변경 없이 T5-XXL에서 표준 T5X 대비 **2~3배** 가속을 보고(저자 보고). 배경: 어려운 과제에도 가벼운 모델이 근사할 수 있는 쉬운 부분이 많다.
+- **왜 통하나**: 생성은 [메모리 제한](#llm-decoding-memory-bound)이라 큰 모델이 1토큰이든 γ+1토큰이든 처리 시간이 비슷하다.
+- **기대 토큰 수(표준 공식 + 시뮬레이션)**: 토큰별 수락 확률 α(독립 가정), 초안 길이 γ일 때 큰 모델 한 번 통과로 얻는 토큰 수 기대값 = (1 − α^(γ+1)) / (1 − α). 초안 모델 비용은 무시한 상한.
+
+  | α＼γ | 1 | 3 | 5 | 8 |
+  |---|---|---|---|---|
+  | 0.5 | 1.50 | 1.88 | 1.97 | 2.00 |
+  | 0.7 | 1.70 | 2.53 | 2.94 | 3.20 |
+  | 0.9 | 1.90 | 3.44 | 4.69 | 6.13 |
+
+  몬테카를로(α=0.7, γ=5, 5만 회) 2.945 ≈ 공식 2.941. 초안이 잘 맞을수록(α↑) 이득이 크다.
+- **한계**: 큰 모델이 배치로 이미 연산 제한이면 이득이 줄고, 초안 모델을 함께 올려야 한다.
+
 ## 그림으로 보기
 ```mermaid
 sequenceDiagram
@@ -38,4 +52,5 @@ sequenceDiagram
 | [greedy vs beam](#greedy-vs-beam) | 토큰 선택 전략 — 추측 디코딩은 선택이 아닌 속도 기법 |
 
 ## 더 읽을거리
+- [Fast Inference from Transformers via Speculative Decoding (arXiv 2211.17192)](https://arxiv.org/abs/2211.17192) — 원 논문 초록.
 - [Assisted Generation (Hugging Face)](https://huggingface.co/blog/assisted-generation) — 원리·속도·조건.
