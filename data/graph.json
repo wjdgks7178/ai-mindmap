@@ -177858,12 +177858,17 @@
       "label": "토큰 엔트로피와 불확실성",
       "parent": "hallucination-detection-logprobs",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분포의 평평함으로 읽는 자신 없음",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "auc-pr",
+        "log-probability-sum",
+        "selfcheckgpt"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "auc-pr",
@@ -363623,6 +363628,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "바이트 단위로 자르면 � 로 깨진다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "top-k-logprob-entropy-approx",
+      "label": "상위 k 로그확률로 엔트로피 근사",
+      "parent": "token-entropy-uncertainty",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "API가 주는 상위 후보로 H를 근사하는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "confidently-wrong-hallucination",
+      "label": "자신 있게 틀리는 환각",
+      "parent": "token-entropy-uncertainty",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "엔트로피가 낮아 분포 기반 탐지가 놓치는 경우",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "proxy-llm-for-blackbox",
+      "label": "프록시 LLM으로 블랙박스 근사",
+      "parent": "token-entropy-uncertainty",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "접근 가능한 모델로 토큰 확률을 대신 계산",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "entropy-vs-paraphrase-diversity",
+      "label": "엔트로피와 표현 다양성",
+      "parent": "token-entropy-uncertainty",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "동의어 후보 때문에 엔트로피가 높아지는 경우",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
