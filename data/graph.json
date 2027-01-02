@@ -365288,9 +365288,49 @@
       "label": "GQA와 MQA",
       "parent": "kv-cache-memory",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "KV 헤드를 줄여 캐시를 절약",
+      "aka": [],
+      "related": [
+        "kv-cache-memory",
+        "attention-quadratic-memory"
+      ],
+      "added": "2027-01-02",
+      "done": "2027-01-02"
+    },
+    {
+      "id": "uptraining-mha-to-gqa",
+      "label": "MHA에서 GQA로 업트레이닝",
+      "parent": "gqa-mqa",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "기존 체크포인트를 5% 연산으로 변환",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "decoding-memory-bandwidth-bound",
+      "label": "디코딩의 메모리 대역폭 병목",
+      "parent": "gqa-mqa",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "생성이 연산이 아닌 읽기에 묶이는 이유",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "kv-head-count-tradeoff",
+      "label": "KV 헤드 수 트레이드오프",
+      "parent": "gqa-mqa",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "품질과 캐시 크기의 다이얼",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
