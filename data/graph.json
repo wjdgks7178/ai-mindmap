@@ -177581,12 +177581,18 @@
       "label": "윈저화와 클리핑",
       "parent": "min-max-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "극단값을 경계로 눌러 두기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "interquartile-range",
+        "median-vs-mean",
+        "quantile-transformer",
+        "trimmed-mean"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "interquartile-range",
@@ -362941,6 +362947,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "평균은 같아도 집단별 조건부 확률은 다를 수 있다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "winsor-percentile-choice",
+      "label": "윈저화 경계 백분위수 고르기",
+      "parent": "winsorizing-clipping",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "너무 넓으면 정상 정보도 눌린다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "outlier-signal-vs-noise",
+      "label": "이상치가 신호일 때 vs 노이즈일 때",
+      "parent": "winsorizing-clipping",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사기·장애는 지우면 안 되는 극단값",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "clip-bounds-from-train",
+      "label": "클리핑 경계는 학습 세트에서 계산",
+      "parent": "winsorizing-clipping",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "테스트에는 같은 경계를 그대로 적용",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
