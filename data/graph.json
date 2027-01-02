@@ -200261,11 +200261,15 @@
       "label": "KV 캐시 메모리",
       "parent": "moe-total-vs-active-params",
       "domain": "ml-fundamentals",
-      "status": "planned",
+      "status": "done",
       "priority": 4,
       "summary": "컨텍스트 길이에 따라 자라는 추가 메모리.",
       "added": "2026-12-11",
-      "related": []
+      "related": [
+        "attention-quadratic-memory",
+        "lora-memory-savings"
+      ],
+      "done": "2027-01-02"
     },
     {
       "id": "accelerate-estimate-memory",
@@ -365263,6 +365267,30 @@
       "status": "planned",
       "priority": 4,
       "summary": "8비트 옵티마이저·4비트 양자화 구현체",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "paged-attention-vllm",
+      "label": "PagedAttention과 vLLM",
+      "parent": "kv-cache-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "KV 캐시를 페이지로 관리하는 서빙 기법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "gqa-mqa",
+      "label": "GQA와 MQA",
+      "parent": "kv-cache-memory",
+      "domain": "ml-fundamentals",
+      "status": "planned",
+      "priority": 4,
+      "summary": "KV 헤드를 줄여 캐시를 절약",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
