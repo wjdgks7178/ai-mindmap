@@ -178700,12 +178700,16 @@
       "label": "행렬곱의 역전파",
       "parent": "local-derivative-rules",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "전치 행렬을 곱하는 규칙",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "softmax-cross-entropy-gradient",
+        "reverse-mode-ad"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "backprop-by-hand-exercise",
@@ -364643,6 +364647,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "softmax를 따로 만들지 않는 안정 구현",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "broadcast-backward",
+      "label": "브로드캐스트의 역전파",
+      "parent": "matrix-multiply-backward",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "복제된 축은 기울기를 합산",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "elementwise-backward",
+      "label": "원소별 연산의 역전파",
+      "parent": "matrix-multiply-backward",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "곱·활성함수의 국소 기울기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "training-compute-3x-rule",
+      "label": "학습 연산량 3배 어림",
+      "parent": "matrix-multiply-backward",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "순전파 1 + 역전파 2",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "linear-layer-gradients",
+      "label": "선형층의 기울기",
+      "parent": "matrix-multiply-backward",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "dW, dX, db 한 번에 정리",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
