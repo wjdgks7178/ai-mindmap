@@ -178748,12 +178748,17 @@
       "label": "커스텀 autograd Function",
       "parent": "tensor-autograd",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "forward·backward를 직접 정의",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "gradcheck-pytorch",
+        "matrix-multiply-backward",
+        "autograd-memory-saved-tensors"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "autograd-memory-saved-tensors",
@@ -364856,6 +364861,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "추론 시 그래프 기록을 끄는 차이",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "custom-vjp-jax",
+      "label": "JAX custom_vjp",
+      "parent": "custom-autograd-function",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "JAX에서 역전파를 직접 정의",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "backward-hooks",
+      "label": "backward 훅",
+      "parent": "custom-autograd-function",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "기울기를 관찰·수정하는 register_hook",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "once-differentiable",
+      "label": "once_differentiable",
+      "parent": "custom-autograd-function",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "이중 미분 미지원 표시",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
