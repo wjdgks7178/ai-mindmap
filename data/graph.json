@@ -177601,12 +177601,17 @@
       "label": "분위수 변환",
       "parent": "robust-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "분포를 균등·정규로 바꾸기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "distance-based-model-scaling",
+        "interquartile-range",
+        "winsorizing-clipping"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "power-transform-yeo-johnson",
@@ -362725,6 +362730,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "200+100=44, 연산 전에 float 변환",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "power-transformer-box-cox",
+      "label": "Box-Cox와 Yeo-Johnson 변환",
+      "parent": "quantile-transformer",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모수 λ로 왜도를 줄여 가우시안에 근접",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "rank-transformation",
+      "label": "순위 변환",
+      "parent": "quantile-transformer",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "값 대신 순위로 바꿔 크기 정보를 버리는 변환",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "quantile-saturation-out-of-range",
+      "label": "분위수 변환의 범위 밖 값 포화",
+      "parent": "quantile-transformer",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "학습 범위를 벗어난 새 값이 경계로 눌린다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "heavy-tail-features-handling",
+      "label": "꼬리가 긴 특징 다루기",
+      "parent": "quantile-transformer",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "로그·분위수·클리핑 중 선택하는 기준",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
