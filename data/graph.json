@@ -178556,12 +178556,17 @@
       "label": "NaN·inf 디버깅",
       "parent": "underflow-overflow",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "학습 중 NaN이 났을 때 추적하는 법",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "ieee-754-formats",
+        "log1p-expm1",
+        "mixed-precision-training"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "log-probability-trick",
@@ -364562,6 +364567,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "확률 곱을 로그 합으로 바꿔 언더플로 방지",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "loss-spike-monitoring",
+      "label": "손실 급등 감시",
+      "parent": "nan-and-inf-debugging",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "스텝별 손실·기울기 노름 로깅",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "detect-anomaly-pytorch",
+      "label": "detect_anomaly",
+      "parent": "nan-and-inf-debugging",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "역전파 NaN의 출처 연산 추적",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "eps-in-denominators",
+      "label": "분모의 eps",
+      "parent": "nan-and-inf-debugging",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "0으로 나누기 방지용 작은 수",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
