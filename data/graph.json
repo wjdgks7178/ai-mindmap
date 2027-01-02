@@ -178624,12 +178624,16 @@
       "label": "배치 기울기 누적 학습",
       "parent": "gradient-accumulation-in-graph",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "작은 GPU에서 큰 배치 효과",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "mixed-precision-training",
+        "gradient-clipping"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "zero-grad",
@@ -364695,6 +364699,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "dW, dX, db 한 번에 정리",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "token-weighted-loss-normalization",
+      "label": "토큰 가중 손실 정규화",
+      "parent": "batch-gradient-accumulation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "길이가 다른 배치의 누적 정확도",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "batchnorm-with-microbatch",
+      "label": "배치 정규화와 마이크로배치",
+      "parent": "batch-gradient-accumulation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "작은 배치에서 통계가 달라지는 문제",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "data-parallel-training",
+      "label": "데이터 병렬 학습",
+      "parent": "batch-gradient-accumulation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "여러 GPU가 기울기를 합치는 방식",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
