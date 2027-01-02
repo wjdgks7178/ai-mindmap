@@ -179026,12 +179026,17 @@
       "label": "ZeRO와 FSDP 분할",
       "parent": "gpu-memory-budget-training",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "상태를 GPU에 나눠 담아 메모리를 줄임",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "mixed-precision-training",
+        "batch-gradient-accumulation",
+        "lora-memory-savings"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "lora-memory-savings",
@@ -365169,6 +365174,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "GPU 메모리 계층과 병목",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "all-gather-reduce-scatter",
+      "label": "all-gather와 reduce-scatter",
+      "parent": "zero-fsdp-sharding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "분할 학습의 핵심 통신 연산",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "zero-offload",
+      "label": "ZeRO-Offload",
+      "parent": "zero-fsdp-sharding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "옵티마이저 상태를 CPU·NVMe로 내리기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "ddp-data-parallel",
+      "label": "DDP 데이터 병렬",
+      "parent": "zero-fsdp-sharding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "전체 복제와 기울기 평균",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
