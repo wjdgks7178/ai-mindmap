@@ -178882,12 +178882,16 @@
       "label": "LSTM 게이트와 기울기 흐름",
       "parent": "unrolling-rnn-for-bptt",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "덧셈 경로로 소실을 완화",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "sigmoid-gradient-saturation",
+        "gradient-clipping"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "state-space-models-linear-recurrence",
@@ -364937,6 +364941,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "기울기가 쌓이는 텐서의 종류",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "gru-gated-recurrent-unit",
+      "label": "GRU",
+      "parent": "lstm-gating-gradient-flow",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "게이트 2개로 단순화한 순환 유닛",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "forget-gate-bias-init",
+      "label": "잊기 게이트 편향 초기화",
+      "parent": "lstm-gating-gradient-flow",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "편향 1로 두어 기억을 기본값으로",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "peephole-connections",
+      "label": "피프홀 연결",
+      "parent": "lstm-gating-gradient-flow",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "게이트가 셀 상태를 직접 보는 변형",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "seq2seq-lstm",
+      "label": "LSTM 기반 seq2seq",
+      "parent": "lstm-gating-gradient-flow",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "번역 초기 모델의 인코더·디코더",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
