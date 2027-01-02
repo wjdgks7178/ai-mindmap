@@ -177633,12 +177633,17 @@
       "label": "거듭제곱 변환(Yeo-Johnson)",
       "parent": "robust-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "치우친 분포를 정규에 가깝게",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "power-transformer-box-cox",
+        "quantile-transformer",
+        "winsorizing-clipping"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "median-vs-mean",
@@ -362983,6 +362988,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "테스트에는 같은 경계를 그대로 적용",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "profile-likelihood-lambda",
+      "label": "프로파일 우도로 λ 추정",
+      "parent": "power-transform-yeo-johnson",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "λ를 바꿔 가며 로그우도가 최대인 값을 고른다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "inverse-transform-predictions",
+      "label": "변환된 예측의 역변환",
+      "parent": "power-transform-yeo-johnson",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "변환 척도의 예측을 원래 단위로 되돌리는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "log-transform-lognormal",
+      "label": "로그정규에는 로그 변환",
+      "parent": "power-transform-yeo-johnson",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "λ=0이 최적인 대표 경우",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "transform-plus-robust-regression",
+      "label": "변환 후에도 꼬리가 두꺼울 때",
+      "parent": "power-transform-yeo-johnson",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "견고 회귀가 더 정밀할 수 있다는 위키 사례",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
