@@ -177959,12 +177959,16 @@
       "label": "언어별 토큰 비용",
       "parent": "token-bytes-utf8",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
-      "summary": "같은 글이 언어마다 다른 토큰 수",
+      "summary": "같은 뜻의 글도 언어마다 토큰 수가 달라 비용·지연·창 사용량이 불공평해진다(연구: 최대 15배)",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "token-pricing",
+        "context-window"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "collinearity-multicollinearity",
@@ -363758,6 +363762,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "final=True로 남은 바이트를 정리",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "tokenizer-fertility-metric",
+      "label": "토크나이저 fertility 지표",
+      "parent": "token-cost-by-language",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "단어당 토큰 수로 언어 격차 측정",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "multilingual-vocab-expansion",
+      "label": "다국어 어휘 확장",
+      "parent": "token-cost-by-language",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "어휘를 늘려 소수 언어 토큰 줄이기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "tokenization-premium",
+      "label": "토큰화 프리미엄",
+      "parent": "token-cost-by-language",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "영어 대비 추가로 내는 비용 비율",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "equitable-ai-access-cost",
+      "label": "AI 접근 비용 형평성",
+      "parent": "token-cost-by-language",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "언어·지역별 API 부담 차이",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
