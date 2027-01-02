@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01",
+  "updated": "2027-01-02",
   "nodes": [
     {
       "id": "ai",
@@ -176537,12 +176537,17 @@
       "label": "문항 간 상관과 유효 표본 수",
       "parent": "evaluation-sample-size",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "비슷한 문제가 많으면 오차가 커진다",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "clustered-standard-errors",
+        "effective-sample-size",
+        "kish-effective-sample-size"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "learning-rate-warmup",
@@ -360256,6 +360261,58 @@
       "summary": "여러 설정의 학습 곡선을 겹쳐 진단하기",
       "related": [],
       "added": "2027-01-01"
+    },
+    {
+      "id": "design-effect-eval",
+      "label": "설계 효과(design effect)와 평가",
+      "parent": "benchmark-item-correlation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "군집 때문에 분산이 몇 배 커지는지 재는 배율",
+      "aka": [],
+      "related": [
+        "kish-effective-sample-size"
+      ],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "intra-cluster-correlation",
+      "label": "군집 내 상관(ICC)",
+      "parent": "benchmark-item-correlation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 군집 문항이 얼마나 함께 움직이는가",
+      "aka": [],
+      "related": [
+        "clustered-standard-errors"
+      ],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cluster-count-reporting",
+      "label": "군집 수 함께 보고하기",
+      "parent": "benchmark-item-correlation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문항 수와 군집 수를 같이 적는 표기 관행",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "multilingual-benchmark-clusters",
+      "label": "번역판 벤치마크의 군집 구조",
+      "parent": "benchmark-item-correlation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "같은 문제의 다국어 번역은 독립 문항이 아니다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
     }
   ]
 }
