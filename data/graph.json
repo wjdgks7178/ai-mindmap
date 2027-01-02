@@ -178676,12 +178676,16 @@
       "label": "시그모이드 포화와 기울기 소실",
       "parent": "local-derivative-rules",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "최대 0.25라 깊은 층에서 기울기가 작아짐",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "gradient-clipping",
+        "softmax-cross-entropy-gradient"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "softmax-cross-entropy-gradient",
@@ -364735,6 +364739,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "여러 GPU가 기울기를 합치는 방식",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "relu-dying-neurons",
+      "label": "죽은 ReLU 뉴런",
+      "parent": "sigmoid-gradient-saturation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "음수 영역에 갇혀 기울기가 0인 유닛",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "he-xavier-initialization",
+      "label": "Xavier·He 초기화",
+      "parent": "sigmoid-gradient-saturation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "층 분산을 유지하는 가중치 초기화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "gelu-silu-activation",
+      "label": "GELU와 SiLU",
+      "parent": "sigmoid-gradient-saturation",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "현대 트랜스포머의 부드러운 활성화",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
