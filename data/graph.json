@@ -176785,12 +176785,16 @@
       "label": "선형 개념 지우기",
       "parent": "direction-removal-embedding",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "방향 하나가 아닌 부분공간 제거",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "hard-debiasing-neutralize-equalize",
+        "lipstick-on-a-pig-debiasing"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "word-analogy-vector-arithmetic",
@@ -360669,6 +360673,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "성별이 정보인 단어(의료 등)는 중화하면 안 된다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "inlp-iterative-nullspace",
+      "label": "INLP (반복 영공간 사영)",
+      "parent": "concept-erasure-linear",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분류기 학습→영공간 사영을 반복해 개념 제거",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "leace-concept-erasure",
+      "label": "LEACE",
+      "parent": "concept-erasure-linear",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "닫힌 형식으로 한 번에 선형 개념을 지우는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "concept-scrubbing-llm",
+      "label": "개념 스크러빙(concept scrubbing)",
+      "parent": "concept-erasure-linear",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모든 층에서 개념을 지워 모델의 의존도를 재는 기법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "nonlinear-probe-leakage",
+      "label": "비선형 분류기로 본 개념 누출",
+      "parent": "concept-erasure-linear",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "선형 지우기 뒤에도 MLP는 개념을 읽을 수 있다",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
