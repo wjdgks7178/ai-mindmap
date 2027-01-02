@@ -177052,12 +177052,16 @@
       "label": "weight decay와 L2",
       "parent": "overfitting-regularization-strength",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "옵티마이저에 따라 달라지는 차이",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "adam-optimizer",
+        "validation-set-leakage"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "validation-set-leakage",
@@ -361404,6 +361408,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "복소 고유값 = 크기(확대)와 각도(회전)",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "adamw-optimizer",
+      "label": "AdamW",
+      "parent": "weight-decay-vs-l2",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "weight decay를 그래디언트 갱신에서 분리한 Adam",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "weight-decay-no-decay-params",
+      "label": "bias·LayerNorm에는 감쇠를 주지 않는 관행",
+      "parent": "weight-decay-vs-l2",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어떤 파라미터에 weight decay를 적용할지",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "weight-decay-vs-training-length",
+      "label": "학습 길이에 따른 최적 weight decay",
+      "parent": "weight-decay-vs-l2",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "업데이트 횟수가 길수록 최적 λ는 작아짐",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "sgdw-decoupled",
+      "label": "SGDW와 모멘텀 SGD의 분리 감쇠",
+      "parent": "weight-decay-vs-l2",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "SGD에서도 학습률과 λ를 분리하는 변형",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
