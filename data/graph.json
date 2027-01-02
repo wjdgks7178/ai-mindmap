@@ -179059,12 +179059,17 @@
       "label": "8비트 옵티마이저",
       "parent": "gpu-memory-budget-training",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "bitsandbytes로 상태 압축",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "zero-fsdp-sharding",
+        "lora-memory-savings",
+        "mixed-precision-training"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "attention-quadratic-memory",
@@ -365210,6 +365215,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "전체 복제와 기울기 평균",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "block-wise-quantization",
+      "label": "블록 단위 양자화",
+      "parent": "8bit-optimizers",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "블록마다 스케일을 따로 두는 양자화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "dynamic-quantization-map",
+      "label": "동적 양자화 맵",
+      "parent": "8bit-optimizers",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "크고 작은 값 모두 정밀한 비선형 양자화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stable-embedding-layer",
+      "label": "안정적 임베딩 층",
+      "parent": "8bit-optimizers",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "토큰 분포 불균형으로 인한 기울기 분산 완화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "bitsandbytes-library",
+      "label": "bitsandbytes 라이브러리",
+      "parent": "8bit-optimizers",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "8비트 옵티마이저·4비트 양자화 구현체",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
