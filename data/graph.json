@@ -178684,12 +178684,16 @@
       "label": "softmax+교차 엔트로피의 기울기",
       "parent": "local-derivative-rules",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "p − y 라는 깔끔한 형태",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "gradcheck-pytorch",
+        "log1p-expm1"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "matrix-multiply-backward",
@@ -364627,6 +364631,18 @@
       "status": "planned",
       "priority": 4,
       "summary": "방향 보존 여부 비교",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "log-softmax-nll",
+      "label": "log_softmax와 NLL 손실",
+      "parent": "softmax-cross-entropy-gradient",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "softmax를 따로 만들지 않는 안정 구현",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
