@@ -177916,12 +177916,16 @@
       "label": "UTF-8 인코딩 기초",
       "parent": "token-bytes-utf8",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "글자가 바이트가 되는 규칙",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "byte-level-fallback-tokens",
+        "tokenizer-fertility-korean"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "streaming-token-decoding",
@@ -363571,6 +363575,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "무작위 예측의 AP는 양성 비율",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "unicode-code-point",
+      "label": "유니코드 코드포인트",
+      "parent": "utf-8-encoding-basics",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모든 글자에 붙은 고유 번호 U+XXXX",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "utf-8-self-synchronizing",
+      "label": "UTF-8의 자기 동기화",
+      "parent": "utf-8-encoding-basics",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "어디서 읽어도 글자 시작을 찾을 수 있는 설계",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "chars-vs-bytes-length",
+      "label": "글자 수와 바이트 수의 차이",
+      "parent": "utf-8-encoding-basics",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "저장 용량·토큰 수를 글자 수로 어림하면 틀린다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "invalid-utf8-replacement-char",
+      "label": "잘린 바이트와 대체 문자",
+      "parent": "utf-8-encoding-basics",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "바이트 단위로 자르면 � 로 깨진다",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
