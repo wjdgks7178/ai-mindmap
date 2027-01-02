@@ -177556,12 +177556,17 @@
       "label": "거리 기반 모델과 스케일링",
       "parent": "min-max-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "k-NN·k-means가 스케일에 민감한 이유",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "min-max-scaling",
+        "pixel-normalization",
+        "whitening"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "winsorizing-clipping",
@@ -362620,6 +362625,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "같은 데이터·토크나이저·stride를 쓴다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "fit-scaler-on-train-only",
+      "label": "스케일러는 학습 데이터로만 fit",
+      "parent": "distance-based-model-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "테스트 정보 누수를 막는 전처리 규칙",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "robust-scaler-outliers",
+      "label": "RobustScaler와 이상치",
+      "parent": "distance-based-model-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "이상치가 많을 때 견고한 중심·범위로 스케일링",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "tree-models-scale-invariance",
+      "label": "트리 모델은 스케일에 불변",
+      "parent": "distance-based-model-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "분할 임계값만 쓰므로 단조 변환에 둔감",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "mixed-type-features-scaling",
+      "label": "연속·범주 혼합 특징의 스케일링",
+      "parent": "distance-based-model-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "원-핫 열과 연속 열의 거리 기여 균형",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
