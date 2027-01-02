@@ -177943,12 +177943,16 @@
       "label": "스트리밍 토큰 디코딩",
       "parent": "token-bytes-utf8",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "깨진 글자 없이 이어 출력하기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "tokenizer-fertility-korean",
+        "utf-8-encoding-basics"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "token-cost-by-language",
@@ -363706,6 +363710,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "여러 문서가 서로 다른 말을 할 때의 답변 전략",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "incremental-decoder-buffer",
+      "label": "증분 디코더와 바이트 버퍼",
+      "parent": "streaming-token-decoding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "미완성 바이트를 보관했다가 글자 완성 시 출력",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "token-is-not-character",
+      "label": "토큰은 글자가 아니다",
+      "parent": "streaming-token-decoding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "한 토큰이 글자 일부일 수도, 여러 글자일 수도 있다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "streaming-ui-latency-vs-integrity",
+      "label": "스트리밍 UI의 지연과 무결성",
+      "parent": "streaming-token-decoding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "빨리 보여 줄수록 깨짐 위험, 버퍼링으로 균형",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "end-of-stream-final-flush",
+      "label": "스트림 종료 시 마무리 처리",
+      "parent": "streaming-token-decoding",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "final=True로 남은 바이트를 정리",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
