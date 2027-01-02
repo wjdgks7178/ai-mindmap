@@ -177827,12 +177827,17 @@
       "label": "SelfCheckGPT",
       "parent": "hallucination-detection-logprobs",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "샘플 간 일관성으로 환각 찾기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "coverage-accuracy-tradeoff",
+        "hallucination-detection-logprobs",
+        "repeated-sampling-eval"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "token-entropy-uncertainty",
@@ -363307,6 +363312,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "확신도가 정답 확률과 맞아야 기권 기준이 의미 있다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "selfcheck-nli-contradiction",
+      "label": "SelfCheckGPT의 NLI 변형",
+      "parent": "selfcheckgpt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플을 전제, 문장을 가설로 모순 점수를 사용",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "zero-resource-black-box-detection",
+      "label": "zero-resource·black-box 환각 탐지",
+      "parent": "selfcheckgpt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "외부 자료와 모델 확률 없이 응답만으로 판단",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "wikibio-hallucination-annotation",
+      "label": "WikiBio 환각 주석 데이터",
+      "parent": "selfcheckgpt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "GPT-3 전기 1,908문장의 사실성 주석",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "consistently-wrong-facts-limit",
+      "label": "일관되게 틀리는 사실의 한계",
+      "parent": "selfcheckgpt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플 일관성 방식이 놓치는 환각",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
