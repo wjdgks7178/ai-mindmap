@@ -212540,11 +212540,16 @@
       "label": "루프라인 모델",
       "parent": "arithmetic-intensity",
       "domain": "ai-infra",
-      "status": "planned",
+      "status": "done",
       "priority": 5,
       "summary": "연산 밀도에 따라 성능 상한을 그리는 그래프.",
-      "related": [],
-      "added": "2026-12-12"
+      "related": [
+        "operator-fusion",
+        "flash-attention",
+        "kv-cache-memory"
+      ],
+      "added": "2026-12-12",
+      "done": "2027-01-02"
     },
     {
       "id": "gpu-selection-by-bandwidth",
@@ -365415,6 +365420,30 @@
       "status": "planned",
       "priority": 4,
       "summary": "파이썬으로 GPU 융합 커널 작성",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "batching-raises-intensity",
+      "label": "배치가 연산 강도를 높이는 원리",
+      "parent": "roofline-model",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 4,
+      "summary": "가중치 읽기를 여러 요청이 나눠 쓰기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "hardware-peak-vs-achieved",
+      "label": "이론 성능과 실제 성능",
+      "parent": "roofline-model",
+      "domain": "ai-infra",
+      "status": "planned",
+      "priority": 4,
+      "summary": "지붕 대비 달성률(MFU)",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
