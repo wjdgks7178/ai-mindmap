@@ -179117,12 +179117,16 @@
       "label": "큰 배치와 학습률 스케일링",
       "parent": "gradient-accumulation-microbatch",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "배치를 키울 때 학습률을 조정하는 규칙",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "batch-gradient-accumulation",
+        "gradient-clipping"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "aot-autograd",
@@ -365331,6 +365335,30 @@
       "status": "planned",
       "priority": 4,
       "summary": "품질과 캐시 크기의 다이얼",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "sqrt-lr-scaling-adam",
+      "label": "Adam의 제곱근 스케일링",
+      "parent": "large-batch-learning-rate-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "배치가 커질 때 Adam 학습률을 √k배",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "generalization-gap-large-batch",
+      "label": "큰 배치의 일반화 격차",
+      "parent": "large-batch-learning-rate-scaling",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "배치가 너무 크면 일반화가 떨어지는 현상",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
