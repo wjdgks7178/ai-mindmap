@@ -178282,12 +178282,16 @@
       "label": "역방향 모드 자동 미분",
       "parent": "automatic-differentiation-vs-numerical",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "출력 하나로 모든 입력 기울기, 역전파의 일반형",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "forward-mode-ad",
+        "gradcheck-pytorch"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "dual-numbers",
@@ -364297,6 +364301,30 @@
       "status": "planned",
       "priority": 4,
       "summary": "부작용 있는 도구에 request_id 붙이기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "adjoint-variable",
+      "label": "수반 변수",
+      "parent": "reverse-mode-ad",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "역방향 모드가 누적하는 ∂출력/∂중간값",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "computation-graph-dynamic-static",
+      "label": "동적·정적 계산 그래프",
+      "parent": "reverse-mode-ad",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "PyTorch와 초기 TensorFlow의 차이",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
