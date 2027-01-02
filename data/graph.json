@@ -177701,12 +177701,18 @@
       "label": "z 점수 이상 탐지",
       "parent": "z-score",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "평균에서 멀면 의심하기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "empirical-rule-68-95-99",
+        "interquartile-range",
+        "median-absolute-deviation",
+        "tukey-fences"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "heavy-tailed-distribution",
@@ -363089,6 +363095,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "공정 지표를 ±3σ로 감시하는 품질 관리 도구",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "modified-z-score",
+      "label": "수정 z 점수(MAD 기반)",
+      "parent": "z-score-anomaly-detection",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "0.6745·(x−중앙값)/MAD, 임계 3.5",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "max-z-score-bound",
+      "label": "표본 z 점수의 최댓값 (n−1)/√n",
+      "parent": "z-score-anomaly-detection",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "작은 표본에서 |z|>3이 불가능한 이유",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
