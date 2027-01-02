@@ -177589,12 +177589,17 @@
       "label": "사분위 범위(IQR)",
       "parent": "robust-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "중간 50%가 퍼진 폭",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "quantile-transformer",
+        "robust-scaling",
+        "winsorizing-clipping"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "quantile-transformer",
@@ -362778,6 +362783,30 @@
       "status": "planned",
       "priority": 3,
       "summary": "로그·분위수·클리핑 중 선택하는 기준",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "tukey-fences",
+      "label": "Tukey 울타리",
+      "parent": "interquartile-range",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "Q1−1.5·IQR, Q3+1.5·IQR 밖을 이상치로 표시",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "median-absolute-deviation",
+      "label": "MAD(중앙값 절대 편차)",
+      "parent": "interquartile-range",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "붕괴점 50%의 견고한 퍼짐 척도",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
