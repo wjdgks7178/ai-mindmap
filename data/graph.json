@@ -178858,12 +178858,17 @@
       "label": "절단 BPTT",
       "parent": "unrolling-rnn-for-bptt",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "구간마다 기울기를 끊어 메모리를 제한",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "lstm-gating-gradient-flow",
+        "spectral-radius-rnn",
+        "gradient-clipping"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "spectral-radius-rnn",
@@ -365030,6 +365035,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "직교·유니터리 순환 행렬로 안정화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "hidden-state-detach",
+      "label": "은닉 상태 detach",
+      "parent": "truncated-bptt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "창 경계에서 그래프를 끊는 방법",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stateful-rnn-training",
+      "label": "stateful RNN 학습",
+      "parent": "truncated-bptt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "배치 간 은닉 상태를 이어 쓰는 설정",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "bptt-window-length-choice",
+      "label": "BPTT 창 길이 선택",
+      "parent": "truncated-bptt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "의존 거리·메모리·안정성의 균형",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "transformer-fixed-context-vs-rnn",
+      "label": "트랜스포머 컨텍스트 창 vs RNN",
+      "parent": "truncated-bptt",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "병렬 학습과 고정 길이의 맞바꿈",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
