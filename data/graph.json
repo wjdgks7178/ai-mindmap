@@ -179181,12 +179181,16 @@
       "label": "프리액티베이션 ResNet",
       "parent": "residual-connection-gradient-flow",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "정규화·활성화를 덧셈 앞에 두는 개선",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "transformer-residual-stream",
+        "sigmoid-gradient-saturation"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "transformer-residual-stream",
@@ -365553,6 +365557,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "채널 그룹 정규화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "identity-skip-gradient-derivation",
+      "label": "항등 스킵 기울기 유도",
+      "parent": "preactivation-resnet",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "x_L = x_l + ΣF 와 1 항",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "resnet-1001-layers",
+      "label": "1001층 ResNet",
+      "parent": "preactivation-resnet",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "극단적 깊이 학습 사례",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "bottleneck-residual-block",
+      "label": "병목 잔차 블록",
+      "parent": "preactivation-resnet",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "1x1-3x3-1x1 구성으로 연산 절약",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "stochastic-depth",
+      "label": "확률적 깊이",
+      "parent": "preactivation-resnet",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "학습 중 잔차 블록을 무작위로 건너뛰기",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
