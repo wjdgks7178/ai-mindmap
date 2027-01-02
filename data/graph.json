@@ -179145,12 +179145,16 @@
       "label": "연산 융합",
       "parent": "torch-compile-min-cut",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "메모리 대역폭에 묶인 연산을 합쳐 속도를 올림",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "flash-attention",
+        "autograd-memory-saved-tensors"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "joint-graph-optimization",
@@ -365399,6 +365403,18 @@
       "status": "planned",
       "priority": 4,
       "summary": "모델을 통과하는 경로별 기여로 나누기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "triton-kernels",
+      "label": "Triton 커널",
+      "parent": "operator-fusion",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "파이썬으로 GPU 융합 커널 작성",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
