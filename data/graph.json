@@ -177798,12 +177798,17 @@
       "label": "커버리지–정확도 교환",
       "parent": "classification-confidence-from-logprobs",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "응답 비율을 줄여 정확도 올리기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "confusion-matrix-f1",
+        "no-evidence-fallback",
+        "retrieval-min-score-cutoff"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "llm-as-classifier-prompting",
@@ -363266,6 +363271,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "많은 모델을 비교할수록 우연한 1위가 늘어난다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "selection-function-confidence",
+      "label": "선택 함수와 확신도 점수",
+      "parent": "coverage-accuracy-tradeoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "기권 여부를 정하는 신뢰 점수의 종류",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "abstain-cost-threshold",
+      "label": "기권 비용으로 임계값 정하기",
+      "parent": "coverage-accuracy-tradeoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오류 비용과 사람 처리 비용의 비율로 결정",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "calibration-for-selective-prediction",
+      "label": "선택적 예측을 위한 보정",
+      "parent": "coverage-accuracy-tradeoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "확신도가 정답 확률과 맞아야 기권 기준이 의미 있다",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
