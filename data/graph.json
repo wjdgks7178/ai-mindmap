@@ -178760,12 +178760,17 @@
       "label": "저장된 텐서와 autograd 메모리",
       "parent": "tensor-autograd",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "역전파를 위해 중간값을 보관하는 비용",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "batch-gradient-accumulation",
+        "mixed-precision-training",
+        "reverse-mode-ad"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "cycle-detection",
@@ -364815,6 +364820,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "모든 뉴런이 똑같이 학습되는 현상",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "saved-tensor-hooks",
+      "label": "saved tensor hooks",
+      "parent": "autograd-memory-saved-tensors",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "저장본을 CPU·디스크로 옮기는 훅",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cuda-oom-troubleshooting",
+      "label": "CUDA 메모리 부족 해결",
+      "parent": "autograd-memory-saved-tensors",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "메모리 사용처를 나눠 보는 체크리스트",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "inference-mode-vs-no-grad",
+      "label": "inference_mode와 no_grad",
+      "parent": "autograd-memory-saved-tensors",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "추론 시 그래프 기록을 끄는 차이",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
