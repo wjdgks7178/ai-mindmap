@@ -177759,12 +177759,17 @@
       "label": "반복 샘플링 평가",
       "parent": "benchmark-score-uncertainty",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "문항 내 잡음 줄이기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "benchmark-item-correlation",
+        "benchmark-score-uncertainty",
+        "evaluation-sample-size"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "leaderboard-rank-uncertainty",
@@ -363119,6 +363124,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "작은 표본에서 |z|>3이 불가능한 이유",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "variance-decomposition-eval",
+      "label": "평가 점수 분산 분해",
+      "parent": "repeated-sampling-eval",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "문항 선택 분산 + 문항 내 잡음으로 나누어 보기",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "next-token-probability-scoring",
+      "label": "다음 토큰 확률로 채점",
+      "parent": "repeated-sampling-eval",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "샘플링 없이 정답 토큰 확률을 기대 점수로 사용",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "temperature-dont-touch-eval",
+      "label": "평가에서 온도를 건드리지 마라",
+      "parent": "repeated-sampling-eval",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "온도 0은 분산을 옮기고 편향을 넣을 수 있다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "choosing-k-resamples",
+      "label": "재샘플링 횟수 K 고르기",
+      "parent": "repeated-sampling-eval",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "E[σ²]/K ≪ Var(x)가 되는 K",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
