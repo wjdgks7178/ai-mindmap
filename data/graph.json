@@ -345060,11 +345060,16 @@
       "label": "LLM 디코딩은 메모리 바운드",
       "parent": "memory-wall",
       "domain": "ai-history",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "토큰마다 가중치를 읽어야 하는 병목.",
-      "related": [],
-      "added": "2026-12-30"
+      "related": [
+        "roofline-model",
+        "kv-cache-memory",
+        "operator-fusion"
+      ],
+      "added": "2026-12-30",
+      "done": "2027-01-02"
     },
     {
       "id": "on-chip-memory-reuse",
@@ -365444,6 +365449,18 @@
       "status": "planned",
       "priority": 4,
       "summary": "지붕 대비 달성률(MFU)",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "weight-quantization-for-speed",
+      "label": "속도를 위한 가중치 양자화",
+      "parent": "llm-decoding-memory-bound",
+      "domain": "ai-history",
+      "status": "planned",
+      "priority": 4,
+      "summary": "읽을 바이트를 줄여 생성 속도 높이기",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
