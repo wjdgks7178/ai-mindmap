@@ -177134,12 +177134,16 @@
       "label": "검색 최소 점수 컷오프",
       "parent": "similarity-threshold-setting",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "무관 문서를 프롬프트에서 빼기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "hard-negative-mining",
+        "rag"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "polysemantic-neurons",
@@ -361661,6 +361665,42 @@
       "status": "planned",
       "priority": 3,
       "summary": "정답 쌍을 가깝게, 오답을 멀게 하는 손실",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "score-distribution-calibration",
+      "label": "점수 분포로 컷오프 정하기",
+      "parent": "retrieval-min-score-cutoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "정답 쌍·오답 쌍의 점수 분포를 보고 임계값 보정",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "two-stage-retrieval-rerank",
+      "label": "2단계 검색(넓게 가져와 재정렬)",
+      "parent": "retrieval-min-score-cutoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "top_k로 후보를 모으고 리랭커로 top_n만 유지",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "reranker-score-vs-vector-score",
+      "label": "리랭커 점수와 벡터 유사도의 차이",
+      "parent": "retrieval-min-score-cutoff",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "두 점수의 분포와 임계값을 따로 정해야 한다",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
