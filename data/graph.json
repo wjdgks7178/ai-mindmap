@@ -177421,12 +177421,17 @@
       "label": "로그 확률의 합",
       "parent": "chain-rule-of-probability",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "곱을 합으로 바꿔 언더플로 피하기",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "negative-log-likelihood",
+        "perplexity",
+        "softmax-vs-sigmoid-output"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "sampling-without-replacement",
@@ -362277,6 +362282,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "표본이 적을 때 공분산 추정을 안정화",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "perplexity-sliding-window",
+      "label": "퍼플렉시티와 슬라이딩 윈도우 평가",
+      "parent": "log-probability-sum",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "겹침 없는 분할은 PPL을 나쁘게 만든다(19.44 vs 16.44)",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "length-normalized-logprob",
+      "label": "길이 정규화 로그 확률",
+      "parent": "log-probability-sum",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "길수록 합이 작아지는 문제를 보정해 후보를 비교",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "tokenization-dependent-perplexity",
+      "label": "토큰화에 따라 달라지는 퍼플렉시티",
+      "parent": "log-probability-sum",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "토크나이저가 다르면 PPL을 직접 비교할 수 없다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "naive-bayes-log-space",
+      "label": "나이브 베이즈의 로그 공간 계산",
+      "parent": "log-probability-sum",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "단어 확률의 곱 대신 로그 합으로 분류",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
