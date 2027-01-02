@@ -177544,12 +177544,16 @@
       "label": "픽셀 정규화",
       "parent": "min-max-scaling",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "0~255를 0~1이나 평균·표준편차로",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "distance-based-model-scaling",
+        "whitening"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "distance-based-model-scaling",
@@ -362673,6 +362677,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "원-핫 열과 연속 열의 거리 기여 균형",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "imagenet-mean-std",
+      "label": "ImageNet 평균·표준편차",
+      "parent": "pixel-normalization",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "사전학습 모델이 기대하는 채널별 통계 관례값",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "weights-transforms-bundled",
+      "label": "weights.transforms()로 전처리 묶음 쓰기",
+      "parent": "pixel-normalization",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델별 올바른 전처리를 자동으로 적용",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "bgr-rgb-channel-order",
+      "label": "BGR/RGB 채널 순서 함정",
+      "parent": "pixel-normalization",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "OpenCV와 PIL의 순서 차이가 조용한 성능 저하를 만든다",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "uint8-overflow-pitfall",
+      "label": "uint8 오버플로 함정",
+      "parent": "pixel-normalization",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "200+100=44, 연산 전에 float 변환",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
