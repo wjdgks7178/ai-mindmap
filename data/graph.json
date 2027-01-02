@@ -177747,12 +177747,17 @@
       "label": "클러스터 표준오차",
       "parent": "benchmark-score-uncertainty",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "묶음 문항의 상관을 반영한 오차",
       "aka": [],
-      "related": [],
-      "added": "2026-12-07"
+      "related": [
+        "benchmark-item-correlation",
+        "clustered-standard-errors",
+        "repeated-sampling-eval"
+      ],
+      "added": "2026-12-07",
+      "done": "2027-01-02"
     },
     {
       "id": "repeated-sampling-eval",
@@ -363172,6 +363177,54 @@
       "status": "planned",
       "priority": 3,
       "summary": "E[σ²]/K ≪ Var(x)가 되는 K",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "cluster-robust-se-statsmodels",
+      "label": "군집 강건 표준오차 구현",
+      "parent": "clustered-standard-error",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "statsmodels cov_type='cluster', R sandwich 등",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "anti-conservative-confidence-interval",
+      "label": "anti-conservative 신뢰구간",
+      "parent": "clustered-standard-error",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "실제 커버율이 명목보다 낮은 너무 좁은 구간",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "more-clusters-vs-more-items",
+      "label": "군집 수 vs 군집당 문항 수",
+      "parent": "clustered-standard-error",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "오차를 줄이려면 군집 수를 늘리는 편이 효과적",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "paired-clustered-difference-se",
+      "label": "짝 차이의 군집 표준오차",
+      "parent": "clustered-standard-error",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 3,
+      "summary": "모델 비교 시 같은 문항·군집 구조 반영",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
