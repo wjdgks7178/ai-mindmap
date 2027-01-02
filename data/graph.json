@@ -219459,11 +219459,15 @@
       "label": "편향 보정",
       "parent": "adam-optimizer",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "초기에 m·v가 0으로 치우치는 문제를 보정.",
-      "related": [],
-      "added": "2026-12-13"
+      "related": [
+        "adam-optimizer-basics",
+        "adamw-weight-decay"
+      ],
+      "added": "2026-12-13",
+      "done": "2027-01-02"
     },
     {
       "id": "adam-scale-invariance",
@@ -366549,6 +366553,42 @@
       "status": "planned",
       "priority": 4,
       "summary": "초기 보폭과 수치 안정성",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "adam-beta2-choice",
+      "label": "Adam β₂ 선택",
+      "parent": "adam-bias-correction",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "0.999 대 0.95의 안정성 차이",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "adam-first-step-size",
+      "label": "Adam의 첫 스텝 크기",
+      "parent": "adam-bias-correction",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "보정 후 ±lr이 되는 이유",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "ema-initialization-bias",
+      "label": "지수 이동 평균의 초기화 편향",
+      "parent": "adam-bias-correction",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "EMA를 0에서 시작할 때의 보정",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
