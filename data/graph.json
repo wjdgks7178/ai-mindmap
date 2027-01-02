@@ -178669,12 +178669,17 @@
       "label": "JAX의 grad·jit·vmap",
       "parent": "reverse-mode-vs-forward-mode-ad",
       "domain": "ai-math-foundations",
-      "status": "planned",
+      "status": "done",
       "priority": 3,
       "summary": "함수 변환으로 미분·컴파일·배치화",
       "aka": [],
-      "related": [],
-      "added": "2026-12-08"
+      "related": [
+        "jvp-vjp",
+        "reverse-mode-ad",
+        "operator-fusion"
+      ],
+      "added": "2026-12-08",
+      "done": "2027-01-02"
     },
     {
       "id": "sigmoid-gradient-saturation",
@@ -365900,6 +365905,54 @@
       "status": "planned",
       "priority": 4,
       "summary": "입력·출력 수에 따른 모드 선택",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "jaxpr",
+      "label": "jaxpr",
+      "parent": "jax-grad-jit-vmap",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "JAX의 중간 표현과 make_jaxpr",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "pytree",
+      "label": "pytree",
+      "parent": "jax-grad-jit-vmap",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "중첩된 배열 묶음을 다루는 JAX의 기본 구조",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "jax-pure-functions-prng",
+      "label": "JAX의 순수 함수와 PRNG 키",
+      "parent": "jax-grad-jit-vmap",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "부작용 금지·명시적 난수 키",
+      "aka": [],
+      "related": [],
+      "added": "2027-01-02"
+    },
+    {
+      "id": "xla-compiler",
+      "label": "XLA 컴파일러",
+      "parent": "jax-grad-jit-vmap",
+      "domain": "ai-math-foundations",
+      "status": "planned",
+      "priority": 4,
+      "summary": "연산을 융합·최적화하는 ML 컴파일러",
       "aka": [],
       "related": [],
       "added": "2027-01-02"
